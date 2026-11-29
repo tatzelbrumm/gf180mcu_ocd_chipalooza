@@ -507,3 +507,18 @@ gf180mcu_ocd_chipalooza
 2026-11-29 05:38:03 +0000: Memory Usage (4480004K) : Executing rule DF.12
 2026-11-29 05:38:05 +0000: Memory Usage (4480004K) : Executing deck df_13_lv from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
 2026-11-29 05:38:05 +0000: Memory Usage (4480004K) : Preparations for rule DF.13_LV
+2026-11-29 05:39:09 +0000: Memory Usage (4480260K) : Executing rule DF.13_LV
+2026-11-29 05:39:10 +0000: Memory Usage (4480260K) : Executing deck df_13_mv from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-11-29 05:39:10 +0000: Memory Usage (4480260K) : Preparations for rule DF.13_MV
+2026-11-29 05:39:57 +0000: Memory Usage (4480260K) : Executing rule DF.13_MV
+2026-11-29 05:39:58 +0000: Memory Usage (4480260K) : Executing deck df_14_lv from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-11-29 05:39:58 +0000: Memory Usage (4480260K) : Executing rule DF.14_LV
+2026-11-29 05:40:02 +0000: Memory Usage (4480260K) : Executing deck df_14_mv from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-11-29 05:40:02 +0000: Memory Usage (4480260K) : Executing rule DF.14_MV
+2026-11-29 05:40:04 +0000: Memory Usage (4480260K) : Executing deck df_16_lv from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-11-29 05:40:11 +0000: Memory Usage (4481904K) : Executing rule DF.16_LV
+2026-11-29 05:40:14 +0000: Memory Usage (4481904K) : Executing deck df_16_mv from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-11-29 05:40:19 +0000: Memory Usage (4481956K) : Executing rule DF.16_MV
+2026-11-29 05:40:21 +0000: Memory Usage (4481956K) : Executing deck df_17_lv from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-11-29 05:40:28 +0000: Memory Usage (4481820K) : Executing rule DF.17_LV
+2026-11-29 05:40:29 +0000: Memory Usage (4481820K) : Executing deck df_17_mv from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
