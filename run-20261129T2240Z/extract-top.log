@@ -1655,3 +1655,15 @@ Extracting caravel_logo into extfiles/caravel_logo.ext:
 Processing caravel_logo
 Extracting gf180mcu_padframe into extfiles/gf180mcu_padframe.ext:
 Processing gf180mcu_padframe
+Extracting sealring$1 into extfiles/sealring$1.ext:
+Processing sealring$1
+Extracting sealring into extfiles/sealring.ext:
+Processing sealring
+Extracting gf180mcu_ws_ip__shuttle_id into extfiles/gf180mcu_ws_ip__shuttle_id.ext:
+Processing gf180mcu_ws_ip__shuttle_id
+Extracting gf180mcu_ws_ip__qrcode_id into extfiles/gf180mcu_ws_ip__qrcode_id.ext:
+Processing gf180mcu_ws_ip__qrcode_id
+Extracting gf180mcu_ws_ip__project_id into extfiles/gf180mcu_ws_ip__project_id.ext:
+Processing gf180mcu_ws_ip__project_id
+Extracting gf180mcu_ws_ip__marker into extfiles/gf180mcu_ws_ip__marker.ext:
+Processing gf180mcu_ws_ip__marker
