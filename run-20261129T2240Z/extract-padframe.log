@@ -728,3 +728,5 @@ Extracting open_source into extfiles/open_source.ext:
 Processing open_source
 Extracting gf180mcu_padframe into extfiles/gf180mcu_padframe.ext:
 Processing gf180mcu_padframe
+Total of 16 errors (check feedback entries).
+exttospice finished.
