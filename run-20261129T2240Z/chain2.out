@@ -15,3 +15,7 @@
 == lvs-frame: END 23:21:18 rc=0 seconds=8
 76:Improper assignment;  right-hand side cannot be parsed.
 79:Module 'user_id_programming' cannot be read by netgen (expression in 'assign');  it will be elaborated by yosys.
+== extract-padframe: END 23:35:10 rc=0 seconds=829
+524:comp018green_inpath_cms_smt: 3 errors
+529:GF_NI_BI_24T_BASE: 7 errors
+584:GF_NI_IN_C_BASE: 6 errors
