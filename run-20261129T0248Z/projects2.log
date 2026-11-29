@@ -1,0 +1,14 @@
+./scripts/get_projects.sh 
+slot_8: cloning https://github.com/harrydshill/CMOS_INA_GF180MCU
+Cloning into '/home/user/run3/gf180mcu_ocd_chipalooza/dependencies/slot_8'...
+    at e2da58e3b8c8, recorded in config.txt
+slot_13: cloning https://github.com/GTIceLab/GF180_Chipalooza
+Cloning into '/home/user/run3/gf180mcu_ocd_chipalooza/dependencies/slot_13'...
+fatal: could not read Username for 'https://github.com': terminal prompts disabled
+fatal: clone of 'https://github.com/GTIceLab/GF180_Chipalooza' into submodule path '/home/user/run3/gf180mcu_ocd_chipalooza/dependencies/slot_13' failed
+
+1 slot(s) changed.  Review and commit:
+    git status
+    git commit config.txt .gitmodules dependencies
+1 slot(s) had problems (see above).
+make: *** [Makefile:119: projects] Error 1
