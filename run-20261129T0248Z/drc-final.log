@@ -463,3 +463,47 @@ gf180mcu_ocd_chipalooza
 2026-11-29 05:34:59 +0000: Memory Usage (3046340K) : Executing rule CO.6a
 2026-11-29 05:35:10 +0000: Memory Usage (3046340K) : Executing deck CO.6b_adjacent_edge_overlap from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/contact.rb
 2026-11-29 05:35:10 +0000: Memory Usage (3046340K) : Executing rule CO.6b
+2026-11-29 05:36:34 +0000: Memory Usage (4122608K) : Executing deck CO.7_comp_to_poly_spacing from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/contact.rb
+2026-11-29 05:36:34 +0000: Memory Usage (4122608K) : Executing rule CO.7
+2026-11-29 05:36:40 +0000: Memory Usage (4124816K) : Executing deck CO.8_poly_to_comp_spacing from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/contact.rb
+2026-11-29 05:36:40 +0000: Memory Usage (4124816K) : Executing rule CO.8
+2026-11-29 05:36:42 +0000: Memory Usage (4124816K) : Executing deck CO.9_no_contact_on_butting_edge from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/contact.rb
+2026-11-29 05:36:42 +0000: Memory Usage (4124816K) : Executing rule CO.9
+2026-11-29 05:36:43 +0000: Memory Usage (4125004K) : Executing deck cup from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/cup.rb
+2026-11-29 05:36:43 +0000: Memory Usage (4125004K) : Executing rule CUP.2
+2026-11-29 05:36:43 +0000: Memory Usage (4125004K) : Executing rule CUP.3
+2026-11-29 05:36:44 +0000: Memory Usage (4125132K) : Executing rule CUP.2
+2026-11-29 05:36:44 +0000: Memory Usage (4125260K) : Executing rule CUP.3
+2026-11-29 05:36:45 +0000: Memory Usage (4125128K) : Executing rule CUP.2
+2026-11-29 05:36:46 +0000: Memory Usage (4125128K) : Executing rule CUP.3
+2026-11-29 05:36:46 +0000: Memory Usage (4125128K) : Executing rule CUP.2
+2026-11-29 05:36:47 +0000: Memory Usage (4125128K) : Executing rule CUP.3
+2026-11-29 05:36:47 +0000: Memory Usage (4125128K) : Executing rule CUP.2
+2026-11-29 05:36:48 +0000: Memory Usage (4125128K) : Executing rule CUP.3
+2026-11-29 05:36:48 +0000: Memory Usage (4124992K) : Executing deck density from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/density.rb
+2026-11-29 05:36:49 +0000: Memory Usage (4125888K) : Executing rule DCF.1a
+2026-11-29 05:37:30 +0000: Memory Usage (4416652K) : Executing rule DCF.1b
+2026-11-29 05:37:37 +0000: Memory Usage (4416652K) : COMP ratio: 46.24967160639501 %
+2026-11-29 05:37:37 +0000: Memory Usage (4416652K) : Executing rule DCF.1d
+2026-11-29 05:37:37 +0000: Memory Usage (4416652K) : Executing rule PL.8
+2026-11-29 05:37:40 +0000: Memory Usage (4416652K) : Poly2 ratio: 41.0656971888713 %
+2026-11-29 05:37:40 +0000: Memory Usage (4416652K) : Executing rule M1.4
+2026-11-29 05:37:40 +0000: Memory Usage (4416652K) : Metal1 ratio: 45.63546630992193 %
+2026-11-29 05:37:40 +0000: Memory Usage (4416652K) : Executing rule M2.4
+2026-11-29 05:37:40 +0000: Memory Usage (4416652K) : Metal2 ratio: 42.8785843761954 %
+2026-11-29 05:37:40 +0000: Memory Usage (4416652K) : Executing rule M3.4
+2026-11-29 05:37:40 +0000: Memory Usage (4416652K) : Metal3 ratio: 50.07699298233976 %
+2026-11-29 05:37:40 +0000: Memory Usage (4416652K) : Executing rule M4.4
+2026-11-29 05:37:40 +0000: Memory Usage (4416652K) : Metal4 ratio: 51.69693740654778 %
+2026-11-29 05:37:40 +0000: Memory Usage (4416652K) : Executing rule M5.4
+2026-11-29 05:37:41 +0000: Memory Usage (4416652K) : Metal5 ratio: 51.56538118091507 %
+2026-11-29 05:37:41 +0000: Memory Usage (4416652K) : Executing rule MT.3
+2026-11-29 05:37:41 +0000: Memory Usage (4416652K) : MetalTop ratio: 51.56538118091507 %
+2026-11-29 05:37:41 +0000: Memory Usage (4416652K) : Executing deck df_10 from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-11-29 05:37:41 +0000: Memory Usage (4416652K) : Executing rule DF.10
+2026-11-29 05:38:01 +0000: Memory Usage (4480004K) : Executing deck df_11 from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-11-29 05:38:01 +0000: Memory Usage (4480004K) : Executing rule DF.11
+2026-11-29 05:38:03 +0000: Memory Usage (4480004K) : Executing deck df_12 from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-11-29 05:38:03 +0000: Memory Usage (4480004K) : Executing rule DF.12
+2026-11-29 05:38:05 +0000: Memory Usage (4480004K) : Executing deck df_13_lv from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-11-29 05:38:05 +0000: Memory Usage (4480004K) : Preparations for rule DF.13_LV
