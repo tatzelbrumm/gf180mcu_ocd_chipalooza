@@ -22,3 +22,29 @@ Cloning into '/home/user/run4/gf180mcu_ocd_chipalooza/dependencies/slot_8'...
     at e2da58e3b8c8, recorded in config.txt
 slot_11: cloning https://github.com/EngGhaith/The-Silent-Owl-GF180MCU-WB-LNA
 Cloning into '/home/user/run4/gf180mcu_ocd_chipalooza/dependencies/slot_11'...
+    at bd26f45870df, recorded in config.txt
+slot_13: cloning https://github.com/GTIceLab/GF180_Chipalooza
+Cloning into '/home/user/run4/gf180mcu_ocd_chipalooza/dependencies/slot_13'...
+fatal: could not read Username for 'https://github.com': terminal prompts disabled
+fatal: clone of 'https://github.com/GTIceLab/GF180_Chipalooza' into submodule path '/home/user/run4/gf180mcu_ocd_chipalooza/dependencies/slot_13' failed
+slot_14: cloning https://github.com/tdextrous/gf180mcu_tjd_ip__rofncppll
+Cloning into '/home/user/run4/gf180mcu_ocd_chipalooza/dependencies/slot_14'...
+    at ba04b534e2ae, recorded in config.txt
+slot_15: cloning https://gitea.osmocom.org/no2/gf180mcu_no2_chipalooza_3__usb_tests
+Cloning into '/home/user/run4/gf180mcu_ocd_chipalooza/dependencies/slot_15'...
+    at bb5624542fce, recorded in config.txt
+slot_16: cloning https://github.com/tatzelbrumm/gf180_cm_ip__single2diff2single
+Cloning into '/home/user/run4/gf180mcu_ocd_chipalooza/dependencies/slot_16'...
+    at e121c2ca1ceb, recorded in config.txt
+slot_17: cloning https://github.com/bhagwat-rahul/gf180mcud_rahulbhagwat_ip_ldo
+Cloning into '/home/user/run4/gf180mcu_ocd_chipalooza/dependencies/slot_17'...
+    at d38e49c18929, recorded in config.txt
+slot_18: cloning https://github.com/Vaticori/chipalooza3-ldo-gf180
+Cloning into '/home/user/run4/gf180mcu_ocd_chipalooza/dependencies/slot_18'...
+    at fbe56e490290, recorded in config.txt
+
+13 slot(s) changed.  Review and commit:
+    git status
+    git commit config.txt .gitmodules dependencies
+1 slot(s) had problems (see above).
+make: *** [Makefile:119: projects] Error 1
