@@ -2641,3 +2641,7 @@ Extracting project_control_area into extfiles/project_control_area.ext:
 Processing project_control_area
 Extracting chipalooza_frame into extfiles/chipalooza_frame.ext:
 Processing chipalooza_frame
+Total of 16 errors (check feedback entries).
+Total of 3 warnings.
+Warning:  Ports "s10_an[1]" and "s10_an[0]" are electrically shorted.
+exttospice finished.
