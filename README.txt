@@ -1,0 +1,7 @@
+Run 4: minesweeping run of branch custom_padframe (base commit in BASE_COMMIT.txt: 4f8ec1b) of tatzelbrumm/gf180mcu_ocd_chipalooza, fresh clone, newest commit of every project repository (config.txt.run4 shows the commits make projects wrote). Slot 16 carries the art slot_16.gds (dummies/slot_16/gds/slot_16.gds of custom_padframe, blob 6b9afe1b89906696aadff7da2eb00b958af15283), copied by hand to dependencies/slot_16/gds/. Slot 13 is empty (its repository cannot be cloned).
+SECOND VERSION, after all steps of this run (everything except lvs-top and drc-final); the first version (after gds-final) was replaced by this commit, with the same GDS files.
+final_gds/, prefill_gds/: the final (filled) and the pre-fill GDS as xz chunks (each is a .gds.gz inside the xz) + SHA256SUMS (of the original and of the chunks) + MANIFEST.txt + gds_unpack.sh. Unpack: ./gds_unpack.sh <dir with the chunks> [output dir]. Top cell of both: gf180mcu_ocd_chipalooza (not renamed).
+mag_files.tar.xz: magic/*.mag and archive/*.mag of the clone (not magic/extfiles).
+cells.tsv: per-cell fingerprints of the FINAL GDS (tools: cell_hashes.py).
+config.txt.run4, user_projects.tcl: the config and the slot placements used. fixes/RUN4_CHANGES.md: every change made by hand.
+Not in this branch: logs (branch chipalooza_logs, run folder run-20261129T2240Z), lvs-top and drc-final (not run, user decision). results/RUN4_RESULTS.md: what each step did.
