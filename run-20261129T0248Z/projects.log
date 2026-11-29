@@ -33,3 +33,19 @@ Cloning into '/home/user/run3/gf180mcu_ocd_chipalooza/dependencies/slot_14'...
     at 142b03af6b4e, recorded in config.txt
 slot_15: cloning https://gitea.osmocom.org/no2/gf180mcu_no2_chipalooza_3__usb_tests
 Cloning into '/home/user/run3/gf180mcu_ocd_chipalooza/dependencies/slot_15'...
+    at bb5624542fce, recorded in config.txt
+slot_16: cloning https://github.com/tatzelbrumm/gf180_cm_ip__single2diff2single
+Cloning into '/home/user/run3/gf180mcu_ocd_chipalooza/dependencies/slot_16'...
+    at e121c2ca1ceb, recorded in config.txt
+slot_17: cloning https://github.com/bhagwat-rahul/gf180mcud_rahulbhagwat_ip_ldo
+Cloning into '/home/user/run3/gf180mcu_ocd_chipalooza/dependencies/slot_17'...
+    at d38e49c18929, recorded in config.txt
+slot_18: cloning https://github.com/Vaticori/chipalooza3-ldo-gf180
+Cloning into '/home/user/run3/gf180mcu_ocd_chipalooza/dependencies/slot_18'...
+    at fbe56e490290, recorded in config.txt
+
+12 slot(s) changed.  Review and commit:
+    git status
+    git commit config.txt .gitmodules dependencies
+2 slot(s) had problems (see above).
+make: *** [Makefile:119: projects] Error 1
