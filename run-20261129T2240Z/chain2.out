@@ -19,3 +19,7 @@
 524:comp018green_inpath_cms_smt: 3 errors
 529:GF_NI_BI_24T_BASE: 7 errors
 584:GF_NI_IN_C_BASE: 6 errors
+== lvs-padframe: END 23:35:27 rc=0 seconds=14
+72:Improper assignment;  right-hand side cannot be parsed.
+75:Module 'user_id_programming' cannot be read by netgen (expression in 'assign');  it will be elaborated by yosys.
+CHAIN2_DONE 23:35:30
