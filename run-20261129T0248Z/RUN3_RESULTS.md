@@ -8,15 +8,15 @@ Branch custom_padframe at f279e08, fresh clone, 7 projects placed (slots 2, 4, 6
 | projects-gds | rc 2: 7 placed; slots 1, 5, 8, 11, 13, 14, 18 have no usable slot GDS (slot 11 only 1110x1110 and 1450x1515 um layouts) |
 | gds-prefill | done, 256 s: pre-fill GDS 51 MB, 1331 cells, 548 "Error while reading cell" redefinition warnings |
 | gds-final | done, 105 s: final GDS 62 MB, 1345 cells, top cell `gf180mcu_ocd_chipalooza` (not renamed) |
-| extract-sch-top | netlist written; 11 errors "Symbol chipalooza_frame.sym: Unmatched subcircuit schematic pin direction: s16_an_0_* / s16_an_1_*" (not analysed) |
+| extract-sch-top | netlist written; 11 errors "Symbol chipalooza_frame.sym: Unmatched subcircuit schematic pin direction: s16_an_0_* / s16_an_1_*" (analysis: RUN3_CHANGES.md section 4) |
 | extract-top | done, 1543 s: netlist written (5.05 MB); "Total of 13126 errors" (run 2: 13170); 3 port-short warnings s14_an[2]/[1], s5_an[2]/[1], s10_an[1]/[0] |
-| lvs-top | after the SRAM path fix (item 5): ran to the end, 43 s, 0 pin errors, "Netlists do not match", 28 Mismatch lines (as in runs 1 and 2); the custom pad cell `gf180_cm_io__asig_in` shows many "Flattening unmatched subcell" lines (not analysed) |
+| lvs-top | after the SRAM path fix (item 5): ran to the end, 43 s, 0 pin errors, "Netlists do not match", 28 Mismatch lines (as in runs 1 and 2); the custom pad cell `gf180_cm_io__asig_in` shows many "Flattening unmatched subcell" lines (placeholder cells match after netgen flattens them: gf180_cm_io__asig_in 246=246 devices, 110=110 nets; gf180_cm_io__asig_out 253=253 devices, 115=115 nets; the top-level mismatch 1730 vs 1829 nets is of the same kind as run 2's 1717 vs 1816; not attributed to the pads) |
 | extract-sch | netlist written |
 | lvs-verilog | FAILED: "Subcell(s) failed matching: slot10_wrapper(0), slot10_wrapper(1)": the known slot 10 problem (handoff/SLOT10_FIXES.md), not changed |
 | extract-frame | done, 83 s: "Total of 16 errors" (the branch notes mention 719 for chipalooza_frame: difference not analysed) |
 | lvs-frame | "Netlists do not match" |
 | extract-padframe | done, 767 s: "Total of 16 errors" |
 | lvs-padframe | "Netlists do not match", 104 Mismatch lines in comp_gf180mcu_padframe.out |
-| drc-final | running since 03:03 UTC (with the TOPCELL change); in run 2 it took 3 h 31 min with 5 projects |
+| drc-final | running since 03:03 UTC (with the TOPCELL change); in run 2 it took 3 h 31 min with 5 projects. Per-rule times so far: drc-final_rule_times.tsv (V4.1 alone 6077 s; setup 73 s) |
 
 Not run: the pre-fill `drc`, `sim`, `synth-hk`, `synth-ctrl` (the last two need LibreLane under nix; digital layouts are committed).

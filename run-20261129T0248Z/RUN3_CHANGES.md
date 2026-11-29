@@ -23,7 +23,10 @@ Not changed: any custom pad file, `scripts/parse_config.py`, the padframe templa
 - `make projects-gds`: 7 projects placed (slots 2, 4, 6, 7, 15, 16, 17); slots 1, 5, 8, 11, 13, 14, 18 have no usable slot GDS (slot 11 has only 1110x1110 and 1450x1515 um layouts, larger than the 1274x413 um slot); `scripts/user_projects.tcl` written.
 
 ## 4. Observation about slot 16's pins (not analysed)
-`make extract-sch-top` (rc 0, netlist written) printed 11 lines `Error: Symbol chipalooza_frame.sym: Unmatched subcircuit schematic pin direction: s16_an_0_outp`, `s16_an_0_outn`, `s16_an_0_vcm`, `s16_an_0_vref`, `s16_an_0_en_3v3`, `s16_an_0_en_3v3_b`, and `s16_an_1_vinp`, `_vinn`, `_vref`, `_en_3v3`, `_en_3v3_b` (extract-sch-top.log). I do not know whether they matter or already occur on main.
+`make extract-sch-top` (rc 0, netlist written) printed 11 lines `Error: Symbol chipalooza_frame.sym: Unmatched subcircuit schematic pin direction: s16_an_0_outp`, `s16_an_0_outn`, `s16_an_0_vcm`, `s16_an_0_vref`, `s16_an_0_en_3v3`, `s16_an_0_en_3v3_b`, and `s16_an_1_vinp`, `_vinn`, `_vref`, `_en_3v3`, `_en_3v3_b` (extract-sch-top.log). Analysis 2026-11-29 (read-only, from the logs and custom_pads/): only slot 16 has these errors. The placeholders are copies of `in_c` (`gf180_cm_io__asig_in`) and `bi_24t` (`gf180_cm_io__asig_out`) with the pin names of the IHP pads (custom_pads/README.md). In xschem/chipalooza_frame.sch the s16_an pins are `iopin` (inout); the symbol chipalooza_frame.sym has them as `in` or `out`. I did not trace which script sets the symbol directions, and I did not check whether main has the same errors.
 
 ## 5. How to see the exact edits
 `git diff` in the clone for the tracked files; the two patches next to this file are the hand edits only.
+
+## 6. Push to the branch custom_padframe (2026-11-29, user permission)
+Commit `222528f` on top of `f279e08` in `tatzelbrumm/gf180mcu_ocd_chipalooza`, branch `custom_padframe`, normal push, no force. It contains exactly the hand edits of items 1, 2 and 5 (`config.txt` line 87, `validate/run_klayout_drc_final.sh`, `validate/run_lvs_ocd_chipalooza.sh`) and nothing else. Item 3 (copy of `dummies/slot_16/gds/slot_16.gds` to `dependencies/slot_16/gds/`) and the build output are not in it. Built in a separate worktree from `f279e08`.
