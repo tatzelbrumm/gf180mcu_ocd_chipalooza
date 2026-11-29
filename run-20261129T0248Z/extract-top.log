@@ -3362,3 +3362,7 @@ Extracting analog_switch_array into extfiles/analog_switch_array.ext:
 Processing analog_switch_array
 Extracting chipalooza_frame into extfiles/chipalooza_frame.ext:
 Processing chipalooza_frame
+Extracting gf180mcu_ocd_chipalooza into extfiles/gf180mcu_ocd_chipalooza.ext:
+Processing gf180mcu_ocd_chipalooza
+Warning:  Ports "s14_an[2]" and "s14_an[1]" are electrically shorted.
+Warning:  Ports "s5_an[2]" and "s5_an[1]" are electrically shorted.
