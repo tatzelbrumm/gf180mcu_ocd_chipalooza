@@ -3849,3 +3849,357 @@ Circuit housekeeping_top contains 21627 device instances.
   Class: gf180mcu_as_sc_mcu7t3v3__nand2b_2 instances:  20
 Circuit contains 4872 nets.
 
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'housekeeping_top'
+Circuit housekeeping_top contains 5020 device instances.
+  Class: gf180mcu_as_sc_mcu7t3v3__maj3_2 instances:   2
+  Class: gf180mcu_as_sc_mcu7t3v3__oa22_2 instances: 135
+  Class: gf180mcu_as_sc_mcu7t3v3__dfsrtp_2 instances: 501
+  Class: gf180mcu_as_sc_mcu7t3v3__ao31_2 instances: 108
+  Class: gf180mcu_as_sc_mcu7t3v3__inv_8 instances:   6
+  Class: gf180mcu_as_sc_mcu7t3v3__buff_8 instances: 230
+  Class: gf180mcu_as_sc_mcu7t3v3__clkbuff_8 instances:  24
+  Class: gf180mcu_as_sc_mcu7t3v3__nor2b_2 instances: 172
+  Class: gf180mcu_as_sc_mcu7t3v3__xnor2_2 instances:  44
+  Class: gf180mcu_as_sc_mcu7t3v3__and2_2 instances: 285
+  Class: gf180mcu_as_sc_mcu7t3v3__nand4_2 instances:   8
+  Class: gf180mcu_as_sc_mcu7t3v3__mux2_2 instances: 494
+  Class: gf180mcu_as_sc_mcu7t3v3__or2_2 instances: 122
+  Class: gf180mcu_as_sc_mcu7t3v3__nor3b_2 instances:   4
+  Class: gf180mcu_as_sc_mcu7t3v3__fillcap_8 instances:   1
+  Class: gf180mcu_as_sc_mcu7t3v3__nand4b_2 instances:   2
+  Class: gf180mcu_as_sc_mcu7t3v3__tieh_4 instances: 501
+  Class: gf180mcu_as_sc_mcu7t3v3__xor2_2 instances:  28
+  Class: gf180mcu_as_sc_mcu7t3v3__diode_2 instances: 228
+  Class: gf180mcu_as_sc_mcu7t3v3__dlybuff_2 instances: 147
+  Class: gf180mcu_as_sc_mcu7t3v3__inv_6 instances:   2
+  Class: gf180mcu_as_sc_mcu7t3v3__or4_2 instances: 103
+  Class: gf180mcu_as_sc_mcu7t3v3__fillcap_16 instances:   1
+  Class: gf180mcu_as_sc_mcu7t3v3__oa21_2 instances:  58
+  Class: gf180mcu_as_sc_mcu7t3v3__and4_2 instances:  65
+  Class: gf180mcu_as_sc_mcu7t3v3__nor2_2 instances: 160
+  Class: gf180mcu_as_sc_mcu7t3v3__or3_2 instances:  46
+  Class: gf180mcu_as_sc_mcu7t3v3__oai22_2 instances:   4
+  Class: gf180mcu_as_sc_mcu7t3v3__aoi211_2 instances:  13
+  Class: gf180mcu_as_sc_mcu7t3v3__ao211_2 instances: 117
+  Class: gf180mcu_as_sc_mcu7t3v3__buff_4 instances:   4
+  Class: gf180mcu_as_sc_mcu7t3v3__inv_4 instances:   4
+  Class: gf180mcu_as_sc_mcu7t3v3__nand3b_2 instances:   1
+  Class: gf180mcu_as_sc_mcu7t3v3__aoi31_2 instances:  10
+  Class: gf180mcu_as_sc_mcu7t3v3__clkbuff_4 instances:   3
+  Class: gf180mcu_as_sc_mcu7t3v3__aoi21b_2 instances:  13
+  Class: gf180mcu_as_sc_mcu7t3v3__nand3_2 instances:   6
+  Class: gf180mcu_as_sc_mcu7t3v3__ao21_2 instances:  95
+  Class: gf180mcu_as_sc_mcu7t3v3__nand4bb_2 instances:   3
+  Class: gf180mcu_as_sc_mcu7t3v3__aoi22_2 instances:  13
+  Class: gf180mcu_as_sc_mcu7t3v3__ao22_2 instances: 145
+  Class: gf180mcu_as_sc_mcu7t3v3__nor2_4 instances:   2
+  Class: gf180mcu_as_sc_mcu7t3v3__oai21_2 instances:  69
+  Class: gf180mcu_as_sc_mcu7t3v3__nand2_2 instances: 180
+  Class: gf180mcu_as_sc_mcu7t3v3__and3_2 instances:  64
+  Class: gf180mcu_as_sc_mcu7t3v3__clkbuff_12 instances:  99
+  Class: gf180mcu_as_sc_mcu7t3v3__oa211_2 instances:  85
+  Class: gf180mcu_as_sc_mcu7t3v3__nor3_2 instances:   6
+  Class: gf180mcu_as_sc_mcu7t3v3__aoi21_2 instances:  82
+  Class: gf180mcu_as_sc_mcu7t3v3__fillcap_4 instances:   1
+  Class: gf180mcu_as_sc_mcu7t3v3__inv_2 instances: 225
+  Class: gf180mcu_as_sc_mcu7t3v3__mux4_2 instances:  10
+  Class: gf180mcu_as_sc_mcu7t3v3__oai211_2 instances:   1
+  Class: gf180mcu_as_sc_mcu7t3v3__buff_2 instances: 268
+  Class: gf180mcu_as_sc_mcu7t3v3__nand2b_2 instances:  20
+Circuit contains 4872 nets.
+Contents of circuit 2:  Circuit: 'housekeeping_top'
+Circuit housekeeping_top contains 5020 device instances.
+  Class: gf180mcu_as_sc_mcu7t3v3__maj3_2 instances:   2
+  Class: gf180mcu_as_sc_mcu7t3v3__oa22_2 instances: 135
+  Class: gf180mcu_as_sc_mcu7t3v3__dfsrtp_2 instances: 501
+  Class: gf180mcu_as_sc_mcu7t3v3__ao31_2 instances: 108
+  Class: gf180mcu_as_sc_mcu7t3v3__inv_8 instances:   6
+  Class: gf180mcu_as_sc_mcu7t3v3__buff_8 instances: 230
+  Class: gf180mcu_as_sc_mcu7t3v3__clkbuff_8 instances:  24
+  Class: gf180mcu_as_sc_mcu7t3v3__nor2b_2 instances: 172
+  Class: gf180mcu_as_sc_mcu7t3v3__xnor2_2 instances:  44
+  Class: gf180mcu_as_sc_mcu7t3v3__and2_2 instances: 285
+  Class: gf180mcu_as_sc_mcu7t3v3__nand4_2 instances:   8
+  Class: gf180mcu_as_sc_mcu7t3v3__mux2_2 instances: 494
+  Class: gf180mcu_as_sc_mcu7t3v3__or2_2 instances: 122
+  Class: gf180mcu_as_sc_mcu7t3v3__nor3b_2 instances:   4
+  Class: gf180mcu_as_sc_mcu7t3v3__fillcap_8 instances:   1
+  Class: gf180mcu_as_sc_mcu7t3v3__nand4b_2 instances:   2
+  Class: gf180mcu_as_sc_mcu7t3v3__tieh_4 instances: 501
+  Class: gf180mcu_as_sc_mcu7t3v3__xor2_2 instances:  28
+  Class: gf180mcu_as_sc_mcu7t3v3__diode_2 instances: 228
+  Class: gf180mcu_as_sc_mcu7t3v3__dlybuff_2 instances: 147
+  Class: gf180mcu_as_sc_mcu7t3v3__inv_6 instances:   2
+  Class: gf180mcu_as_sc_mcu7t3v3__or4_2 instances: 103
+  Class: gf180mcu_as_sc_mcu7t3v3__fillcap_16 instances:   1
+  Class: gf180mcu_as_sc_mcu7t3v3__oa21_2 instances:  58
+  Class: gf180mcu_as_sc_mcu7t3v3__and4_2 instances:  65
+  Class: gf180mcu_as_sc_mcu7t3v3__nor2_2 instances: 160
+  Class: gf180mcu_as_sc_mcu7t3v3__or3_2 instances:  46
+  Class: gf180mcu_as_sc_mcu7t3v3__oai22_2 instances:   4
+  Class: gf180mcu_as_sc_mcu7t3v3__aoi211_2 instances:  13
+  Class: gf180mcu_as_sc_mcu7t3v3__ao211_2 instances: 117
+  Class: gf180mcu_as_sc_mcu7t3v3__buff_4 instances:   4
+  Class: gf180mcu_as_sc_mcu7t3v3__inv_4 instances:   4
+  Class: gf180mcu_as_sc_mcu7t3v3__nand3b_2 instances:   1
+  Class: gf180mcu_as_sc_mcu7t3v3__clkbuff_4 instances:   3
+  Class: gf180mcu_as_sc_mcu7t3v3__aoi31_2 instances:  10
+  Class: gf180mcu_as_sc_mcu7t3v3__aoi21b_2 instances:  13
+  Class: gf180mcu_as_sc_mcu7t3v3__nand3_2 instances:   6
+  Class: gf180mcu_as_sc_mcu7t3v3__ao21_2 instances:  95
+  Class: gf180mcu_as_sc_mcu7t3v3__nand4bb_2 instances:   3
+  Class: gf180mcu_as_sc_mcu7t3v3__aoi22_2 instances:  13
+  Class: gf180mcu_as_sc_mcu7t3v3__ao22_2 instances: 145
+  Class: gf180mcu_as_sc_mcu7t3v3__nor2_4 instances:   2
+  Class: gf180mcu_as_sc_mcu7t3v3__oai21_2 instances:  69
+  Class: gf180mcu_as_sc_mcu7t3v3__nand2_2 instances: 180
+  Class: gf180mcu_as_sc_mcu7t3v3__and3_2 instances:  64
+  Class: gf180mcu_as_sc_mcu7t3v3__clkbuff_12 instances:  99
+  Class: gf180mcu_as_sc_mcu7t3v3__oa211_2 instances:  85
+  Class: gf180mcu_as_sc_mcu7t3v3__nor3_2 instances:   6
+  Class: gf180mcu_as_sc_mcu7t3v3__aoi21_2 instances:  82
+  Class: gf180mcu_as_sc_mcu7t3v3__fillcap_4 instances:   1
+  Class: gf180mcu_as_sc_mcu7t3v3__inv_2 instances: 225
+  Class: gf180mcu_as_sc_mcu7t3v3__mux4_2 instances:  10
+  Class: gf180mcu_as_sc_mcu7t3v3__oai211_2 instances:   1
+  Class: gf180mcu_as_sc_mcu7t3v3__buff_2 instances: 268
+  Class: gf180mcu_as_sc_mcu7t3v3__nand2b_2 instances:  20
+Circuit contains 4872 nets.
+
+Circuit 1 contains 5020 devices, Circuit 2 contains 5020 devices.
+Circuit 1 contains 4872 nets,    Circuit 2 contains 4872 nets.
+
+Circuit rm2 contains no devices.
+
+Contents of circuit 1:  Circuit: 'chipalooza_frame'
+Circuit chipalooza_frame contains 319 device instances.
+  Class: bias_generator_be0p   instances:   3
+  Class: gf180mcu_ocd_ip__bandgap instances:   1
+  Class: slot16_wrapper        instances:   1
+  Class: housekeeping_top      instances:   1
+  Class: slot12_wrapper        instances:   1
+  Class: slot9_wrapper         instances:   1
+  Class: slot10_wrapper        instances:   1
+  Class: slot8_wrapper         instances:   1
+  Class: user_project_control  instances:  18
+  Class: user_id_programming   instances:   1
+  Class: gf180mcu_ocd_ip__voltgen instances:   1
+  Class: gf180mcu_ocd_ip__classab_buffer instances:   1
+  Class: analog_switch_med     instances:  72
+  Class: bias_amp_large        instances:   1
+  Class: slot6_wrapper         instances:   1
+  Class: slot3_wrapper         instances:   1
+  Class: power_stage           instances:  18
+  Class: slot2_wrapper         instances:   1
+  Class: slot14_wrapper        instances:   1
+  Class: slot18_wrapper        instances:   1
+  Class: slot13_wrapper        instances:   1
+  Class: analog_pswitch_small  instances:  38
+  Class: gf180mcu_as_sc_mcu7t3v3__diode_2 instances:   6
+  Class: cap_mim_2f0_m4m5_noshield instances:   1
+  Class: slot15_wrapper        instances:   1
+  Class: slot7_wrapper         instances:   1
+  Class: slot11_wrapper        instances:   1
+  Class: slot4_wrapper         instances:   1
+  Class: gf180mcu_ocd_ip__por  instances:   1
+  Class: gf180mcu_as_sc_mcu7t3v3__nor2_2 instances:   1
+  Class: bias_nset             instances:  16
+  Class: bias_generator_ben1um instances:   3
+  Class: slot1_wrapper         instances:   1
+  Class: power_stage3v3        instances:  18
+  Class: analog_switch_small   instances:  20
+  Class: bias_pstack           instances:  29
+  Class: ppolyf_u_1k           instances:   2
+  Class: slot5_wrapper         instances:   1
+  Class: level_shift_5v        instances:   8
+  Class: gf180mcu_ocd_ip_sram__sram1024x8m8wm1 instances:   1
+  Class: slot17_wrapper        instances:   1
+  Class: gf180mcu_as_sc_mcu7t3v3__nand2_2 instances:   5
+  Class: rm2                   instances:  13
+  Class: gf180mcu_as_sc_mcu7t3v3__fillcap_4 instances:   1
+  Class: gf180mcu_as_sc_mcu7t3v3__inv_2 instances:   8
+  Class: bias_pset2            instances:   1
+  Class: bias_pset             instances:   1
+  Class: bias_generator_ben250nm instances:   1
+  Class: bias_nstack           instances:  10
+Circuit contains 1652 nets, and 4 disconnected pins.
+Contents of circuit 2:  Circuit: 'chipalooza_frame'
+Circuit chipalooza_frame contains 320 device instances.
+  Class: bias_generator_be0p   instances:   3
+  Class: gf180mcu_ocd_ip__bandgap instances:   1
+  Class: slot16_wrapper        instances:   1
+  Class: housekeeping_top      instances:   1
+  Class: slot12_wrapper        instances:   1
+  Class: r                     instances:   1
+  Class: slot9_wrapper         instances:   1
+  Class: slot10_wrapper        instances:   1
+  Class: slot8_wrapper         instances:   1
+  Class: user_project_control  instances:  18
+  Class: user_id_programming   instances:   1
+  Class: gf180mcu_ocd_ip__voltgen instances:   1
+  Class: gf180mcu_ocd_ip__classab_buffer instances:   1
+  Class: analog_switch_med     instances:  72
+  Class: bias_amp_large        instances:   1
+  Class: slot6_wrapper         instances:   1
+  Class: slot3_wrapper         instances:   1
+  Class: power_stage           instances:  18
+  Class: slot2_wrapper         instances:   1
+  Class: slot14_wrapper        instances:   1
+  Class: slot18_wrapper        instances:   1
+  Class: slot13_wrapper        instances:   1
+  Class: analog_pswitch_small  instances:  38
+  Class: gf180mcu_as_sc_mcu7t3v3__diode_2 instances:   6
+  Class: cap_mim_2f0_m4m5_noshield instances:   1
+  Class: slot15_wrapper        instances:   1
+  Class: slot7_wrapper         instances:   1
+  Class: slot11_wrapper        instances:   1
+  Class: slot4_wrapper         instances:   1
+  Class: gf180mcu_ocd_ip__por  instances:   1
+  Class: gf180mcu_as_sc_mcu7t3v3__nor2_2 instances:   1
+  Class: bias_nset             instances:  16
+  Class: bias_generator_ben1um instances:   3
+  Class: slot1_wrapper         instances:   1
+  Class: power_stage3v3        instances:  18
+  Class: analog_switch_small   instances:  20
+  Class: bias_pstack           instances:  29
+  Class: ppolyf_u_1k           instances:   2
+  Class: slot5_wrapper         instances:   1
+  Class: level_shift_5v        instances:   8
+  Class: gf180mcu_ocd_ip_sram__sram1024x8m8wm1 instances:   1
+  Class: slot17_wrapper        instances:   1
+  Class: gf180mcu_as_sc_mcu7t3v3__nand2_2 instances:   5
+  Class: rm2                   instances:  13
+  Class: gf180mcu_as_sc_mcu7t3v3__fillcap_4 instances:   1
+  Class: gf180mcu_as_sc_mcu7t3v3__inv_2 instances:   8
+  Class: bias_pset2            instances:   1
+  Class: bias_pset             instances:   1
+  Class: bias_generator_ben250nm instances:   1
+  Class: bias_nstack           instances:  10
+Circuit contains 1650 nets, and 4 disconnected pins.
+
+Flattened mismatched instances and attempting compare again.
+
+Contents of circuit 1:  Circuit: 'chipalooza_frame'
+Circuit chipalooza_frame contains 319 device instances.
+  Class: bias_generator_be0p   instances:   3
+  Class: gf180mcu_ocd_ip__bandgap instances:   1
+  Class: slot16_wrapper        instances:   1
+  Class: housekeeping_top      instances:   1
+  Class: slot12_wrapper        instances:   1
+  Class: slot9_wrapper         instances:   1
+  Class: slot10_wrapper        instances:   1
+  Class: slot8_wrapper         instances:   1
+  Class: user_project_control  instances:  18
+  Class: user_id_programming   instances:   1
+  Class: gf180mcu_ocd_ip__voltgen instances:   1
+  Class: gf180mcu_ocd_ip__classab_buffer instances:   1
+  Class: analog_switch_med     instances:  72
+  Class: bias_amp_large        instances:   1
+  Class: slot6_wrapper         instances:   1
+  Class: slot3_wrapper         instances:   1
+  Class: power_stage           instances:  18
+  Class: slot2_wrapper         instances:   1
+  Class: slot14_wrapper        instances:   1
+  Class: slot18_wrapper        instances:   1
+  Class: slot13_wrapper        instances:   1
+  Class: analog_pswitch_small  instances:  38
+  Class: gf180mcu_as_sc_mcu7t3v3__diode_2 instances:   6
+  Class: cap_mim_2f0_m4m5_noshield instances:   1
+  Class: slot15_wrapper        instances:   1
+  Class: slot7_wrapper         instances:   1
+  Class: slot11_wrapper        instances:   1
+  Class: slot4_wrapper         instances:   1
+  Class: gf180mcu_ocd_ip__por  instances:   1
+  Class: gf180mcu_as_sc_mcu7t3v3__nor2_2 instances:   1
+  Class: bias_nset             instances:  16
+  Class: bias_generator_ben1um instances:   3
+  Class: slot1_wrapper         instances:   1
+  Class: power_stage3v3        instances:  18
+  Class: analog_switch_small   instances:  20
+  Class: bias_pstack           instances:  29
+  Class: ppolyf_u_1k           instances:   2
+  Class: slot5_wrapper         instances:   1
+  Class: level_shift_5v        instances:   8
+  Class: gf180mcu_ocd_ip_sram__sram1024x8m8wm1 instances:   1
+  Class: slot17_wrapper        instances:   1
+  Class: gf180mcu_as_sc_mcu7t3v3__nand2_2 instances:   5
+  Class: rm2                   instances:  13
+  Class: gf180mcu_as_sc_mcu7t3v3__fillcap_4 instances:   1
+  Class: gf180mcu_as_sc_mcu7t3v3__inv_2 instances:   8
+  Class: bias_pset2            instances:   1
+  Class: bias_pset             instances:   1
+  Class: bias_generator_ben250nm instances:   1
+  Class: bias_nstack           instances:  10
+Circuit contains 1652 nets, and 4 disconnected pins.
+Contents of circuit 2:  Circuit: 'chipalooza_frame'
+Circuit chipalooza_frame contains 319 device instances.
+  Class: bias_generator_be0p   instances:   3
+  Class: gf180mcu_ocd_ip__bandgap instances:   1
+  Class: slot16_wrapper        instances:   1
+  Class: housekeeping_top      instances:   1
+  Class: slot12_wrapper        instances:   1
+  Class: slot9_wrapper         instances:   1
+  Class: slot10_wrapper        instances:   1
+  Class: slot8_wrapper         instances:   1
+  Class: user_project_control  instances:  18
+  Class: user_id_programming   instances:   1
+  Class: gf180mcu_ocd_ip__voltgen instances:   1
+  Class: gf180mcu_ocd_ip__classab_buffer instances:   1
+  Class: analog_switch_med     instances:  72
+  Class: bias_amp_large        instances:   1
+  Class: slot6_wrapper         instances:   1
+  Class: slot3_wrapper         instances:   1
+  Class: power_stage           instances:  18
+  Class: slot2_wrapper         instances:   1
+  Class: slot14_wrapper        instances:   1
+  Class: slot18_wrapper        instances:   1
+  Class: slot13_wrapper        instances:   1
+  Class: analog_pswitch_small  instances:  38
+  Class: gf180mcu_as_sc_mcu7t3v3__diode_2 instances:   6
+  Class: cap_mim_2f0_m4m5_noshield instances:   1
+  Class: slot15_wrapper        instances:   1
+  Class: slot7_wrapper         instances:   1
+  Class: slot11_wrapper        instances:   1
+  Class: slot4_wrapper         instances:   1
+  Class: gf180mcu_ocd_ip__por  instances:   1
+  Class: gf180mcu_as_sc_mcu7t3v3__nor2_2 instances:   1
+  Class: bias_nset             instances:  16
+  Class: bias_generator_ben1um instances:   3
+  Class: slot1_wrapper         instances:   1
+  Class: power_stage3v3        instances:  18
+  Class: analog_switch_small   instances:  20
+  Class: bias_pstack           instances:  29
+  Class: ppolyf_u_1k           instances:   2
+  Class: slot5_wrapper         instances:   1
+  Class: level_shift_5v        instances:   8
+  Class: gf180mcu_ocd_ip_sram__sram1024x8m8wm1 instances:   1
+  Class: slot17_wrapper        instances:   1
+  Class: gf180mcu_as_sc_mcu7t3v3__nand2_2 instances:   5
+  Class: rm2                   instances:  13
+  Class: gf180mcu_as_sc_mcu7t3v3__fillcap_4 instances:   1
+  Class: gf180mcu_as_sc_mcu7t3v3__inv_2 instances:   8
+  Class: bias_pset2            instances:   1
+  Class: bias_pset             instances:   1
+  Class: bias_generator_ben250nm instances:   1
+  Class: bias_nstack           instances:  10
+Circuit contains 1649 nets, and 4 disconnected pins.
+
+Circuit 1 contains 319 devices, Circuit 2 contains 319 devices.
+Circuit 1 contains 1648 nets,    Circuit 2 contains 1649 nets. *** MISMATCH ***
+
+Pins vss3v3 and vss5v0 are shorted in cell chipalooza_frame (1)
+
+The following subcircuits were treated as black boxes,
+and their contents were not compared:
+  Circuit (1): gf180mcu_ocd_ip_sram__sram1024x8m8wm1
+
+
+Final result: 
+Netlists do not match.
+Port matching may fail to disambiguate symmetries.
+Logging to file "comp_chipalooza_frame.out" disabled
+LVS Done.
+Done!
