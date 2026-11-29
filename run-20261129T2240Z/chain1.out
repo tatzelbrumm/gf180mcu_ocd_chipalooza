@@ -9,3 +9,7 @@ source hash: 6b9afe1b89906696aadff7da2eb00b958af15283
 dest hash:   6b9afe1b89906696aadff7da2eb00b958af15283
 -rw-r--r-- 1 root root 733132 Nov 29 22:43 dependencies/slot_16/gds/slot_16.gds
 END 22:43:35 rc=0
+== projects-gds: END 22:43:43 rc=2 seconds=8
+5:slot_1: ERROR no slot_1.gds or slot_1.gds.gz anywhere in dependencies/slot_1/
+6:slot_5: ERROR no slot_5.gds or slot_5.gds.gz anywhere in dependencies/slot_5/
+7:slot_8: ERROR no slot_8.gds or slot_8.gds.gz anywhere in dependencies/slot_8/
