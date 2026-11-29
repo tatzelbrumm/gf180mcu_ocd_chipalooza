@@ -858,3 +858,9 @@ gf180mcu_ocd_chipalooza
 2026-11-29 07:30:53 +0000: Memory Usage (4682304K) : Executing rule MT.1
 2026-11-29 07:30:53 +0000: Memory Usage (4682304K) : Executing rule MT.2a
 2026-11-29 07:31:07 +0000: Memory Usage (4688572K) : Executing rule MT.2b
+2026-11-29 07:33:39 +0000: Memory Usage (5382756K) : Executing rule MT.4
+2026-11-29 07:33:39 +0000: Memory Usage (5382756K) : Executing deck metaltop_30k from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/metaltop_30k.rb
+2026-11-29 07:33:39 +0000: Memory Usage (5382756K) : Executing deck mim_a from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/mim_a.rb
+2026-11-29 07:33:39 +0000: Memory Usage (5382756K) : Executing deck mim_b from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/mim_b.rb
+2026-11-29 07:33:39 +0000: Memory Usage (5382756K) : MIM Capacitor Option B section
+2026-11-29 07:33:41 +0000: Memory Usage (5382816K) : Executing rule MIMTM.1
