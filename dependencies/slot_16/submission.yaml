@@ -1,0 +1,64 @@
+# SPDX-FileCopyrightText: 2026 Tim Edwards and Simon Dorrer
+# SPDX-License-Identifier: Apache-2.0 WITH SHL-2.1
+#
+# This is the configuration file for your submission.
+# Please edit the fields below to match your project.
+#
+# STATUS 2026-10-06: ported from the IHP sg13cmos5l version of this design. The GF180 harness
+# (RTimothyEdwards/gf180mcu_ocd_chipalooza) is not published yet, so slot-size and analog-pins below
+# are carried over from the IHP version and are UNVERIFIED for GF180. The precheck may expect other
+# values. Revisit when the harness appears (see harness_stub/README.md).
+
+project-name: Single-to-Differential-to-Single Converter (GF180)
+
+# Must be a unique name and must match TOP in the Makefile, the file names in
+# layout/, schematic/xschem/ and testbenches/xschem/, and the top cell inside
+# the GDS. See "To rename the project" in README.md.
+top-cell: "gf180_cm_ip__single2diff2single"
+
+team-members:
+- Christoph Maier
+
+# small (500um x 200um), tiny (200um x 200um) or large (500um x 415um).
+# UNVERIFIED for GF180: these are the IHP slot sizes.
+slot-size: tiny
+
+# UNVERIFIED for GF180: the IHP harness gave vin, vout, vcm -> analog_pin[2:0].
+analog-pins: 3
+
+short-description: Single-ended-to-differential-to-single-ended analog pad buffer pair for GF180MCU (gf180mcuD), ported from the IHP sg13cmos5l design.
+
+# Please add the documentation about your project here.
+# Why did you choose to create it? How does it work? How can it be tested, etc.?
+# If your project requires additional external hardware, e.g. a USB port,
+# please mention this so it can be considered when designing the PCB.
+long-description: |
+  Single-ended <-> differential analog pad buffers for I/O-limited shared-die
+  platforms (Chipalooza, TinyTapeout, HeiChips).
+
+  On-chip analog building blocks should be fully differential for signal range
+  and supply rejection, but multi-user platforms hand each participant only a
+  few single-ended pads. This macro bridges that gap: a single-ended input pad
+  is buffered into a fully differential on-chip signal, and a differential-in
+  driver buffers it back out to a single-ended output pad.
+
+  This is the GlobalFoundries GF180MCU (gf180mcuD) port of the IHP sg13cmos5l
+  design. The macros are `gf180mcu_IOPadSingle2Diff` and
+  `gf180mcu_IOPadDiff2Single` in macros/. The pads come from
+  `gf180mcu_ocd_io__asig_5p0`, which carries HBM diodes only; the CDM
+  protection next to the gates is part of this design.
+
+  NOTE: this repository is a skeleton. The layout, schematics and netlists are
+  not yet drawn for GF180, and the operating limits (docs/OPERATING_LIMITS.md)
+  are not yet decided. Rewrite this section to describe the as-built circuit,
+  how it is tested and what external hardware it needs, once the design exists.
+
+# These paths are used to verify your
+# submission during the precheck.
+# Wildcards are allowed, but there
+# should only be a single match.
+# This repository *is* the submission macro, so the paths are relative to the
+# repository root rather than to a folder under macros/.
+gds-path: final/gds/*.gds
+lef-path: final/lef/*.lef
+header-path: final/vh/*.vh

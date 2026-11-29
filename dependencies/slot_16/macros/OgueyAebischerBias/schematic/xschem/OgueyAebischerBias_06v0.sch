@@ -1,0 +1,294 @@
+v {xschem version=3.4.8RC file_version=1.3}
+G {}
+K {}
+V {}
+S {}
+F {}
+E {}
+T {GF180MCU port (06v0 devices) of the IHP sg13cmos5l design, 2026-10-06. Wires and placement unchanged; W/L re-derived for GF180, see macro README.} 160 -880 0 0 0.3 0.3 {}
+N 900 -400 920 -400 { lab=vss}
+N 920 -160 920 -100 { lab=vss}
+N 560 -400 580 -400 { lab=vss}
+N 560 -160 560 -100 { lab=vss}
+N 740 -490 740 -100 { lab=vss}
+N 720 -520 740 -520 { lab=vss}
+N 720 -520 720 -100 { lab=vss}
+N 900 -720 920 -720 { lab=vdd}
+N 920 -780 920 -720 { lab=vdd}
+N 900 -780 900 -750 { lab=vdd}
+N 740 -580 740 -550 { lab=vbn}
+N 580 -460 580 -430 { lab=vbr}
+N 620 -720 640 -720 { lab=vbp}
+N 640 -720 640 -660 { lab=vbp}
+N 640 -660 800 -660 { lab=vbp}
+N 800 -720 800 -660 { lab=vbp}
+N 780 -720 800 -720 { lab=vbp}
+N 840 -720 860 -720 { lab=vbp}
+N 840 -660 900 -660 { lab=vbp}
+N 800 -520 860 -520 { lab=vbn}
+N 800 -580 800 -520 { lab=vbn}
+N 740 -580 800 -580 { lab=vbn}
+N 900 -690 900 -660 { lab=vbp}
+N 780 -520 800 -520 { lab=vbn}
+N 640 -460 640 -400 { lab=vbr}
+N 580 -460 640 -460 { lab=vbr}
+N 720 -720 740 -720 { lab=vdd}
+N 720 -780 720 -720 { lab=vdd}
+N 740 -780 740 -750 { lab=vdd}
+N 560 -720 580 -720 { lab=vdd}
+N 560 -780 560 -720 { lab=vdd}
+N 580 -780 580 -750 { lab=vdd}
+N 900 -520 920 -520 { lab=vss}
+N 920 -520 920 -400 { lab=vss}
+N 900 -100 920 -100 { lab=vss}
+N 900 -780 920 -780 { lab=vdd}
+N 740 -100 900 -100 { lab=vss}
+N 560 -100 580 -100 { lab=vss}
+N 720 -100 740 -100 { lab=vss}
+N 580 -100 720 -100 { lab=vss}
+N 740 -780 900 -780 { lab=vdd}
+N 620 -400 640 -400 { lab=vbr}
+N 580 -780 720 -780 { lab=vdd}
+N 720 -780 740 -780 { lab=vdd}
+N 560 -780 580 -780 { lab=vdd}
+N 840 -720 840 -660 { lab=vbp}
+N 580 -690 580 -650 { lab=#net1}
+N 580 -590 580 -460 { lab=vbr}
+N 740 -590 740 -580 { lab=vbn}
+N 740 -690 740 -650 { lab=#net2}
+N 900 -660 900 -650 { lab=vbp}
+N 900 -590 900 -550 { lab=#net3}
+N 900 -490 900 -430 { lab=vres}
+N 800 -660 840 -660 { lab=vbp}
+N 900 -320 920 -320 { lab=vss}
+N 560 -320 580 -320 { lab=vss}
+N 620 -320 640 -320 { lab=vbr}
+N 900 -240 920 -240 { lab=vss}
+N 560 -240 580 -240 { lab=vss}
+N 620 -240 640 -240 { lab=vbr}
+N 900 -160 920 -160 { lab=vss}
+N 560 -160 580 -160 { lab=vss}
+N 620 -160 640 -160 { lab=vbr}
+N 580 -370 580 -350 {lab=#net4}
+N 900 -370 900 -350 {lab=#net5}
+N 900 -290 900 -270 {lab=#net6}
+N 580 -290 580 -270 {lab=#net7}
+N 580 -210 580 -190 {lab=#net8}
+N 900 -210 900 -190 {lab=#net9}
+N 900 -130 900 -100 {lab=vss}
+N 580 -130 580 -100 {lab=vss}
+N 640 -320 640 -240 {lab=vbr}
+N 840 -400 840 -320 {lab=vbr}
+N 840 -240 840 -160 {lab=vbr}
+N 840 -460 840 -400 {lab=vbr}
+N 840 -320 840 -240 {lab=vbr}
+N 640 -240 640 -160 {lab=vbr}
+N 640 -400 640 -320 {lab=vbr}
+N 840 -400 860 -400 {lab=vbr}
+N 840 -320 860 -320 {lab=vbr}
+N 840 -240 860 -240 {lab=vbr}
+N 840 -160 860 -160 {lab=vbr}
+N 920 -400 920 -320 { lab=vss}
+N 560 -400 560 -320 { lab=vss}
+N 920 -320 920 -240 { lab=vss}
+N 560 -320 560 -240 { lab=vss}
+N 920 -240 920 -160 { lab=vss}
+N 560 -240 560 -160 { lab=vss}
+N 640 -460 840 -460 { lab=vbr}
+N 520 -780 560 -780 {lab=vdd}
+N 520 -100 560 -100 {lab=vss}
+N 900 -660 960 -660 {lab=vbp}
+N 800 -580 960 -580 {lab=vbn}
+N 840 -460 960 -460 {lab=vbr}
+C {devices/title.sym} 160 -40 0 0 {name=l1 author="Christoph Maier"}
+C {symbols/nfet_06v0.sym} 880 -520 0 0 {name=M10
+L=3u
+W=96u
+nf=4
+m=1
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=nfet_06v0
+spiceprefix=X
+}
+C {symbols/pfet_06v0.sym} 880 -720 0 0 {name=M12
+L=4u
+W=24u
+nf=1
+m=1
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=pfet_06v0
+spiceprefix=X
+}
+C {symbols/nfet_06v0.sym} 760 -520 0 1 {name=M11
+L=3u
+W=24u
+nf=1
+m=1
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=nfet_06v0
+spiceprefix=X
+}
+C {symbols/pfet_06v0.sym} 760 -720 0 1 {name=M13
+L=4u
+W=96u
+nf=4
+m=1
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=pfet_06v0
+spiceprefix=X
+}
+C {symbols/pfet_06v0.sym} 600 -720 0 1 {name=M14
+L=4u
+W=48u
+nf=2
+m=1
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=pfet_06v0
+spiceprefix=X
+}
+C {symbols/nfet_06v0.sym} 880 -400 0 0 {name=M16
+L=14.8u
+W=2u
+nf=1
+m=1
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=nfet_06v0
+spiceprefix=X
+}
+C {symbols/nfet_06v0.sym} 600 -400 0 1 {name=M15
+L=14.8u
+W=2u
+nf=1
+m=1
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=nfet_06v0
+spiceprefix=X
+}
+C {devices/iopin.sym} 520 -100 0 1 {name=p1 lab=vss}
+C {devices/iopin.sym} 520 -780 0 1 {name=p2 lab=vdd}
+C {devices/iopin.sym} 960 -660 0 0 {name=p3 lab=vbp}
+C {devices/iopin.sym} 960 -580 0 0 {name=p4 lab=vbn}
+C {devices/iopin.sym} 960 -460 0 0 {name=p5 lab=vbr}
+C {devices/ammeter.sym} 900 -620 0 0 {name=Vi1}
+C {devices/ammeter.sym} 740 -620 0 0 {name=Vi4}
+C {devices/ammeter.sym} 580 -620 0 0 {name=Viaux}
+C {devices/lab_pin.sym} 900 -480 0 0 {name=l2 lab=vres}
+C {symbols/nfet_06v0.sym} 880 -320 0 0 {name=M18
+L=14.8u
+W=2u
+nf=1
+m=1
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=nfet_06v0
+spiceprefix=X
+}
+C {symbols/nfet_06v0.sym} 600 -320 0 1 {name=M17
+L=14.8u
+W=2u
+nf=1
+m=1
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=nfet_06v0
+spiceprefix=X
+}
+C {symbols/nfet_06v0.sym} 880 -240 0 0 {name=M20
+L=14.8u
+W=2u
+nf=1
+m=1
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=nfet_06v0
+spiceprefix=X
+}
+C {symbols/nfet_06v0.sym} 600 -240 0 1 {name=M19
+L=14.8u
+W=2u
+nf=1
+m=1
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=nfet_06v0
+spiceprefix=X
+}
+C {symbols/nfet_06v0.sym} 880 -160 0 0 {name=M22
+L=14.8u
+W=2u
+nf=1
+m=1
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=nfet_06v0
+spiceprefix=X
+}
+C {symbols/nfet_06v0.sym} 600 -160 0 1 {name=M21
+L=14.8u
+W=2u
+nf=1
+m=1
+ad="'int((nf+1)/2) * W/nf * 0.18u'"
+pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
+as="'int((nf+2)/2) * W/nf * 0.18u'"
+ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
+nrd="'0.18u / W'" nrs="'0.18u / W'"
+sa=0 sb=0 sd=0
+model=nfet_06v0
+spiceprefix=X
+}
