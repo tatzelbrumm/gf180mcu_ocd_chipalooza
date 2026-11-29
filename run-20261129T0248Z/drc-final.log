@@ -594,3 +594,33 @@ gf180mcu_ocd_chipalooza
 2026-11-29 05:42:19 +0000: Memory Usage (4531016K) : Executing rule DN.2a
 2026-11-29 05:42:19 +0000: Memory Usage (4531016K) : Executing rule DN.2b
 2026-11-29 05:42:19 +0000: Memory Usage (4531016K) : Executing rule DN.3
+2026-11-29 05:42:39 +0000: Memory Usage (4531112K) : Executing deck drc_bjt from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/drc_bjt.rb
+2026-11-29 05:42:39 +0000: Memory Usage (4531112K) : Executing rule BJT.1
+2026-11-29 05:42:40 +0000: Memory Usage (4531112K) : Executing rule BJT.2
+2026-11-29 05:42:43 +0000: Memory Usage (4531240K) : Executing rule BJT.3
+2026-11-29 05:42:44 +0000: Memory Usage (4531240K) : Executing deck dualgate from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/dualgate.rb
+2026-11-29 05:42:44 +0000: Memory Usage (4531240K) : Executing rule DV.1
+2026-11-29 05:42:47 +0000: Memory Usage (4531240K) : Executing rule DV.2
+2026-11-29 05:42:49 +0000: Memory Usage (4531240K) : Executing rule DV.3
+2026-11-29 05:43:11 +0000: Memory Usage (4531268K) : Executing rule DV.5
+2026-11-29 05:43:14 +0000: Memory Usage (4531268K) : Executing rule DV.6
+2026-11-29 05:43:19 +0000: Memory Usage (4531268K) : Executing rule DV.7
+2026-11-29 05:43:21 +0000: Memory Usage (4531268K) : Executing rule DV.8
+2026-11-29 05:43:27 +0000: Memory Usage (4531268K) : Executing rule DV.9
+2026-11-29 05:43:29 +0000: Memory Usage (4531268K) : Executing deck dummy_comp from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/dummy_comp.rb
+2026-11-29 05:43:29 +0000: Memory Usage (4531268K) : Executing rule DCF.2b
+2026-11-29 05:43:31 +0000: Memory Usage (4531268K) : Executing rule DCF.4
+2026-11-29 05:43:32 +0000: Memory Usage (4531268K) : Executing rule DCF.5
+2026-11-29 05:43:34 +0000: Memory Usage (4531140K) : Executing rule DCF.6a
+2026-11-29 05:43:35 +0000: Memory Usage (4531140K) : Executing rule DCF.6b
+2026-11-29 05:43:36 +0000: Memory Usage (4531268K) : Executing rule DCF.6c
+2026-11-29 05:43:37 +0000: Memory Usage (4531268K) : Executing rule DCF.6d
+2026-11-29 05:43:38 +0000: Memory Usage (4531268K) : Executing rule DCF.8a
+2026-11-29 05:43:40 +0000: Memory Usage (4531268K) : Executing rule DCF.11a
+2026-11-29 05:43:41 +0000: Memory Usage (4531268K) : Executing rule DCF.12
+2026-11-29 05:43:41 +0000: Memory Usage (4531268K) : Executing deck dummy_exclude from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/dummy_exclude.rb
+2026-11-29 05:43:41 +0000: Memory Usage (4531268K) : Executing rule DE.2
+2026-11-29 05:43:41 +0000: Memory Usage (4531268K) : Executing rule DE.3
+2026-11-29 05:43:42 +0000: Memory Usage (4531268K) : Executing rule DE.4
+2026-11-29 05:43:42 +0000: Memory Usage (4531268K) : Executing deck dummy_metal1 from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/dummy_metal.rb
+2026-11-29 05:43:42 +0000: Memory Usage (4531268K) : Executing rule DM1.2b
