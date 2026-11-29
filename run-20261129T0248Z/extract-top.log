@@ -1549,3 +1549,109 @@ Extracting GF_NI_COR_BASE into extfiles/GF_NI_COR_BASE.ext:
 Processing GF_NI_COR_BASE
 Extracting gf180mcu_ocd_io__cor into extfiles/gf180mcu_ocd_io__cor.ext:
 Processing gf180mcu_ocd_io__cor
+Extracting open_source into extfiles/open_source.ext:
+Processing open_source
+Extracting horz_power_connect into extfiles/horz_power_connect.ext:
+Processing horz_power_connect
+Extracting font_76 into extfiles/font_76.ext:
+Processing font_76
+Extracting font_75 into extfiles/font_75.ext:
+Processing font_75
+Extracting font_74 into extfiles/font_74.ext:
+Processing font_74
+Extracting font_73 into extfiles/font_73.ext:
+Processing font_73
+Extracting font_72 into extfiles/font_72.ext:
+Processing font_72
+Extracting font_70 into extfiles/font_70.ext:
+Processing font_70
+Extracting font_69 into extfiles/font_69.ext:
+Processing font_69
+Extracting font_67 into extfiles/font_67.ext:
+Processing font_67
+Extracting font_66 into extfiles/font_66.ext:
+Processing font_66
+Extracting font_65 into extfiles/font_65.ext:
+Processing font_65
+Extracting font_63 into extfiles/font_63.ext:
+Processing font_63
+Extracting font_61 into extfiles/font_61.ext:
+Processing font_61
+Extracting font_55 into extfiles/font_55.ext:
+Processing font_55
+Extracting font_50 into extfiles/font_50.ext:
+Processing font_50
+Extracting font_47 into extfiles/font_47.ext:
+Processing font_47
+Extracting font_46 into extfiles/font_46.ext:
+Processing font_46
+Extracting font_44 into extfiles/font_44.ext:
+Processing font_44
+Extracting font_43 into extfiles/font_43.ext:
+Processing font_43
+Extracting font_38 into extfiles/font_38.ext:
+Processing font_38
+Extracting font_35 into extfiles/font_35.ext:
+Processing font_35
+Extracting font_32 into extfiles/font_32.ext:
+Processing font_32
+Extracting font_31 into extfiles/font_31.ext:
+Processing font_31
+Extracting font_30 into extfiles/font_30.ext:
+Processing font_30
+Extracting font_29 into extfiles/font_29.ext:
+Processing font_29
+Extracting font_28 into extfiles/font_28.ext:
+Processing font_28
+Extracting font_6F into extfiles/font_6F.ext:
+Processing font_6F
+Extracting font_6E into extfiles/font_6E.ext:
+Processing font_6E
+Extracting font_6D into extfiles/font_6D.ext:
+Processing font_6D
+Extracting font_6C into extfiles/font_6C.ext:
+Processing font_6C
+Extracting font_4F into extfiles/font_4F.ext:
+Processing font_4F
+Extracting font_4E into extfiles/font_4E.ext:
+Processing font_4E
+Extracting font_4D into extfiles/font_4D.ext:
+Processing font_4D
+Extracting font_4B into extfiles/font_4B.ext:
+Processing font_4B
+Extracting copyright_block into extfiles/copyright_block.ext:
+Processing copyright_block
+Extracting GF_NI_FILL10_1short into extfiles/GF_NI_FILL10_1short.ext:
+Processing GF_NI_FILL10_1short
+Extracting GF_NI_FILL10_0short into extfiles/GF_NI_FILL10_0short.ext:
+Processing GF_NI_FILL10_0short
+Extracting gf180mcu_as_sc_mcu7t3v3__tiel_4 into extfiles/gf180mcu_as_sc_mcu7t3v3__tiel_4.ext:
+Processing gf180mcu_as_sc_mcu7t3v3__tiel_4
+Extracting gf180mcu_as_sc_mcu7t3v3__tieh_4 into extfiles/gf180mcu_as_sc_mcu7t3v3__tieh_4.ext:
+Processing gf180mcu_as_sc_mcu7t3v3__tieh_4
+Extracting gf180mcu_as_sc_mcu7t3v3__tap_2 into extfiles/gf180mcu_as_sc_mcu7t3v3__tap_2.ext:
+Processing gf180mcu_as_sc_mcu7t3v3__tap_2
+Extracting gf180mcu_as_sc_mcu7t3v3__fillcap_4 into extfiles/gf180mcu_as_sc_mcu7t3v3__fillcap_4.ext:
+Processing gf180mcu_as_sc_mcu7t3v3__fillcap_4
+Extracting gf180mcu_as_sc_mcu7t3v3__buff_12 into extfiles/gf180mcu_as_sc_mcu7t3v3__buff_12.ext:
+Processing gf180mcu_as_sc_mcu7t3v3__buff_12
+Extracting constant_block into extfiles/constant_block.ext:
+Processing constant_block
+Extracting gf180mcu_ocd_io__fill10x into extfiles/gf180mcu_ocd_io__fill10x.ext:
+Processing gf180mcu_ocd_io__fill10x
+Extracting font_68 into extfiles/font_68.ext:
+Processing font_68
+Extracting font_54 into extfiles/font_54.ext:
+Processing font_54
+Extracting font_53 into extfiles/font_53.ext:
+Processing font_53
+Extracting font_49 into extfiles/font_49.ext:
+Processing font_49
+Extracting font_22 into extfiles/font_22.ext:
+Processing font_22
+Extracting caravel_motto into extfiles/caravel_motto.ext:
+Processing caravel_motto
+Extracting caravel_logo into extfiles/caravel_logo.ext:
+Processing caravel_logo
+Extracting gf180mcu_padframe into extfiles/gf180mcu_padframe.ext:
+Processing gf180mcu_padframe
