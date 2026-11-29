@@ -9,3 +9,6 @@
 == lvs-verilog: END 23:19:32 rc=2 seconds=9
 674:make[1]: *** [Makefile:93: lvs] Error 1
 675:make: *** [Makefile:230: lvs-verilog] Error 2
+== extract-frame: END 23:21:06 rc=0 seconds=91
+2328:gf180mcu_ocd_ip__biasgen: 16 errors
+2644:Total of 16 errors (check feedback entries).
