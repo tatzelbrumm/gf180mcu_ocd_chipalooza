@@ -6,3 +6,4 @@ Times UTC. Model claude-sonnet-5-5.
 - Container restarted before the run (uptime 6 min); old runs 1 and 2 moved to /var/tmp/runs_run1_2 after a last push (pre-run3). The harness tools (/var/tmp/sb) compared with sudel_buecher of the fork (d96d4fb) and claude-cloud-config (d2f7664): the scripts are identical, no update needed.
 - Fresh clone: /home/user/run3/gf180mcu_ocd_chipalooza, branch custom_padframe at f279e08. Old working tree /home/user/gf180mcu_ocd_chipalooza (runs 1 and 2) untouched.
 - PDK overlay /home/user/run3/pdk_overlay (symlinks to /foss/pdks/gf180mcuD, plus libs.ref/gf180mcu_ocd_alpha_misc/mag = misc/magic of RTimothyEdwards/gf180mcu_ocd_alpha at 0597ebd); /var/tmp/env.sh exports PDK_ROOT to it for all steps.
+- 02:49 steps submodules..user-id ran rc 0 (padframe: logo open_source present via the overlay). wrappers log has 18 'Cell slotN_wrapper couldn't be read' lines, one per slot: inferred to be Magic announcing cells it creates.
