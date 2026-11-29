@@ -17,6 +17,6 @@ Branch custom_padframe at f279e08, fresh clone, 7 projects placed (slots 2, 4, 6
 | lvs-frame | "Netlists do not match" |
 | extract-padframe | done, 767 s: "Total of 16 errors" |
 | lvs-padframe | "Netlists do not match", 104 Mismatch lines in comp_gf180mcu_padframe.out |
-| drc-final | running since 03:03 UTC (with the TOPCELL change); in run 2 it took 3 h 31 min with 5 projects. Per-rule times so far: drc-final_rule_times.tsv (V4.1 alone 6077 s; setup 73 s) |
+| drc-final | done: rc=0, 16879 s (4 h 41 min), 03:02:42 to 07:44:01 UTC (with the TOPCELL change). Log has no error lines. 18 rules with violations, 3296 in total by the log summary (the .lyrdb holds 3289 items: counts differ slightly, not explained); run 2 had 13 rules, 3163 in total. Same rules as run 2 with the same counts, plus five new ones: M3.2a 105 (slot_7, 35 each in slot_7, chipalooza_frame, slot7_wrapper), MT.2a 3 (slot_7), ANT.16_i_ANT.4 13 and ANT.16_i_ANT.6 5 (both in FR_ldo_top), PP.2 4 (cells gf180_cm_io__asig_in, gf180_cm_io__asig_out and their base cells GF_NI_IN_C_BASE:r270, GF_NI_BI_24T_BASE:r270: custom-pad placeholders; why the stock pads are not flagged: not analysed). Largest: PL.2_MV 1050, V3.2b 940, DPF.1 336, PL.9 206, DV.8 206, V2.2a 148, V4.2b 120. Files: results/gf180mcu_ocd_chipalooza_final.lyrdb, drc-final_violations_by_rule.txt, drc-final_rule_times.tsv (V4.1 alone 6077 s) |
 
 Not run: the pre-fill `drc`, `sim`, `synth-hk`, `synth-ctrl` (the last two need LibreLane under nix; digital layouts are committed).

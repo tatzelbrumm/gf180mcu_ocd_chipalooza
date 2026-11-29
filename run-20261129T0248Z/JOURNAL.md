@@ -27,3 +27,6 @@ Times UTC. Model claude-sonnet-5-5.
 
 ## 2026-11-29 05:45 UTC  push to custom_padframe (user permission)
 User allowed a push to custom_padframe of tatzelbrumm/gf180mcu_ocd_chipalooza "as long as you don't overwrite uncommitted files". Normal push (no force), one commit 222528f on top of f279e08, only config.txt (slot 8 URL), validate/run_klayout_drc_final.sh, validate/run_lvs_ocd_chipalooza.sh. Built in a separate worktree from f279e08; the run 3 scratch clone and its running drc-final were not touched. Note: the scratch clone's branch still points at f279e08 locally.
+
+## 2026-11-29 07:44 UTC  drc-final finished
+rc=0, 16879 s. Judged by log (no error lines, summary of violations per rule) and by the .lyrdb (3289 items). Details in RUN3_RESULTS.md. New against run 2: M3.2a, MT.2a (slot 7), ANT.16_i_ANT.4/6 (FR_ldo_top), PP.2 (custom-pad placeholder cells and the *_BASE cells inside them). Not analysed whether the PP.2 hits come from the placeholder copies or exist for the stock in_c/bi_24t too (run 2 had no PP.2).

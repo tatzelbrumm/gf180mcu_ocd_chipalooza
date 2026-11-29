@@ -25,4 +25,4 @@
 | lvs-frame | 0 | 8 |
 | extract-padframe | 0 | 767 |
 | lvs-padframe | 0 | 22 |
-| drc-final | running |  |
+| drc-final | done 03:02:42-07:44:01 UTC, rc=0, 16879 s | 3296 violations in 18 rules (RUN3_RESULTS.md) |

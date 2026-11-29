@@ -30,3 +30,6 @@ Not changed: any custom pad file, `scripts/parse_config.py`, the padframe templa
 
 ## 6. Push to the branch custom_padframe (2026-11-29, user permission)
 Commit `222528f` on top of `f279e08` in `tatzelbrumm/gf180mcu_ocd_chipalooza`, branch `custom_padframe`, normal push, no force. It contains exactly the hand edits of items 1, 2 and 5 (`config.txt` line 87, `validate/run_klayout_drc_final.sh`, `validate/run_lvs_ocd_chipalooza.sh`) and nothing else. Item 3 (copy of `dummies/slot_16/gds/slot_16.gds` to `dependencies/slot_16/gds/`) and the build output are not in it. Built in a separate worktree from `f279e08`.
+
+## 7. Branch with the scratch clone's files (2026-11-29, user request)
+`custom_padframe_run3_tree` (off `custom_padframe` `222528f`): part 1 = all files of `dependencies/slot_15/` and `dependencies/slot_16/` (without `.git` entries, which are archived in `dependencies_git/` together with the git data they point to), plus all other files whose path contains slot15, slot_15, slot16 or slot_16. The rest of the scratch clone is to follow.
