@@ -1,0 +1,2136 @@
+
+Circuit 1 cell gf180mcu_ocd_ip__classab_buffer is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_ocd_ip__classab_buffer |Circuit 2: gf180mcu_ocd_ip__classab_buffer 
+-------------------------------------------|-------------------------------------------
+vdd                                        |vdd                                        
+vss                                        |vss                                        
+ena                                        |ena                                        
+bias                                       |bias                                       
+inp                                        |inp                                        
+out                                        |out                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_ocd_ip__classab_buffer and gf180mcu_ocd_ip__classab_buffer are equivalent.
+
+Circuit 1 cell gf180mcu_ocd_ip__bandgap is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_ocd_ip__bandgap        |Circuit 2: gf180mcu_ocd_ip__bandgap        
+-------------------------------------------|-------------------------------------------
+dvdd                                       |dvdd                                       
+dvss                                       |dvss                                       
+ena                                        |ena                                        
+trim[15]                                   |trim[15]                                   
+trim[14]                                   |trim[14]                                   
+trim[13]                                   |trim[13]                                   
+trim[12]                                   |trim[12]                                   
+trim[11]                                   |trim[11]                                   
+trim[10]                                   |trim[10]                                   
+trim[9]                                    |trim[9]                                    
+trim[8]                                    |trim[8]                                    
+trim[7]                                    |trim[7]                                    
+trim[6]                                    |trim[6]                                    
+trim[5]                                    |trim[5]                                    
+trim[4]                                    |trim[4]                                    
+trim[3]                                    |trim[3]                                    
+trim[2]                                    |trim[2]                                    
+trim[1]                                    |trim[1]                                    
+trim[0]                                    |trim[0]                                    
+ibias1_250n                                |ibias1_250n                                
+ibias2_1u                                  |ibias2_1u                                  
+vbg                                        |vbg                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_ocd_ip__bandgap and gf180mcu_ocd_ip__bandgap are equivalent.
+
+Circuit 1 cell gf180mcu_ocd_ip__biasgen is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_ocd_ip__biasgen        |Circuit 2: gf180mcu_ocd_ip__biasgen        
+-------------------------------------------|-------------------------------------------
+dvdd                                       |dvdd                                       
+dvss                                       |dvss                                       
+avdd                                       |avdd                                       
+avss                                       |avss                                       
+ena                                        |ena                                        
+ref_sel_vbg                                |ref_sel_vbg                                
+ref_sel_coarse                             |ref_sel_coarse                             
+ref_sel_fine                               |ref_sel_fine                               
+bandgap_sink1[2]                           |bandgap_sink1[2]                           
+bandgap_sink1[1]                           |bandgap_sink1[1]                           
+bandgap_sink1[0]                           |bandgap_sink1[0]                           
+bandgap_sink2[1]                           |bandgap_sink2[1]                           
+bandgap_sink2[0]                           |bandgap_sink2[0]                           
+voltgen_sink1[2]                           |voltgen_sink1[2]                           
+voltgen_sink1[1]                           |voltgen_sink1[1]                           
+voltgen_sink1[0]                           |voltgen_sink1[0]                           
+voltgen_sink2[2]                           |voltgen_sink2[2]                           
+voltgen_sink2[1]                           |voltgen_sink2[1]                           
+voltgen_sink2[0]                           |voltgen_sink2[0]                           
+voltgen_source[4]                          |voltgen_source[4]                          
+voltgen_source[3]                          |voltgen_source[3]                          
+voltgen_source[2]                          |voltgen_source[2]                          
+voltgen_source[1]                          |voltgen_source[1]                          
+voltgen_source[0]                          |voltgen_source[0]                          
+idac1_source[4]                            |idac1_source[4]                            
+idac1_source[3]                            |idac1_source[3]                            
+idac1_source[2]                            |idac1_source[2]                            
+idac1_source[1]                            |idac1_source[1]                            
+idac1_source[0]                            |idac1_source[0]                            
+idac2_source[4]                            |idac2_source[4]                            
+idac2_source[3]                            |idac2_source[3]                            
+idac2_source[2]                            |idac2_source[2]                            
+idac2_source[1]                            |idac2_source[1]                            
+idac2_source[0]                            |idac2_source[0]                            
+ref_in                                     |ref_in                                     
+vbg                                        |vbg                                        
+bandgap_sink1_ibias                        |bandgap_sink1_ibias                        
+bandgap_sink2_ibias                        |bandgap_sink2_ibias                        
+voltgen_sink1_ibias                        |voltgen_sink1_ibias                        
+voltgen_sink2_ibias                        |voltgen_sink2_ibias                        
+voltgen_source_ibias                       |voltgen_source_ibias                       
+idac1_source_ibias                         |idac1_source_ibias                         
+idac2_source_ibias                         |idac2_source_ibias                         
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_ocd_ip__biasgen and gf180mcu_ocd_ip__biasgen are equivalent.
+
+Circuit 1 cell housekeeping_top is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: housekeeping_top                |Circuit 2: housekeeping_top                
+-------------------------------------------|-------------------------------------------
+CSB                                        |CSB                                        
+SCK                                        |SCK                                        
+SDI                                        |SDI                                        
+SDO                                        |SDO                                        
+bandgap_ena                                |bandgap_ena                                
+biasgen_coarse                             |biasgen_coarse                             
+biasgen_ena                                |biasgen_ena                                
+biasgen_fine                               |biasgen_fine                               
+biasgen_ref_vbg                            |biasgen_ref_vbg                            
+clk                                        |clk                                        
+clk_out                                    |clk_out                                    
+porb                                       |porb                                       
+proj_3v3_ena                               |proj_3v3_ena                               
+proj_5v0_ena                               |proj_5v0_ena                               
+proj_dig_ena                               |proj_dig_ena                               
+proj_ena                                   |proj_ena                                   
+proj_vbias_ena                             |proj_vbias_ena                             
+project_zero                               |project_zero                               
+reset                                      |reset                                      
+sdo_ena                                    |sdo_ena                                    
+sram_clk                                   |sram_clk                                   
+sram_writeb                                |sram_writeb                                
+voltgen_high                               |voltgen_high                               
+vddd                                       |vddd                                       
+vssd                                       |vssd                                       
+analog_bus_ena[3]                          |analog_bus_ena[3]                          
+analog_bus_ena[2]                          |analog_bus_ena[2]                          
+analog_bus_ena[1]                          |analog_bus_ena[1]                          
+analog_bus_ena[0]                          |analog_bus_ena[0]                          
+bandgap_sink1[2]                           |bandgap_sink1[2]                           
+bandgap_sink1[1]                           |bandgap_sink1[1]                           
+bandgap_sink1[0]                           |bandgap_sink1[0]                           
+bandgap_sink2[1]                           |bandgap_sink2[1]                           
+bandgap_sink2[0]                           |bandgap_sink2[0]                           
+bandgap_trim[15]                           |bandgap_trim[15]                           
+bandgap_trim[14]                           |bandgap_trim[14]                           
+bandgap_trim[13]                           |bandgap_trim[13]                           
+bandgap_trim[12]                           |bandgap_trim[12]                           
+bandgap_trim[11]                           |bandgap_trim[11]                           
+bandgap_trim[10]                           |bandgap_trim[10]                           
+bandgap_trim[9]                            |bandgap_trim[9]                            
+bandgap_trim[8]                            |bandgap_trim[8]                            
+bandgap_trim[7]                            |bandgap_trim[7]                            
+bandgap_trim[6]                            |bandgap_trim[6]                            
+bandgap_trim[5]                            |bandgap_trim[5]                            
+bandgap_trim[4]                            |bandgap_trim[4]                            
+bandgap_trim[3]                            |bandgap_trim[3]                            
+bandgap_trim[2]                            |bandgap_trim[2]                            
+bandgap_trim[1]                            |bandgap_trim[1]                            
+bandgap_trim[0]                            |bandgap_trim[0]                            
+dbus_in_left[11]                           |dbus_in_left[11]                           
+dbus_in_left[10]                           |dbus_in_left[10]                           
+dbus_in_left[9]                            |dbus_in_left[9]                            
+dbus_in_left[8]                            |dbus_in_left[8]                            
+dbus_in_left[7]                            |dbus_in_left[7]                            
+dbus_in_left[6]                            |dbus_in_left[6]                            
+dbus_in_left[5]                            |dbus_in_left[5]                            
+dbus_in_left[4]                            |dbus_in_left[4]                            
+dbus_in_left[3]                            |dbus_in_left[3]                            
+dbus_in_left[2]                            |dbus_in_left[2]                            
+dbus_in_left[1]                            |dbus_in_left[1]                            
+dbus_in_left[0]                            |dbus_in_left[0]                            
+dbus_in_right[11]                          |dbus_in_right[11]                          
+dbus_in_right[10]                          |dbus_in_right[10]                          
+dbus_in_right[9]                           |dbus_in_right[9]                           
+dbus_in_right[8]                           |dbus_in_right[8]                           
+dbus_in_right[7]                           |dbus_in_right[7]                           
+dbus_in_right[6]                           |dbus_in_right[6]                           
+dbus_in_right[5]                           |dbus_in_right[5]                           
+dbus_in_right[4]                           |dbus_in_right[4]                           
+dbus_in_right[3]                           |dbus_in_right[3]                           
+dbus_in_right[2]                           |dbus_in_right[2]                           
+dbus_in_right[1]                           |dbus_in_right[1]                           
+dbus_in_right[0]                           |dbus_in_right[0]                           
+dbus_out[23]                               |dbus_out[23]                               
+dbus_out[22]                               |dbus_out[22]                               
+dbus_out[21]                               |dbus_out[21]                               
+dbus_out[20]                               |dbus_out[20]                               
+dbus_out[19]                               |dbus_out[19]                               
+dbus_out[18]                               |dbus_out[18]                               
+dbus_out[17]                               |dbus_out[17]                               
+dbus_out[16]                               |dbus_out[16]                               
+dbus_out[15]                               |dbus_out[15]                               
+dbus_out[14]                               |dbus_out[14]                               
+dbus_out[13]                               |dbus_out[13]                               
+dbus_out[12]                               |dbus_out[12]                               
+dbus_out[11]                               |dbus_out[11]                               
+dbus_out[10]                               |dbus_out[10]                               
+dbus_out[9]                                |dbus_out[9]                                
+dbus_out[8]                                |dbus_out[8]                                
+dbus_out[7]                                |dbus_out[7]                                
+dbus_out[6]                                |dbus_out[6]                                
+dbus_out[5]                                |dbus_out[5]                                
+dbus_out[4]                                |dbus_out[4]                                
+dbus_out[3]                                |dbus_out[3]                                
+dbus_out[2]                                |dbus_out[2]                                
+dbus_out[1]                                |dbus_out[1]                                
+dbus_out[0]                                |dbus_out[0]                                
+idac1_value[4]                             |idac1_value[4]                             
+idac1_value[3]                             |idac1_value[3]                             
+idac1_value[2]                             |idac1_value[2]                             
+idac1_value[1]                             |idac1_value[1]                             
+idac1_value[0]                             |idac1_value[0]                             
+idac2_value[4]                             |idac2_value[4]                             
+idac2_value[3]                             |idac2_value[3]                             
+idac2_value[2]                             |idac2_value[2]                             
+idac2_value[1]                             |idac2_value[1]                             
+idac2_value[0]                             |idac2_value[0]                             
+io_ie[11]                                  |io_ie[11]                                  
+io_ie[10]                                  |io_ie[10]                                  
+io_ie[9]                                   |io_ie[9]                                   
+io_ie[8]                                   |io_ie[8]                                   
+io_ie[7]                                   |io_ie[7]                                   
+io_ie[6]                                   |io_ie[6]                                   
+io_ie[5]                                   |io_ie[5]                                   
+io_ie[4]                                   |io_ie[4]                                   
+io_ie[3]                                   |io_ie[3]                                   
+io_ie[2]                                   |io_ie[2]                                   
+io_ie[1]                                   |io_ie[1]                                   
+io_ie[0]                                   |io_ie[0]                                   
+io_in[11]                                  |io_in[11]                                  
+io_in[10]                                  |io_in[10]                                  
+io_in[9]                                   |io_in[9]                                   
+io_in[8]                                   |io_in[8]                                   
+io_in[7]                                   |io_in[7]                                   
+io_in[6]                                   |io_in[6]                                   
+io_in[5]                                   |io_in[5]                                   
+io_in[4]                                   |io_in[4]                                   
+io_in[3]                                   |io_in[3]                                   
+io_in[2]                                   |io_in[2]                                   
+io_in[1]                                   |io_in[1]                                   
+io_in[0]                                   |io_in[0]                                   
+io_oe[11]                                  |io_oe[11]                                  
+io_oe[10]                                  |io_oe[10]                                  
+io_oe[9]                                   |io_oe[9]                                   
+io_oe[8]                                   |io_oe[8]                                   
+io_oe[7]                                   |io_oe[7]                                   
+io_oe[6]                                   |io_oe[6]                                   
+io_oe[5]                                   |io_oe[5]                                   
+io_oe[4]                                   |io_oe[4]                                   
+io_oe[3]                                   |io_oe[3]                                   
+io_oe[2]                                   |io_oe[2]                                   
+io_oe[1]                                   |io_oe[1]                                   
+io_oe[0]                                   |io_oe[0]                                   
+io_out[11]                                 |io_out[11]                                 
+io_out[10]                                 |io_out[10]                                 
+io_out[9]                                  |io_out[9]                                  
+io_out[8]                                  |io_out[8]                                  
+io_out[7]                                  |io_out[7]                                  
+io_out[6]                                  |io_out[6]                                  
+io_out[5]                                  |io_out[5]                                  
+io_out[4]                                  |io_out[4]                                  
+io_out[3]                                  |io_out[3]                                  
+io_out[2]                                  |io_out[2]                                  
+io_out[1]                                  |io_out[1]                                  
+io_out[0]                                  |io_out[0]                                  
+io_pulldown[11]                            |io_pulldown[11]                            
+io_pulldown[10]                            |io_pulldown[10]                            
+io_pulldown[9]                             |io_pulldown[9]                             
+io_pulldown[8]                             |io_pulldown[8]                             
+io_pulldown[7]                             |io_pulldown[7]                             
+io_pulldown[6]                             |io_pulldown[6]                             
+io_pulldown[5]                             |io_pulldown[5]                             
+io_pulldown[4]                             |io_pulldown[4]                             
+io_pulldown[3]                             |io_pulldown[3]                             
+io_pulldown[2]                             |io_pulldown[2]                             
+io_pulldown[1]                             |io_pulldown[1]                             
+io_pulldown[0]                             |io_pulldown[0]                             
+io_pullup[11]                              |io_pullup[11]                              
+io_pullup[10]                              |io_pullup[10]                              
+io_pullup[9]                               |io_pullup[9]                               
+io_pullup[8]                               |io_pullup[8]                               
+io_pullup[7]                               |io_pullup[7]                               
+io_pullup[6]                               |io_pullup[6]                               
+io_pullup[5]                               |io_pullup[5]                               
+io_pullup[4]                               |io_pullup[4]                               
+io_pullup[3]                               |io_pullup[3]                               
+io_pullup[2]                               |io_pullup[2]                               
+io_pullup[1]                               |io_pullup[1]                               
+io_pullup[0]                               |io_pullup[0]                               
+io_schmitt[11]                             |io_schmitt[11]                             
+io_schmitt[10]                             |io_schmitt[10]                             
+io_schmitt[9]                              |io_schmitt[9]                              
+io_schmitt[8]                              |io_schmitt[8]                              
+io_schmitt[7]                              |io_schmitt[7]                              
+io_schmitt[6]                              |io_schmitt[6]                              
+io_schmitt[5]                              |io_schmitt[5]                              
+io_schmitt[4]                              |io_schmitt[4]                              
+io_schmitt[3]                              |io_schmitt[3]                              
+io_schmitt[2]                              |io_schmitt[2]                              
+io_schmitt[1]                              |io_schmitt[1]                              
+io_schmitt[0]                              |io_schmitt[0]                              
+io_slew[11]                                |io_slew[11]                                
+io_slew[10]                                |io_slew[10]                                
+io_slew[9]                                 |io_slew[9]                                 
+io_slew[8]                                 |io_slew[8]                                 
+io_slew[7]                                 |io_slew[7]                                 
+io_slew[6]                                 |io_slew[6]                                 
+io_slew[5]                                 |io_slew[5]                                 
+io_slew[4]                                 |io_slew[4]                                 
+io_slew[3]                                 |io_slew[3]                                 
+io_slew[2]                                 |io_slew[2]                                 
+io_slew[1]                                 |io_slew[1]                                 
+io_slew[0]                                 |io_slew[0]                                 
+mask_rev_in[31]                            |mask_rev_in[31]                            
+mask_rev_in[30]                            |mask_rev_in[30]                            
+mask_rev_in[29]                            |mask_rev_in[29]                            
+mask_rev_in[28]                            |mask_rev_in[28]                            
+mask_rev_in[27]                            |mask_rev_in[27]                            
+mask_rev_in[26]                            |mask_rev_in[26]                            
+mask_rev_in[25]                            |mask_rev_in[25]                            
+mask_rev_in[24]                            |mask_rev_in[24]                            
+mask_rev_in[23]                            |mask_rev_in[23]                            
+mask_rev_in[22]                            |mask_rev_in[22]                            
+mask_rev_in[21]                            |mask_rev_in[21]                            
+mask_rev_in[20]                            |mask_rev_in[20]                            
+mask_rev_in[19]                            |mask_rev_in[19]                            
+mask_rev_in[18]                            |mask_rev_in[18]                            
+mask_rev_in[17]                            |mask_rev_in[17]                            
+mask_rev_in[16]                            |mask_rev_in[16]                            
+mask_rev_in[15]                            |mask_rev_in[15]                            
+mask_rev_in[14]                            |mask_rev_in[14]                            
+mask_rev_in[13]                            |mask_rev_in[13]                            
+mask_rev_in[12]                            |mask_rev_in[12]                            
+mask_rev_in[11]                            |mask_rev_in[11]                            
+mask_rev_in[10]                            |mask_rev_in[10]                            
+mask_rev_in[9]                             |mask_rev_in[9]                             
+mask_rev_in[8]                             |mask_rev_in[8]                             
+mask_rev_in[7]                             |mask_rev_in[7]                             
+mask_rev_in[6]                             |mask_rev_in[6]                             
+mask_rev_in[5]                             |mask_rev_in[5]                             
+mask_rev_in[4]                             |mask_rev_in[4]                             
+mask_rev_in[3]                             |mask_rev_in[3]                             
+mask_rev_in[2]                             |mask_rev_in[2]                             
+mask_rev_in[1]                             |mask_rev_in[1]                             
+mask_rev_in[0]                             |mask_rev_in[0]                             
+proj_ibias_ena[1]                          |proj_ibias_ena[1]                          
+proj_ibias_ena[0]                          |proj_ibias_ena[0]                          
+proj_sel[4]                                |proj_sel[4]                                
+proj_sel[3]                                |proj_sel[3]                                
+proj_sel[2]                                |proj_sel[2]                                
+proj_sel[1]                                |proj_sel[1]                                
+proj_sel[0]                                |proj_sel[0]                                
+sram_addr[9]                               |sram_addr[9]                               
+sram_addr[8]                               |sram_addr[8]                               
+sram_addr[7]                               |sram_addr[7]                               
+sram_addr[6]                               |sram_addr[6]                               
+sram_addr[5]                               |sram_addr[5]                               
+sram_addr[4]                               |sram_addr[4]                               
+sram_addr[3]                               |sram_addr[3]                               
+sram_addr[2]                               |sram_addr[2]                               
+sram_addr[1]                               |sram_addr[1]                               
+sram_addr[0]                               |sram_addr[0]                               
+sram_idata[7]                              |sram_idata[7]                              
+sram_idata[6]                              |sram_idata[6]                              
+sram_idata[5]                              |sram_idata[5]                              
+sram_idata[4]                              |sram_idata[4]                              
+sram_idata[3]                              |sram_idata[3]                              
+sram_idata[2]                              |sram_idata[2]                              
+sram_idata[1]                              |sram_idata[1]                              
+sram_idata[0]                              |sram_idata[0]                              
+sram_odata[7]                              |sram_odata[7]                              
+sram_odata[6]                              |sram_odata[6]                              
+sram_odata[5]                              |sram_odata[5]                              
+sram_odata[4]                              |sram_odata[4]                              
+sram_odata[3]                              |sram_odata[3]                              
+sram_odata[2]                              |sram_odata[2]                              
+sram_odata[1]                              |sram_odata[1]                              
+sram_odata[0]                              |sram_odata[0]                              
+voltgen_ena[2]                             |voltgen_ena[2]                             
+voltgen_ena[1]                             |voltgen_ena[1]                             
+voltgen_ena[0]                             |voltgen_ena[0]                             
+voltgen_sink1[2]                           |voltgen_sink1[2]                           
+voltgen_sink1[1]                           |voltgen_sink1[1]                           
+voltgen_sink1[0]                           |voltgen_sink1[0]                           
+voltgen_sink2[2]                           |voltgen_sink2[2]                           
+voltgen_sink2[1]                           |voltgen_sink2[1]                           
+voltgen_sink2[0]                           |voltgen_sink2[0]                           
+voltgen_source[4]                          |voltgen_source[4]                          
+voltgen_source[3]                          |voltgen_source[3]                          
+voltgen_source[2]                          |voltgen_source[2]                          
+voltgen_source[1]                          |voltgen_source[1]                          
+voltgen_source[0]                          |voltgen_source[0]                          
+voltgen_value[2]                           |voltgen_value[2]                           
+voltgen_value[1]                           |voltgen_value[1]                           
+voltgen_value[0]                           |voltgen_value[0]                           
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes housekeeping_top and housekeeping_top are equivalent.
+
+Circuit 1 cell user_project_control is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: user_project_control            |Circuit 2: user_project_control            
+-------------------------------------------|-------------------------------------------
+clk                                        |clk                                        
+dig_ena                                    |dig_ena                                    
+enable                                     |enable                                     
+power_3v3_ena                              |power_3v3_ena                              
+power_5v0_ena                              |power_5v0_ena                              
+proj_3v3_ena                               |proj_3v3_ena                               
+proj_5v0_ena                               |proj_5v0_ena                               
+proj_clk                                   |proj_clk                                   
+proj_ena                                   |proj_ena                                   
+proj_reset                                 |proj_reset                                 
+proj_vbias_ena                             |proj_vbias_ena                             
+reset                                      |reset                                      
+vbias_ena                                  |vbias_ena                                  
+vddd                                       |vddd                                       
+vssd                                       |vssd                                       
+analog_ena[3]                              |analog_ena[3]                              
+analog_ena[2]                              |analog_ena[2]                              
+analog_ena[1]                              |analog_ena[1]                              
+analog_ena[0]                              |analog_ena[0]                              
+dig_in[23]                                 |dig_in[23]                                 
+dig_in[22]                                 |dig_in[22]                                 
+dig_in[21]                                 |dig_in[21]                                 
+dig_in[20]                                 |dig_in[20]                                 
+dig_in[19]                                 |dig_in[19]                                 
+dig_in[18]                                 |dig_in[18]                                 
+dig_in[17]                                 |dig_in[17]                                 
+dig_in[16]                                 |dig_in[16]                                 
+dig_in[15]                                 |dig_in[15]                                 
+dig_in[14]                                 |dig_in[14]                                 
+dig_in[13]                                 |dig_in[13]                                 
+dig_in[12]                                 |dig_in[12]                                 
+dig_in[11]                                 |dig_in[11]                                 
+dig_in[10]                                 |dig_in[10]                                 
+dig_in[9]                                  |dig_in[9]                                  
+dig_in[8]                                  |dig_in[8]                                  
+dig_in[7]                                  |dig_in[7]                                  
+dig_in[6]                                  |dig_in[6]                                  
+dig_in[5]                                  |dig_in[5]                                  
+dig_in[4]                                  |dig_in[4]                                  
+dig_in[3]                                  |dig_in[3]                                  
+dig_in[2]                                  |dig_in[2]                                  
+dig_in[1]                                  |dig_in[1]                                  
+dig_in[0]                                  |dig_in[0]                                  
+dig_out[11]                                |dig_out[11]                                
+dig_out[10]                                |dig_out[10]                                
+dig_out[9]                                 |dig_out[9]                                 
+dig_out[8]                                 |dig_out[8]                                 
+dig_out[7]                                 |dig_out[7]                                 
+dig_out[6]                                 |dig_out[6]                                 
+dig_out[5]                                 |dig_out[5]                                 
+dig_out[4]                                 |dig_out[4]                                 
+dig_out[3]                                 |dig_out[3]                                 
+dig_out[2]                                 |dig_out[2]                                 
+dig_out[1]                                 |dig_out[1]                                 
+dig_out[0]                                 |dig_out[0]                                 
+dig_out_relay[11]                          |dig_out_relay[11]                          
+dig_out_relay[10]                          |dig_out_relay[10]                          
+dig_out_relay[9]                           |dig_out_relay[9]                           
+dig_out_relay[8]                           |dig_out_relay[8]                           
+dig_out_relay[7]                           |dig_out_relay[7]                           
+dig_out_relay[6]                           |dig_out_relay[6]                           
+dig_out_relay[5]                           |dig_out_relay[5]                           
+dig_out_relay[4]                           |dig_out_relay[4]                           
+dig_out_relay[3]                           |dig_out_relay[3]                           
+dig_out_relay[2]                           |dig_out_relay[2]                           
+dig_out_relay[1]                           |dig_out_relay[1]                           
+dig_out_relay[0]                           |dig_out_relay[0]                           
+ibias_ena[1]                               |ibias_ena[1]                               
+ibias_ena[0]                               |ibias_ena[0]                               
+proj_addr[4]                               |proj_addr[4]                               
+proj_addr[3]                               |proj_addr[3]                               
+proj_addr[2]                               |proj_addr[2]                               
+proj_addr[1]                               |proj_addr[1]                               
+proj_addr[0]                               |proj_addr[0]                               
+proj_analog_ena[3]                         |proj_analog_ena[3]                         
+proj_analog_ena[2]                         |proj_analog_ena[2]                         
+proj_analog_ena[1]                         |proj_analog_ena[1]                         
+proj_analog_ena[0]                         |proj_analog_ena[0]                         
+proj_dig_in[23]                            |proj_dig_in[23]                            
+proj_dig_in[22]                            |proj_dig_in[22]                            
+proj_dig_in[21]                            |proj_dig_in[21]                            
+proj_dig_in[20]                            |proj_dig_in[20]                            
+proj_dig_in[19]                            |proj_dig_in[19]                            
+proj_dig_in[18]                            |proj_dig_in[18]                            
+proj_dig_in[17]                            |proj_dig_in[17]                            
+proj_dig_in[16]                            |proj_dig_in[16]                            
+proj_dig_in[15]                            |proj_dig_in[15]                            
+proj_dig_in[14]                            |proj_dig_in[14]                            
+proj_dig_in[13]                            |proj_dig_in[13]                            
+proj_dig_in[12]                            |proj_dig_in[12]                            
+proj_dig_in[11]                            |proj_dig_in[11]                            
+proj_dig_in[10]                            |proj_dig_in[10]                            
+proj_dig_in[9]                             |proj_dig_in[9]                             
+proj_dig_in[8]                             |proj_dig_in[8]                             
+proj_dig_in[7]                             |proj_dig_in[7]                             
+proj_dig_in[6]                             |proj_dig_in[6]                             
+proj_dig_in[5]                             |proj_dig_in[5]                             
+proj_dig_in[4]                             |proj_dig_in[4]                             
+proj_dig_in[3]                             |proj_dig_in[3]                             
+proj_dig_in[2]                             |proj_dig_in[2]                             
+proj_dig_in[1]                             |proj_dig_in[1]                             
+proj_dig_in[0]                             |proj_dig_in[0]                             
+proj_dig_out[11]                           |proj_dig_out[11]                           
+proj_dig_out[10]                           |proj_dig_out[10]                           
+proj_dig_out[9]                            |proj_dig_out[9]                            
+proj_dig_out[8]                            |proj_dig_out[8]                            
+proj_dig_out[7]                            |proj_dig_out[7]                            
+proj_dig_out[6]                            |proj_dig_out[6]                            
+proj_dig_out[5]                            |proj_dig_out[5]                            
+proj_dig_out[4]                            |proj_dig_out[4]                            
+proj_dig_out[3]                            |proj_dig_out[3]                            
+proj_dig_out[2]                            |proj_dig_out[2]                            
+proj_dig_out[1]                            |proj_dig_out[1]                            
+proj_dig_out[0]                            |proj_dig_out[0]                            
+proj_ibias_ena[1]                          |proj_ibias_ena[1]                          
+proj_ibias_ena[0]                          |proj_ibias_ena[0]                          
+proj_sel[4]                                |proj_sel[4]                                
+proj_sel[3]                                |proj_sel[3]                                
+proj_sel[2]                                |proj_sel[2]                                
+proj_sel[1]                                |proj_sel[1]                                
+proj_sel[0]                                |proj_sel[0]                                
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes user_project_control and user_project_control are equivalent.
+
+Circuit 1 cell gf180mcu_ocd_ip__por is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_ocd_ip__por            |Circuit 2: gf180mcu_ocd_ip__por            
+-------------------------------------------|-------------------------------------------
+vdd3v3                                     |vdd3v3                                     
+vss                                        |vss                                        
+ena                                        |ena                                        
+por                                        |por                                        
+porb                                       |porb                                       
+por_unbuf                                  |por_unbuf                                  
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_ocd_ip__por and gf180mcu_ocd_ip__por are equivalent.
+
+Cell rm2 (1) disconnected node: PLUS
+Cell rm2 (1) disconnected node: MINUS
+
+Subcircuit pins:
+Circuit 1: rm2                             |Circuit 2: rm2                             
+-------------------------------------------|-------------------------------------------
+PLUS                                       |PLUS                                       
+MINUS                                      |MINUS                                      
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes rm2 and rm2 are equivalent.
+
+
+Subcircuit pins:
+Circuit 1: slot1_wrapper                   |Circuit 2: slot1_wrapper                   
+-------------------------------------------|-------------------------------------------
+vdd_5v0                                    |vdd_5v0                                    
+vdd_3v3                                    |vdd_3v3                                    
+vss_5v0                                    |vss_5v0                                    
+vss_3v3                                    |vss_3v3                                    
+enable                                     |enable                                     
+clk                                        |clk                                        
+reset                                      |reset                                      
+dig_in[23]                                 |dig_in[23]                                 
+dig_in[22]                                 |dig_in[22]                                 
+dig_in[21]                                 |dig_in[21]                                 
+dig_in[20]                                 |dig_in[20]                                 
+dig_in[19]                                 |dig_in[19]                                 
+dig_in[18]                                 |dig_in[18]                                 
+dig_in[17]                                 |dig_in[17]                                 
+dig_in[16]                                 |dig_in[16]                                 
+dig_in[15]                                 |dig_in[15]                                 
+dig_in[14]                                 |dig_in[14]                                 
+dig_in[13]                                 |dig_in[13]                                 
+dig_in[12]                                 |dig_in[12]                                 
+dig_in[11]                                 |dig_in[11]                                 
+dig_in[10]                                 |dig_in[10]                                 
+dig_in[9]                                  |dig_in[9]                                  
+dig_in[8]                                  |dig_in[8]                                  
+dig_in[7]                                  |dig_in[7]                                  
+dig_in[6]                                  |dig_in[6]                                  
+dig_in[5]                                  |dig_in[5]                                  
+dig_in[4]                                  |dig_in[4]                                  
+dig_in[3]                                  |dig_in[3]                                  
+dig_in[2]                                  |dig_in[2]                                  
+dig_in[1]                                  |dig_in[1]                                  
+dig_in[0]                                  |dig_in[0]                                  
+dig_out[11]                                |dig_out[11]                                
+dig_out[10]                                |dig_out[10]                                
+dig_out[9]                                 |dig_out[9]                                 
+dig_out[8]                                 |dig_out[8]                                 
+dig_out[7]                                 |dig_out[7]                                 
+dig_out[6]                                 |dig_out[6]                                 
+dig_out[5]                                 |dig_out[5]                                 
+dig_out[4]                                 |dig_out[4]                                 
+dig_out[3]                                 |dig_out[3]                                 
+dig_out[2]                                 |dig_out[2]                                 
+dig_out[1]                                 |dig_out[1]                                 
+dig_out[0]                                 |dig_out[0]                                 
+s1_an[1]                                   |s1_an[1]                                   
+s1_an[0]                                   |s1_an[0]                                   
+ibias0                                     |ibias0                                     
+ibias1                                     |ibias1                                     
+vbias                                      |vbias                                      
+analog_bus0                                |analog_bus0                                
+analog_bus1                                |analog_bus1                                
+analog_bus2                                |analog_bus2                                
+analog_bus3                                |analog_bus3                                
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes slot1_wrapper and slot1_wrapper are equivalent.
+
+
+Subcircuit pins:
+Circuit 1: slot10_wrapper                  |Circuit 2: slot10_wrapper                  
+-------------------------------------------|-------------------------------------------
+vdd_5v0                                    |vdd_5v0                                    
+vdd_3v3                                    |vdd_3v3                                    
+vss_5v0                                    |vss_5v0                                    
+vss_3v3                                    |vss_3v3                                    
+enable                                     |enable                                     
+clk                                        |clk                                        
+reset                                      |reset                                      
+dig_in[23]                                 |dig_in[23]                                 
+dig_in[22]                                 |dig_in[22]                                 
+dig_in[21]                                 |dig_in[21]                                 
+dig_in[20]                                 |dig_in[20]                                 
+dig_in[19]                                 |dig_in[19]                                 
+dig_in[18]                                 |dig_in[18]                                 
+dig_in[17]                                 |dig_in[17]                                 
+dig_in[16]                                 |dig_in[16]                                 
+dig_in[15]                                 |dig_in[15]                                 
+dig_in[14]                                 |dig_in[14]                                 
+dig_in[13]                                 |dig_in[13]                                 
+dig_in[12]                                 |dig_in[12]                                 
+dig_in[11]                                 |dig_in[11]                                 
+dig_in[10]                                 |dig_in[10]                                 
+dig_in[9]                                  |dig_in[9]                                  
+dig_in[8]                                  |dig_in[8]                                  
+dig_in[7]                                  |dig_in[7]                                  
+dig_in[6]                                  |dig_in[6]                                  
+dig_in[5]                                  |dig_in[5]                                  
+dig_in[4]                                  |dig_in[4]                                  
+dig_in[3]                                  |dig_in[3]                                  
+dig_in[2]                                  |dig_in[2]                                  
+dig_in[1]                                  |dig_in[1]                                  
+dig_in[0]                                  |dig_in[0]                                  
+dig_out[11]                                |dig_out[11]                                
+dig_out[10]                                |dig_out[10]                                
+dig_out[9]                                 |dig_out[9]                                 
+dig_out[8]                                 |dig_out[8]                                 
+dig_out[7]                                 |dig_out[7]                                 
+dig_out[6]                                 |dig_out[6]                                 
+dig_out[5]                                 |dig_out[5]                                 
+dig_out[4]                                 |dig_out[4]                                 
+dig_out[3]                                 |dig_out[3]                                 
+dig_out[2]                                 |dig_out[2]                                 
+dig_out[1]                                 |dig_out[1]                                 
+dig_out[0]                                 |dig_out[0]                                 
+s10_an[2]                                  |s10_an[2]                                  
+s10_an[1]                                  |s10_an[1]                                  
+s10_an[0]                                  |s10_an[0]                                  
+ibias0                                     |ibias0                                     
+ibias1                                     |ibias1                                     
+vbias                                      |vbias                                      
+analog_bus0                                |analog_bus0                                
+analog_bus1                                |analog_bus1                                
+analog_bus2                                |analog_bus2                                
+analog_bus3                                |analog_bus3                                
+(no matching pin)                          |vss3v3                                     
+---------------------------------------------------------------------------------------
+Cell pin lists for slot10_wrapper and slot10_wrapper altered to match.
+Device classes slot10_wrapper and slot10_wrapper are equivalent.
+
+
+Subcircuit pins:
+Circuit 1: slot11_wrapper                  |Circuit 2: slot11_wrapper                  
+-------------------------------------------|-------------------------------------------
+vdd_5v0                                    |vdd_5v0                                    
+vdd_3v3                                    |vdd_3v3                                    
+vss_5v0                                    |vss_5v0                                    
+vss_3v3                                    |vss_3v3                                    
+vss3v3                                     |vss3v3                                     
+enable                                     |enable                                     
+clk                                        |clk                                        
+reset                                      |reset                                      
+dig_in[23]                                 |dig_in[23]                                 
+dig_in[22]                                 |dig_in[22]                                 
+dig_in[21]                                 |dig_in[21]                                 
+dig_in[20]                                 |dig_in[20]                                 
+dig_in[19]                                 |dig_in[19]                                 
+dig_in[18]                                 |dig_in[18]                                 
+dig_in[17]                                 |dig_in[17]                                 
+dig_in[16]                                 |dig_in[16]                                 
+dig_in[15]                                 |dig_in[15]                                 
+dig_in[14]                                 |dig_in[14]                                 
+dig_in[13]                                 |dig_in[13]                                 
+dig_in[12]                                 |dig_in[12]                                 
+dig_in[11]                                 |dig_in[11]                                 
+dig_in[10]                                 |dig_in[10]                                 
+dig_in[9]                                  |dig_in[9]                                  
+dig_in[8]                                  |dig_in[8]                                  
+dig_in[7]                                  |dig_in[7]                                  
+dig_in[6]                                  |dig_in[6]                                  
+dig_in[5]                                  |dig_in[5]                                  
+dig_in[4]                                  |dig_in[4]                                  
+dig_in[3]                                  |dig_in[3]                                  
+dig_in[2]                                  |dig_in[2]                                  
+dig_in[1]                                  |dig_in[1]                                  
+dig_in[0]                                  |dig_in[0]                                  
+dig_out[11]                                |dig_out[11]                                
+dig_out[10]                                |dig_out[10]                                
+dig_out[9]                                 |dig_out[9]                                 
+dig_out[8]                                 |dig_out[8]                                 
+dig_out[7]                                 |dig_out[7]                                 
+dig_out[6]                                 |dig_out[6]                                 
+dig_out[5]                                 |dig_out[5]                                 
+dig_out[4]                                 |dig_out[4]                                 
+dig_out[3]                                 |dig_out[3]                                 
+dig_out[2]                                 |dig_out[2]                                 
+dig_out[1]                                 |dig_out[1]                                 
+dig_out[0]                                 |dig_out[0]                                 
+s11_an[0]                                  |s11_an[0]                                  
+ibias0                                     |ibias0                                     
+ibias1                                     |ibias1                                     
+vbias                                      |vbias                                      
+analog_bus0                                |analog_bus0                                
+analog_bus1                                |analog_bus1                                
+analog_bus2                                |analog_bus2                                
+analog_bus3                                |analog_bus3                                
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes slot11_wrapper and slot11_wrapper are equivalent.
+
+
+Subcircuit pins:
+Circuit 1: slot12_wrapper                  |Circuit 2: slot12_wrapper                  
+-------------------------------------------|-------------------------------------------
+vdd_5v0                                    |vdd_5v0                                    
+vdd_3v3                                    |vdd_3v3                                    
+vss_5v0                                    |vss_5v0                                    
+vss_3v3                                    |vss_3v3                                    
+enable                                     |enable                                     
+clk                                        |clk                                        
+reset                                      |reset                                      
+dig_in[23]                                 |dig_in[23]                                 
+dig_in[22]                                 |dig_in[22]                                 
+dig_in[21]                                 |dig_in[21]                                 
+dig_in[20]                                 |dig_in[20]                                 
+dig_in[19]                                 |dig_in[19]                                 
+dig_in[18]                                 |dig_in[18]                                 
+dig_in[17]                                 |dig_in[17]                                 
+dig_in[16]                                 |dig_in[16]                                 
+dig_in[15]                                 |dig_in[15]                                 
+dig_in[14]                                 |dig_in[14]                                 
+dig_in[13]                                 |dig_in[13]                                 
+dig_in[12]                                 |dig_in[12]                                 
+dig_in[11]                                 |dig_in[11]                                 
+dig_in[10]                                 |dig_in[10]                                 
+dig_in[9]                                  |dig_in[9]                                  
+dig_in[8]                                  |dig_in[8]                                  
+dig_in[7]                                  |dig_in[7]                                  
+dig_in[6]                                  |dig_in[6]                                  
+dig_in[5]                                  |dig_in[5]                                  
+dig_in[4]                                  |dig_in[4]                                  
+dig_in[3]                                  |dig_in[3]                                  
+dig_in[2]                                  |dig_in[2]                                  
+dig_in[1]                                  |dig_in[1]                                  
+dig_in[0]                                  |dig_in[0]                                  
+dig_out[11]                                |dig_out[11]                                
+dig_out[10]                                |dig_out[10]                                
+dig_out[9]                                 |dig_out[9]                                 
+dig_out[8]                                 |dig_out[8]                                 
+dig_out[7]                                 |dig_out[7]                                 
+dig_out[6]                                 |dig_out[6]                                 
+dig_out[5]                                 |dig_out[5]                                 
+dig_out[4]                                 |dig_out[4]                                 
+dig_out[3]                                 |dig_out[3]                                 
+dig_out[2]                                 |dig_out[2]                                 
+dig_out[1]                                 |dig_out[1]                                 
+dig_out[0]                                 |dig_out[0]                                 
+s12_an[1]                                  |s12_an[1]                                  
+s12_an[0]                                  |s12_an[0]                                  
+ibias0                                     |ibias0                                     
+ibias1                                     |ibias1                                     
+vbias                                      |vbias                                      
+analog_bus0                                |analog_bus0                                
+analog_bus1                                |analog_bus1                                
+analog_bus2                                |analog_bus2                                
+analog_bus3                                |analog_bus3                                
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes slot12_wrapper and slot12_wrapper are equivalent.
+
+
+Subcircuit pins:
+Circuit 1: slot13_wrapper                  |Circuit 2: slot13_wrapper                  
+-------------------------------------------|-------------------------------------------
+vdd_5v0                                    |vdd_5v0                                    
+vdd_3v3                                    |vdd_3v3                                    
+vss_5v0                                    |vss_5v0                                    
+vss_3v3                                    |vss_3v3                                    
+enable                                     |enable                                     
+clk                                        |clk                                        
+reset                                      |reset                                      
+dig_in[23]                                 |dig_in[23]                                 
+dig_in[22]                                 |dig_in[22]                                 
+dig_in[21]                                 |dig_in[21]                                 
+dig_in[20]                                 |dig_in[20]                                 
+dig_in[19]                                 |dig_in[19]                                 
+dig_in[18]                                 |dig_in[18]                                 
+dig_in[17]                                 |dig_in[17]                                 
+dig_in[16]                                 |dig_in[16]                                 
+dig_in[15]                                 |dig_in[15]                                 
+dig_in[14]                                 |dig_in[14]                                 
+dig_in[13]                                 |dig_in[13]                                 
+dig_in[12]                                 |dig_in[12]                                 
+dig_in[11]                                 |dig_in[11]                                 
+dig_in[10]                                 |dig_in[10]                                 
+dig_in[9]                                  |dig_in[9]                                  
+dig_in[8]                                  |dig_in[8]                                  
+dig_in[7]                                  |dig_in[7]                                  
+dig_in[6]                                  |dig_in[6]                                  
+dig_in[5]                                  |dig_in[5]                                  
+dig_in[4]                                  |dig_in[4]                                  
+dig_in[3]                                  |dig_in[3]                                  
+dig_in[2]                                  |dig_in[2]                                  
+dig_in[1]                                  |dig_in[1]                                  
+dig_in[0]                                  |dig_in[0]                                  
+dig_out[11]                                |dig_out[11]                                
+dig_out[10]                                |dig_out[10]                                
+dig_out[9]                                 |dig_out[9]                                 
+dig_out[8]                                 |dig_out[8]                                 
+dig_out[7]                                 |dig_out[7]                                 
+dig_out[6]                                 |dig_out[6]                                 
+dig_out[5]                                 |dig_out[5]                                 
+dig_out[4]                                 |dig_out[4]                                 
+dig_out[3]                                 |dig_out[3]                                 
+dig_out[2]                                 |dig_out[2]                                 
+dig_out[1]                                 |dig_out[1]                                 
+dig_out[0]                                 |dig_out[0]                                 
+s13_an[1]                                  |s13_an[1]                                  
+s13_an[0]                                  |s13_an[0]                                  
+ibias0                                     |ibias0                                     
+ibias1                                     |ibias1                                     
+vbias                                      |vbias                                      
+analog_bus0                                |analog_bus0                                
+analog_bus1                                |analog_bus1                                
+analog_bus2                                |analog_bus2                                
+analog_bus3                                |analog_bus3                                
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes slot13_wrapper and slot13_wrapper are equivalent.
+
+
+Subcircuit pins:
+Circuit 1: slot14_wrapper                  |Circuit 2: slot14_wrapper                  
+-------------------------------------------|-------------------------------------------
+vdd_5v0                                    |vdd_5v0                                    
+vdd_3v3                                    |vdd_3v3                                    
+vss_5v0                                    |vss_5v0                                    
+vss_3v3                                    |vss_3v3                                    
+enable                                     |enable                                     
+clk                                        |clk                                        
+reset                                      |reset                                      
+dig_in[23]                                 |dig_in[23]                                 
+dig_in[22]                                 |dig_in[22]                                 
+dig_in[21]                                 |dig_in[21]                                 
+dig_in[20]                                 |dig_in[20]                                 
+dig_in[19]                                 |dig_in[19]                                 
+dig_in[18]                                 |dig_in[18]                                 
+dig_in[17]                                 |dig_in[17]                                 
+dig_in[16]                                 |dig_in[16]                                 
+dig_in[15]                                 |dig_in[15]                                 
+dig_in[14]                                 |dig_in[14]                                 
+dig_in[13]                                 |dig_in[13]                                 
+dig_in[12]                                 |dig_in[12]                                 
+dig_in[11]                                 |dig_in[11]                                 
+dig_in[10]                                 |dig_in[10]                                 
+dig_in[9]                                  |dig_in[9]                                  
+dig_in[8]                                  |dig_in[8]                                  
+dig_in[7]                                  |dig_in[7]                                  
+dig_in[6]                                  |dig_in[6]                                  
+dig_in[5]                                  |dig_in[5]                                  
+dig_in[4]                                  |dig_in[4]                                  
+dig_in[3]                                  |dig_in[3]                                  
+dig_in[2]                                  |dig_in[2]                                  
+dig_in[1]                                  |dig_in[1]                                  
+dig_in[0]                                  |dig_in[0]                                  
+dig_out[11]                                |dig_out[11]                                
+dig_out[10]                                |dig_out[10]                                
+dig_out[9]                                 |dig_out[9]                                 
+dig_out[8]                                 |dig_out[8]                                 
+dig_out[7]                                 |dig_out[7]                                 
+dig_out[6]                                 |dig_out[6]                                 
+dig_out[5]                                 |dig_out[5]                                 
+dig_out[4]                                 |dig_out[4]                                 
+dig_out[3]                                 |dig_out[3]                                 
+dig_out[2]                                 |dig_out[2]                                 
+dig_out[1]                                 |dig_out[1]                                 
+dig_out[0]                                 |dig_out[0]                                 
+s14_an[1]                                  |s14_an[1]                                  
+s14_an[0]                                  |s14_an[0]                                  
+ibias0                                     |ibias0                                     
+ibias1                                     |ibias1                                     
+vbias                                      |vbias                                      
+analog_bus0                                |analog_bus0                                
+analog_bus1                                |analog_bus1                                
+analog_bus2                                |analog_bus2                                
+analog_bus3                                |analog_bus3                                
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes slot14_wrapper and slot14_wrapper are equivalent.
+
+
+Subcircuit pins:
+Circuit 1: slot15_wrapper                  |Circuit 2: slot15_wrapper                  
+-------------------------------------------|-------------------------------------------
+vdd_5v0                                    |vdd_5v0                                    
+vdd_3v3                                    |vdd_3v3                                    
+vss_5v0                                    |vss_5v0                                    
+vss_3v3                                    |vss_3v3                                    
+enable                                     |enable                                     
+clk                                        |clk                                        
+reset                                      |reset                                      
+dig_in[23]                                 |dig_in[23]                                 
+dig_in[22]                                 |dig_in[22]                                 
+dig_in[21]                                 |dig_in[21]                                 
+dig_in[20]                                 |dig_in[20]                                 
+dig_in[19]                                 |dig_in[19]                                 
+dig_in[18]                                 |dig_in[18]                                 
+dig_in[17]                                 |dig_in[17]                                 
+dig_in[16]                                 |dig_in[16]                                 
+dig_in[15]                                 |dig_in[15]                                 
+dig_in[14]                                 |dig_in[14]                                 
+dig_in[13]                                 |dig_in[13]                                 
+dig_in[12]                                 |dig_in[12]                                 
+dig_in[11]                                 |dig_in[11]                                 
+dig_in[10]                                 |dig_in[10]                                 
+dig_in[9]                                  |dig_in[9]                                  
+dig_in[8]                                  |dig_in[8]                                  
+dig_in[7]                                  |dig_in[7]                                  
+dig_in[6]                                  |dig_in[6]                                  
+dig_in[5]                                  |dig_in[5]                                  
+dig_in[4]                                  |dig_in[4]                                  
+dig_in[3]                                  |dig_in[3]                                  
+dig_in[2]                                  |dig_in[2]                                  
+dig_in[1]                                  |dig_in[1]                                  
+dig_in[0]                                  |dig_in[0]                                  
+dig_out[11]                                |dig_out[11]                                
+dig_out[10]                                |dig_out[10]                                
+dig_out[9]                                 |dig_out[9]                                 
+dig_out[8]                                 |dig_out[8]                                 
+dig_out[7]                                 |dig_out[7]                                 
+dig_out[6]                                 |dig_out[6]                                 
+dig_out[5]                                 |dig_out[5]                                 
+dig_out[4]                                 |dig_out[4]                                 
+dig_out[3]                                 |dig_out[3]                                 
+dig_out[2]                                 |dig_out[2]                                 
+dig_out[1]                                 |dig_out[1]                                 
+dig_out[0]                                 |dig_out[0]                                 
+s15_an[1]                                  |s15_an[1]                                  
+s15_an[0]                                  |s15_an[0]                                  
+ibias0                                     |ibias0                                     
+ibias1                                     |ibias1                                     
+vbias                                      |vbias                                      
+analog_bus0                                |analog_bus0                                
+analog_bus1                                |analog_bus1                                
+analog_bus2                                |analog_bus2                                
+analog_bus3                                |analog_bus3                                
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes slot15_wrapper and slot15_wrapper are equivalent.
+
+
+Subcircuit pins:
+Circuit 1: slot16_wrapper                  |Circuit 2: slot16_wrapper                  
+-------------------------------------------|-------------------------------------------
+vdd_5v0                                    |vdd_5v0                                    
+vdd_3v3                                    |vdd_3v3                                    
+vss_5v0                                    |vss_5v0                                    
+vss_3v3                                    |vss_3v3                                    
+enable                                     |enable                                     
+clk                                        |clk                                        
+reset                                      |reset                                      
+dig_in[23]                                 |dig_in[23]                                 
+dig_in[22]                                 |dig_in[22]                                 
+dig_in[21]                                 |dig_in[21]                                 
+dig_in[20]                                 |dig_in[20]                                 
+dig_in[19]                                 |dig_in[19]                                 
+dig_in[18]                                 |dig_in[18]                                 
+dig_in[17]                                 |dig_in[17]                                 
+dig_in[16]                                 |dig_in[16]                                 
+dig_in[15]                                 |dig_in[15]                                 
+dig_in[14]                                 |dig_in[14]                                 
+dig_in[13]                                 |dig_in[13]                                 
+dig_in[12]                                 |dig_in[12]                                 
+dig_in[11]                                 |dig_in[11]                                 
+dig_in[10]                                 |dig_in[10]                                 
+dig_in[9]                                  |dig_in[9]                                  
+dig_in[8]                                  |dig_in[8]                                  
+dig_in[7]                                  |dig_in[7]                                  
+dig_in[6]                                  |dig_in[6]                                  
+dig_in[5]                                  |dig_in[5]                                  
+dig_in[4]                                  |dig_in[4]                                  
+dig_in[3]                                  |dig_in[3]                                  
+dig_in[2]                                  |dig_in[2]                                  
+dig_in[1]                                  |dig_in[1]                                  
+dig_in[0]                                  |dig_in[0]                                  
+dig_out[11]                                |dig_out[11]                                
+dig_out[10]                                |dig_out[10]                                
+dig_out[9]                                 |dig_out[9]                                 
+dig_out[8]                                 |dig_out[8]                                 
+dig_out[7]                                 |dig_out[7]                                 
+dig_out[6]                                 |dig_out[6]                                 
+dig_out[5]                                 |dig_out[5]                                 
+dig_out[4]                                 |dig_out[4]                                 
+dig_out[3]                                 |dig_out[3]                                 
+dig_out[2]                                 |dig_out[2]                                 
+dig_out[1]                                 |dig_out[1]                                 
+dig_out[0]                                 |dig_out[0]                                 
+s16_an_0_outp                              |s16_an_0_outp                              
+s16_an_0_outn                              |s16_an_0_outn                              
+s16_an_0_vcm                               |s16_an_0_vcm                               
+s16_an_0_vref                              |s16_an_0_vref                              
+s16_an_0_iref                              |s16_an_0_iref                              
+s16_an_0_en_3v3                            |s16_an_0_en_3v3                            
+s16_an_0_en_3v3_b                          |s16_an_0_en_3v3_b                          
+s16_an_1_vinp                              |s16_an_1_vinp                              
+s16_an_1_vinn                              |s16_an_1_vinn                              
+s16_an_1_vref                              |s16_an_1_vref                              
+s16_an_1_iref                              |s16_an_1_iref                              
+s16_an_1_en_3v3                            |s16_an_1_en_3v3                            
+s16_an_1_en_3v3_b                          |s16_an_1_en_3v3_b                          
+ibias0                                     |ibias0                                     
+ibias1                                     |ibias1                                     
+vbias                                      |vbias                                      
+analog_bus0                                |analog_bus0                                
+analog_bus1                                |analog_bus1                                
+analog_bus2                                |analog_bus2                                
+analog_bus3                                |analog_bus3                                
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes slot16_wrapper and slot16_wrapper are equivalent.
+
+
+Subcircuit pins:
+Circuit 1: slot17_wrapper                  |Circuit 2: slot17_wrapper                  
+-------------------------------------------|-------------------------------------------
+vdd_5v0                                    |vdd_5v0                                    
+vdd_3v3                                    |vdd_3v3                                    
+vss_5v0                                    |vss_5v0                                    
+vss_3v3                                    |vss_3v3                                    
+vss3v3                                     |vss3v3                                     
+enable                                     |enable                                     
+clk                                        |clk                                        
+reset                                      |reset                                      
+dig_in[23]                                 |dig_in[23]                                 
+dig_in[22]                                 |dig_in[22]                                 
+dig_in[21]                                 |dig_in[21]                                 
+dig_in[20]                                 |dig_in[20]                                 
+dig_in[19]                                 |dig_in[19]                                 
+dig_in[18]                                 |dig_in[18]                                 
+dig_in[17]                                 |dig_in[17]                                 
+dig_in[16]                                 |dig_in[16]                                 
+dig_in[15]                                 |dig_in[15]                                 
+dig_in[14]                                 |dig_in[14]                                 
+dig_in[13]                                 |dig_in[13]                                 
+dig_in[12]                                 |dig_in[12]                                 
+dig_in[11]                                 |dig_in[11]                                 
+dig_in[10]                                 |dig_in[10]                                 
+dig_in[9]                                  |dig_in[9]                                  
+dig_in[8]                                  |dig_in[8]                                  
+dig_in[7]                                  |dig_in[7]                                  
+dig_in[6]                                  |dig_in[6]                                  
+dig_in[5]                                  |dig_in[5]                                  
+dig_in[4]                                  |dig_in[4]                                  
+dig_in[3]                                  |dig_in[3]                                  
+dig_in[2]                                  |dig_in[2]                                  
+dig_in[1]                                  |dig_in[1]                                  
+dig_in[0]                                  |dig_in[0]                                  
+dig_out[11]                                |dig_out[11]                                
+dig_out[10]                                |dig_out[10]                                
+dig_out[9]                                 |dig_out[9]                                 
+dig_out[8]                                 |dig_out[8]                                 
+dig_out[7]                                 |dig_out[7]                                 
+dig_out[6]                                 |dig_out[6]                                 
+dig_out[5]                                 |dig_out[5]                                 
+dig_out[4]                                 |dig_out[4]                                 
+dig_out[3]                                 |dig_out[3]                                 
+dig_out[2]                                 |dig_out[2]                                 
+dig_out[1]                                 |dig_out[1]                                 
+dig_out[0]                                 |dig_out[0]                                 
+s17_an[1]                                  |s17_an[1]                                  
+s17_an[0]                                  |s17_an[0]                                  
+ibias0                                     |ibias0                                     
+ibias1                                     |ibias1                                     
+vbias                                      |vbias                                      
+analog_bus0                                |analog_bus0                                
+analog_bus1                                |analog_bus1                                
+analog_bus2                                |analog_bus2                                
+analog_bus3                                |analog_bus3                                
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes slot17_wrapper and slot17_wrapper are equivalent.
+
+
+Subcircuit pins:
+Circuit 1: slot18_wrapper                  |Circuit 2: slot18_wrapper                  
+-------------------------------------------|-------------------------------------------
+vdd_5v0                                    |vdd_5v0                                    
+vdd_3v3                                    |vdd_3v3                                    
+vss_5v0                                    |vss_5v0                                    
+vss_3v3                                    |vss_3v3                                    
+enable                                     |enable                                     
+clk                                        |clk                                        
+reset                                      |reset                                      
+dig_in[23]                                 |dig_in[23]                                 
+dig_in[22]                                 |dig_in[22]                                 
+dig_in[21]                                 |dig_in[21]                                 
+dig_in[20]                                 |dig_in[20]                                 
+dig_in[19]                                 |dig_in[19]                                 
+dig_in[18]                                 |dig_in[18]                                 
+dig_in[17]                                 |dig_in[17]                                 
+dig_in[16]                                 |dig_in[16]                                 
+dig_in[15]                                 |dig_in[15]                                 
+dig_in[14]                                 |dig_in[14]                                 
+dig_in[13]                                 |dig_in[13]                                 
+dig_in[12]                                 |dig_in[12]                                 
+dig_in[11]                                 |dig_in[11]                                 
+dig_in[10]                                 |dig_in[10]                                 
+dig_in[9]                                  |dig_in[9]                                  
+dig_in[8]                                  |dig_in[8]                                  
+dig_in[7]                                  |dig_in[7]                                  
+dig_in[6]                                  |dig_in[6]                                  
+dig_in[5]                                  |dig_in[5]                                  
+dig_in[4]                                  |dig_in[4]                                  
+dig_in[3]                                  |dig_in[3]                                  
+dig_in[2]                                  |dig_in[2]                                  
+dig_in[1]                                  |dig_in[1]                                  
+dig_in[0]                                  |dig_in[0]                                  
+dig_out[11]                                |dig_out[11]                                
+dig_out[10]                                |dig_out[10]                                
+dig_out[9]                                 |dig_out[9]                                 
+dig_out[8]                                 |dig_out[8]                                 
+dig_out[7]                                 |dig_out[7]                                 
+dig_out[6]                                 |dig_out[6]                                 
+dig_out[5]                                 |dig_out[5]                                 
+dig_out[4]                                 |dig_out[4]                                 
+dig_out[3]                                 |dig_out[3]                                 
+dig_out[2]                                 |dig_out[2]                                 
+dig_out[1]                                 |dig_out[1]                                 
+dig_out[0]                                 |dig_out[0]                                 
+s18_an[1]                                  |s18_an[1]                                  
+s18_an[0]                                  |s18_an[0]                                  
+ibias0                                     |ibias0                                     
+ibias1                                     |ibias1                                     
+vbias                                      |vbias                                      
+analog_bus0                                |analog_bus0                                
+analog_bus1                                |analog_bus1                                
+analog_bus2                                |analog_bus2                                
+analog_bus3                                |analog_bus3                                
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes slot18_wrapper and slot18_wrapper are equivalent.
+
+
+Subcircuit pins:
+Circuit 1: slot2_wrapper                   |Circuit 2: slot2_wrapper                   
+-------------------------------------------|-------------------------------------------
+vdd_5v0                                    |vdd_5v0                                    
+vdd_3v3                                    |vdd_3v3                                    
+vss_5v0                                    |vss_5v0                                    
+vss_3v3                                    |vss_3v3                                    
+vss5v0                                     |vss5v0                                     
+enable                                     |enable                                     
+clk                                        |clk                                        
+reset                                      |reset                                      
+dig_in[23]                                 |dig_in[23]                                 
+dig_in[22]                                 |dig_in[22]                                 
+dig_in[21]                                 |dig_in[21]                                 
+dig_in[20]                                 |dig_in[20]                                 
+dig_in[19]                                 |dig_in[19]                                 
+dig_in[18]                                 |dig_in[18]                                 
+dig_in[17]                                 |dig_in[17]                                 
+dig_in[16]                                 |dig_in[16]                                 
+dig_in[15]                                 |dig_in[15]                                 
+dig_in[14]                                 |dig_in[14]                                 
+dig_in[13]                                 |dig_in[13]                                 
+dig_in[12]                                 |dig_in[12]                                 
+dig_in[11]                                 |dig_in[11]                                 
+dig_in[10]                                 |dig_in[10]                                 
+dig_in[9]                                  |dig_in[9]                                  
+dig_in[8]                                  |dig_in[8]                                  
+dig_in[7]                                  |dig_in[7]                                  
+dig_in[6]                                  |dig_in[6]                                  
+dig_in[5]                                  |dig_in[5]                                  
+dig_in[4]                                  |dig_in[4]                                  
+dig_in[3]                                  |dig_in[3]                                  
+dig_in[2]                                  |dig_in[2]                                  
+dig_in[1]                                  |dig_in[1]                                  
+dig_in[0]                                  |dig_in[0]                                  
+dig_out[11]                                |dig_out[11]                                
+dig_out[10]                                |dig_out[10]                                
+dig_out[9]                                 |dig_out[9]                                 
+dig_out[8]                                 |dig_out[8]                                 
+dig_out[7]                                 |dig_out[7]                                 
+dig_out[6]                                 |dig_out[6]                                 
+dig_out[5]                                 |dig_out[5]                                 
+dig_out[4]                                 |dig_out[4]                                 
+dig_out[3]                                 |dig_out[3]                                 
+dig_out[2]                                 |dig_out[2]                                 
+dig_out[1]                                 |dig_out[1]                                 
+dig_out[0]                                 |dig_out[0]                                 
+s2_an[1]                                   |s2_an[1]                                   
+s2_an[0]                                   |s2_an[0]                                   
+ibias0                                     |ibias0                                     
+ibias1                                     |ibias1                                     
+vbias                                      |vbias                                      
+analog_bus0                                |analog_bus0                                
+analog_bus1                                |analog_bus1                                
+analog_bus2                                |analog_bus2                                
+analog_bus3                                |analog_bus3                                
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes slot2_wrapper and slot2_wrapper are equivalent.
+
+
+Subcircuit pins:
+Circuit 1: slot3_wrapper                   |Circuit 2: slot3_wrapper                   
+-------------------------------------------|-------------------------------------------
+vdd_5v0                                    |vdd_5v0                                    
+vdd_3v3                                    |vdd_3v3                                    
+vss_5v0                                    |vss_5v0                                    
+vss_3v3                                    |vss_3v3                                    
+enable                                     |enable                                     
+clk                                        |clk                                        
+reset                                      |reset                                      
+dig_in[23]                                 |dig_in[23]                                 
+dig_in[22]                                 |dig_in[22]                                 
+dig_in[21]                                 |dig_in[21]                                 
+dig_in[20]                                 |dig_in[20]                                 
+dig_in[19]                                 |dig_in[19]                                 
+dig_in[18]                                 |dig_in[18]                                 
+dig_in[17]                                 |dig_in[17]                                 
+dig_in[16]                                 |dig_in[16]                                 
+dig_in[15]                                 |dig_in[15]                                 
+dig_in[14]                                 |dig_in[14]                                 
+dig_in[13]                                 |dig_in[13]                                 
+dig_in[12]                                 |dig_in[12]                                 
+dig_in[11]                                 |dig_in[11]                                 
+dig_in[10]                                 |dig_in[10]                                 
+dig_in[9]                                  |dig_in[9]                                  
+dig_in[8]                                  |dig_in[8]                                  
+dig_in[7]                                  |dig_in[7]                                  
+dig_in[6]                                  |dig_in[6]                                  
+dig_in[5]                                  |dig_in[5]                                  
+dig_in[4]                                  |dig_in[4]                                  
+dig_in[3]                                  |dig_in[3]                                  
+dig_in[2]                                  |dig_in[2]                                  
+dig_in[1]                                  |dig_in[1]                                  
+dig_in[0]                                  |dig_in[0]                                  
+dig_out[11]                                |dig_out[11]                                
+dig_out[10]                                |dig_out[10]                                
+dig_out[9]                                 |dig_out[9]                                 
+dig_out[8]                                 |dig_out[8]                                 
+dig_out[7]                                 |dig_out[7]                                 
+dig_out[6]                                 |dig_out[6]                                 
+dig_out[5]                                 |dig_out[5]                                 
+dig_out[4]                                 |dig_out[4]                                 
+dig_out[3]                                 |dig_out[3]                                 
+dig_out[2]                                 |dig_out[2]                                 
+dig_out[1]                                 |dig_out[1]                                 
+dig_out[0]                                 |dig_out[0]                                 
+s3_an[1]                                   |s3_an[1]                                   
+s3_an[0]                                   |s3_an[0]                                   
+ibias0                                     |ibias0                                     
+ibias1                                     |ibias1                                     
+vbias                                      |vbias                                      
+analog_bus0                                |analog_bus0                                
+analog_bus1                                |analog_bus1                                
+analog_bus2                                |analog_bus2                                
+analog_bus3                                |analog_bus3                                
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes slot3_wrapper and slot3_wrapper are equivalent.
+
+
+Subcircuit pins:
+Circuit 1: slot4_wrapper                   |Circuit 2: slot4_wrapper                   
+-------------------------------------------|-------------------------------------------
+vdd_5v0                                    |vdd_5v0                                    
+vdd_3v3                                    |vdd_3v3                                    
+vss_5v0                                    |vss_5v0                                    
+vss_3v3                                    |vss_3v3                                    
+enable                                     |enable                                     
+clk                                        |clk                                        
+reset                                      |reset                                      
+dig_in[23]                                 |dig_in[23]                                 
+dig_in[22]                                 |dig_in[22]                                 
+dig_in[21]                                 |dig_in[21]                                 
+dig_in[20]                                 |dig_in[20]                                 
+dig_in[19]                                 |dig_in[19]                                 
+dig_in[18]                                 |dig_in[18]                                 
+dig_in[17]                                 |dig_in[17]                                 
+dig_in[16]                                 |dig_in[16]                                 
+dig_in[15]                                 |dig_in[15]                                 
+dig_in[14]                                 |dig_in[14]                                 
+dig_in[13]                                 |dig_in[13]                                 
+dig_in[12]                                 |dig_in[12]                                 
+dig_in[11]                                 |dig_in[11]                                 
+dig_in[10]                                 |dig_in[10]                                 
+dig_in[9]                                  |dig_in[9]                                  
+dig_in[8]                                  |dig_in[8]                                  
+dig_in[7]                                  |dig_in[7]                                  
+dig_in[6]                                  |dig_in[6]                                  
+dig_in[5]                                  |dig_in[5]                                  
+dig_in[4]                                  |dig_in[4]                                  
+dig_in[3]                                  |dig_in[3]                                  
+dig_in[2]                                  |dig_in[2]                                  
+dig_in[1]                                  |dig_in[1]                                  
+dig_in[0]                                  |dig_in[0]                                  
+dig_out[11]                                |dig_out[11]                                
+dig_out[10]                                |dig_out[10]                                
+dig_out[9]                                 |dig_out[9]                                 
+dig_out[8]                                 |dig_out[8]                                 
+dig_out[7]                                 |dig_out[7]                                 
+dig_out[6]                                 |dig_out[6]                                 
+dig_out[5]                                 |dig_out[5]                                 
+dig_out[4]                                 |dig_out[4]                                 
+dig_out[3]                                 |dig_out[3]                                 
+dig_out[2]                                 |dig_out[2]                                 
+dig_out[1]                                 |dig_out[1]                                 
+dig_out[0]                                 |dig_out[0]                                 
+s4_an[1]                                   |s4_an[1]                                   
+s4_an[0]                                   |s4_an[0]                                   
+ibias0                                     |ibias0                                     
+ibias1                                     |ibias1                                     
+vbias                                      |vbias                                      
+analog_bus0                                |analog_bus0                                
+analog_bus1                                |analog_bus1                                
+analog_bus2                                |analog_bus2                                
+analog_bus3                                |analog_bus3                                
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes slot4_wrapper and slot4_wrapper are equivalent.
+
+
+Subcircuit pins:
+Circuit 1: slot5_wrapper                   |Circuit 2: slot5_wrapper                   
+-------------------------------------------|-------------------------------------------
+vdd_5v0                                    |vdd_5v0                                    
+vdd_3v3                                    |vdd_3v3                                    
+vss_5v0                                    |vss_5v0                                    
+vss_3v3                                    |vss_3v3                                    
+enable                                     |enable                                     
+clk                                        |clk                                        
+reset                                      |reset                                      
+dig_in[23]                                 |dig_in[23]                                 
+dig_in[22]                                 |dig_in[22]                                 
+dig_in[21]                                 |dig_in[21]                                 
+dig_in[20]                                 |dig_in[20]                                 
+dig_in[19]                                 |dig_in[19]                                 
+dig_in[18]                                 |dig_in[18]                                 
+dig_in[17]                                 |dig_in[17]                                 
+dig_in[16]                                 |dig_in[16]                                 
+dig_in[15]                                 |dig_in[15]                                 
+dig_in[14]                                 |dig_in[14]                                 
+dig_in[13]                                 |dig_in[13]                                 
+dig_in[12]                                 |dig_in[12]                                 
+dig_in[11]                                 |dig_in[11]                                 
+dig_in[10]                                 |dig_in[10]                                 
+dig_in[9]                                  |dig_in[9]                                  
+dig_in[8]                                  |dig_in[8]                                  
+dig_in[7]                                  |dig_in[7]                                  
+dig_in[6]                                  |dig_in[6]                                  
+dig_in[5]                                  |dig_in[5]                                  
+dig_in[4]                                  |dig_in[4]                                  
+dig_in[3]                                  |dig_in[3]                                  
+dig_in[2]                                  |dig_in[2]                                  
+dig_in[1]                                  |dig_in[1]                                  
+dig_in[0]                                  |dig_in[0]                                  
+dig_out[11]                                |dig_out[11]                                
+dig_out[10]                                |dig_out[10]                                
+dig_out[9]                                 |dig_out[9]                                 
+dig_out[8]                                 |dig_out[8]                                 
+dig_out[7]                                 |dig_out[7]                                 
+dig_out[6]                                 |dig_out[6]                                 
+dig_out[5]                                 |dig_out[5]                                 
+dig_out[4]                                 |dig_out[4]                                 
+dig_out[3]                                 |dig_out[3]                                 
+dig_out[2]                                 |dig_out[2]                                 
+dig_out[1]                                 |dig_out[1]                                 
+dig_out[0]                                 |dig_out[0]                                 
+s5_an[1]                                   |s5_an[1]                                   
+s5_an[0]                                   |s5_an[0]                                   
+ibias0                                     |ibias0                                     
+ibias1                                     |ibias1                                     
+vbias                                      |vbias                                      
+analog_bus0                                |analog_bus0                                
+analog_bus1                                |analog_bus1                                
+analog_bus2                                |analog_bus2                                
+analog_bus3                                |analog_bus3                                
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes slot5_wrapper and slot5_wrapper are equivalent.
+
+
+Subcircuit pins:
+Circuit 1: slot6_wrapper                   |Circuit 2: slot6_wrapper                   
+-------------------------------------------|-------------------------------------------
+vdd_5v0                                    |vdd_5v0                                    
+vdd_3v3                                    |vdd_3v3                                    
+vss_5v0                                    |vss_5v0                                    
+vss_3v3                                    |vss_3v3                                    
+enable                                     |enable                                     
+clk                                        |clk                                        
+reset                                      |reset                                      
+dig_in[23]                                 |dig_in[23]                                 
+dig_in[22]                                 |dig_in[22]                                 
+dig_in[21]                                 |dig_in[21]                                 
+dig_in[20]                                 |dig_in[20]                                 
+dig_in[19]                                 |dig_in[19]                                 
+dig_in[18]                                 |dig_in[18]                                 
+dig_in[17]                                 |dig_in[17]                                 
+dig_in[16]                                 |dig_in[16]                                 
+dig_in[15]                                 |dig_in[15]                                 
+dig_in[14]                                 |dig_in[14]                                 
+dig_in[13]                                 |dig_in[13]                                 
+dig_in[12]                                 |dig_in[12]                                 
+dig_in[11]                                 |dig_in[11]                                 
+dig_in[10]                                 |dig_in[10]                                 
+dig_in[9]                                  |dig_in[9]                                  
+dig_in[8]                                  |dig_in[8]                                  
+dig_in[7]                                  |dig_in[7]                                  
+dig_in[6]                                  |dig_in[6]                                  
+dig_in[5]                                  |dig_in[5]                                  
+dig_in[4]                                  |dig_in[4]                                  
+dig_in[3]                                  |dig_in[3]                                  
+dig_in[2]                                  |dig_in[2]                                  
+dig_in[1]                                  |dig_in[1]                                  
+dig_in[0]                                  |dig_in[0]                                  
+dig_out[11]                                |dig_out[11]                                
+dig_out[10]                                |dig_out[10]                                
+dig_out[9]                                 |dig_out[9]                                 
+dig_out[8]                                 |dig_out[8]                                 
+dig_out[7]                                 |dig_out[7]                                 
+dig_out[6]                                 |dig_out[6]                                 
+dig_out[5]                                 |dig_out[5]                                 
+dig_out[4]                                 |dig_out[4]                                 
+dig_out[3]                                 |dig_out[3]                                 
+dig_out[2]                                 |dig_out[2]                                 
+dig_out[1]                                 |dig_out[1]                                 
+dig_out[0]                                 |dig_out[0]                                 
+s6_an[1]                                   |s6_an[1]                                   
+s6_an[0]                                   |s6_an[0]                                   
+ibias0                                     |ibias0                                     
+ibias1                                     |ibias1                                     
+vbias                                      |vbias                                      
+analog_bus0                                |analog_bus0                                
+analog_bus1                                |analog_bus1                                
+analog_bus2                                |analog_bus2                                
+analog_bus3                                |analog_bus3                                
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes slot6_wrapper and slot6_wrapper are equivalent.
+
+
+Subcircuit pins:
+Circuit 1: slot7_wrapper                   |Circuit 2: slot7_wrapper                   
+-------------------------------------------|-------------------------------------------
+vdd_5v0                                    |vdd_5v0                                    
+vdd_3v3                                    |vdd_3v3                                    
+vss_5v0                                    |vss_5v0                                    
+vss_3v3                                    |vss_3v3                                    
+enable                                     |enable                                     
+clk                                        |clk                                        
+reset                                      |reset                                      
+dig_in[23]                                 |dig_in[23]                                 
+dig_in[22]                                 |dig_in[22]                                 
+dig_in[21]                                 |dig_in[21]                                 
+dig_in[20]                                 |dig_in[20]                                 
+dig_in[19]                                 |dig_in[19]                                 
+dig_in[18]                                 |dig_in[18]                                 
+dig_in[17]                                 |dig_in[17]                                 
+dig_in[16]                                 |dig_in[16]                                 
+dig_in[15]                                 |dig_in[15]                                 
+dig_in[14]                                 |dig_in[14]                                 
+dig_in[13]                                 |dig_in[13]                                 
+dig_in[12]                                 |dig_in[12]                                 
+dig_in[11]                                 |dig_in[11]                                 
+dig_in[10]                                 |dig_in[10]                                 
+dig_in[9]                                  |dig_in[9]                                  
+dig_in[8]                                  |dig_in[8]                                  
+dig_in[7]                                  |dig_in[7]                                  
+dig_in[6]                                  |dig_in[6]                                  
+dig_in[5]                                  |dig_in[5]                                  
+dig_in[4]                                  |dig_in[4]                                  
+dig_in[3]                                  |dig_in[3]                                  
+dig_in[2]                                  |dig_in[2]                                  
+dig_in[1]                                  |dig_in[1]                                  
+dig_in[0]                                  |dig_in[0]                                  
+dig_out[11]                                |dig_out[11]                                
+dig_out[10]                                |dig_out[10]                                
+dig_out[9]                                 |dig_out[9]                                 
+dig_out[8]                                 |dig_out[8]                                 
+dig_out[7]                                 |dig_out[7]                                 
+dig_out[6]                                 |dig_out[6]                                 
+dig_out[5]                                 |dig_out[5]                                 
+dig_out[4]                                 |dig_out[4]                                 
+dig_out[3]                                 |dig_out[3]                                 
+dig_out[2]                                 |dig_out[2]                                 
+dig_out[1]                                 |dig_out[1]                                 
+dig_out[0]                                 |dig_out[0]                                 
+s7_an[1]                                   |s7_an[1]                                   
+s7_an[0]                                   |s7_an[0]                                   
+ibias0                                     |ibias0                                     
+ibias1                                     |ibias1                                     
+vbias                                      |vbias                                      
+analog_bus0                                |analog_bus0                                
+analog_bus1                                |analog_bus1                                
+analog_bus2                                |analog_bus2                                
+analog_bus3                                |analog_bus3                                
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes slot7_wrapper and slot7_wrapper are equivalent.
+
+
+Subcircuit pins:
+Circuit 1: slot8_wrapper                   |Circuit 2: slot8_wrapper                   
+-------------------------------------------|-------------------------------------------
+vdd_5v0                                    |vdd_5v0                                    
+vdd_3v3                                    |vdd_3v3                                    
+vss_5v0                                    |vss_5v0                                    
+vss_3v3                                    |vss_3v3                                    
+vss5v0                                     |vss5v0                                     
+enable                                     |enable                                     
+clk                                        |clk                                        
+reset                                      |reset                                      
+dig_in[23]                                 |dig_in[23]                                 
+dig_in[22]                                 |dig_in[22]                                 
+dig_in[21]                                 |dig_in[21]                                 
+dig_in[20]                                 |dig_in[20]                                 
+dig_in[19]                                 |dig_in[19]                                 
+dig_in[18]                                 |dig_in[18]                                 
+dig_in[17]                                 |dig_in[17]                                 
+dig_in[16]                                 |dig_in[16]                                 
+dig_in[15]                                 |dig_in[15]                                 
+dig_in[14]                                 |dig_in[14]                                 
+dig_in[13]                                 |dig_in[13]                                 
+dig_in[12]                                 |dig_in[12]                                 
+dig_in[11]                                 |dig_in[11]                                 
+dig_in[10]                                 |dig_in[10]                                 
+dig_in[9]                                  |dig_in[9]                                  
+dig_in[8]                                  |dig_in[8]                                  
+dig_in[7]                                  |dig_in[7]                                  
+dig_in[6]                                  |dig_in[6]                                  
+dig_in[5]                                  |dig_in[5]                                  
+dig_in[4]                                  |dig_in[4]                                  
+dig_in[3]                                  |dig_in[3]                                  
+dig_in[2]                                  |dig_in[2]                                  
+dig_in[1]                                  |dig_in[1]                                  
+dig_in[0]                                  |dig_in[0]                                  
+dig_out[11]                                |dig_out[11]                                
+dig_out[10]                                |dig_out[10]                                
+dig_out[9]                                 |dig_out[9]                                 
+dig_out[8]                                 |dig_out[8]                                 
+dig_out[7]                                 |dig_out[7]                                 
+dig_out[6]                                 |dig_out[6]                                 
+dig_out[5]                                 |dig_out[5]                                 
+dig_out[4]                                 |dig_out[4]                                 
+dig_out[3]                                 |dig_out[3]                                 
+dig_out[2]                                 |dig_out[2]                                 
+dig_out[1]                                 |dig_out[1]                                 
+dig_out[0]                                 |dig_out[0]                                 
+s8_an[0]                                   |s8_an[0]                                   
+ibias0                                     |ibias0                                     
+ibias1                                     |ibias1                                     
+vbias                                      |vbias                                      
+analog_bus0                                |analog_bus0                                
+analog_bus1                                |analog_bus1                                
+analog_bus2                                |analog_bus2                                
+analog_bus3                                |analog_bus3                                
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes slot8_wrapper and slot8_wrapper are equivalent.
+
+
+Subcircuit pins:
+Circuit 1: slot9_wrapper                   |Circuit 2: slot9_wrapper                   
+-------------------------------------------|-------------------------------------------
+vdd_5v0                                    |vdd_5v0                                    
+vdd_3v3                                    |vdd_3v3                                    
+vss_5v0                                    |vss_5v0                                    
+vss_3v3                                    |vss_3v3                                    
+enable                                     |enable                                     
+clk                                        |clk                                        
+reset                                      |reset                                      
+dig_in[23]                                 |dig_in[23]                                 
+dig_in[22]                                 |dig_in[22]                                 
+dig_in[21]                                 |dig_in[21]                                 
+dig_in[20]                                 |dig_in[20]                                 
+dig_in[19]                                 |dig_in[19]                                 
+dig_in[18]                                 |dig_in[18]                                 
+dig_in[17]                                 |dig_in[17]                                 
+dig_in[16]                                 |dig_in[16]                                 
+dig_in[15]                                 |dig_in[15]                                 
+dig_in[14]                                 |dig_in[14]                                 
+dig_in[13]                                 |dig_in[13]                                 
+dig_in[12]                                 |dig_in[12]                                 
+dig_in[11]                                 |dig_in[11]                                 
+dig_in[10]                                 |dig_in[10]                                 
+dig_in[9]                                  |dig_in[9]                                  
+dig_in[8]                                  |dig_in[8]                                  
+dig_in[7]                                  |dig_in[7]                                  
+dig_in[6]                                  |dig_in[6]                                  
+dig_in[5]                                  |dig_in[5]                                  
+dig_in[4]                                  |dig_in[4]                                  
+dig_in[3]                                  |dig_in[3]                                  
+dig_in[2]                                  |dig_in[2]                                  
+dig_in[1]                                  |dig_in[1]                                  
+dig_in[0]                                  |dig_in[0]                                  
+dig_out[11]                                |dig_out[11]                                
+dig_out[10]                                |dig_out[10]                                
+dig_out[9]                                 |dig_out[9]                                 
+dig_out[8]                                 |dig_out[8]                                 
+dig_out[7]                                 |dig_out[7]                                 
+dig_out[6]                                 |dig_out[6]                                 
+dig_out[5]                                 |dig_out[5]                                 
+dig_out[4]                                 |dig_out[4]                                 
+dig_out[3]                                 |dig_out[3]                                 
+dig_out[2]                                 |dig_out[2]                                 
+dig_out[1]                                 |dig_out[1]                                 
+dig_out[0]                                 |dig_out[0]                                 
+s9_an[2]                                   |s9_an[2]                                   
+s9_an[1]                                   |s9_an[1]                                   
+s9_an[0]                                   |s9_an[0]                                   
+ibias0                                     |ibias0                                     
+ibias1                                     |ibias1                                     
+vbias                                      |vbias                                      
+analog_bus0                                |analog_bus0                                
+analog_bus1                                |analog_bus1                                
+analog_bus2                                |analog_bus2                                
+analog_bus3                                |analog_bus3                                
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes slot9_wrapper and slot9_wrapper are equivalent.
+
+Circuit 1 cell power_stage3v3 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: power_stage3v3                  |Circuit 2: power_stage3v3                  
+-------------------------------------------|-------------------------------------------
+DVSS                                       |DVSS                                       
+enable                                     |enable                                     
+DVDD_IN                                    |DVDD_IN                                    
+DVDD_OUT                                   |DVDD_OUT                                   
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes power_stage3v3 and power_stage3v3 are equivalent.
+
+Circuit 1 cell power_stage is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: power_stage                     |Circuit 2: power_stage                     
+-------------------------------------------|-------------------------------------------
+DVDD                                       |DVDD                                       
+DVSS                                       |DVSS                                       
+IOVSS                                      |IOVSS                                      
+enable                                     |enable                                     
+IOVDD_IN                                   |IOVDD_IN                                   
+IOVDD_OUT                                  |IOVDD_OUT                                  
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes power_stage and power_stage are equivalent.
+
+Circuit 1 cell analog_switch_med is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: analog_switch_med               |Circuit 2: analog_switch_med               
+-------------------------------------------|-------------------------------------------
+dvdd                                       |dvdd                                       
+dvss                                       |dvss                                       
+avdd                                       |avdd                                       
+avss                                       |avss                                       
+enable                                     |enable                                     
+in                                         |in                                         
+out                                        |out                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes analog_switch_med and analog_switch_med are equivalent.
+
+Circuit 1 cell analog_pswitch_small is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: analog_pswitch_small            |Circuit 2: analog_pswitch_small            
+-------------------------------------------|-------------------------------------------
+dvdd                                       |dvdd                                       
+dvss                                       |dvss                                       
+avdd                                       |avdd                                       
+avss                                       |avss                                       
+enable                                     |enable                                     
+in                                         |in                                         
+out                                        |out                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes analog_pswitch_small and analog_pswitch_small are equivalent.
+
+Circuit 1 cell analog_switch_small is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: analog_switch_small             |Circuit 2: analog_switch_small             
+-------------------------------------------|-------------------------------------------
+dvdd                                       |dvdd                                       
+dvss                                       |dvss                                       
+avdd                                       |avdd                                       
+avss                                       |avss                                       
+enable                                     |enable                                     
+in                                         |in                                         
+out                                        |out                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes analog_switch_small and analog_switch_small are equivalent.
+
+Circuit 1 cell gf180mcu_ocd_ip_sram__sram1024x8m8wm1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_ocd_ip_sram__sram1024x |Circuit 2: gf180mcu_ocd_ip_sram__sram1024x 
+-------------------------------------------|-------------------------------------------
+CLK                                        |CLK                                        
+CEN                                        |CEN                                        
+GWEN                                       |GWEN                                       
+WEN[7]                                     |WEN[7]                                     
+WEN[6]                                     |WEN[6]                                     
+WEN[5]                                     |WEN[5]                                     
+WEN[4]                                     |WEN[4]                                     
+WEN[3]                                     |WEN[3]                                     
+WEN[2]                                     |WEN[2]                                     
+WEN[1]                                     |WEN[1]                                     
+WEN[0]                                     |WEN[0]                                     
+A[9]                                       |A[9]                                       
+A[8]                                       |A[8]                                       
+A[7]                                       |A[7]                                       
+A[6]                                       |A[6]                                       
+A[5]                                       |A[5]                                       
+A[4]                                       |A[4]                                       
+A[3]                                       |A[3]                                       
+A[2]                                       |A[2]                                       
+A[1]                                       |A[1]                                       
+A[0]                                       |A[0]                                       
+D[7]                                       |D[7]                                       
+D[6]                                       |D[6]                                       
+D[5]                                       |D[5]                                       
+D[4]                                       |D[4]                                       
+D[3]                                       |D[3]                                       
+D[2]                                       |D[2]                                       
+D[1]                                       |D[1]                                       
+D[0]                                       |D[0]                                       
+Q[7]                                       |Q[7]                                       
+Q[6]                                       |Q[6]                                       
+Q[5]                                       |Q[5]                                       
+Q[4]                                       |Q[4]                                       
+Q[3]                                       |Q[3]                                       
+Q[2]                                       |Q[2]                                       
+Q[1]                                       |Q[1]                                       
+Q[0]                                       |Q[0]                                       
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_ocd_ip_sram__sram1024x8m8wm1 and gf180mcu_ocd_ip_sram__sram1024x8m8wm1 are equivalent.
+
+Cell user_id_programming (1) disconnected node: VDD
+Cell user_id_programming (1) disconnected node: VSS
+Cell user_id_programming (1) disconnected node: mask_rev[31]
+Cell user_id_programming (1) disconnected node: mask_rev[30]
+Cell user_id_programming (1) disconnected node: mask_rev[29]
+Cell user_id_programming (1) disconnected node: mask_rev[28]
+Cell user_id_programming (1) disconnected node: mask_rev[27]
+Cell user_id_programming (1) disconnected node: mask_rev[26]
+Cell user_id_programming (1) disconnected node: mask_rev[25]
+Cell user_id_programming (1) disconnected node: mask_rev[24]
+Cell user_id_programming (1) disconnected node: mask_rev[23]
+Cell user_id_programming (1) disconnected node: mask_rev[22]
+Cell user_id_programming (1) disconnected node: mask_rev[21]
+Cell user_id_programming (1) disconnected node: mask_rev[20]
+Cell user_id_programming (1) disconnected node: mask_rev[19]
+Cell user_id_programming (1) disconnected node: mask_rev[18]
+Cell user_id_programming (1) disconnected node: mask_rev[17]
+Cell user_id_programming (1) disconnected node: mask_rev[16]
+Cell user_id_programming (1) disconnected node: mask_rev[15]
+Cell user_id_programming (1) disconnected node: mask_rev[14]
+Cell user_id_programming (1) disconnected node: mask_rev[13]
+Cell user_id_programming (1) disconnected node: mask_rev[12]
+Cell user_id_programming (1) disconnected node: mask_rev[11]
+Cell user_id_programming (1) disconnected node: mask_rev[10]
+Cell user_id_programming (1) disconnected node: mask_rev[9]
+Cell user_id_programming (1) disconnected node: mask_rev[8]
+Cell user_id_programming (1) disconnected node: mask_rev[7]
+Cell user_id_programming (1) disconnected node: mask_rev[6]
+Cell user_id_programming (1) disconnected node: mask_rev[5]
+Cell user_id_programming (1) disconnected node: mask_rev[4]
+Cell user_id_programming (1) disconnected node: mask_rev[3]
+Cell user_id_programming (1) disconnected node: mask_rev[2]
+Cell user_id_programming (1) disconnected node: mask_rev[1]
+Cell user_id_programming (1) disconnected node: mask_rev[0]
+
+Subcircuit pins:
+Circuit 1: user_id_programming             |Circuit 2: user_id_programming             
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+mask_rev[31]                               |mask_rev[31]                               
+mask_rev[30]                               |mask_rev[30]                               
+mask_rev[29]                               |mask_rev[29]                               
+mask_rev[28]                               |mask_rev[28]                               
+mask_rev[27]                               |mask_rev[27]                               
+mask_rev[26]                               |mask_rev[26]                               
+mask_rev[25]                               |mask_rev[25]                               
+mask_rev[24]                               |mask_rev[24]                               
+mask_rev[23]                               |mask_rev[23]                               
+mask_rev[22]                               |mask_rev[22]                               
+mask_rev[21]                               |mask_rev[21]                               
+mask_rev[20]                               |mask_rev[20]                               
+mask_rev[19]                               |mask_rev[19]                               
+mask_rev[18]                               |mask_rev[18]                               
+mask_rev[17]                               |mask_rev[17]                               
+mask_rev[16]                               |mask_rev[16]                               
+mask_rev[15]                               |mask_rev[15]                               
+mask_rev[14]                               |mask_rev[14]                               
+mask_rev[13]                               |mask_rev[13]                               
+mask_rev[12]                               |mask_rev[12]                               
+mask_rev[11]                               |mask_rev[11]                               
+mask_rev[10]                               |mask_rev[10]                               
+mask_rev[9]                                |mask_rev[9]                                
+mask_rev[8]                                |mask_rev[8]                                
+mask_rev[7]                                |mask_rev[7]                                
+mask_rev[6]                                |mask_rev[6]                                
+mask_rev[5]                                |mask_rev[5]                                
+mask_rev[4]                                |mask_rev[4]                                
+mask_rev[3]                                |mask_rev[3]                                
+mask_rev[2]                                |mask_rev[2]                                
+mask_rev[1]                                |mask_rev[1]                                
+mask_rev[0]                                |mask_rev[0]                                
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes user_id_programming and user_id_programming are equivalent.
+
+Circuit 1 cell gf180mcu_ocd_ip__voltgen is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: gf180mcu_ocd_ip__voltgen        |Circuit 2: gf180mcu_ocd_ip__voltgen        
+-------------------------------------------|-------------------------------------------
+dvdd                                       |dvdd                                       
+dvss                                       |dvss                                       
+vdd                                        |vdd                                        
+vss                                        |vss                                        
+ena                                        |ena                                        
+ena1                                       |ena1                                       
+ena2                                       |ena2                                       
+high                                       |high                                       
+s[2]                                       |s[2]                                       
+s[1]                                       |s[1]                                       
+s[0]                                       |s[0]                                       
+ibias1u_1                                  |ibias1u_1                                  
+ibias1u_2                                  |ibias1u_2                                  
+vbg                                        |vbg                                        
+vgen_ena2_h                                |vgen_ena2_h                                
+vout_unbuf                                 |vout_unbuf                                 
+vout_buf                                   |vout_buf                                   
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_ocd_ip__voltgen and gf180mcu_ocd_ip__voltgen are equivalent.
+
+Cell chipalooza_frame (0) disconnected node: vss3v3_slot4_5
+Cell chipalooza_frame (0) disconnected node: vss3v3_slot6_7
+Cell chipalooza_frame (0) disconnected node: vss5v0_slot12_13
+Cell chipalooza_frame (0) disconnected node: vss5v0_slot14_15
+Cell chipalooza_frame (1) disconnected node: vss5v0_slot12_13
+Cell chipalooza_frame (1) disconnected node: vss5v0_slot14_15
+Cell chipalooza_frame (1) disconnected node: vss3v3_slot4_5
+Cell chipalooza_frame (1) disconnected node: vss3v3_slot6_7
+Removing zero-valued device r from cell chipalooza_frame (1) makes a better match
+Making another compare attempt.
+
+Cell chipalooza_frame (0) disconnected node: vss3v3_slot4_5
+Cell chipalooza_frame (0) disconnected node: vss3v3_slot6_7
+Cell chipalooza_frame (0) disconnected node: vss5v0_slot12_13
+Cell chipalooza_frame (0) disconnected node: vss5v0_slot14_15
+Cell chipalooza_frame (1) disconnected node: vss5v0_slot12_13
+Cell chipalooza_frame (1) disconnected node: vss5v0_slot14_15
+Cell chipalooza_frame (1) disconnected node: vss3v3_slot4_5
+Cell chipalooza_frame (1) disconnected node: vss3v3_slot6_7
+Subcircuit summary:
+Circuit 1: chipalooza_frame                |Circuit 2: chipalooza_frame                
+-------------------------------------------|-------------------------------------------
+gf180mcu_ocd_ip__bandgap (1)               |gf180mcu_ocd_ip__bandgap (1)               
+gf180mcu_ocd_ip__biasgen (1)               |gf180mcu_ocd_ip__biasgen (1)               
+gf180mcu_ocd_ip__classab_buffer (1)        |gf180mcu_ocd_ip__classab_buffer (1)        
+housekeeping_top (1)                       |housekeeping_top (1)                       
+user_project_control (18)                  |user_project_control (18)                  
+gf180mcu_ocd_ip__por (1)                   |gf180mcu_ocd_ip__por (1)                   
+rm2 (13)                                   |rm2 (13)                                   
+slot1_wrapper (1)                          |slot1_wrapper (1)                          
+slot10_wrapper (1)                         |slot10_wrapper (1)                         
+slot11_wrapper (1)                         |slot11_wrapper (1)                         
+slot12_wrapper (1)                         |slot12_wrapper (1)                         
+slot13_wrapper (1)                         |slot13_wrapper (1)                         
+slot14_wrapper (1)                         |slot14_wrapper (1)                         
+slot15_wrapper (1)                         |slot15_wrapper (1)                         
+slot16_wrapper (1)                         |slot16_wrapper (1)                         
+slot17_wrapper (1)                         |slot17_wrapper (1)                         
+slot18_wrapper (1)                         |slot18_wrapper (1)                         
+slot2_wrapper (1)                          |slot2_wrapper (1)                          
+slot3_wrapper (1)                          |slot3_wrapper (1)                          
+slot4_wrapper (1)                          |slot4_wrapper (1)                          
+slot5_wrapper (1)                          |slot5_wrapper (1)                          
+slot6_wrapper (1)                          |slot6_wrapper (1)                          
+slot7_wrapper (1)                          |slot7_wrapper (1)                          
+slot8_wrapper (1)                          |slot8_wrapper (1)                          
+slot9_wrapper (1)                          |slot9_wrapper (1)                          
+power_stage3v3 (18)                        |power_stage3v3 (18)                        
+power_stage (18)                           |power_stage (18)                           
+analog_switch_med (72)                     |analog_switch_med (72)                     
+analog_pswitch_small (38)                  |analog_pswitch_small (38)                  
+analog_switch_small (20)                   |analog_switch_small (20)                   
+gf180mcu_ocd_ip_sram__sram1024x8m8wm1 (1)  |gf180mcu_ocd_ip_sram__sram1024x8m8wm1 (1)  
+user_id_programming (1)                    |user_id_programming (1)                    
+gf180mcu_ocd_ip__voltgen (1)               |gf180mcu_ocd_ip__voltgen (1)               
+Number of devices: 223                     |Number of devices: 223                     
+Number of nets: 1594                       |Number of nets: 1594                       
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: chipalooza_frame                |Circuit 2: chipalooza_frame                
+-------------------------------------------|-------------------------------------------
+vddd                                       |vddd                                       
+SDO_zero                                   |SDO_zero                                   
+analog[3]                                  |analog[3]                                  
+analog[2]                                  |analog[2]                                  
+analog[1]                                  |analog[1]                                  
+analog[0]                                  |analog[0]                                  
+CSB_in                                     |CSB_in                                     
+SCK_in                                     |SCK_in                                     
+SDI_in                                     |SDI_in                                     
+SDO_out                                    |SDO_out                                    
+clk_in                                     |clk_in                                     
+SDO_ena                                    |SDO_ena                                    
+gpio_ie[11]                                |gpio_ie[11]                                
+gpio_ie[10]                                |gpio_ie[10]                                
+gpio_ie[9]                                 |gpio_ie[9]                                 
+gpio_ie[8]                                 |gpio_ie[8]                                 
+gpio_ie[7]                                 |gpio_ie[7]                                 
+gpio_ie[6]                                 |gpio_ie[6]                                 
+gpio_ie[5]                                 |gpio_ie[5]                                 
+gpio_ie[4]                                 |gpio_ie[4]                                 
+gpio_ie[3]                                 |gpio_ie[3]                                 
+gpio_ie[2]                                 |gpio_ie[2]                                 
+gpio_ie[1]                                 |gpio_ie[1]                                 
+gpio_ie[0]                                 |gpio_ie[0]                                 
+gpio_in[11]                                |gpio_in[11]                                
+gpio_in[10]                                |gpio_in[10]                                
+gpio_in[9]                                 |gpio_in[9]                                 
+gpio_in[8]                                 |gpio_in[8]                                 
+gpio_in[7]                                 |gpio_in[7]                                 
+gpio_in[6]                                 |gpio_in[6]                                 
+gpio_in[5]                                 |gpio_in[5]                                 
+gpio_in[4]                                 |gpio_in[4]                                 
+gpio_in[3]                                 |gpio_in[3]                                 
+gpio_in[2]                                 |gpio_in[2]                                 
+gpio_in[1]                                 |gpio_in[1]                                 
+gpio_in[0]                                 |gpio_in[0]                                 
+gpio_oe[11]                                |gpio_oe[11]                                
+gpio_oe[10]                                |gpio_oe[10]                                
+gpio_oe[9]                                 |gpio_oe[9]                                 
+gpio_oe[8]                                 |gpio_oe[8]                                 
+gpio_oe[7]                                 |gpio_oe[7]                                 
+gpio_oe[6]                                 |gpio_oe[6]                                 
+gpio_oe[5]                                 |gpio_oe[5]                                 
+gpio_oe[4]                                 |gpio_oe[4]                                 
+gpio_oe[3]                                 |gpio_oe[3]                                 
+gpio_oe[2]                                 |gpio_oe[2]                                 
+gpio_oe[1]                                 |gpio_oe[1]                                 
+gpio_oe[0]                                 |gpio_oe[0]                                 
+gpio_out[11]                               |gpio_out[11]                               
+gpio_out[10]                               |gpio_out[10]                               
+gpio_out[9]                                |gpio_out[9]                                
+gpio_out[8]                                |gpio_out[8]                                
+gpio_out[7]                                |gpio_out[7]                                
+gpio_out[6]                                |gpio_out[6]                                
+gpio_out[5]                                |gpio_out[5]                                
+gpio_out[4]                                |gpio_out[4]                                
+gpio_out[3]                                |gpio_out[3]                                
+gpio_out[2]                                |gpio_out[2]                                
+gpio_out[1]                                |gpio_out[1]                                
+gpio_out[0]                                |gpio_out[0]                                
+gpio_pulldown[11]                          |gpio_pulldown[11]                          
+gpio_pulldown[10]                          |gpio_pulldown[10]                          
+gpio_pulldown[9]                           |gpio_pulldown[9]                           
+gpio_pulldown[8]                           |gpio_pulldown[8]                           
+gpio_pulldown[7]                           |gpio_pulldown[7]                           
+gpio_pulldown[6]                           |gpio_pulldown[6]                           
+gpio_pulldown[5]                           |gpio_pulldown[5]                           
+gpio_pulldown[4]                           |gpio_pulldown[4]                           
+gpio_pulldown[3]                           |gpio_pulldown[3]                           
+gpio_pulldown[2]                           |gpio_pulldown[2]                           
+gpio_pulldown[1]                           |gpio_pulldown[1]                           
+gpio_pulldown[0]                           |gpio_pulldown[0]                           
+gpio_pullup[11]                            |gpio_pullup[11]                            
+gpio_pullup[10]                            |gpio_pullup[10]                            
+gpio_pullup[9]                             |gpio_pullup[9]                             
+gpio_pullup[8]                             |gpio_pullup[8]                             
+gpio_pullup[7]                             |gpio_pullup[7]                             
+gpio_pullup[6]                             |gpio_pullup[6]                             
+gpio_pullup[5]                             |gpio_pullup[5]                             
+gpio_pullup[4]                             |gpio_pullup[4]                             
+gpio_pullup[3]                             |gpio_pullup[3]                             
+gpio_pullup[2]                             |gpio_pullup[2]                             
+gpio_pullup[1]                             |gpio_pullup[1]                             
+gpio_pullup[0]                             |gpio_pullup[0]                             
+gpio_schmitt[11]                           |gpio_schmitt[11]                           
+gpio_schmitt[10]                           |gpio_schmitt[10]                           
+gpio_schmitt[9]                            |gpio_schmitt[9]                            
+gpio_schmitt[8]                            |gpio_schmitt[8]                            
+gpio_schmitt[7]                            |gpio_schmitt[7]                            
+gpio_schmitt[6]                            |gpio_schmitt[6]                            
+gpio_schmitt[5]                            |gpio_schmitt[5]                            
+gpio_schmitt[4]                            |gpio_schmitt[4]                            
+gpio_schmitt[3]                            |gpio_schmitt[3]                            
+gpio_schmitt[2]                            |gpio_schmitt[2]                            
+gpio_schmitt[1]                            |gpio_schmitt[1]                            
+gpio_schmitt[0]                            |gpio_schmitt[0]                            
+gpio_slew[11]                              |gpio_slew[11]                              
+gpio_slew[10]                              |gpio_slew[10]                              
+gpio_slew[9]                               |gpio_slew[9]                               
+gpio_slew[8]                               |gpio_slew[8]                               
+gpio_slew[7]                               |gpio_slew[7]                               
+gpio_slew[6]                               |gpio_slew[6]                               
+gpio_slew[5]                               |gpio_slew[5]                               
+gpio_slew[4]                               |gpio_slew[4]                               
+gpio_slew[3]                               |gpio_slew[3]                               
+gpio_slew[2]                               |gpio_slew[2]                               
+gpio_slew[1]                               |gpio_slew[1]                               
+gpio_slew[0]                               |gpio_slew[0]                               
+s18_an[0]                                  |s18_an[0]                                  
+s18_an[1]                                  |s18_an[1]                                  
+vss3v3_slot17                              |vss3v3_slot17                              
+s17_an[0]                                  |s17_an[0]                                  
+s17_an[1]                                  |s17_an[1]                                  
+s16_an_0_outp                              |s16_an_0_outp                              
+s16_an_0_outn                              |s16_an_0_outn                              
+s16_an_0_vcm                               |s16_an_0_vcm                               
+s16_an_0_vref                              |s16_an_0_vref                              
+s16_an_0_iref                              |s16_an_0_iref                              
+s16_an_0_en_3v3                            |s16_an_0_en_3v3                            
+s16_an_0_en_3v3_b                          |s16_an_0_en_3v3_b                          
+s16_an_1_vinp                              |s16_an_1_vinp                              
+s16_an_1_vinn                              |s16_an_1_vinn                              
+s16_an_1_vref                              |s16_an_1_vref                              
+s16_an_1_iref                              |s16_an_1_iref                              
+s16_an_1_en_3v3                            |s16_an_1_en_3v3                            
+s16_an_1_en_3v3_b                          |s16_an_1_en_3v3_b                          
+s15_an[0]                                  |s15_an[0]                                  
+s15_an[1]                                  |s15_an[1]                                  
+s14_an[0]                                  |s14_an[0]                                  
+s14_an[1]                                  |s14_an[1]                                  
+s13_an[0]                                  |s13_an[0]                                  
+s13_an[1]                                  |s13_an[1]                                  
+s12_an[0]                                  |s12_an[0]                                  
+s12_an[1]                                  |s12_an[1]                                  
+vss3v3_slot11                              |vss3v3_slot11                              
+s11_an[0]                                  |s11_an[0]                                  
+s10_an[0]                                  |s10_an[0]                                  
+s10_an[1]                                  |s10_an[1]                                  
+s10_an[2]                                  |s10_an[2]                                  
+s1_an[0]                                   |s1_an[0]                                   
+s1_an[1]                                   |s1_an[1]                                   
+s2_an[0]                                   |s2_an[0]                                   
+s2_an[1]                                   |s2_an[1]                                   
+vss5v0_slot2                               |vss5v0_slot2                               
+s3_an[0]                                   |s3_an[0]                                   
+s3_an[1]                                   |s3_an[1]                                   
+s4_an[0]                                   |s4_an[0]                                   
+s4_an[1]                                   |s4_an[1]                                   
+s5_an[0]                                   |s5_an[0]                                   
+s5_an[1]                                   |s5_an[1]                                   
+s6_an[0]                                   |s6_an[0]                                   
+s6_an[1]                                   |s6_an[1]                                   
+s7_an[0]                                   |s7_an[0]                                   
+s7_an[1]                                   |s7_an[1]                                   
+vss5v0_slot8                               |vss5v0_slot8                               
+s8_an[0]                                   |s8_an[0]                                   
+s9_an[0]                                   |s9_an[0]                                   
+s9_an[1]                                   |s9_an[1]                                   
+s9_an[2]                                   |s9_an[2]                                   
+CSB_one                                    |CSB_one                                    
+CSB_pullup                                 |CSB_pullup                                 
+CSB_zero                                   |CSB_zero                                   
+CSB_pulldown                               |CSB_pulldown                               
+SCK_pulldown                               |SCK_pulldown                               
+SCK_pullup                                 |SCK_pullup                                 
+SDI_pulldown                               |SDI_pulldown                               
+SDI_pullup                                 |SDI_pullup                                 
+clk_pulldown                               |clk_pulldown                               
+clk_pullup                                 |clk_pullup                                 
+SDO_pulldown                               |SDO_pulldown                               
+SDO_pullup                                 |SDO_pullup                                 
+SDO_slew                                   |SDO_slew                                   
+SDO_schmitt                                |SDO_schmitt                                
+SDO_ie                                     |SDO_ie                                     
+vdd5v0                                     |vdd5v0                                     
+SCK_zero                                   |SCK_zero                                   
+SDI_zero                                   |SDI_zero                                   
+clk_zero                                   |clk_zero                                   
+vss5v0                                     |vss5v0                                     
+vdd3v3                                     |vdd3v3                                     
+vss3v3                                     |vss3v3                                     
+vss3v3_slot4_5                             |vss3v3_slot4_5                             
+vss3v3_slot6_7                             |vss3v3_slot6_7                             
+vss5v0_slot12_13                           |vss5v0_slot12_13                           
+vss5v0_slot14_15                           |vss5v0_slot14_15                           
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes chipalooza_frame and chipalooza_frame are equivalent.
+
+The following subcircuits were treated as black boxes,
+and their contents were not compared:
+  Circuit (1): gf180mcu_ocd_ip__classab_buffer gf180mcu_ocd_ip__bandgap gf180mcu_ocd_ip__biasgen housekeeping_top user_project_control gf180mcu_ocd_ip__por power_stage3v3 power_stage analog_switch_med analog_pswitch_small analog_switch_small gf180mcu_ocd_ip_sram__sram1024x8m8wm1 gf180mcu_ocd_ip__voltgen
+
+Final result: Subcell(s) failed matching.
+
+The following subcells failed to match:
+ slot10_wrapper(0)
+ slot10_wrapper(1)
