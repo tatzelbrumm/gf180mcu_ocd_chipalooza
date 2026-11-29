@@ -33,3 +33,6 @@ rc=0, 16879 s. Judged by log (no error lines, summary of violations per rule) an
 
 ## 2026-11-29 08:05 UTC  part 2 of the scratch clone pushed
 User said "yes, push the rest now". Branch custom_padframe_run3_tree of tatzelbrumm/gf180mcu_ocd_chipalooza: commit 75af5d4 (normal push, no force) on top of 190212f. 1100 files (1102 listed, 2 identical to the base): magic/, archive/, gds/ (pre-fill and final GDS, GitHub warns GH001 about files over 50 MB: gds/gf180mcu_ocd_chipalooza_final.gds.gz 62 MB, gds/gf180mcu_ocd_chipalooza.gds.gz 51 MB), validate/ (incl. the drc-final .lyrdb), netlist/, scripts/, config.txt, .gitmodules. custom_padframe stays at 222528f. Not included: the other slots' dependencies/ and the clone's own .git.
+
+## Pusher stopped
+07:52 UTC: the user ordered the pusher stopped; `pkill -f push_logs_loop.sh`, then no push_logs process was left. Its last cycle was commit a365226 (07:51:50 UTC). The journal and RUN3_CHANGES.md edits made after that cycle (this correction included) were pushed once by hand with push_logs.sh at the user's request.
