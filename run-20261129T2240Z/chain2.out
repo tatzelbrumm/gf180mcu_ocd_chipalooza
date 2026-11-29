@@ -6,3 +6,6 @@
 14:Error: Symbol /home/user/run4/gf180mcu_ocd_chipalooza/xschem/chipalooza_frame.sym: Unmatched subcircuit schematic pin direction: s16_an_0_outp
 16:Error: Symbol /home/user/run4/gf180mcu_ocd_chipalooza/xschem/chipalooza_frame.sym: Unmatched subcircuit schematic pin direction: s16_an_0_outn
 18:Error: Symbol /home/user/run4/gf180mcu_ocd_chipalooza/xschem/chipalooza_frame.sym: Unmatched subcircuit schematic pin direction: s16_an_0_vcm
+== lvs-verilog: END 23:19:32 rc=2 seconds=9
+674:make[1]: *** [Makefile:93: lvs] Error 1
+675:make: *** [Makefile:230: lvs-verilog] Error 2
