@@ -14,3 +14,4 @@ Times UTC. Model claude-sonnet-5-5.
 - 03:02 gds-final rc 0 105 s: final GDS 62 MB, top cell gf180mcu_ocd_chipalooza (not renamed), 1345 cells. drc-final started detached 03:03 with the TOPCELL change (parallel with the extraction steps).
 - 03:10 wrote RUN3_CHANGES.md (draft) and the two hand-edit patches PATCH_*.patch; extract-top started 03:03.
 - 03:20 user approved: created branch chipalooza_artifacts_run3 (pre-fill and final GDS packs, magic tarball, changes, fixes); update as results arrive. Pushed without --force (new branch).
+- 03:29 extract-top rc 0 1543 s: netlist/layout/gf180mcu_ocd_chipalooza.spice 5.05 MB; log 'Total of 13126 errors' (13094 in the top cell, 16 biasgen, 13 pad cells; run 2: 13170) and the same 3 port-short warnings (s14_an[2]/[1], s5_an[2]/[1], s10_an[1]/[0]). User notified (push). Continuing: lvs-top and the other extract/LVS steps; drc-final running.
