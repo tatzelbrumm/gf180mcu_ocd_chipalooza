@@ -229,3 +229,7 @@ gf180mcu_ocd_chipalooza
 2026-11-29 05:26:01 +0000: Memory Usage (3173356K) : Executing rule ANT.16_ii_ANT.10
 2026-11-29 05:26:02 +0000: Memory Usage (3173356K) : Executing deck antenna_via3 from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/antenna.rb
 2026-11-29 05:26:02 +0000: Memory Usage (3173356K) : Executing rule ANT.16_i_ANT.11
+2026-11-29 05:26:52 +0000: Memory Usage (3173332K) : Executing rule ANT.16_ii_ANT.11
+2026-11-29 05:27:28 +0000: Memory Usage (3189084K) : Executing rule ANT.16_iii_ANT.15_V3_MIMB
+2026-11-29 05:27:28 +0000: Memory Usage (3189084K) : Executing deck antenna_via4 from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/antenna.rb
+2026-11-29 05:27:29 +0000: Memory Usage (3189084K) : Executing rule ANT.16_i_ANT.12
