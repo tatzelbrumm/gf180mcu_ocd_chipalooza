@@ -99,24 +99,24 @@ s18_source:	https://github.com/Vaticori/chipalooza3-ldo-gf180
 #--------------------------------------------------------------------------------------
 # Project	Branch		Commit
 #--------------------------------------------------------------------------------------
-s1_version:	-		-
-s2_version:	-		-
+s1_version:	-		e00865635729e31c26c51ecd9effd0377e90706c
+s2_version:	-		363d3ecf5a1646003339e66235d9c853700443a5
 s3_version:	-		-
-s4_version:	-		-
-s5_version:	-		-
-s6_version:	-		-
-s7_version:	-		-
-s8_version:	-		-
+s4_version:	-		db216c86da2a8fb4567fa7900e8a0b4bc898c48a
+s5_version:	-		64588e7652711042fc88b9ab29d1ee622538b788
+s6_version:	-		c9d4e6dadf7100940e5a6e350d1e539214469c2a
+s7_version:	-		eb172c512482dbf36be993ec55a6c090e6b414b6
+s8_version:	-		e2da58e3b8c871f1eb1c94a7ed2ea557e934e997
 s9_version:	-		-
 s10_version:	-		-
-s11_version:	-		-
+s11_version:	-		bd26f45870df20ac1d5843390481229a27ec5bc1
 s12_version:	-		-
 s13_version:	-		-
-s14_version:	-		-
-s15_version:	-		-
-s16_version:	-		-
-s17_version:	-		-
-s18_version:	-		-
+s14_version:	-		142b03af6b4e884da7e1fa019f8a041f2c780710
+s15_version:	-		bb5624542fceb6411dbb8c5f0d6311d266237c51
+s16_version:	-		e121c2ca1ceb84db3b955376ffc69d279e196378
+s17_version:	-		d38e49c18929a8c0b79fd8501e660e8b51b8bf51
+s18_version:	-		fbe56e490290053e59871ca2fb679854ebd22d73
 
 #--------------------------------------------------------------------------------------
 # Project	Author

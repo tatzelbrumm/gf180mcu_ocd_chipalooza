@@ -1,0 +1,1343 @@
+timestamp 1792702735
+version 8.3
+tech gf180mcuD
+style ngspice()
+scale 1000 1 0.5
+resistclasses 1000000 3250000 6300 7000 6300 7000 7300 1000000 60000 185000 60000 185000 6300 7000 6300 7000 6800 7300 350000 310000 1000000 90 90 90 90 40
+use via_Y6ZD6N via_Y6ZD6N_23 0 1 7481 -1 0 1602
+use via_Y6ZD6N via_Y6ZD6N_22 0 1 7033 -1 0 1602
+use via_Y6ZD6N via_Y6ZD6N_21 0 1 6635 -1 0 1602
+use via_Y6ZD6N via_Y6ZD6N_20 0 1 6136 -1 0 1602
+use via_Y6ZD6N via_Y6ZD6N_19 0 1 5240 -1 0 1602
+use via_Y6ZD6N via_Y6ZD6N_18 0 1 4792 -1 0 1602
+use via_Y6ZD6N via_Y6ZD6N_17 0 1 5688 -1 0 1602
+use via_Y6ZD6N via_Y6ZD6N_16 0 1 4344 -1 0 1602
+use via_Y6ZD6N via_Y6ZD6N_15 0 1 3896 -1 0 1602
+use via_Y6ZD6N via_Y6ZD6N_14 0 1 3447 -1 0 1602
+use via_Y6ZD6N via_Y6ZD6N_13 0 1 3049 -1 0 1602
+use via_Y6ZD6N via_Y6ZD6N_12 0 1 2601 -1 0 1602
+use via_Y6ZD6N via_Y6ZD6N_11 0 1 2103 -1 0 1602
+use via_Y6ZD6N via_Y6ZD6N_10 0 1 1655 -1 0 1602
+use via_Y6ZD6N via_Y6ZD6N_9 0 1 1207 -1 0 1602
+use via_Y6ZD6N via_Y6ZD6N_8 0 1 360 -1 0 1602
+use via_Y6ZD6N via_Y6ZD6N_7 0 1 -141 -1 0 1595
+use via_Y6ZD6N via_Y6ZD6N_6 0 1 -760 -1 0 2077
+use via_Y6ZD6N via_Y6ZD6N_5 0 1 -917 -1 0 1939
+use via_Y6ZD6N via_Y6ZD6N_4 1 0 -525 0 1 878
+use via_Y6ZD6N via_Y6ZD6N_3 1 0 -894 0 1 873
+use via_Y6ZD6N via_Y6ZD6N_2 0 1 759 -1 0 1602
+use via_Y6ZD6N via_Y6ZD6N_1 1 0 -754 0 1 679
+use via_Y6ZD6N via_Y6ZD6N_0 1 0 -1119 0 1 678
+use via_Y6Z86N via_Y6Z86N_40 1 0 8387 0 -1 751
+use via_Y6Z86N via_Y6Z86N_39 1 0 8614 0 -1 140
+use via_Y6Z86N via_Y6Z86N_38 1 0 8163 0 -1 140
+use via_Y6Z86N via_Y6Z86N_37 1 0 7939 0 -1 751
+use via_Y6Z86N via_Y6Z86N_36 1 0 7715 0 -1 140
+use via_Y6Z86N via_Y6Z86N_35 1 0 7491 0 -1 751
+use via_Y6Z86N via_Y6Z86N_34 1 0 7267 0 -1 140
+use via_Y6Z86N via_Y6Z86N_33 1 0 7043 0 -1 751
+use via_Y6Z86N via_Y6Z86N_32 1 0 6819 0 -1 140
+use via_Y6Z86N via_Y6Z86N_31 1 0 6595 0 -1 751
+use via_Y6Z86N via_Y6Z86N_30 1 0 6371 0 -1 140
+use via_Y6Z86N via_Y6Z86N_29 1 0 6147 0 -1 751
+use via_Y6Z86N via_Y6Z86N_28 1 0 5923 0 -1 140
+use via_Y6Z86N via_Y6Z86N_27 1 0 5699 0 -1 751
+use via_Y6Z86N via_Y6Z86N_26 1 0 5475 0 -1 140
+use via_Y6Z86N via_Y6Z86N_25 1 0 5251 0 -1 751
+use via_Y6Z86N via_Y6Z86N_24 1 0 5027 0 -1 140
+use via_Y6Z86N via_Y6Z86N_23 1 0 4803 0 -1 751
+use via_Y6Z86N via_Y6Z86N_22 1 0 4579 0 -1 140
+use via_Y6Z86N via_Y6Z86N_21 1 0 4355 0 -1 751
+use via_Y6Z86N via_Y6Z86N_20 1 0 4131 0 -1 140
+use via_Y6Z86N via_Y6Z86N_19 1 0 3907 0 -1 751
+use via_Y6Z86N via_Y6Z86N_18 1 0 3683 0 -1 140
+use via_Y6Z86N via_Y6Z86N_17 1 0 3459 0 -1 751
+use via_Y6Z86N via_Y6Z86N_16 1 0 3235 0 -1 140
+use via_Y6Z86N via_Y6Z86N_15 1 0 3011 0 -1 751
+use via_Y6Z86N via_Y6Z86N_14 1 0 2787 0 -1 140
+use via_Y6Z86N via_Y6Z86N_13 1 0 2563 0 -1 751
+use via_Y6Z86N via_Y6Z86N_12 1 0 2339 0 -1 140
+use via_Y6Z86N via_Y6Z86N_11 1 0 2115 0 -1 751
+use via_Y6Z86N via_Y6Z86N_10 1 0 1891 0 -1 140
+use via_Y6Z86N via_Y6Z86N_9 1 0 1667 0 -1 751
+use via_Y6Z86N via_Y6Z86N_8 1 0 1443 0 -1 140
+use via_Y6Z86N via_Y6Z86N_7 1 0 1219 0 -1 751
+use via_Y6Z86N via_Y6Z86N_6 1 0 995 0 -1 140
+use via_Y6Z86N via_Y6Z86N_5 1 0 771 0 -1 751
+use via_Y6Z86N via_Y6Z86N_4 1 0 547 0 -1 140
+use via_Y6Z86N via_Y6Z86N_3 1 0 323 0 -1 751
+use via_Y6Z86N via_Y6Z86N_2 1 0 99 0 -1 140
+use via_Y6Z86N via_Y6Z86N_1 1 0 -125 0 -1 751
+use via_Y6Z86N via_Y6Z86N_0 1 0 -350 0 -1 140
+use via_Y6Z2DQ_x2 via_Y6Z2DQ_2 1 0 -679 0 1 124
+use via_Y6Z2DQ_x2 via_Y6Z2DQ_0 1 0 -1006 0 1 240
+use via_Y6H96N via_Y6H96N_3 1 0 -766 0 1 2481
+use via_Y6H96N via_Y6H96N_1 1 0 -564 0 1 2507
+use via_Y6H96N via_Y6H96N_0 1 0 -970 0 1 2507
+use via_Y2RFX7 via_Y2RFX7_40 1 0 8614 0 1 3710
+use via_Y2RFX7 via_Y2RFX7_39 1 0 8163 0 1 3710
+use via_Y2RFX7 via_Y2RFX7_38 1 0 8387 0 1 2803
+use via_Y2RFX7 via_Y2RFX7_37 1 0 7715 0 1 3710
+use via_Y2RFX7 via_Y2RFX7_36 1 0 7939 0 1 2803
+use via_Y2RFX7 via_Y2RFX7_35 1 0 7267 0 1 3710
+use via_Y2RFX7 via_Y2RFX7_34 1 0 7491 0 1 2803
+use via_Y2RFX7 via_Y2RFX7_33 1 0 6819 0 1 3710
+use via_Y2RFX7 via_Y2RFX7_32 1 0 7043 0 1 2803
+use via_Y2RFX7 via_Y2RFX7_31 1 0 6371 0 1 3710
+use via_Y2RFX7 via_Y2RFX7_30 1 0 6595 0 1 2803
+use via_Y2RFX7 via_Y2RFX7_29 1 0 5923 0 1 3710
+use via_Y2RFX7 via_Y2RFX7_28 1 0 6147 0 1 2803
+use via_Y2RFX7 via_Y2RFX7_27 1 0 5475 0 1 3710
+use via_Y2RFX7 via_Y2RFX7_26 1 0 5699 0 1 2803
+use via_Y2RFX7 via_Y2RFX7_25 1 0 5027 0 1 3710
+use via_Y2RFX7 via_Y2RFX7_24 1 0 5251 0 1 2803
+use via_Y2RFX7 via_Y2RFX7_23 1 0 4579 0 1 3710
+use via_Y2RFX7 via_Y2RFX7_22 1 0 4803 0 1 2803
+use via_Y2RFX7 via_Y2RFX7_21 1 0 4131 0 1 3710
+use via_Y2RFX7 via_Y2RFX7_20 1 0 4355 0 1 2803
+use via_Y2RFX7 via_Y2RFX7_19 1 0 3683 0 1 3710
+use via_Y2RFX7 via_Y2RFX7_18 1 0 3907 0 1 2803
+use via_Y2RFX7 via_Y2RFX7_17 1 0 3235 0 1 3710
+use via_Y2RFX7 via_Y2RFX7_16 1 0 3459 0 1 2803
+use via_Y2RFX7 via_Y2RFX7_15 1 0 2787 0 1 3710
+use via_Y2RFX7 via_Y2RFX7_14 1 0 3011 0 1 2803
+use via_Y2RFX7 via_Y2RFX7_13 1 0 2339 0 1 3710
+use via_Y2RFX7 via_Y2RFX7_12 1 0 2563 0 1 2803
+use via_Y2RFX7 via_Y2RFX7_11 1 0 1891 0 1 3710
+use via_Y2RFX7 via_Y2RFX7_10 1 0 2115 0 1 2803
+use via_Y2RFX7 via_Y2RFX7_9 1 0 1443 0 1 3710
+use via_Y2RFX7 via_Y2RFX7_8 1 0 1667 0 1 2803
+use via_Y2RFX7 via_Y2RFX7_7 1 0 995 0 1 3710
+use via_Y2RFX7 via_Y2RFX7_6 1 0 1219 0 1 2803
+use via_Y2RFX7 via_Y2RFX7_5 1 0 547 0 1 3710
+use via_Y2RFX7 via_Y2RFX7_4 1 0 771 0 1 2803
+use via_Y2RFX7 via_Y2RFX7_3 1 0 99 0 1 3710
+use via_Y2RFX7 via_Y2RFX7_2 1 0 323 0 1 2803
+use via_Y2RFX7 via_Y2RFX7_1 1 0 -125 0 1 2803
+use via_Y2RFX7 via_Y2RFX7_0 1 0 -350 0 1 3710
+use via_Y2RFW7 via_Y2RFW7_3 1 0 8798 0 1 4054
+use via_Y2RFW7 via_Y2RFW7_2 1 0 8933 0 1 448
+use via_Y2RFW7 via_Y2RFW7_1 1 0 -1338 0 1 917
+use via_Y2RFW7 via_Y2RFW7_0 1 0 -1182 0 1 4009
+use pfet_06v0_2T3SUY pfet_06v0_2T3SUY_0 1 0 4136 0 1 3260
+use pfet_05v0_KB9L9L pfet_05v0_KB9L9L_0 1 0 -764 0 1 2324
+use nfet_05v0_C5JAWQ nfet_05v0_C5JAWQ_0 1 0 -816 0 1 754
+use nfet_05v0_5HT2VB nfet_05v0_5HT2VB_0 1 0 4136 0 1 430
+use asw_via1_16cut asw_via1_16cut_40 1 0 10801 0 1 -121
+use asw_via1_16cut asw_via1_16cut_39 1 0 10577 0 1 -121
+use asw_via1_16cut asw_via1_16cut_38 1 0 10353 0 1 -121
+use asw_via1_16cut asw_via1_16cut_37 1 0 10129 0 1 -121
+use asw_via1_16cut asw_via1_16cut_36 1 0 9905 0 1 -121
+use asw_via1_16cut asw_via1_16cut_35 1 0 9681 0 1 -121
+use asw_via1_16cut asw_via1_16cut_34 1 0 9457 0 1 -121
+use asw_via1_16cut asw_via1_16cut_33 1 0 9233 0 1 -121
+use asw_via1_16cut asw_via1_16cut_32 1 0 9009 0 1 -121
+use asw_via1_16cut asw_via1_16cut_31 1 0 8785 0 1 -121
+use asw_via1_16cut asw_via1_16cut_30 1 0 8561 0 1 -121
+use asw_via1_16cut asw_via1_16cut_29 1 0 8337 0 1 -121
+use asw_via1_16cut asw_via1_16cut_28 1 0 8113 0 1 -121
+use asw_via1_16cut asw_via1_16cut_27 1 0 7889 0 1 -121
+use asw_via1_16cut asw_via1_16cut_26 1 0 7665 0 1 -121
+use asw_via1_16cut asw_via1_16cut_25 1 0 7441 0 1 -121
+use asw_via1_16cut asw_via1_16cut_24 1 0 7217 0 1 -121
+use asw_via1_16cut asw_via1_16cut_23 1 0 6993 0 1 -121
+use asw_via1_16cut asw_via1_16cut_22 1 0 6769 0 1 -121
+use asw_via1_16cut asw_via1_16cut_21 1 0 6545 0 1 -121
+use asw_via1_16cut asw_via1_16cut_20 1 0 6321 0 1 -121
+use asw_via1_16cut asw_via1_16cut_19 1 0 6097 0 1 -121
+use asw_via1_16cut asw_via1_16cut_18 1 0 5873 0 1 -121
+use asw_via1_16cut asw_via1_16cut_17 1 0 5649 0 1 -121
+use asw_via1_16cut asw_via1_16cut_16 1 0 5425 0 1 -121
+use asw_via1_16cut asw_via1_16cut_15 1 0 5201 0 1 -121
+use asw_via1_16cut asw_via1_16cut_14 1 0 4977 0 1 -121
+use asw_via1_16cut asw_via1_16cut_13 1 0 4753 0 1 -121
+use asw_via1_16cut asw_via1_16cut_12 1 0 4529 0 1 -121
+use asw_via1_16cut asw_via1_16cut_11 1 0 4305 0 1 -121
+use asw_via1_16cut asw_via1_16cut_10 1 0 4081 0 1 -121
+use asw_via1_16cut asw_via1_16cut_9 1 0 3857 0 1 -121
+use asw_via1_16cut asw_via1_16cut_8 1 0 3633 0 1 -121
+use asw_via1_16cut asw_via1_16cut_7 1 0 3409 0 1 -121
+use asw_via1_16cut asw_via1_16cut_6 1 0 3185 0 1 -121
+use asw_via1_16cut asw_via1_16cut_5 1 0 2961 0 1 -121
+use asw_via1_16cut asw_via1_16cut_4 1 0 2737 0 1 -121
+use asw_via1_16cut asw_via1_16cut_3 1 0 2513 0 1 -121
+use asw_via1_16cut asw_via1_16cut_2 1 0 2289 0 1 -121
+use asw_via1_16cut asw_via1_16cut_1 1 0 2065 0 1 -121
+use asw_via1_16cut asw_via1_16cut_0 1 0 1840 0 1 -121
+use asw_via1_9cut asw_via1_9cut_40 1 0 10839 0 1 -249
+use asw_via1_9cut asw_via1_9cut_39 1 0 10615 0 1 -249
+use asw_via1_9cut asw_via1_9cut_38 1 0 10391 0 1 -249
+use asw_via1_9cut asw_via1_9cut_37 1 0 10167 0 1 -249
+use asw_via1_9cut asw_via1_9cut_36 1 0 9943 0 1 -249
+use asw_via1_9cut asw_via1_9cut_35 1 0 9719 0 1 -249
+use asw_via1_9cut asw_via1_9cut_34 1 0 9495 0 1 -249
+use asw_via1_9cut asw_via1_9cut_33 1 0 9271 0 1 -249
+use asw_via1_9cut asw_via1_9cut_32 1 0 9047 0 1 -249
+use asw_via1_9cut asw_via1_9cut_31 1 0 8823 0 1 -249
+use asw_via1_9cut asw_via1_9cut_30 1 0 8599 0 1 -249
+use asw_via1_9cut asw_via1_9cut_29 1 0 8375 0 1 -249
+use asw_via1_9cut asw_via1_9cut_28 1 0 8151 0 1 -249
+use asw_via1_9cut asw_via1_9cut_27 1 0 7927 0 1 -249
+use asw_via1_9cut asw_via1_9cut_26 1 0 7703 0 1 -249
+use asw_via1_9cut asw_via1_9cut_25 1 0 7479 0 1 -249
+use asw_via1_9cut asw_via1_9cut_24 1 0 7255 0 1 -249
+use asw_via1_9cut asw_via1_9cut_23 1 0 7031 0 1 -249
+use asw_via1_9cut asw_via1_9cut_22 1 0 6807 0 1 -249
+use asw_via1_9cut asw_via1_9cut_21 1 0 6583 0 1 -249
+use asw_via1_9cut asw_via1_9cut_20 1 0 6359 0 1 -249
+use asw_via1_9cut asw_via1_9cut_19 1 0 6135 0 1 -249
+use asw_via1_9cut asw_via1_9cut_18 1 0 5911 0 1 -249
+use asw_via1_9cut asw_via1_9cut_17 1 0 5687 0 1 -249
+use asw_via1_9cut asw_via1_9cut_16 1 0 5463 0 1 -249
+use asw_via1_9cut asw_via1_9cut_15 1 0 5239 0 1 -249
+use asw_via1_9cut asw_via1_9cut_14 1 0 5015 0 1 -249
+use asw_via1_9cut asw_via1_9cut_13 1 0 4791 0 1 -249
+use asw_via1_9cut asw_via1_9cut_12 1 0 4567 0 1 -249
+use asw_via1_9cut asw_via1_9cut_11 1 0 4343 0 1 -249
+use asw_via1_9cut asw_via1_9cut_10 1 0 4119 0 1 -249
+use asw_via1_9cut asw_via1_9cut_9 1 0 3895 0 1 -249
+use asw_via1_9cut asw_via1_9cut_8 1 0 3671 0 1 -249
+use asw_via1_9cut asw_via1_9cut_7 1 0 3447 0 1 -249
+use asw_via1_9cut asw_via1_9cut_6 1 0 3223 0 1 -249
+use asw_via1_9cut asw_via1_9cut_5 1 0 2999 0 1 -249
+use asw_via1_9cut asw_via1_9cut_4 1 0 2775 0 1 -249
+use asw_via1_9cut asw_via1_9cut_3 1 0 2551 0 1 -249
+use asw_via1_9cut asw_via1_9cut_2 1 0 2327 0 1 -249
+use asw_via1_9cut asw_via1_9cut_1 1 0 2103 0 1 -249
+use asw_via1_9cut asw_via1_9cut_0 1 0 1879 0 1 -249
+use asw_via1_3cut asw_via1_3cut_3 0 1 -3759 -1 0 15719
+use asw_via1_3cut asw_via1_3cut_2 0 1 -3985 -1 0 15719
+use asw_via1_3cut asw_via1_3cut_1 0 1 -4126 -1 0 15719
+use asw_via1_3cut asw_via1_3cut_0 0 1 -4351 -1 0 15719
+use asw_via1_2cut asw_via1_2cut_168 0 1 5235 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_167 0 1 5236 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_166 0 1 5012 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_165 0 1 5012 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_164 0 1 4787 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_163 0 1 4788 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_162 0 1 4564 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_161 0 1 4564 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_160 0 1 4339 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_159 0 1 4340 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_158 0 1 4116 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_157 0 1 4116 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_156 0 1 3891 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_155 0 1 3892 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_154 0 1 3668 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_153 0 1 3668 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_152 0 1 3443 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_151 0 1 3444 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_150 0 1 3220 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_149 0 1 3220 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_148 0 1 2995 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_147 0 1 2996 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_146 0 1 2772 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_145 0 1 2772 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_144 0 1 2547 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_143 0 1 2548 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_142 0 1 2324 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_141 0 1 2324 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_140 0 1 2099 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_139 0 1 2100 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_138 0 1 1876 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_137 0 1 1876 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_136 0 1 1651 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_135 0 1 1652 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_134 0 1 1428 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_133 0 1 1428 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_132 0 1 1203 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_131 0 1 1204 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_130 0 1 980 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_129 0 1 980 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_128 0 1 755 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_127 0 1 756 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_126 0 1 532 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_125 0 1 532 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_124 0 1 307 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_123 0 1 308 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_122 0 1 84 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_121 0 1 84 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_120 0 1 -141 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_119 0 1 -140 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_118 0 1 -364 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_117 0 1 -364 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_116 0 1 -589 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_115 0 1 -588 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_114 0 1 -812 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_113 0 1 -812 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_112 0 1 -1037 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_111 0 1 -1036 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_110 0 1 -1260 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_109 0 1 -1260 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_108 0 1 -1485 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_107 0 1 -1484 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_106 0 1 -1708 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_105 0 1 -1708 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_104 0 1 -1932 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_103 0 1 -1932 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_102 0 1 -2156 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_101 0 1 -2156 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_100 0 1 -2381 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_99 0 1 -2380 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_98 0 1 -2604 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_97 0 1 -2604 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_96 0 1 -2829 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_95 0 1 -2828 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_94 0 1 -3052 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_93 0 1 -3052 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_92 0 1 -3277 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_91 0 1 -3276 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_90 0 1 -3501 -1 0 16816
+use asw_via1_2cut asw_via1_2cut_89 0 1 -3500 -1 0 14792
+use asw_via1_2cut asw_via1_2cut_88 0 1 5236 -1 0 13538
+use asw_via1_2cut asw_via1_2cut_87 0 1 5236 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_86 0 1 5012 -1 0 13538
+use asw_via1_2cut asw_via1_2cut_85 0 1 5012 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_84 0 1 4788 -1 0 13538
+use asw_via1_2cut asw_via1_2cut_83 0 1 4788 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_82 0 1 4564 -1 0 13538
+use asw_via1_2cut asw_via1_2cut_81 0 1 4564 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_80 0 1 4340 -1 0 13538
+use asw_via1_2cut asw_via1_2cut_79 0 1 4340 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_78 0 1 4116 -1 0 13538
+use asw_via1_2cut asw_via1_2cut_77 0 1 4116 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_76 0 1 3892 -1 0 13538
+use asw_via1_2cut asw_via1_2cut_75 0 1 3892 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_74 0 1 3668 -1 0 13538
+use asw_via1_2cut asw_via1_2cut_73 0 1 3668 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_72 0 1 3444 -1 0 13538
+use asw_via1_2cut asw_via1_2cut_71 0 1 3444 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_70 0 1 3220 -1 0 13538
+use asw_via1_2cut asw_via1_2cut_69 0 1 3220 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_68 0 1 2996 -1 0 13538
+use asw_via1_2cut asw_via1_2cut_67 0 1 2996 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_66 0 1 2772 -1 0 13538
+use asw_via1_2cut asw_via1_2cut_65 0 1 2772 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_64 0 1 2548 -1 0 13538
+use asw_via1_2cut asw_via1_2cut_63 0 1 2548 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_62 0 1 2324 -1 0 13538
+use asw_via1_2cut asw_via1_2cut_61 0 1 2324 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_60 0 1 2100 -1 0 13538
+use asw_via1_2cut asw_via1_2cut_59 0 1 2100 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_58 0 1 1876 -1 0 13538
+use asw_via1_2cut asw_via1_2cut_57 0 1 1876 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_56 0 1 1652 -1 0 13538
+use asw_via1_2cut asw_via1_2cut_55 0 1 1652 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_54 0 1 1428 -1 0 13538
+use asw_via1_2cut asw_via1_2cut_53 0 1 1428 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_52 0 1 1204 -1 0 13538
+use asw_via1_2cut asw_via1_2cut_51 0 1 1204 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_50 0 1 980 -1 0 13538
+use asw_via1_2cut asw_via1_2cut_49 0 1 980 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_48 0 1 756 -1 0 13538
+use asw_via1_2cut asw_via1_2cut_47 0 1 756 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_46 0 1 532 -1 0 13538
+use asw_via1_2cut asw_via1_2cut_45 0 1 532 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_44 0 1 308 -1 0 13538
+use asw_via1_2cut asw_via1_2cut_43 0 1 308 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_42 0 1 84 -1 0 13538
+use asw_via1_2cut asw_via1_2cut_41 0 1 84 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_40 0 1 -140 -1 0 13538
+use asw_via1_2cut asw_via1_2cut_39 0 1 -140 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_38 0 1 -364 -1 0 13538
+use asw_via1_2cut asw_via1_2cut_37 0 1 -364 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_36 0 1 -588 -1 0 13538
+use asw_via1_2cut asw_via1_2cut_35 0 1 -588 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_34 0 1 -812 -1 0 13538
+use asw_via1_2cut asw_via1_2cut_33 0 1 -812 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_32 0 1 -1036 -1 0 13538
+use asw_via1_2cut asw_via1_2cut_31 0 1 -1036 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_30 0 1 -1260 -1 0 13538
+use asw_via1_2cut asw_via1_2cut_29 0 1 -1260 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_28 0 1 -1484 -1 0 13538
+use asw_via1_2cut asw_via1_2cut_27 0 1 -1484 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_26 0 1 -1708 -1 0 13538
+use asw_via1_2cut asw_via1_2cut_25 0 1 -1708 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_24 0 1 -1932 -1 0 13538
+use asw_via1_2cut asw_via1_2cut_23 0 1 -1932 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_22 0 1 -2156 -1 0 13538
+use asw_via1_2cut asw_via1_2cut_21 0 1 -2156 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_20 0 1 -2380 -1 0 13538
+use asw_via1_2cut asw_via1_2cut_19 0 1 -2380 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_18 0 1 -2604 -1 0 13538
+use asw_via1_2cut asw_via1_2cut_17 0 1 -2604 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_16 0 1 -2828 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_15 0 1 -3052 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_14 0 1 -3276 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_13 0 1 -3500 -1 0 12462
+use asw_via1_2cut asw_via1_2cut_12 0 1 -3903 -1 0 13022
+use asw_via1_2cut asw_via1_2cut_11 0 1 -4269 -1 0 13025
+use asw_via1_2cut asw_via1_2cut_10 0 1 -2828 -1 0 13538
+use asw_via1_2cut asw_via1_2cut_9 0 1 -3052 -1 0 13537
+use asw_via1_2cut asw_via1_2cut_8 0 1 -3276 -1 0 13538
+use asw_via1_2cut asw_via1_2cut_7 0 1 -3500 -1 0 13538
+use asw_via1_2cut asw_via1_2cut_6 0 1 -3903 -1 0 13562
+use asw_via1_2cut asw_via1_2cut_5 0 1 -4269 -1 0 13562
+use asw_via1_2cut asw_via1_2cut_4 0 1 -3816 -1 0 14683
+use asw_via1_2cut asw_via1_2cut_3 0 1 -4138 -1 0 14690
+use asw_via1_2cut asw_via1_2cut_2 0 1 -3825 -1 0 15127
+use asw_via1_2cut asw_via1_2cut_1 0 1 -4029 -1 0 15134
+use asw_via1_2cut asw_via1_2cut_0 0 1 -4234 -1 0 15127
+port "in_n" 1 -1550 99 -1430 150 m3
+port "in_p" 0 -1550 214 -1430 265 m3
+port "vss" 3 -535 4 -406 361 m3
+port "out" 4 7982 1486 8289 1633 m3
+port "outn" 5 7066 1495 7378 1645 m3
+port "vdd" 2 -1080 3900 -452 4190 m3
+node "in_n" 0 0 -1550 99 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "in_p" 0 0 -1550 214 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "vss" 0 0 -535 4 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "out" 0 0 7982 1486 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "outn" 0 0 7066 1495 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_310_506#" 0 0 310 506 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_n171_480#" 0 0 -171 480 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_n876_2034#" 0 0 -876 2034 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_n1006_1922#" 0 0 -1006 1922 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "vdd" 0 0 -1080 3900 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_n663_91#" 0 0 -663 91 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_n1029_207#" 0 0 -1029 207 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_5099_1554#" 0 0 5099 1554 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_1503_1542#" 0 0 1503 1542 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_166_1542#" 0 0 166 1542 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_n260_n124#" 0 0 -260 -124 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_n1056_1906#" 0 0 -1056 1906 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_n897_2043#" 0 0 -897 2043 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_n710_2205#" 0 0 -710 2205 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_n564_2310#" 0 0 -564 2310 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_n787_2387#" 0 0 -787 2387 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_n1007_2299#" 0 0 -1007 2299 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_n1361_1650#" 0 0 -1361 1650 nw 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+substrate "a_n1377_n302#" 0 0 -1377 -302 mvppd 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "asw_via1_2cut_136/m1_12431_3242#" "asw_via1_2cut_134/m1_12431_3242#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "asw_via1_2cut_134/m1_12431_3242#" "asw_via1_2cut_132/m1_12431_3242#"
+merge "asw_via1_2cut_132/m1_12431_3242#" "asw_via1_2cut_130/m1_12431_3242#"
+merge "asw_via1_2cut_130/m1_12431_3242#" "asw_via1_2cut_128/m1_12431_3242#"
+merge "asw_via1_2cut_128/m1_12431_3242#" "asw_via1_2cut_126/m1_12431_3242#"
+merge "asw_via1_2cut_126/m1_12431_3242#" "asw_via1_2cut_124/m1_12431_3242#"
+merge "asw_via1_2cut_124/m1_12431_3242#" "asw_via1_2cut_122/m1_12431_3242#"
+merge "asw_via1_2cut_122/m1_12431_3242#" "asw_via1_2cut_120/m1_12431_3242#"
+merge "asw_via1_2cut_120/m1_12431_3242#" "asw_via1_2cut_118/m1_12431_3242#"
+merge "asw_via1_2cut_118/m1_12431_3242#" "asw_via1_2cut_116/m1_12431_3242#"
+merge "asw_via1_2cut_116/m1_12431_3242#" "asw_via1_2cut_114/m1_12431_3242#"
+merge "asw_via1_2cut_114/m1_12431_3242#" "asw_via1_2cut_112/m1_12431_3242#"
+merge "asw_via1_2cut_112/m1_12431_3242#" "asw_via1_2cut_110/m1_12431_3242#"
+merge "asw_via1_2cut_110/m1_12431_3242#" "asw_via1_2cut_108/m1_12431_3242#"
+merge "asw_via1_2cut_108/m1_12431_3242#" "asw_via1_2cut_106/m1_12431_3242#"
+merge "asw_via1_2cut_106/m1_12431_3242#" "asw_via1_2cut_135/m1_12431_3242#"
+merge "asw_via1_2cut_135/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_724_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_724_n1092#" "asw_via1_2cut_133/m1_12431_3242#"
+merge "asw_via1_2cut_133/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_500_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_500_n1092#" "asw_via1_2cut_131/m1_12431_3242#"
+merge "asw_via1_2cut_131/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_276_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_276_n1092#" "asw_via1_2cut_129/m1_12431_3242#"
+merge "asw_via1_2cut_129/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_52_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_52_n1092#" "via_Y6ZD6N_18/m2_n23_n128#"
+merge "via_Y6ZD6N_18/m2_n23_n128#" "via_Y6ZD6N_16/m2_n23_n128#"
+merge "via_Y6ZD6N_16/m2_n23_n128#" "asw_via1_2cut_127/m1_12431_3242#"
+merge "asw_via1_2cut_127/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_n172_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_n172_n1092#" "asw_via1_2cut_125/m1_12431_3242#"
+merge "asw_via1_2cut_125/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_n396_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_n396_n1092#" "asw_via1_2cut_123/m1_12431_3242#"
+merge "asw_via1_2cut_123/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_n620_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_n620_n1092#" "asw_via1_2cut_121/m1_12431_3242#"
+merge "asw_via1_2cut_121/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_n844_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_n844_n1092#" "asw_via1_2cut_119/m1_12431_3242#"
+merge "asw_via1_2cut_119/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_n1068_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_n1068_n1092#" "asw_via1_2cut_117/m1_12431_3242#"
+merge "asw_via1_2cut_117/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_n1292_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_n1292_n1092#" "asw_via1_2cut_115/m1_12431_3242#"
+merge "asw_via1_2cut_115/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_n1516_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_n1516_n1092#" "via_Y6ZD6N_15/m2_n23_n128#"
+merge "via_Y6ZD6N_15/m2_n23_n128#" "via_Y6ZD6N_14/m2_n23_n128#"
+merge "via_Y6ZD6N_14/m2_n23_n128#" "via_Y6ZD6N_13/m2_n23_n128#"
+merge "via_Y6ZD6N_13/m2_n23_n128#" "asw_via1_2cut_113/m1_12431_3242#"
+merge "asw_via1_2cut_113/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_n1740_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_n1740_n1092#" "asw_via1_2cut_111/m1_12431_3242#"
+merge "asw_via1_2cut_111/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_n1964_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_n1964_n1092#" "asw_via1_2cut_109/m1_12431_3242#"
+merge "asw_via1_2cut_109/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_n2188_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_n2188_n1092#" "asw_via1_2cut_107/m1_12431_3242#"
+merge "asw_via1_2cut_107/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_n2412_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_n2412_n1092#" "asw_via1_2cut_105/m1_12431_3242#"
+merge "asw_via1_2cut_105/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_n2636_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_n2636_n1092#" "via_Y6ZD6N_12/m2_n23_n128#"
+merge "via_Y6ZD6N_12/m2_n23_n128#" "via_Y6ZD6N_11/m2_n23_n128#"
+merge "via_Y6ZD6N_11/m2_n23_n128#" "via_Y6ZD6N_10/m2_n23_n128#"
+merge "via_Y6ZD6N_10/m2_n23_n128#" "asw_via1_16cut_7/m1_n2211_2537#"
+merge "asw_via1_16cut_7/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_n2964_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_n2964_n1000#" "via_Y2RFX7_6/m2_n23_n531#"
+merge "via_Y2RFX7_6/m2_n23_n531#" "asw_via1_16cut_5/m1_n2211_2537#"
+merge "asw_via1_16cut_5/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_n3412_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_n3412_n1000#" "via_Y2RFX7_4/m2_n23_n531#"
+merge "via_Y2RFX7_4/m2_n23_n531#" "asw_via1_16cut_3/m1_n2211_2537#"
+merge "asw_via1_16cut_3/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_n3860_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_n3860_n1000#" "via_Y2RFX7_2/m2_n23_n531#"
+merge "via_Y2RFX7_2/m2_n23_n531#" "nfet_05v0_5HT2VB_0/a_n2964_n500#"
+merge "nfet_05v0_5HT2VB_0/a_n2964_n500#" "nfet_05v0_5HT2VB_0/a_n3412_n500#"
+merge "nfet_05v0_5HT2VB_0/a_n3412_n500#" "nfet_05v0_5HT2VB_0/a_n3860_n500#"
+merge "nfet_05v0_5HT2VB_0/a_n3860_n500#" "asw_via1_9cut_7/m1_n2249_223#"
+merge "asw_via1_9cut_7/m1_n2249_223#" "via_Y6Z86N_7/m2_n23_n255#"
+merge "via_Y6Z86N_7/m2_n23_n255#" "asw_via1_9cut_5/m1_n2249_223#"
+merge "asw_via1_9cut_5/m1_n2249_223#" "via_Y6Z86N_5/m2_n23_n255#"
+merge "via_Y6Z86N_5/m2_n23_n255#" "asw_via1_9cut_3/m1_n2249_223#"
+merge "asw_via1_9cut_3/m1_n2249_223#" "via_Y6Z86N_3/m2_n23_n255#"
+merge "via_Y6Z86N_3/m2_n23_n255#" "m3_310_506#"
+merge "m3_310_506#" "nfet_05v0_5HT2VB_0/a_724_n592#"
+merge "nfet_05v0_5HT2VB_0/a_724_n592#" "nfet_05v0_5HT2VB_0/a_500_n592#"
+merge "nfet_05v0_5HT2VB_0/a_500_n592#" "nfet_05v0_5HT2VB_0/a_276_n592#"
+merge "nfet_05v0_5HT2VB_0/a_276_n592#" "nfet_05v0_5HT2VB_0/a_52_n592#"
+merge "nfet_05v0_5HT2VB_0/a_52_n592#" "asw_via1_2cut_55/m1_12431_3242#"
+merge "asw_via1_2cut_55/m1_12431_3242#" "asw_via1_2cut_56/m1_12431_3242#"
+merge "asw_via1_2cut_56/m1_12431_3242#" "asw_via1_2cut_53/m1_12431_3242#"
+merge "asw_via1_2cut_53/m1_12431_3242#" "asw_via1_2cut_54/m1_12431_3242#"
+merge "asw_via1_2cut_54/m1_12431_3242#" "asw_via1_2cut_51/m1_12431_3242#"
+merge "asw_via1_2cut_51/m1_12431_3242#" "asw_via1_2cut_52/m1_12431_3242#"
+merge "asw_via1_2cut_52/m1_12431_3242#" "asw_via1_2cut_49/m1_12431_3242#"
+merge "asw_via1_2cut_49/m1_12431_3242#" "asw_via1_2cut_50/m1_12431_3242#"
+merge "asw_via1_2cut_50/m1_12431_3242#" "nfet_05v0_5HT2VB_0/a_n172_n592#"
+merge "nfet_05v0_5HT2VB_0/a_n172_n592#" "nfet_05v0_5HT2VB_0/a_n396_n592#"
+merge "nfet_05v0_5HT2VB_0/a_n396_n592#" "nfet_05v0_5HT2VB_0/a_n620_n592#"
+merge "nfet_05v0_5HT2VB_0/a_n620_n592#" "nfet_05v0_5HT2VB_0/a_n844_n592#"
+merge "nfet_05v0_5HT2VB_0/a_n844_n592#" "nfet_05v0_5HT2VB_0/a_n1068_n592#"
+merge "nfet_05v0_5HT2VB_0/a_n1068_n592#" "nfet_05v0_5HT2VB_0/a_n1292_n592#"
+merge "nfet_05v0_5HT2VB_0/a_n1292_n592#" "nfet_05v0_5HT2VB_0/a_n1516_n592#"
+merge "nfet_05v0_5HT2VB_0/a_n1516_n592#" "asw_via1_2cut_47/m1_12431_3242#"
+merge "asw_via1_2cut_47/m1_12431_3242#" "asw_via1_2cut_48/m1_12431_3242#"
+merge "asw_via1_2cut_48/m1_12431_3242#" "asw_via1_2cut_45/m1_12431_3242#"
+merge "asw_via1_2cut_45/m1_12431_3242#" "asw_via1_2cut_46/m1_12431_3242#"
+merge "asw_via1_2cut_46/m1_12431_3242#" "asw_via1_2cut_43/m1_12431_3242#"
+merge "asw_via1_2cut_43/m1_12431_3242#" "asw_via1_2cut_44/m1_12431_3242#"
+merge "asw_via1_2cut_44/m1_12431_3242#" "asw_via1_2cut_41/m1_12431_3242#"
+merge "asw_via1_2cut_41/m1_12431_3242#" "asw_via1_2cut_42/m1_12431_3242#"
+merge "asw_via1_2cut_42/m1_12431_3242#" "asw_via1_2cut_39/m1_12431_3242#"
+merge "asw_via1_2cut_39/m1_12431_3242#" "asw_via1_2cut_40/m1_12431_3242#"
+merge "asw_via1_2cut_40/m1_12431_3242#" "asw_via1_2cut_37/m1_12431_3242#"
+merge "asw_via1_2cut_37/m1_12431_3242#" "asw_via1_2cut_38/m1_12431_3242#"
+merge "asw_via1_2cut_38/m1_12431_3242#" "asw_via1_2cut_35/m1_12431_3242#"
+merge "asw_via1_2cut_35/m1_12431_3242#" "asw_via1_2cut_36/m1_12431_3242#"
+merge "asw_via1_2cut_36/m1_12431_3242#" "nfet_05v0_5HT2VB_0/a_n1740_n592#"
+merge "nfet_05v0_5HT2VB_0/a_n1740_n592#" "nfet_05v0_5HT2VB_0/a_n1964_n592#"
+merge "nfet_05v0_5HT2VB_0/a_n1964_n592#" "nfet_05v0_5HT2VB_0/a_n2188_n592#"
+merge "nfet_05v0_5HT2VB_0/a_n2188_n592#" "nfet_05v0_5HT2VB_0/a_n2412_n592#"
+merge "nfet_05v0_5HT2VB_0/a_n2412_n592#" "nfet_05v0_5HT2VB_0/a_n2636_n592#"
+merge "nfet_05v0_5HT2VB_0/a_n2636_n592#" "asw_via1_2cut_33/m1_12431_3242#"
+merge "asw_via1_2cut_33/m1_12431_3242#" "asw_via1_2cut_34/m1_12431_3242#"
+merge "asw_via1_2cut_34/m1_12431_3242#" "asw_via1_2cut_31/m1_12431_3242#"
+merge "asw_via1_2cut_31/m1_12431_3242#" "asw_via1_2cut_32/m1_12431_3242#"
+merge "asw_via1_2cut_32/m1_12431_3242#" "asw_via1_2cut_29/m1_12431_3242#"
+merge "asw_via1_2cut_29/m1_12431_3242#" "asw_via1_2cut_30/m1_12431_3242#"
+merge "asw_via1_2cut_30/m1_12431_3242#" "asw_via1_2cut_27/m1_12431_3242#"
+merge "asw_via1_2cut_27/m1_12431_3242#" "asw_via1_2cut_28/m1_12431_3242#"
+merge "asw_via1_2cut_28/m1_12431_3242#" "asw_via1_2cut_25/m1_12431_3242#"
+merge "asw_via1_2cut_25/m1_12431_3242#" "asw_via1_2cut_26/m1_12431_3242#"
+merge "asw_via1_2cut_26/m1_12431_3242#" "m2_1503_1542#"
+merge "asw_via1_2cut_168/VSUBS" "asw_via1_2cut_166/VSUBS" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "asw_via1_2cut_166/VSUBS" "asw_via1_2cut_164/VSUBS"
+merge "asw_via1_2cut_164/VSUBS" "asw_via1_2cut_162/VSUBS"
+merge "asw_via1_2cut_162/VSUBS" "asw_via1_2cut_160/VSUBS"
+merge "asw_via1_2cut_160/VSUBS" "asw_via1_2cut_158/VSUBS"
+merge "asw_via1_2cut_158/VSUBS" "asw_via1_2cut_156/VSUBS"
+merge "asw_via1_2cut_156/VSUBS" "asw_via1_2cut_154/VSUBS"
+merge "asw_via1_2cut_154/VSUBS" "asw_via1_2cut_152/VSUBS"
+merge "asw_via1_2cut_152/VSUBS" "asw_via1_2cut_150/VSUBS"
+merge "asw_via1_2cut_150/VSUBS" "asw_via1_2cut_148/VSUBS"
+merge "asw_via1_2cut_148/VSUBS" "asw_via1_2cut_146/VSUBS"
+merge "asw_via1_2cut_146/VSUBS" "asw_via1_2cut_144/VSUBS"
+merge "asw_via1_2cut_144/VSUBS" "asw_via1_2cut_142/VSUBS"
+merge "asw_via1_2cut_142/VSUBS" "asw_via1_2cut_140/VSUBS"
+merge "asw_via1_2cut_140/VSUBS" "asw_via1_2cut_138/VSUBS"
+merge "asw_via1_2cut_138/VSUBS" "asw_via1_2cut_136/VSUBS"
+merge "asw_via1_2cut_136/VSUBS" "asw_via1_2cut_134/VSUBS"
+merge "asw_via1_2cut_134/VSUBS" "asw_via1_2cut_132/VSUBS"
+merge "asw_via1_2cut_132/VSUBS" "asw_via1_2cut_130/VSUBS"
+merge "asw_via1_2cut_130/VSUBS" "asw_via1_2cut_128/VSUBS"
+merge "asw_via1_2cut_128/VSUBS" "asw_via1_2cut_126/VSUBS"
+merge "asw_via1_2cut_126/VSUBS" "asw_via1_2cut_124/VSUBS"
+merge "asw_via1_2cut_124/VSUBS" "asw_via1_2cut_122/VSUBS"
+merge "asw_via1_2cut_122/VSUBS" "asw_via1_2cut_120/VSUBS"
+merge "asw_via1_2cut_120/VSUBS" "asw_via1_2cut_118/VSUBS"
+merge "asw_via1_2cut_118/VSUBS" "asw_via1_2cut_116/VSUBS"
+merge "asw_via1_2cut_116/VSUBS" "asw_via1_2cut_114/VSUBS"
+merge "asw_via1_2cut_114/VSUBS" "asw_via1_2cut_112/VSUBS"
+merge "asw_via1_2cut_112/VSUBS" "asw_via1_2cut_110/VSUBS"
+merge "asw_via1_2cut_110/VSUBS" "asw_via1_2cut_108/VSUBS"
+merge "asw_via1_2cut_108/VSUBS" "asw_via1_2cut_106/VSUBS"
+merge "asw_via1_2cut_106/VSUBS" "asw_via1_2cut_104/VSUBS"
+merge "asw_via1_2cut_104/VSUBS" "asw_via1_2cut_102/VSUBS"
+merge "asw_via1_2cut_102/VSUBS" "asw_via1_2cut_100/VSUBS"
+merge "asw_via1_2cut_100/VSUBS" "asw_via1_2cut_98/VSUBS"
+merge "asw_via1_2cut_98/VSUBS" "asw_via1_2cut_96/VSUBS"
+merge "asw_via1_2cut_96/VSUBS" "asw_via1_2cut_94/VSUBS"
+merge "asw_via1_2cut_94/VSUBS" "asw_via1_2cut_92/VSUBS"
+merge "asw_via1_2cut_92/VSUBS" "asw_via1_2cut_90/VSUBS"
+merge "asw_via1_2cut_90/VSUBS" "via_Y2RFW7_3/VSUBS"
+merge "via_Y2RFW7_3/VSUBS" "via_Y2RFX7_40/VSUBS"
+merge "via_Y2RFX7_40/VSUBS" "via_Y2RFX7_39/VSUBS"
+merge "via_Y2RFX7_39/VSUBS" "via_Y2RFX7_37/VSUBS"
+merge "via_Y2RFX7_37/VSUBS" "via_Y2RFX7_35/VSUBS"
+merge "via_Y2RFX7_35/VSUBS" "via_Y2RFX7_33/VSUBS"
+merge "via_Y2RFX7_33/VSUBS" "via_Y2RFX7_31/VSUBS"
+merge "via_Y2RFX7_31/VSUBS" "via_Y2RFX7_29/VSUBS"
+merge "via_Y2RFX7_29/VSUBS" "via_Y2RFX7_27/VSUBS"
+merge "via_Y2RFX7_27/VSUBS" "via_Y2RFX7_25/VSUBS"
+merge "via_Y2RFX7_25/VSUBS" "via_Y2RFX7_23/VSUBS"
+merge "via_Y2RFX7_23/VSUBS" "via_Y2RFX7_21/VSUBS"
+merge "via_Y2RFX7_21/VSUBS" "via_Y2RFX7_19/VSUBS"
+merge "via_Y2RFX7_19/VSUBS" "via_Y2RFX7_17/VSUBS"
+merge "via_Y2RFX7_17/VSUBS" "via_Y2RFX7_15/VSUBS"
+merge "via_Y2RFX7_15/VSUBS" "via_Y2RFX7_13/VSUBS"
+merge "via_Y2RFX7_13/VSUBS" "via_Y2RFX7_11/VSUBS"
+merge "via_Y2RFX7_11/VSUBS" "via_Y2RFX7_9/VSUBS"
+merge "via_Y2RFX7_9/VSUBS" "via_Y2RFX7_7/VSUBS"
+merge "via_Y2RFX7_7/VSUBS" "via_Y2RFX7_5/VSUBS"
+merge "via_Y2RFX7_5/VSUBS" "via_Y2RFX7_3/VSUBS"
+merge "via_Y2RFX7_3/VSUBS" "via_Y2RFX7_0/VSUBS"
+merge "via_Y2RFX7_0/VSUBS" "asw_via1_2cut_2/VSUBS"
+merge "asw_via1_2cut_2/VSUBS" "asw_via1_2cut_1/VSUBS"
+merge "asw_via1_2cut_1/VSUBS" "asw_via1_2cut_0/VSUBS"
+merge "asw_via1_2cut_0/VSUBS" "via_Y2RFW7_0/VSUBS"
+merge "via_Y2RFW7_0/VSUBS" "asw_via1_16cut_40/VSUBS"
+merge "asw_via1_16cut_40/VSUBS" "asw_via1_2cut_167/VSUBS"
+merge "asw_via1_2cut_167/VSUBS" "asw_via1_16cut_39/VSUBS"
+merge "asw_via1_16cut_39/VSUBS" "via_Y2RFX7_38/VSUBS"
+merge "via_Y2RFX7_38/VSUBS" "asw_via1_2cut_165/VSUBS"
+merge "asw_via1_2cut_165/VSUBS" "asw_via1_16cut_38/VSUBS"
+merge "asw_via1_16cut_38/VSUBS" "asw_via1_2cut_163/VSUBS"
+merge "asw_via1_2cut_163/VSUBS" "asw_via1_16cut_37/VSUBS"
+merge "asw_via1_16cut_37/VSUBS" "via_Y2RFX7_36/VSUBS"
+merge "via_Y2RFX7_36/VSUBS" "asw_via1_2cut_161/VSUBS"
+merge "asw_via1_2cut_161/VSUBS" "asw_via1_16cut_36/VSUBS"
+merge "asw_via1_16cut_36/VSUBS" "asw_via1_2cut_159/VSUBS"
+merge "asw_via1_2cut_159/VSUBS" "asw_via1_16cut_35/VSUBS"
+merge "asw_via1_16cut_35/VSUBS" "via_Y2RFX7_34/VSUBS"
+merge "via_Y2RFX7_34/VSUBS" "asw_via1_2cut_157/VSUBS"
+merge "asw_via1_2cut_157/VSUBS" "asw_via1_16cut_34/VSUBS"
+merge "asw_via1_16cut_34/VSUBS" "asw_via1_2cut_155/VSUBS"
+merge "asw_via1_2cut_155/VSUBS" "asw_via1_16cut_33/VSUBS"
+merge "asw_via1_16cut_33/VSUBS" "via_Y2RFX7_32/VSUBS"
+merge "via_Y2RFX7_32/VSUBS" "asw_via1_2cut_153/VSUBS"
+merge "asw_via1_2cut_153/VSUBS" "via_Y6ZD6N_23/VSUBS"
+merge "via_Y6ZD6N_23/VSUBS" "via_Y6ZD6N_22/VSUBS"
+merge "via_Y6ZD6N_22/VSUBS" "asw_via1_16cut_32/VSUBS"
+merge "asw_via1_16cut_32/VSUBS" "asw_via1_2cut_151/VSUBS"
+merge "asw_via1_2cut_151/VSUBS" "asw_via1_16cut_31/VSUBS"
+merge "asw_via1_16cut_31/VSUBS" "via_Y2RFX7_30/VSUBS"
+merge "via_Y2RFX7_30/VSUBS" "asw_via1_2cut_149/VSUBS"
+merge "asw_via1_2cut_149/VSUBS" "asw_via1_16cut_30/VSUBS"
+merge "asw_via1_16cut_30/VSUBS" "asw_via1_2cut_147/VSUBS"
+merge "asw_via1_2cut_147/VSUBS" "asw_via1_16cut_29/VSUBS"
+merge "asw_via1_16cut_29/VSUBS" "via_Y2RFX7_28/VSUBS"
+merge "via_Y2RFX7_28/VSUBS" "asw_via1_2cut_145/VSUBS"
+merge "asw_via1_2cut_145/VSUBS" "asw_via1_16cut_28/VSUBS"
+merge "asw_via1_16cut_28/VSUBS" "asw_via1_2cut_143/VSUBS"
+merge "asw_via1_2cut_143/VSUBS" "asw_via1_16cut_27/VSUBS"
+merge "asw_via1_16cut_27/VSUBS" "via_Y2RFX7_26/VSUBS"
+merge "via_Y2RFX7_26/VSUBS" "asw_via1_2cut_141/VSUBS"
+merge "asw_via1_2cut_141/VSUBS" "asw_via1_16cut_26/VSUBS"
+merge "asw_via1_16cut_26/VSUBS" "via_Y6ZD6N_21/VSUBS"
+merge "via_Y6ZD6N_21/VSUBS" "via_Y6ZD6N_20/VSUBS"
+merge "via_Y6ZD6N_20/VSUBS" "via_Y6ZD6N_17/VSUBS"
+merge "via_Y6ZD6N_17/VSUBS" "asw_via1_2cut_139/VSUBS"
+merge "asw_via1_2cut_139/VSUBS" "asw_via1_16cut_25/VSUBS"
+merge "asw_via1_16cut_25/VSUBS" "via_Y2RFX7_24/VSUBS"
+merge "via_Y2RFX7_24/VSUBS" "asw_via1_2cut_137/VSUBS"
+merge "asw_via1_2cut_137/VSUBS" "asw_via1_16cut_24/VSUBS"
+merge "asw_via1_16cut_24/VSUBS" "asw_via1_2cut_135/VSUBS"
+merge "asw_via1_2cut_135/VSUBS" "asw_via1_16cut_23/VSUBS"
+merge "asw_via1_16cut_23/VSUBS" "via_Y2RFX7_22/VSUBS"
+merge "via_Y2RFX7_22/VSUBS" "asw_via1_2cut_133/VSUBS"
+merge "asw_via1_2cut_133/VSUBS" "asw_via1_16cut_22/VSUBS"
+merge "asw_via1_16cut_22/VSUBS" "asw_via1_2cut_131/VSUBS"
+merge "asw_via1_2cut_131/VSUBS" "asw_via1_16cut_21/VSUBS"
+merge "asw_via1_16cut_21/VSUBS" "via_Y2RFX7_20/VSUBS"
+merge "via_Y2RFX7_20/VSUBS" "asw_via1_2cut_129/VSUBS"
+merge "asw_via1_2cut_129/VSUBS" "asw_via1_16cut_20/VSUBS"
+merge "asw_via1_16cut_20/VSUBS" "via_Y6ZD6N_19/VSUBS"
+merge "via_Y6ZD6N_19/VSUBS" "via_Y6ZD6N_18/VSUBS"
+merge "via_Y6ZD6N_18/VSUBS" "via_Y6ZD6N_16/VSUBS"
+merge "via_Y6ZD6N_16/VSUBS" "asw_via1_2cut_127/VSUBS"
+merge "asw_via1_2cut_127/VSUBS" "asw_via1_16cut_19/VSUBS"
+merge "asw_via1_16cut_19/VSUBS" "via_Y2RFX7_18/VSUBS"
+merge "via_Y2RFX7_18/VSUBS" "asw_via1_2cut_125/VSUBS"
+merge "asw_via1_2cut_125/VSUBS" "asw_via1_16cut_18/VSUBS"
+merge "asw_via1_16cut_18/VSUBS" "asw_via1_2cut_123/VSUBS"
+merge "asw_via1_2cut_123/VSUBS" "asw_via1_16cut_17/VSUBS"
+merge "asw_via1_16cut_17/VSUBS" "via_Y2RFX7_16/VSUBS"
+merge "via_Y2RFX7_16/VSUBS" "asw_via1_2cut_121/VSUBS"
+merge "asw_via1_2cut_121/VSUBS" "asw_via1_16cut_16/VSUBS"
+merge "asw_via1_16cut_16/VSUBS" "asw_via1_2cut_119/VSUBS"
+merge "asw_via1_2cut_119/VSUBS" "asw_via1_16cut_15/VSUBS"
+merge "asw_via1_16cut_15/VSUBS" "via_Y2RFX7_14/VSUBS"
+merge "via_Y2RFX7_14/VSUBS" "asw_via1_2cut_117/VSUBS"
+merge "asw_via1_2cut_117/VSUBS" "asw_via1_16cut_14/VSUBS"
+merge "asw_via1_16cut_14/VSUBS" "asw_via1_2cut_115/VSUBS"
+merge "asw_via1_2cut_115/VSUBS" "via_Y6ZD6N_15/VSUBS"
+merge "via_Y6ZD6N_15/VSUBS" "via_Y6ZD6N_14/VSUBS"
+merge "via_Y6ZD6N_14/VSUBS" "via_Y6ZD6N_13/VSUBS"
+merge "via_Y6ZD6N_13/VSUBS" "asw_via1_16cut_13/VSUBS"
+merge "asw_via1_16cut_13/VSUBS" "via_Y2RFX7_12/VSUBS"
+merge "via_Y2RFX7_12/VSUBS" "asw_via1_2cut_113/VSUBS"
+merge "asw_via1_2cut_113/VSUBS" "asw_via1_16cut_12/VSUBS"
+merge "asw_via1_16cut_12/VSUBS" "asw_via1_2cut_111/VSUBS"
+merge "asw_via1_2cut_111/VSUBS" "asw_via1_16cut_11/VSUBS"
+merge "asw_via1_16cut_11/VSUBS" "via_Y2RFX7_10/VSUBS"
+merge "via_Y2RFX7_10/VSUBS" "asw_via1_2cut_109/VSUBS"
+merge "asw_via1_2cut_109/VSUBS" "asw_via1_16cut_10/VSUBS"
+merge "asw_via1_16cut_10/VSUBS" "asw_via1_2cut_107/VSUBS"
+merge "asw_via1_2cut_107/VSUBS" "asw_via1_16cut_9/VSUBS"
+merge "asw_via1_16cut_9/VSUBS" "via_Y2RFX7_8/VSUBS"
+merge "via_Y2RFX7_8/VSUBS" "asw_via1_2cut_105/VSUBS"
+merge "asw_via1_2cut_105/VSUBS" "asw_via1_16cut_8/VSUBS"
+merge "asw_via1_16cut_8/VSUBS" "asw_via1_2cut_103/VSUBS"
+merge "asw_via1_2cut_103/VSUBS" "via_Y6ZD6N_12/VSUBS"
+merge "via_Y6ZD6N_12/VSUBS" "via_Y6ZD6N_11/VSUBS"
+merge "via_Y6ZD6N_11/VSUBS" "via_Y6ZD6N_10/VSUBS"
+merge "via_Y6ZD6N_10/VSUBS" "asw_via1_16cut_7/VSUBS"
+merge "asw_via1_16cut_7/VSUBS" "via_Y2RFX7_6/VSUBS"
+merge "via_Y2RFX7_6/VSUBS" "asw_via1_2cut_101/VSUBS"
+merge "asw_via1_2cut_101/VSUBS" "asw_via1_16cut_6/VSUBS"
+merge "asw_via1_16cut_6/VSUBS" "asw_via1_2cut_99/VSUBS"
+merge "asw_via1_2cut_99/VSUBS" "asw_via1_16cut_5/VSUBS"
+merge "asw_via1_16cut_5/VSUBS" "via_Y2RFX7_4/VSUBS"
+merge "via_Y2RFX7_4/VSUBS" "asw_via1_2cut_97/VSUBS"
+merge "asw_via1_2cut_97/VSUBS" "asw_via1_16cut_4/VSUBS"
+merge "asw_via1_16cut_4/VSUBS" "asw_via1_2cut_95/VSUBS"
+merge "asw_via1_2cut_95/VSUBS" "asw_via1_16cut_3/VSUBS"
+merge "asw_via1_16cut_3/VSUBS" "via_Y2RFX7_2/VSUBS"
+merge "via_Y2RFX7_2/VSUBS" "asw_via1_2cut_93/VSUBS"
+merge "asw_via1_2cut_93/VSUBS" "asw_via1_16cut_2/VSUBS"
+merge "asw_via1_16cut_2/VSUBS" "asw_via1_2cut_91/VSUBS"
+merge "asw_via1_2cut_91/VSUBS" "asw_via1_16cut_1/VSUBS"
+merge "asw_via1_16cut_1/VSUBS" "via_Y6ZD6N_9/VSUBS"
+merge "via_Y6ZD6N_9/VSUBS" "via_Y6ZD6N_2/VSUBS"
+merge "via_Y6ZD6N_2/VSUBS" "via_Y6ZD6N_8/VSUBS"
+merge "via_Y6ZD6N_8/VSUBS" "via_Y2RFX7_1/VSUBS"
+merge "via_Y2RFX7_1/VSUBS" "asw_via1_2cut_89/VSUBS"
+merge "asw_via1_2cut_89/VSUBS" "asw_via1_16cut_0/VSUBS"
+merge "asw_via1_16cut_0/VSUBS" "via_Y6H96N_1/VSUBS"
+merge "via_Y6H96N_1/VSUBS" "via_Y6H96N_3/VSUBS"
+merge "via_Y6H96N_3/VSUBS" "via_Y6H96N_0/VSUBS"
+merge "via_Y6H96N_0/VSUBS" "pfet_06v0_2T3SUY_0/VSUBS"
+merge "pfet_06v0_2T3SUY_0/VSUBS" "via_Y6ZD6N_7/VSUBS"
+merge "via_Y6ZD6N_7/VSUBS" "asw_via1_2cut_4/VSUBS"
+merge "asw_via1_2cut_4/VSUBS" "via_Y6ZD6N_6/VSUBS"
+merge "via_Y6ZD6N_6/VSUBS" "via_Y6ZD6N_5/VSUBS"
+merge "via_Y6ZD6N_5/VSUBS" "pfet_05v0_KB9L9L_0/VSUBS"
+merge "pfet_05v0_KB9L9L_0/VSUBS" "asw_via1_2cut_3/VSUBS"
+merge "asw_via1_2cut_3/VSUBS" "nfet_05v0_5HT2VB_0/a_4428_n500#"
+merge "nfet_05v0_5HT2VB_0/a_4428_n500#" "via_Y2RFW7_2/VSUBS"
+merge "via_Y2RFW7_2/VSUBS" "via_Y2RFW7_2/m1_n35_n522#"
+merge "via_Y2RFW7_2/m1_n35_n522#" "asw_via1_9cut_40/VSUBS"
+merge "asw_via1_9cut_40/VSUBS" "asw_via1_9cut_40/m1_n2249_223#"
+merge "asw_via1_9cut_40/m1_n2249_223#" "via_Y6Z86N_39/VSUBS"
+merge "via_Y6Z86N_39/VSUBS" "via_Y6Z86N_39/m2_n23_n255#"
+merge "via_Y6Z86N_39/m2_n23_n255#" "asw_via1_2cut_87/VSUBS"
+merge "asw_via1_2cut_87/VSUBS" "asw_via1_2cut_88/VSUBS"
+merge "asw_via1_2cut_88/VSUBS" "asw_via1_9cut_39/VSUBS"
+merge "asw_via1_9cut_39/VSUBS" "via_Y6Z86N_40/VSUBS"
+merge "via_Y6Z86N_40/VSUBS" "asw_via1_2cut_85/VSUBS"
+merge "asw_via1_2cut_85/VSUBS" "asw_via1_2cut_86/VSUBS"
+merge "asw_via1_2cut_86/VSUBS" "nfet_05v0_5HT2VB_0/a_3980_n500#"
+merge "nfet_05v0_5HT2VB_0/a_3980_n500#" "nfet_05v0_5HT2VB_0/a_3532_n500#"
+merge "nfet_05v0_5HT2VB_0/a_3532_n500#" "nfet_05v0_5HT2VB_0/a_3084_n500#"
+merge "nfet_05v0_5HT2VB_0/a_3084_n500#" "asw_via1_9cut_38/VSUBS"
+merge "asw_via1_9cut_38/VSUBS" "asw_via1_9cut_38/m1_n2249_223#"
+merge "asw_via1_9cut_38/m1_n2249_223#" "via_Y6Z86N_38/VSUBS"
+merge "via_Y6Z86N_38/VSUBS" "via_Y6Z86N_38/m2_n23_n255#"
+merge "via_Y6Z86N_38/m2_n23_n255#" "asw_via1_2cut_83/VSUBS"
+merge "asw_via1_2cut_83/VSUBS" "asw_via1_2cut_84/VSUBS"
+merge "asw_via1_2cut_84/VSUBS" "asw_via1_9cut_37/VSUBS"
+merge "asw_via1_9cut_37/VSUBS" "via_Y6Z86N_37/VSUBS"
+merge "via_Y6Z86N_37/VSUBS" "asw_via1_2cut_81/VSUBS"
+merge "asw_via1_2cut_81/VSUBS" "asw_via1_2cut_82/VSUBS"
+merge "asw_via1_2cut_82/VSUBS" "asw_via1_9cut_36/VSUBS"
+merge "asw_via1_9cut_36/VSUBS" "asw_via1_9cut_36/m1_n2249_223#"
+merge "asw_via1_9cut_36/m1_n2249_223#" "via_Y6Z86N_36/VSUBS"
+merge "via_Y6Z86N_36/VSUBS" "via_Y6Z86N_36/m2_n23_n255#"
+merge "via_Y6Z86N_36/m2_n23_n255#" "asw_via1_2cut_79/VSUBS"
+merge "asw_via1_2cut_79/VSUBS" "asw_via1_2cut_80/VSUBS"
+merge "asw_via1_2cut_80/VSUBS" "asw_via1_9cut_35/VSUBS"
+merge "asw_via1_9cut_35/VSUBS" "via_Y6Z86N_35/VSUBS"
+merge "via_Y6Z86N_35/VSUBS" "asw_via1_2cut_77/VSUBS"
+merge "asw_via1_2cut_77/VSUBS" "asw_via1_2cut_78/VSUBS"
+merge "asw_via1_2cut_78/VSUBS" "asw_via1_9cut_34/VSUBS"
+merge "asw_via1_9cut_34/VSUBS" "asw_via1_9cut_34/m1_n2249_223#"
+merge "asw_via1_9cut_34/m1_n2249_223#" "via_Y6Z86N_34/VSUBS"
+merge "via_Y6Z86N_34/VSUBS" "via_Y6Z86N_34/m2_n23_n255#"
+merge "via_Y6Z86N_34/m2_n23_n255#" "asw_via1_2cut_75/VSUBS"
+merge "asw_via1_2cut_75/VSUBS" "asw_via1_2cut_76/VSUBS"
+merge "asw_via1_2cut_76/VSUBS" "asw_via1_9cut_33/VSUBS"
+merge "asw_via1_9cut_33/VSUBS" "via_Y6Z86N_33/VSUBS"
+merge "via_Y6Z86N_33/VSUBS" "asw_via1_2cut_73/VSUBS"
+merge "asw_via1_2cut_73/VSUBS" "asw_via1_2cut_74/VSUBS"
+merge "asw_via1_2cut_74/VSUBS" "nfet_05v0_5HT2VB_0/a_2636_n500#"
+merge "nfet_05v0_5HT2VB_0/a_2636_n500#" "nfet_05v0_5HT2VB_0/a_2188_n500#"
+merge "nfet_05v0_5HT2VB_0/a_2188_n500#" "nfet_05v0_5HT2VB_0/a_1740_n500#"
+merge "nfet_05v0_5HT2VB_0/a_1740_n500#" "nfet_05v0_5HT2VB_0/a_1292_n500#"
+merge "nfet_05v0_5HT2VB_0/a_1292_n500#" "asw_via1_9cut_32/VSUBS"
+merge "asw_via1_9cut_32/VSUBS" "asw_via1_9cut_32/m1_n2249_223#"
+merge "asw_via1_9cut_32/m1_n2249_223#" "via_Y6Z86N_32/VSUBS"
+merge "via_Y6Z86N_32/VSUBS" "via_Y6Z86N_32/m2_n23_n255#"
+merge "via_Y6Z86N_32/m2_n23_n255#" "asw_via1_2cut_71/VSUBS"
+merge "asw_via1_2cut_71/VSUBS" "asw_via1_2cut_72/VSUBS"
+merge "asw_via1_2cut_72/VSUBS" "asw_via1_9cut_31/VSUBS"
+merge "asw_via1_9cut_31/VSUBS" "via_Y6Z86N_31/VSUBS"
+merge "via_Y6Z86N_31/VSUBS" "asw_via1_2cut_69/VSUBS"
+merge "asw_via1_2cut_69/VSUBS" "asw_via1_2cut_70/VSUBS"
+merge "asw_via1_2cut_70/VSUBS" "asw_via1_9cut_30/VSUBS"
+merge "asw_via1_9cut_30/VSUBS" "asw_via1_9cut_30/m1_n2249_223#"
+merge "asw_via1_9cut_30/m1_n2249_223#" "via_Y6Z86N_30/VSUBS"
+merge "via_Y6Z86N_30/VSUBS" "via_Y6Z86N_30/m2_n23_n255#"
+merge "via_Y6Z86N_30/m2_n23_n255#" "asw_via1_2cut_67/VSUBS"
+merge "asw_via1_2cut_67/VSUBS" "asw_via1_2cut_68/VSUBS"
+merge "asw_via1_2cut_68/VSUBS" "asw_via1_9cut_29/VSUBS"
+merge "asw_via1_9cut_29/VSUBS" "via_Y6Z86N_29/VSUBS"
+merge "via_Y6Z86N_29/VSUBS" "asw_via1_2cut_65/VSUBS"
+merge "asw_via1_2cut_65/VSUBS" "asw_via1_2cut_66/VSUBS"
+merge "asw_via1_2cut_66/VSUBS" "asw_via1_9cut_28/VSUBS"
+merge "asw_via1_9cut_28/VSUBS" "asw_via1_9cut_28/m1_n2249_223#"
+merge "asw_via1_9cut_28/m1_n2249_223#" "via_Y6Z86N_28/VSUBS"
+merge "via_Y6Z86N_28/VSUBS" "via_Y6Z86N_28/m2_n23_n255#"
+merge "via_Y6Z86N_28/m2_n23_n255#" "asw_via1_2cut_63/VSUBS"
+merge "asw_via1_2cut_63/VSUBS" "asw_via1_2cut_64/VSUBS"
+merge "asw_via1_2cut_64/VSUBS" "asw_via1_9cut_27/VSUBS"
+merge "asw_via1_9cut_27/VSUBS" "via_Y6Z86N_27/VSUBS"
+merge "via_Y6Z86N_27/VSUBS" "asw_via1_2cut_61/VSUBS"
+merge "asw_via1_2cut_61/VSUBS" "asw_via1_2cut_62/VSUBS"
+merge "asw_via1_2cut_62/VSUBS" "asw_via1_9cut_26/VSUBS"
+merge "asw_via1_9cut_26/VSUBS" "asw_via1_9cut_26/m1_n2249_223#"
+merge "asw_via1_9cut_26/m1_n2249_223#" "nfet_05v0_5HT2VB_0/a_844_n500#"
+merge "nfet_05v0_5HT2VB_0/a_844_n500#" "nfet_05v0_5HT2VB_0/a_396_n500#"
+merge "nfet_05v0_5HT2VB_0/a_396_n500#" "nfet_05v0_5HT2VB_0/a_n52_n500#"
+merge "nfet_05v0_5HT2VB_0/a_n52_n500#" "via_Y6Z86N_26/VSUBS"
+merge "via_Y6Z86N_26/VSUBS" "via_Y6Z86N_26/m2_n23_n255#"
+merge "via_Y6Z86N_26/m2_n23_n255#" "asw_via1_2cut_59/VSUBS"
+merge "asw_via1_2cut_59/VSUBS" "asw_via1_2cut_60/VSUBS"
+merge "asw_via1_2cut_60/VSUBS" "asw_via1_9cut_25/VSUBS"
+merge "asw_via1_9cut_25/VSUBS" "via_Y6Z86N_25/VSUBS"
+merge "via_Y6Z86N_25/VSUBS" "asw_via1_2cut_57/VSUBS"
+merge "asw_via1_2cut_57/VSUBS" "asw_via1_2cut_58/VSUBS"
+merge "asw_via1_2cut_58/VSUBS" "asw_via1_9cut_24/VSUBS"
+merge "asw_via1_9cut_24/VSUBS" "asw_via1_9cut_24/m1_n2249_223#"
+merge "asw_via1_9cut_24/m1_n2249_223#" "via_Y6Z86N_24/VSUBS"
+merge "via_Y6Z86N_24/VSUBS" "via_Y6Z86N_24/m2_n23_n255#"
+merge "via_Y6Z86N_24/m2_n23_n255#" "asw_via1_2cut_55/VSUBS"
+merge "asw_via1_2cut_55/VSUBS" "asw_via1_2cut_56/VSUBS"
+merge "asw_via1_2cut_56/VSUBS" "asw_via1_9cut_23/VSUBS"
+merge "asw_via1_9cut_23/VSUBS" "via_Y6Z86N_23/VSUBS"
+merge "via_Y6Z86N_23/VSUBS" "asw_via1_2cut_53/VSUBS"
+merge "asw_via1_2cut_53/VSUBS" "asw_via1_2cut_54/VSUBS"
+merge "asw_via1_2cut_54/VSUBS" "asw_via1_9cut_22/VSUBS"
+merge "asw_via1_9cut_22/VSUBS" "asw_via1_9cut_22/m1_n2249_223#"
+merge "asw_via1_9cut_22/m1_n2249_223#" "via_Y6Z86N_22/VSUBS"
+merge "via_Y6Z86N_22/VSUBS" "via_Y6Z86N_22/m2_n23_n255#"
+merge "via_Y6Z86N_22/m2_n23_n255#" "asw_via1_2cut_51/VSUBS"
+merge "asw_via1_2cut_51/VSUBS" "asw_via1_2cut_52/VSUBS"
+merge "asw_via1_2cut_52/VSUBS" "asw_via1_9cut_21/VSUBS"
+merge "asw_via1_9cut_21/VSUBS" "via_Y6Z86N_21/VSUBS"
+merge "via_Y6Z86N_21/VSUBS" "asw_via1_2cut_49/VSUBS"
+merge "asw_via1_2cut_49/VSUBS" "asw_via1_2cut_50/VSUBS"
+merge "asw_via1_2cut_50/VSUBS" "asw_via1_9cut_20/VSUBS"
+merge "asw_via1_9cut_20/VSUBS" "asw_via1_9cut_20/m1_n2249_223#"
+merge "asw_via1_9cut_20/m1_n2249_223#" "via_Y6Z86N_20/VSUBS"
+merge "via_Y6Z86N_20/VSUBS" "via_Y6Z86N_20/m2_n23_n255#"
+merge "via_Y6Z86N_20/m2_n23_n255#" "nfet_05v0_5HT2VB_0/a_n500_n500#"
+merge "nfet_05v0_5HT2VB_0/a_n500_n500#" "nfet_05v0_5HT2VB_0/a_n948_n500#"
+merge "nfet_05v0_5HT2VB_0/a_n948_n500#" "nfet_05v0_5HT2VB_0/a_n1396_n500#"
+merge "nfet_05v0_5HT2VB_0/a_n1396_n500#" "asw_via1_2cut_47/VSUBS"
+merge "asw_via1_2cut_47/VSUBS" "asw_via1_2cut_48/VSUBS"
+merge "asw_via1_2cut_48/VSUBS" "asw_via1_9cut_19/VSUBS"
+merge "asw_via1_9cut_19/VSUBS" "via_Y6Z86N_19/VSUBS"
+merge "via_Y6Z86N_19/VSUBS" "asw_via1_2cut_45/VSUBS"
+merge "asw_via1_2cut_45/VSUBS" "asw_via1_2cut_46/VSUBS"
+merge "asw_via1_2cut_46/VSUBS" "asw_via1_9cut_18/VSUBS"
+merge "asw_via1_9cut_18/VSUBS" "asw_via1_9cut_18/m1_n2249_223#"
+merge "asw_via1_9cut_18/m1_n2249_223#" "via_Y6Z86N_18/VSUBS"
+merge "via_Y6Z86N_18/VSUBS" "via_Y6Z86N_18/m2_n23_n255#"
+merge "via_Y6Z86N_18/m2_n23_n255#" "asw_via1_2cut_43/VSUBS"
+merge "asw_via1_2cut_43/VSUBS" "asw_via1_2cut_44/VSUBS"
+merge "asw_via1_2cut_44/VSUBS" "asw_via1_9cut_17/VSUBS"
+merge "asw_via1_9cut_17/VSUBS" "via_Y6Z86N_17/VSUBS"
+merge "via_Y6Z86N_17/VSUBS" "asw_via1_2cut_41/VSUBS"
+merge "asw_via1_2cut_41/VSUBS" "asw_via1_2cut_42/VSUBS"
+merge "asw_via1_2cut_42/VSUBS" "asw_via1_9cut_16/VSUBS"
+merge "asw_via1_9cut_16/VSUBS" "asw_via1_9cut_16/m1_n2249_223#"
+merge "asw_via1_9cut_16/m1_n2249_223#" "via_Y6Z86N_16/VSUBS"
+merge "via_Y6Z86N_16/VSUBS" "via_Y6Z86N_16/m2_n23_n255#"
+merge "via_Y6Z86N_16/m2_n23_n255#" "asw_via1_2cut_39/VSUBS"
+merge "asw_via1_2cut_39/VSUBS" "asw_via1_2cut_40/VSUBS"
+merge "asw_via1_2cut_40/VSUBS" "asw_via1_9cut_15/VSUBS"
+merge "asw_via1_9cut_15/VSUBS" "via_Y6Z86N_15/VSUBS"
+merge "via_Y6Z86N_15/VSUBS" "asw_via1_2cut_37/VSUBS"
+merge "asw_via1_2cut_37/VSUBS" "asw_via1_2cut_38/VSUBS"
+merge "asw_via1_2cut_38/VSUBS" "asw_via1_9cut_14/VSUBS"
+merge "asw_via1_9cut_14/VSUBS" "asw_via1_9cut_14/m1_n2249_223#"
+merge "asw_via1_9cut_14/m1_n2249_223#" "via_Y6Z86N_14/VSUBS"
+merge "via_Y6Z86N_14/VSUBS" "via_Y6Z86N_14/m2_n23_n255#"
+merge "via_Y6Z86N_14/m2_n23_n255#" "asw_via1_2cut_35/VSUBS"
+merge "asw_via1_2cut_35/VSUBS" "asw_via1_2cut_36/VSUBS"
+merge "asw_via1_2cut_36/VSUBS" "nfet_05v0_5HT2VB_0/a_n1844_n500#"
+merge "nfet_05v0_5HT2VB_0/a_n1844_n500#" "nfet_05v0_5HT2VB_0/a_n2292_n500#"
+merge "nfet_05v0_5HT2VB_0/a_n2292_n500#" "nfet_05v0_5HT2VB_0/a_n2740_n500#"
+merge "nfet_05v0_5HT2VB_0/a_n2740_n500#" "asw_via1_9cut_13/VSUBS"
+merge "asw_via1_9cut_13/VSUBS" "via_Y6Z86N_13/VSUBS"
+merge "via_Y6Z86N_13/VSUBS" "asw_via1_2cut_33/VSUBS"
+merge "asw_via1_2cut_33/VSUBS" "asw_via1_2cut_34/VSUBS"
+merge "asw_via1_2cut_34/VSUBS" "asw_via1_9cut_12/VSUBS"
+merge "asw_via1_9cut_12/VSUBS" "asw_via1_9cut_12/m1_n2249_223#"
+merge "asw_via1_9cut_12/m1_n2249_223#" "via_Y6Z86N_12/VSUBS"
+merge "via_Y6Z86N_12/VSUBS" "via_Y6Z86N_12/m2_n23_n255#"
+merge "via_Y6Z86N_12/m2_n23_n255#" "asw_via1_2cut_31/VSUBS"
+merge "asw_via1_2cut_31/VSUBS" "asw_via1_2cut_32/VSUBS"
+merge "asw_via1_2cut_32/VSUBS" "asw_via1_9cut_11/VSUBS"
+merge "asw_via1_9cut_11/VSUBS" "via_Y6Z86N_11/VSUBS"
+merge "via_Y6Z86N_11/VSUBS" "asw_via1_2cut_29/VSUBS"
+merge "asw_via1_2cut_29/VSUBS" "asw_via1_2cut_30/VSUBS"
+merge "asw_via1_2cut_30/VSUBS" "asw_via1_9cut_10/VSUBS"
+merge "asw_via1_9cut_10/VSUBS" "asw_via1_9cut_10/m1_n2249_223#"
+merge "asw_via1_9cut_10/m1_n2249_223#" "via_Y6Z86N_10/VSUBS"
+merge "via_Y6Z86N_10/VSUBS" "via_Y6Z86N_10/m2_n23_n255#"
+merge "via_Y6Z86N_10/m2_n23_n255#" "asw_via1_2cut_27/VSUBS"
+merge "asw_via1_2cut_27/VSUBS" "asw_via1_2cut_28/VSUBS"
+merge "asw_via1_2cut_28/VSUBS" "asw_via1_9cut_9/VSUBS"
+merge "asw_via1_9cut_9/VSUBS" "via_Y6Z86N_9/VSUBS"
+merge "via_Y6Z86N_9/VSUBS" "asw_via1_2cut_25/VSUBS"
+merge "asw_via1_2cut_25/VSUBS" "asw_via1_2cut_26/VSUBS"
+merge "asw_via1_2cut_26/VSUBS" "asw_via1_9cut_8/VSUBS"
+merge "asw_via1_9cut_8/VSUBS" "asw_via1_9cut_8/m1_n2249_223#"
+merge "asw_via1_9cut_8/m1_n2249_223#" "via_Y6Z86N_8/VSUBS"
+merge "via_Y6Z86N_8/VSUBS" "via_Y6Z86N_8/m2_n23_n255#"
+merge "via_Y6Z86N_8/m2_n23_n255#" "asw_via1_2cut_23/VSUBS"
+merge "asw_via1_2cut_23/VSUBS" "asw_via1_2cut_24/VSUBS"
+merge "asw_via1_2cut_24/VSUBS" "nfet_05v0_5HT2VB_0/a_n3188_n500#"
+merge "nfet_05v0_5HT2VB_0/a_n3188_n500#" "nfet_05v0_5HT2VB_0/a_n3636_n500#"
+merge "nfet_05v0_5HT2VB_0/a_n3636_n500#" "nfet_05v0_5HT2VB_0/a_n4084_n500#"
+merge "nfet_05v0_5HT2VB_0/a_n4084_n500#" "asw_via1_9cut_7/VSUBS"
+merge "asw_via1_9cut_7/VSUBS" "via_Y6Z86N_7/VSUBS"
+merge "via_Y6Z86N_7/VSUBS" "asw_via1_2cut_21/VSUBS"
+merge "asw_via1_2cut_21/VSUBS" "asw_via1_2cut_22/VSUBS"
+merge "asw_via1_2cut_22/VSUBS" "asw_via1_9cut_6/VSUBS"
+merge "asw_via1_9cut_6/VSUBS" "asw_via1_9cut_6/m1_n2249_223#"
+merge "asw_via1_9cut_6/m1_n2249_223#" "via_Y6Z86N_6/VSUBS"
+merge "via_Y6Z86N_6/VSUBS" "via_Y6Z86N_6/m2_n23_n255#"
+merge "via_Y6Z86N_6/m2_n23_n255#" "asw_via1_2cut_19/VSUBS"
+merge "asw_via1_2cut_19/VSUBS" "asw_via1_2cut_20/VSUBS"
+merge "asw_via1_2cut_20/VSUBS" "asw_via1_9cut_5/VSUBS"
+merge "asw_via1_9cut_5/VSUBS" "via_Y6Z86N_5/VSUBS"
+merge "via_Y6Z86N_5/VSUBS" "asw_via1_2cut_17/VSUBS"
+merge "asw_via1_2cut_17/VSUBS" "asw_via1_2cut_18/VSUBS"
+merge "asw_via1_2cut_18/VSUBS" "asw_via1_9cut_4/VSUBS"
+merge "asw_via1_9cut_4/VSUBS" "asw_via1_9cut_4/m1_n2249_223#"
+merge "asw_via1_9cut_4/m1_n2249_223#" "via_Y6Z86N_4/VSUBS"
+merge "via_Y6Z86N_4/VSUBS" "via_Y6Z86N_4/m2_n23_n255#"
+merge "via_Y6Z86N_4/m2_n23_n255#" "asw_via1_2cut_10/VSUBS"
+merge "asw_via1_2cut_10/VSUBS" "asw_via1_2cut_16/VSUBS"
+merge "asw_via1_2cut_16/VSUBS" "asw_via1_9cut_3/VSUBS"
+merge "asw_via1_9cut_3/VSUBS" "via_Y6Z86N_3/VSUBS"
+merge "via_Y6Z86N_3/VSUBS" "asw_via1_2cut_9/VSUBS"
+merge "asw_via1_2cut_9/VSUBS" "asw_via1_2cut_15/VSUBS"
+merge "asw_via1_2cut_15/VSUBS" "asw_via1_9cut_2/VSUBS"
+merge "asw_via1_9cut_2/VSUBS" "asw_via1_9cut_2/m1_n2249_223#"
+merge "asw_via1_9cut_2/m1_n2249_223#" "via_Y6Z86N_2/VSUBS"
+merge "via_Y6Z86N_2/VSUBS" "via_Y6Z86N_2/m2_n23_n255#"
+merge "via_Y6Z86N_2/m2_n23_n255#" "asw_via1_2cut_8/VSUBS"
+merge "asw_via1_2cut_8/VSUBS" "asw_via1_2cut_14/VSUBS"
+merge "asw_via1_2cut_14/VSUBS" "asw_via1_9cut_1/VSUBS"
+merge "asw_via1_9cut_1/VSUBS" "nfet_05v0_5HT2VB_0/VSUBS"
+merge "nfet_05v0_5HT2VB_0/VSUBS" "nfet_05v0_5HT2VB_0/a_n4516_n500#"
+merge "nfet_05v0_5HT2VB_0/a_n4516_n500#" "via_Y6Z86N_1/VSUBS"
+merge "via_Y6Z86N_1/VSUBS" "asw_via1_2cut_7/VSUBS"
+merge "asw_via1_2cut_7/VSUBS" "asw_via1_2cut_13/VSUBS"
+merge "asw_via1_2cut_13/VSUBS" "asw_via1_9cut_0/VSUBS"
+merge "asw_via1_9cut_0/VSUBS" "asw_via1_9cut_0/m1_n2249_223#"
+merge "asw_via1_9cut_0/m1_n2249_223#" "via_Y6Z86N_0/VSUBS"
+merge "via_Y6Z86N_0/VSUBS" "via_Y6Z86N_0/m2_n23_n255#"
+merge "via_Y6Z86N_0/m2_n23_n255#" "asw_via1_3cut_3/VSUBS"
+merge "asw_via1_3cut_3/VSUBS" "via_Y6ZD6N_4/VSUBS"
+merge "via_Y6ZD6N_4/VSUBS" "nfet_05v0_C5JAWQ_0/VSUBS"
+merge "nfet_05v0_C5JAWQ_0/VSUBS" "nfet_05v0_C5JAWQ_0/a_36_n200#"
+merge "nfet_05v0_C5JAWQ_0/a_36_n200#" "nfet_05v0_C5JAWQ_0/a_n332_n200#"
+merge "nfet_05v0_C5JAWQ_0/a_n332_n200#" "asw_via1_2cut_6/VSUBS"
+merge "asw_via1_2cut_6/VSUBS" "asw_via1_2cut_12/VSUBS"
+merge "asw_via1_2cut_12/VSUBS" "asw_via1_3cut_1/VSUBS"
+merge "asw_via1_3cut_1/VSUBS" "asw_via1_3cut_2/VSUBS"
+merge "asw_via1_3cut_2/VSUBS" "asw_via1_3cut_2/m1_14784_3211#"
+merge "asw_via1_3cut_2/m1_14784_3211#" "via_Y6Z2DQ_2/VSUBS"
+merge "via_Y6Z2DQ_2/VSUBS" "via_Y6ZD6N_1/VSUBS"
+merge "via_Y6ZD6N_1/VSUBS" "via_Y6ZD6N_1/m2_n23_n128#"
+merge "via_Y6ZD6N_1/m2_n23_n128#" "via_Y6ZD6N_3/VSUBS"
+merge "via_Y6ZD6N_3/VSUBS" "asw_via1_2cut_5/VSUBS"
+merge "asw_via1_2cut_5/VSUBS" "asw_via1_2cut_11/VSUBS"
+merge "asw_via1_2cut_11/VSUBS" "asw_via1_3cut_0/VSUBS"
+merge "asw_via1_3cut_0/VSUBS" "asw_via1_3cut_0/m1_14784_3211#"
+merge "asw_via1_3cut_0/m1_14784_3211#" "via_Y2RFW7_1/VSUBS"
+merge "via_Y2RFW7_1/VSUBS" "via_Y2RFW7_1/m1_n35_n522#"
+merge "via_Y2RFW7_1/m1_n35_n522#" "via_Y6ZD6N_0/m2_n23_n128#"
+merge "via_Y6ZD6N_0/m2_n23_n128#" "vss"
+merge "vss" "via_Y6Z2DQ_0/VSUBS"
+merge "via_Y6Z2DQ_0/VSUBS" "via_Y6ZD6N_0/VSUBS"
+merge "via_Y6ZD6N_0/VSUBS" "a_n1377_n302#"
+merge "asw_via1_2cut_104/m1_12431_3242#" "asw_via1_2cut_102/m1_12431_3242#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "asw_via1_2cut_102/m1_12431_3242#" "asw_via1_2cut_100/m1_12431_3242#"
+merge "asw_via1_2cut_100/m1_12431_3242#" "asw_via1_2cut_98/m1_12431_3242#"
+merge "asw_via1_2cut_98/m1_12431_3242#" "asw_via1_2cut_96/m1_12431_3242#"
+merge "asw_via1_2cut_96/m1_12431_3242#" "asw_via1_2cut_94/m1_12431_3242#"
+merge "asw_via1_2cut_94/m1_12431_3242#" "asw_via1_2cut_103/m1_12431_3242#"
+merge "asw_via1_2cut_103/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_n2860_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_n2860_n1092#" "asw_via1_2cut_101/m1_12431_3242#"
+merge "asw_via1_2cut_101/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_n3084_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_n3084_n1092#" "asw_via1_2cut_99/m1_12431_3242#"
+merge "asw_via1_2cut_99/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_n3308_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_n3308_n1092#" "asw_via1_2cut_97/m1_12431_3242#"
+merge "asw_via1_2cut_97/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_n3532_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_n3532_n1092#" "asw_via1_2cut_95/m1_12431_3242#"
+merge "asw_via1_2cut_95/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_n3756_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_n3756_n1092#" "asw_via1_2cut_93/m1_12431_3242#"
+merge "asw_via1_2cut_93/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_n3980_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_n3980_n1092#" "asw_via1_16cut_1/m1_n2211_2537#"
+merge "asw_via1_16cut_1/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_n4308_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_n4308_n1000#" "via_Y6ZD6N_9/m2_n23_n128#"
+merge "via_Y6ZD6N_9/m2_n23_n128#" "via_Y6ZD6N_2/m2_n23_n128#"
+merge "via_Y6ZD6N_2/m2_n23_n128#" "via_Y6ZD6N_8/m2_n23_n128#"
+merge "via_Y6ZD6N_8/m2_n23_n128#" "via_Y2RFX7_1/m2_n23_n531#"
+merge "via_Y2RFX7_1/m2_n23_n531#" "nfet_05v0_5HT2VB_0/a_n4308_n500#"
+merge "nfet_05v0_5HT2VB_0/a_n4308_n500#" "asw_via1_9cut_1/m1_n2249_223#"
+merge "asw_via1_9cut_1/m1_n2249_223#" "via_Y6Z86N_1/m2_n23_n255#"
+merge "via_Y6Z86N_1/m2_n23_n255#" "m3_n171_480#"
+merge "m3_n171_480#" "nfet_05v0_5HT2VB_0/a_n2860_n592#"
+merge "nfet_05v0_5HT2VB_0/a_n2860_n592#" "asw_via1_2cut_23/m1_12431_3242#"
+merge "asw_via1_2cut_23/m1_12431_3242#" "asw_via1_2cut_24/m1_12431_3242#"
+merge "asw_via1_2cut_24/m1_12431_3242#" "nfet_05v0_5HT2VB_0/a_n3084_n592#"
+merge "nfet_05v0_5HT2VB_0/a_n3084_n592#" "nfet_05v0_5HT2VB_0/a_n3308_n592#"
+merge "nfet_05v0_5HT2VB_0/a_n3308_n592#" "nfet_05v0_5HT2VB_0/a_n3532_n592#"
+merge "nfet_05v0_5HT2VB_0/a_n3532_n592#" "nfet_05v0_5HT2VB_0/a_n3756_n592#"
+merge "nfet_05v0_5HT2VB_0/a_n3756_n592#" "nfet_05v0_5HT2VB_0/a_n3980_n592#"
+merge "nfet_05v0_5HT2VB_0/a_n3980_n592#" "asw_via1_2cut_21/m1_12431_3242#"
+merge "asw_via1_2cut_21/m1_12431_3242#" "asw_via1_2cut_22/m1_12431_3242#"
+merge "asw_via1_2cut_22/m1_12431_3242#" "asw_via1_2cut_19/m1_12431_3242#"
+merge "asw_via1_2cut_19/m1_12431_3242#" "asw_via1_2cut_20/m1_12431_3242#"
+merge "asw_via1_2cut_20/m1_12431_3242#" "asw_via1_2cut_17/m1_12431_3242#"
+merge "asw_via1_2cut_17/m1_12431_3242#" "asw_via1_2cut_18/m1_12431_3242#"
+merge "asw_via1_2cut_18/m1_12431_3242#" "asw_via1_2cut_10/m1_12431_3242#"
+merge "asw_via1_2cut_10/m1_12431_3242#" "asw_via1_2cut_16/m1_12431_3242#"
+merge "asw_via1_2cut_16/m1_12431_3242#" "asw_via1_2cut_9/m1_12431_3242#"
+merge "asw_via1_2cut_9/m1_12431_3242#" "asw_via1_2cut_15/m1_12431_3242#"
+merge "asw_via1_2cut_15/m1_12431_3242#" "m2_166_1542#"
+merge "asw_via1_2cut_92/m1_12431_3242#" "asw_via1_2cut_90/m1_12431_3242#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "asw_via1_2cut_90/m1_12431_3242#" "asw_via1_2cut_2/m1_12431_3242#"
+merge "asw_via1_2cut_2/m1_12431_3242#" "pfet_05v0_KB9L9L_0/a_152_n26#"
+merge "pfet_05v0_KB9L9L_0/a_152_n26#" "m1_n564_2310#"
+merge "m1_n564_2310#" "asw_via1_2cut_91/m1_12431_3242#"
+merge "asw_via1_2cut_91/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_n4204_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_n4204_n1092#" "asw_via1_2cut_89/m1_12431_3242#"
+merge "asw_via1_2cut_89/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_n4428_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_n4428_n1092#" "via_Y6H96N_1/m2_n23_n199#"
+merge "via_Y6H96N_1/m2_n23_n199#" "via_Y6ZD6N_7/m2_n23_n128#"
+merge "via_Y6ZD6N_7/m2_n23_n128#" "nfet_05v0_5HT2VB_0/a_n4204_n592#"
+merge "nfet_05v0_5HT2VB_0/a_n4204_n592#" "asw_via1_2cut_8/m1_12431_3242#"
+merge "asw_via1_2cut_8/m1_12431_3242#" "asw_via1_2cut_14/m1_12431_3242#"
+merge "asw_via1_2cut_14/m1_12431_3242#" "nfet_05v0_5HT2VB_0/a_n4428_n592#"
+merge "nfet_05v0_5HT2VB_0/a_n4428_n592#" "asw_via1_2cut_7/m1_12431_3242#"
+merge "asw_via1_2cut_7/m1_12431_3242#" "asw_via1_2cut_13/m1_12431_3242#"
+merge "asw_via1_2cut_13/m1_12431_3242#" "m2_n260_n124#"
+merge "m2_n260_n124#" "via_Y6ZD6N_6/m2_n23_n128#"
+merge "via_Y6ZD6N_6/m2_n23_n128#" "pfet_05v0_KB9L9L_0/a_n152_n118#"
+merge "pfet_05v0_KB9L9L_0/a_n152_n118#" "asw_via1_2cut_3/m1_12431_3242#"
+merge "asw_via1_2cut_3/m1_12431_3242#" "m2_n897_2043#"
+merge "m2_n897_2043#" "asw_via1_3cut_3/m1_14784_3211#"
+merge "asw_via1_3cut_3/m1_14784_3211#" "nfet_05v0_C5JAWQ_0/a_244_n200#"
+merge "nfet_05v0_C5JAWQ_0/a_244_n200#" "via_Y6ZD6N_4/m2_n23_n128#"
+merge "via_Y6ZD6N_4/m2_n23_n128#" "m3_n876_2034#"
+merge "asw_via1_16cut_39/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_4204_n1000#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "pfet_06v0_2T3SUY_0/a_4204_n1000#" "via_Y2RFX7_38/m2_n23_n531#"
+merge "via_Y2RFX7_38/m2_n23_n531#" "asw_via1_16cut_37/m1_n2211_2537#"
+merge "asw_via1_16cut_37/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_3756_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_3756_n1000#" "via_Y2RFX7_36/m2_n23_n531#"
+merge "via_Y2RFX7_36/m2_n23_n531#" "asw_via1_16cut_35/m1_n2211_2537#"
+merge "asw_via1_16cut_35/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_3308_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_3308_n1000#" "via_Y2RFX7_34/m2_n23_n531#"
+merge "via_Y2RFX7_34/m2_n23_n531#" "asw_via1_16cut_33/m1_n2211_2537#"
+merge "asw_via1_16cut_33/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_2860_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_2860_n1000#" "via_Y2RFX7_32/m2_n23_n531#"
+merge "via_Y2RFX7_32/m2_n23_n531#" "asw_via1_16cut_31/m1_n2211_2537#"
+merge "asw_via1_16cut_31/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_2412_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_2412_n1000#" "via_Y2RFX7_30/m2_n23_n531#"
+merge "via_Y2RFX7_30/m2_n23_n531#" "asw_via1_16cut_29/m1_n2211_2537#"
+merge "asw_via1_16cut_29/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_1964_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_1964_n1000#" "via_Y2RFX7_28/m2_n23_n531#"
+merge "via_Y2RFX7_28/m2_n23_n531#" "asw_via1_16cut_27/m1_n2211_2537#"
+merge "asw_via1_16cut_27/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_1516_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_1516_n1000#" "via_Y2RFX7_26/m2_n23_n531#"
+merge "via_Y2RFX7_26/m2_n23_n531#" "asw_via1_16cut_25/m1_n2211_2537#"
+merge "asw_via1_16cut_25/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_1068_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_1068_n1000#" "via_Y2RFX7_24/m2_n23_n531#"
+merge "via_Y2RFX7_24/m2_n23_n531#" "nfet_05v0_5HT2VB_0/a_4204_n500#"
+merge "nfet_05v0_5HT2VB_0/a_4204_n500#" "asw_via1_9cut_39/m1_n2249_223#"
+merge "asw_via1_9cut_39/m1_n2249_223#" "via_Y6Z86N_40/m2_n23_n255#"
+merge "via_Y6Z86N_40/m2_n23_n255#" "nfet_05v0_5HT2VB_0/a_3756_n500#"
+merge "nfet_05v0_5HT2VB_0/a_3756_n500#" "nfet_05v0_5HT2VB_0/a_3308_n500#"
+merge "nfet_05v0_5HT2VB_0/a_3308_n500#" "nfet_05v0_5HT2VB_0/a_2860_n500#"
+merge "nfet_05v0_5HT2VB_0/a_2860_n500#" "asw_via1_9cut_37/m1_n2249_223#"
+merge "asw_via1_9cut_37/m1_n2249_223#" "via_Y6Z86N_37/m2_n23_n255#"
+merge "via_Y6Z86N_37/m2_n23_n255#" "asw_via1_9cut_35/m1_n2249_223#"
+merge "asw_via1_9cut_35/m1_n2249_223#" "via_Y6Z86N_35/m2_n23_n255#"
+merge "via_Y6Z86N_35/m2_n23_n255#" "asw_via1_9cut_33/m1_n2249_223#"
+merge "asw_via1_9cut_33/m1_n2249_223#" "via_Y6Z86N_33/m2_n23_n255#"
+merge "via_Y6Z86N_33/m2_n23_n255#" "nfet_05v0_5HT2VB_0/a_2412_n500#"
+merge "nfet_05v0_5HT2VB_0/a_2412_n500#" "nfet_05v0_5HT2VB_0/a_1964_n500#"
+merge "nfet_05v0_5HT2VB_0/a_1964_n500#" "nfet_05v0_5HT2VB_0/a_1516_n500#"
+merge "nfet_05v0_5HT2VB_0/a_1516_n500#" "asw_via1_9cut_31/m1_n2249_223#"
+merge "asw_via1_9cut_31/m1_n2249_223#" "via_Y6Z86N_31/m2_n23_n255#"
+merge "via_Y6Z86N_31/m2_n23_n255#" "asw_via1_9cut_29/m1_n2249_223#"
+merge "asw_via1_9cut_29/m1_n2249_223#" "via_Y6Z86N_29/m2_n23_n255#"
+merge "via_Y6Z86N_29/m2_n23_n255#" "asw_via1_9cut_27/m1_n2249_223#"
+merge "asw_via1_9cut_27/m1_n2249_223#" "via_Y6Z86N_27/m2_n23_n255#"
+merge "via_Y6Z86N_27/m2_n23_n255#" "nfet_05v0_5HT2VB_0/a_1068_n500#"
+merge "nfet_05v0_5HT2VB_0/a_1068_n500#" "asw_via1_9cut_25/m1_n2249_223#"
+merge "asw_via1_9cut_25/m1_n2249_223#" "via_Y6Z86N_25/m2_n23_n255#"
+merge "via_Y6Z86N_25/m2_n23_n255#" "out"
+merge "asw_via1_2cut_168/m1_12431_3242#" "asw_via1_2cut_166/m1_12431_3242#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "asw_via1_2cut_166/m1_12431_3242#" "asw_via1_2cut_164/m1_12431_3242#"
+merge "asw_via1_2cut_164/m1_12431_3242#" "asw_via1_2cut_162/m1_12431_3242#"
+merge "asw_via1_2cut_162/m1_12431_3242#" "asw_via1_2cut_160/m1_12431_3242#"
+merge "asw_via1_2cut_160/m1_12431_3242#" "asw_via1_2cut_158/m1_12431_3242#"
+merge "asw_via1_2cut_158/m1_12431_3242#" "asw_via1_2cut_156/m1_12431_3242#"
+merge "asw_via1_2cut_156/m1_12431_3242#" "asw_via1_2cut_154/m1_12431_3242#"
+merge "asw_via1_2cut_154/m1_12431_3242#" "asw_via1_2cut_152/m1_12431_3242#"
+merge "asw_via1_2cut_152/m1_12431_3242#" "asw_via1_2cut_150/m1_12431_3242#"
+merge "asw_via1_2cut_150/m1_12431_3242#" "asw_via1_2cut_148/m1_12431_3242#"
+merge "asw_via1_2cut_148/m1_12431_3242#" "asw_via1_2cut_146/m1_12431_3242#"
+merge "asw_via1_2cut_146/m1_12431_3242#" "asw_via1_2cut_144/m1_12431_3242#"
+merge "asw_via1_2cut_144/m1_12431_3242#" "asw_via1_2cut_142/m1_12431_3242#"
+merge "asw_via1_2cut_142/m1_12431_3242#" "asw_via1_2cut_140/m1_12431_3242#"
+merge "asw_via1_2cut_140/m1_12431_3242#" "asw_via1_2cut_138/m1_12431_3242#"
+merge "asw_via1_2cut_138/m1_12431_3242#" "asw_via1_2cut_167/m1_12431_3242#"
+merge "asw_via1_2cut_167/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_4308_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_4308_n1092#" "asw_via1_2cut_165/m1_12431_3242#"
+merge "asw_via1_2cut_165/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_4084_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_4084_n1092#" "asw_via1_2cut_163/m1_12431_3242#"
+merge "asw_via1_2cut_163/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_3860_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_3860_n1092#" "asw_via1_2cut_161/m1_12431_3242#"
+merge "asw_via1_2cut_161/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_3636_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_3636_n1092#" "asw_via1_2cut_159/m1_12431_3242#"
+merge "asw_via1_2cut_159/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_3412_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_3412_n1092#" "asw_via1_2cut_157/m1_12431_3242#"
+merge "asw_via1_2cut_157/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_3188_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_3188_n1092#" "asw_via1_2cut_155/m1_12431_3242#"
+merge "asw_via1_2cut_155/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_2964_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_2964_n1092#" "asw_via1_2cut_153/m1_12431_3242#"
+merge "asw_via1_2cut_153/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_2740_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_2740_n1092#" "via_Y6ZD6N_23/m2_n23_n128#"
+merge "via_Y6ZD6N_23/m2_n23_n128#" "via_Y6ZD6N_22/m2_n23_n128#"
+merge "via_Y6ZD6N_22/m2_n23_n128#" "asw_via1_2cut_151/m1_12431_3242#"
+merge "asw_via1_2cut_151/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_2516_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_2516_n1092#" "asw_via1_2cut_149/m1_12431_3242#"
+merge "asw_via1_2cut_149/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_2292_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_2292_n1092#" "asw_via1_2cut_147/m1_12431_3242#"
+merge "asw_via1_2cut_147/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_2068_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_2068_n1092#" "asw_via1_2cut_145/m1_12431_3242#"
+merge "asw_via1_2cut_145/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_1844_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_1844_n1092#" "asw_via1_2cut_143/m1_12431_3242#"
+merge "asw_via1_2cut_143/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_1620_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_1620_n1092#" "asw_via1_2cut_141/m1_12431_3242#"
+merge "asw_via1_2cut_141/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_1396_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_1396_n1092#" "via_Y6ZD6N_21/m2_n23_n128#"
+merge "via_Y6ZD6N_21/m2_n23_n128#" "via_Y6ZD6N_20/m2_n23_n128#"
+merge "via_Y6ZD6N_20/m2_n23_n128#" "via_Y6ZD6N_17/m2_n23_n128#"
+merge "via_Y6ZD6N_17/m2_n23_n128#" "asw_via1_2cut_139/m1_12431_3242#"
+merge "asw_via1_2cut_139/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_1172_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_1172_n1092#" "asw_via1_2cut_137/m1_12431_3242#"
+merge "asw_via1_2cut_137/m1_12431_3242#" "pfet_06v0_2T3SUY_0/a_948_n1092#"
+merge "pfet_06v0_2T3SUY_0/a_948_n1092#" "asw_via1_16cut_23/m1_n2211_2537#"
+merge "asw_via1_16cut_23/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_620_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_620_n1000#" "via_Y2RFX7_22/m2_n23_n531#"
+merge "via_Y2RFX7_22/m2_n23_n531#" "asw_via1_16cut_21/m1_n2211_2537#"
+merge "asw_via1_16cut_21/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_172_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_172_n1000#" "via_Y2RFX7_20/m2_n23_n531#"
+merge "via_Y2RFX7_20/m2_n23_n531#" "via_Y6ZD6N_19/m2_n23_n128#"
+merge "via_Y6ZD6N_19/m2_n23_n128#" "asw_via1_16cut_19/m1_n2211_2537#"
+merge "asw_via1_16cut_19/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_n276_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_n276_n1000#" "via_Y2RFX7_18/m2_n23_n531#"
+merge "via_Y2RFX7_18/m2_n23_n531#" "asw_via1_16cut_17/m1_n2211_2537#"
+merge "asw_via1_16cut_17/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_n724_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_n724_n1000#" "via_Y2RFX7_16/m2_n23_n531#"
+merge "via_Y2RFX7_16/m2_n23_n531#" "asw_via1_16cut_15/m1_n2211_2537#"
+merge "asw_via1_16cut_15/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_n1172_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_n1172_n1000#" "via_Y2RFX7_14/m2_n23_n531#"
+merge "via_Y2RFX7_14/m2_n23_n531#" "asw_via1_16cut_13/m1_n2211_2537#"
+merge "asw_via1_16cut_13/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_n1620_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_n1620_n1000#" "via_Y2RFX7_12/m2_n23_n531#"
+merge "via_Y2RFX7_12/m2_n23_n531#" "asw_via1_16cut_11/m1_n2211_2537#"
+merge "asw_via1_16cut_11/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_n2068_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_n2068_n1000#" "via_Y2RFX7_10/m2_n23_n531#"
+merge "via_Y2RFX7_10/m2_n23_n531#" "asw_via1_16cut_9/m1_n2211_2537#"
+merge "asw_via1_16cut_9/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_n2516_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_n2516_n1000#" "via_Y2RFX7_8/m2_n23_n531#"
+merge "via_Y2RFX7_8/m2_n23_n531#" "nfet_05v0_5HT2VB_0/a_620_n500#"
+merge "nfet_05v0_5HT2VB_0/a_620_n500#" "nfet_05v0_5HT2VB_0/a_172_n500#"
+merge "nfet_05v0_5HT2VB_0/a_172_n500#" "asw_via1_9cut_23/m1_n2249_223#"
+merge "asw_via1_9cut_23/m1_n2249_223#" "via_Y6Z86N_23/m2_n23_n255#"
+merge "via_Y6Z86N_23/m2_n23_n255#" "asw_via1_9cut_21/m1_n2249_223#"
+merge "asw_via1_9cut_21/m1_n2249_223#" "via_Y6Z86N_21/m2_n23_n255#"
+merge "via_Y6Z86N_21/m2_n23_n255#" "nfet_05v0_5HT2VB_0/a_n276_n500#"
+merge "nfet_05v0_5HT2VB_0/a_n276_n500#" "nfet_05v0_5HT2VB_0/a_n724_n500#"
+merge "nfet_05v0_5HT2VB_0/a_n724_n500#" "nfet_05v0_5HT2VB_0/a_n1172_n500#"
+merge "nfet_05v0_5HT2VB_0/a_n1172_n500#" "asw_via1_9cut_19/m1_n2249_223#"
+merge "asw_via1_9cut_19/m1_n2249_223#" "via_Y6Z86N_19/m2_n23_n255#"
+merge "via_Y6Z86N_19/m2_n23_n255#" "asw_via1_9cut_17/m1_n2249_223#"
+merge "asw_via1_9cut_17/m1_n2249_223#" "via_Y6Z86N_17/m2_n23_n255#"
+merge "via_Y6Z86N_17/m2_n23_n255#" "asw_via1_9cut_15/m1_n2249_223#"
+merge "asw_via1_9cut_15/m1_n2249_223#" "via_Y6Z86N_15/m2_n23_n255#"
+merge "via_Y6Z86N_15/m2_n23_n255#" "nfet_05v0_5HT2VB_0/a_n1620_n500#"
+merge "nfet_05v0_5HT2VB_0/a_n1620_n500#" "nfet_05v0_5HT2VB_0/a_n2068_n500#"
+merge "nfet_05v0_5HT2VB_0/a_n2068_n500#" "nfet_05v0_5HT2VB_0/a_n2516_n500#"
+merge "nfet_05v0_5HT2VB_0/a_n2516_n500#" "asw_via1_9cut_13/m1_n2249_223#"
+merge "asw_via1_9cut_13/m1_n2249_223#" "via_Y6Z86N_13/m2_n23_n255#"
+merge "via_Y6Z86N_13/m2_n23_n255#" "asw_via1_9cut_11/m1_n2249_223#"
+merge "asw_via1_9cut_11/m1_n2249_223#" "via_Y6Z86N_11/m2_n23_n255#"
+merge "via_Y6Z86N_11/m2_n23_n255#" "asw_via1_9cut_9/m1_n2249_223#"
+merge "asw_via1_9cut_9/m1_n2249_223#" "via_Y6Z86N_9/m2_n23_n255#"
+merge "via_Y6Z86N_9/m2_n23_n255#" "outn"
+merge "outn" "nfet_05v0_5HT2VB_0/a_4308_n592#"
+merge "nfet_05v0_5HT2VB_0/a_4308_n592#" "nfet_05v0_5HT2VB_0/a_4084_n592#"
+merge "nfet_05v0_5HT2VB_0/a_4084_n592#" "asw_via1_2cut_87/m1_12431_3242#"
+merge "asw_via1_2cut_87/m1_12431_3242#" "asw_via1_2cut_88/m1_12431_3242#"
+merge "asw_via1_2cut_88/m1_12431_3242#" "asw_via1_2cut_85/m1_12431_3242#"
+merge "asw_via1_2cut_85/m1_12431_3242#" "asw_via1_2cut_86/m1_12431_3242#"
+merge "asw_via1_2cut_86/m1_12431_3242#" "nfet_05v0_5HT2VB_0/a_3860_n592#"
+merge "nfet_05v0_5HT2VB_0/a_3860_n592#" "nfet_05v0_5HT2VB_0/a_3636_n592#"
+merge "nfet_05v0_5HT2VB_0/a_3636_n592#" "nfet_05v0_5HT2VB_0/a_3412_n592#"
+merge "nfet_05v0_5HT2VB_0/a_3412_n592#" "nfet_05v0_5HT2VB_0/a_3188_n592#"
+merge "nfet_05v0_5HT2VB_0/a_3188_n592#" "nfet_05v0_5HT2VB_0/a_2964_n592#"
+merge "nfet_05v0_5HT2VB_0/a_2964_n592#" "nfet_05v0_5HT2VB_0/a_2740_n592#"
+merge "nfet_05v0_5HT2VB_0/a_2740_n592#" "asw_via1_2cut_83/m1_12431_3242#"
+merge "asw_via1_2cut_83/m1_12431_3242#" "asw_via1_2cut_84/m1_12431_3242#"
+merge "asw_via1_2cut_84/m1_12431_3242#" "asw_via1_2cut_81/m1_12431_3242#"
+merge "asw_via1_2cut_81/m1_12431_3242#" "asw_via1_2cut_82/m1_12431_3242#"
+merge "asw_via1_2cut_82/m1_12431_3242#" "asw_via1_2cut_79/m1_12431_3242#"
+merge "asw_via1_2cut_79/m1_12431_3242#" "asw_via1_2cut_80/m1_12431_3242#"
+merge "asw_via1_2cut_80/m1_12431_3242#" "asw_via1_2cut_77/m1_12431_3242#"
+merge "asw_via1_2cut_77/m1_12431_3242#" "asw_via1_2cut_78/m1_12431_3242#"
+merge "asw_via1_2cut_78/m1_12431_3242#" "asw_via1_2cut_75/m1_12431_3242#"
+merge "asw_via1_2cut_75/m1_12431_3242#" "asw_via1_2cut_76/m1_12431_3242#"
+merge "asw_via1_2cut_76/m1_12431_3242#" "asw_via1_2cut_73/m1_12431_3242#"
+merge "asw_via1_2cut_73/m1_12431_3242#" "asw_via1_2cut_74/m1_12431_3242#"
+merge "asw_via1_2cut_74/m1_12431_3242#" "nfet_05v0_5HT2VB_0/a_2516_n592#"
+merge "nfet_05v0_5HT2VB_0/a_2516_n592#" "nfet_05v0_5HT2VB_0/a_2292_n592#"
+merge "nfet_05v0_5HT2VB_0/a_2292_n592#" "nfet_05v0_5HT2VB_0/a_2068_n592#"
+merge "nfet_05v0_5HT2VB_0/a_2068_n592#" "nfet_05v0_5HT2VB_0/a_1844_n592#"
+merge "nfet_05v0_5HT2VB_0/a_1844_n592#" "nfet_05v0_5HT2VB_0/a_1620_n592#"
+merge "nfet_05v0_5HT2VB_0/a_1620_n592#" "nfet_05v0_5HT2VB_0/a_1396_n592#"
+merge "nfet_05v0_5HT2VB_0/a_1396_n592#" "asw_via1_2cut_71/m1_12431_3242#"
+merge "asw_via1_2cut_71/m1_12431_3242#" "asw_via1_2cut_72/m1_12431_3242#"
+merge "asw_via1_2cut_72/m1_12431_3242#" "asw_via1_2cut_69/m1_12431_3242#"
+merge "asw_via1_2cut_69/m1_12431_3242#" "asw_via1_2cut_70/m1_12431_3242#"
+merge "asw_via1_2cut_70/m1_12431_3242#" "asw_via1_2cut_67/m1_12431_3242#"
+merge "asw_via1_2cut_67/m1_12431_3242#" "asw_via1_2cut_68/m1_12431_3242#"
+merge "asw_via1_2cut_68/m1_12431_3242#" "asw_via1_2cut_65/m1_12431_3242#"
+merge "asw_via1_2cut_65/m1_12431_3242#" "asw_via1_2cut_66/m1_12431_3242#"
+merge "asw_via1_2cut_66/m1_12431_3242#" "asw_via1_2cut_63/m1_12431_3242#"
+merge "asw_via1_2cut_63/m1_12431_3242#" "asw_via1_2cut_64/m1_12431_3242#"
+merge "asw_via1_2cut_64/m1_12431_3242#" "asw_via1_2cut_61/m1_12431_3242#"
+merge "asw_via1_2cut_61/m1_12431_3242#" "asw_via1_2cut_62/m1_12431_3242#"
+merge "asw_via1_2cut_62/m1_12431_3242#" "nfet_05v0_5HT2VB_0/a_1172_n592#"
+merge "nfet_05v0_5HT2VB_0/a_1172_n592#" "nfet_05v0_5HT2VB_0/a_948_n592#"
+merge "nfet_05v0_5HT2VB_0/a_948_n592#" "asw_via1_2cut_59/m1_12431_3242#"
+merge "asw_via1_2cut_59/m1_12431_3242#" "asw_via1_2cut_60/m1_12431_3242#"
+merge "asw_via1_2cut_60/m1_12431_3242#" "asw_via1_2cut_57/m1_12431_3242#"
+merge "asw_via1_2cut_57/m1_12431_3242#" "asw_via1_2cut_58/m1_12431_3242#"
+merge "asw_via1_2cut_58/m1_12431_3242#" "m2_5099_1554#"
+merge "via_Y2RFW7_3/m1_n35_n522#" "asw_via1_16cut_40/m1_n2211_2537#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "asw_via1_16cut_40/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_4428_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_4428_n1000#" "via_Y2RFX7_40/m2_n23_n531#"
+merge "via_Y2RFX7_40/m2_n23_n531#" "asw_via1_16cut_38/m1_n2211_2537#"
+merge "asw_via1_16cut_38/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_3980_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_3980_n1000#" "via_Y2RFX7_39/m2_n23_n531#"
+merge "via_Y2RFX7_39/m2_n23_n531#" "asw_via1_16cut_36/m1_n2211_2537#"
+merge "asw_via1_16cut_36/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_3532_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_3532_n1000#" "via_Y2RFX7_37/m2_n23_n531#"
+merge "via_Y2RFX7_37/m2_n23_n531#" "asw_via1_16cut_34/m1_n2211_2537#"
+merge "asw_via1_16cut_34/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_3084_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_3084_n1000#" "via_Y2RFX7_35/m2_n23_n531#"
+merge "via_Y2RFX7_35/m2_n23_n531#" "asw_via1_16cut_32/m1_n2211_2537#"
+merge "asw_via1_16cut_32/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_2636_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_2636_n1000#" "via_Y2RFX7_33/m2_n23_n531#"
+merge "via_Y2RFX7_33/m2_n23_n531#" "asw_via1_16cut_30/m1_n2211_2537#"
+merge "asw_via1_16cut_30/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_2188_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_2188_n1000#" "via_Y2RFX7_31/m2_n23_n531#"
+merge "via_Y2RFX7_31/m2_n23_n531#" "asw_via1_16cut_28/m1_n2211_2537#"
+merge "asw_via1_16cut_28/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_1740_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_1740_n1000#" "via_Y2RFX7_29/m2_n23_n531#"
+merge "via_Y2RFX7_29/m2_n23_n531#" "asw_via1_16cut_26/m1_n2211_2537#"
+merge "asw_via1_16cut_26/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_1292_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_1292_n1000#" "via_Y2RFX7_27/m2_n23_n531#"
+merge "via_Y2RFX7_27/m2_n23_n531#" "asw_via1_16cut_24/m1_n2211_2537#"
+merge "asw_via1_16cut_24/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_844_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_844_n1000#" "via_Y2RFX7_25/m2_n23_n531#"
+merge "via_Y2RFX7_25/m2_n23_n531#" "asw_via1_16cut_22/m1_n2211_2537#"
+merge "asw_via1_16cut_22/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_396_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_396_n1000#" "via_Y2RFX7_23/m2_n23_n531#"
+merge "via_Y2RFX7_23/m2_n23_n531#" "asw_via1_16cut_20/m1_n2211_2537#"
+merge "asw_via1_16cut_20/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_n52_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_n52_n1000#" "via_Y2RFX7_21/m2_n23_n531#"
+merge "via_Y2RFX7_21/m2_n23_n531#" "asw_via1_16cut_18/m1_n2211_2537#"
+merge "asw_via1_16cut_18/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_n500_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_n500_n1000#" "via_Y2RFX7_19/m2_n23_n531#"
+merge "via_Y2RFX7_19/m2_n23_n531#" "asw_via1_16cut_16/m1_n2211_2537#"
+merge "asw_via1_16cut_16/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_n948_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_n948_n1000#" "via_Y2RFX7_17/m2_n23_n531#"
+merge "via_Y2RFX7_17/m2_n23_n531#" "asw_via1_16cut_14/m1_n2211_2537#"
+merge "asw_via1_16cut_14/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_n1396_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_n1396_n1000#" "via_Y2RFX7_15/m2_n23_n531#"
+merge "via_Y2RFX7_15/m2_n23_n531#" "asw_via1_16cut_12/m1_n2211_2537#"
+merge "asw_via1_16cut_12/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_n1844_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_n1844_n1000#" "via_Y2RFX7_13/m2_n23_n531#"
+merge "via_Y2RFX7_13/m2_n23_n531#" "asw_via1_16cut_10/m1_n2211_2537#"
+merge "asw_via1_16cut_10/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_n2292_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_n2292_n1000#" "via_Y2RFX7_11/m2_n23_n531#"
+merge "via_Y2RFX7_11/m2_n23_n531#" "asw_via1_16cut_8/m1_n2211_2537#"
+merge "asw_via1_16cut_8/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_n2740_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_n2740_n1000#" "via_Y2RFX7_9/m2_n23_n531#"
+merge "via_Y2RFX7_9/m2_n23_n531#" "asw_via1_16cut_6/m1_n2211_2537#"
+merge "asw_via1_16cut_6/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_n3188_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_n3188_n1000#" "via_Y2RFX7_7/m2_n23_n531#"
+merge "via_Y2RFX7_7/m2_n23_n531#" "asw_via1_16cut_4/m1_n2211_2537#"
+merge "asw_via1_16cut_4/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_n3636_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_n3636_n1000#" "via_Y2RFX7_5/m2_n23_n531#"
+merge "via_Y2RFX7_5/m2_n23_n531#" "asw_via1_16cut_2/m1_n2211_2537#"
+merge "asw_via1_16cut_2/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_n4084_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_n4084_n1000#" "via_Y2RFX7_3/m2_n23_n531#"
+merge "via_Y2RFX7_3/m2_n23_n531#" "asw_via1_16cut_0/m1_n2211_2537#"
+merge "asw_via1_16cut_0/m1_n2211_2537#" "pfet_06v0_2T3SUY_0/a_n4516_n1000#"
+merge "pfet_06v0_2T3SUY_0/a_n4516_n1000#" "via_Y2RFX7_0/m2_n23_n531#"
+merge "via_Y2RFX7_0/m2_n23_n531#" "asw_via1_2cut_1/m1_12431_3242#"
+merge "asw_via1_2cut_1/m1_12431_3242#" "pfet_05v0_KB9L9L_0/a_n52_n26#"
+merge "pfet_05v0_KB9L9L_0/a_n52_n26#" "m1_n787_2387#"
+merge "m1_n787_2387#" "via_Y2RFW7_0/m1_n35_n522#"
+merge "via_Y2RFW7_0/m1_n35_n522#" "via_Y6H96N_3/m2_n23_n199#"
+merge "via_Y6H96N_3/m2_n23_n199#" "vdd"
+merge "vdd" "pfet_06v0_2T3SUY_0/w_n4602_n1178#"
+merge "pfet_06v0_2T3SUY_0/w_n4602_n1178#" "pfet_05v0_KB9L9L_0/w_n326_n204#"
+merge "pfet_05v0_KB9L9L_0/w_n326_n204#" "w_n1361_1650#"
+merge "asw_via1_2cut_0/m1_12431_3242#" "pfet_05v0_KB9L9L_0/a_n240_n26#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "pfet_05v0_KB9L9L_0/a_n240_n26#" "m1_n1007_2299#"
+merge "m1_n1007_2299#" "via_Y6H96N_0/m2_n23_n199#"
+merge "via_Y6H96N_0/m2_n23_n199#" "asw_via1_2cut_4/m1_12431_3242#"
+merge "asw_via1_2cut_4/m1_12431_3242#" "pfet_05v0_KB9L9L_0/a_52_n118#"
+merge "pfet_05v0_KB9L9L_0/a_52_n118#" "m1_n710_2205#"
+merge "m1_n710_2205#" "via_Y6ZD6N_5/m2_n23_n128#"
+merge "via_Y6ZD6N_5/m2_n23_n128#" "m2_n1056_1906#"
+merge "m2_n1056_1906#" "nfet_05v0_C5JAWQ_0/a_n124_n200#"
+merge "nfet_05v0_C5JAWQ_0/a_n124_n200#" "asw_via1_3cut_1/m1_14784_3211#"
+merge "asw_via1_3cut_1/m1_14784_3211#" "via_Y6ZD6N_3/m2_n23_n128#"
+merge "via_Y6ZD6N_3/m2_n23_n128#" "m3_n1006_1922#"
+merge "nfet_05v0_C5JAWQ_0/a_n244_n292#" "asw_via1_2cut_5/m1_12431_3242#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "asw_via1_2cut_5/m1_12431_3242#" "asw_via1_2cut_11/m1_12431_3242#"
+merge "asw_via1_2cut_11/m1_12431_3242#" "via_Y6Z2DQ_0/m2_n70_n33#"
+merge "via_Y6Z2DQ_0/m2_n70_n33#" "in_p"
+merge "in_p" "m2_n1029_207#"
+merge "nfet_05v0_C5JAWQ_0/a_124_n292#" "asw_via1_2cut_6/m1_12431_3242#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "asw_via1_2cut_6/m1_12431_3242#" "asw_via1_2cut_12/m1_12431_3242#"
+merge "asw_via1_2cut_12/m1_12431_3242#" "via_Y6Z2DQ_2/m2_n70_n33#"
+merge "via_Y6Z2DQ_2/m2_n70_n33#" "in_n"
+merge "in_n" "m2_n663_91#"
