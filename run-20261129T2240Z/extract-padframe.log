@@ -702,3 +702,29 @@ Extracting GF_NI_ASIG_5P0_BASE into extfiles/GF_NI_ASIG_5P0_BASE.ext:
 Processing GF_NI_ASIG_5P0_BASE
 Extracting gf180mcu_ocd_io__asig_5p0 into extfiles/gf180mcu_ocd_io__asig_5p0.ext:
 Processing gf180mcu_ocd_io__asig_5p0
+Extracting GF_NI_DVSS_BASE into extfiles/GF_NI_DVSS_BASE.ext:
+Processing GF_NI_DVSS_BASE
+Extracting gf180mcu_ocd_io__dvss into extfiles/gf180mcu_ocd_io__dvss.ext:
+Processing gf180mcu_ocd_io__dvss
+Extracting gf180_cm_io__asig_out into extfiles/gf180_cm_io__asig_out.ext:
+Processing gf180_cm_io__asig_out
+Extracting gf180_cm_io__asig_in into extfiles/gf180_cm_io__asig_in.ext:
+Processing gf180_cm_io__asig_in
+Extracting caravel_logo into extfiles/caravel_logo.ext:
+Processing caravel_logo
+Extracting font_68 into extfiles/font_68.ext:
+Processing font_68
+Extracting font_54 into extfiles/font_54.ext:
+Processing font_54
+Extracting font_53 into extfiles/font_53.ext:
+Processing font_53
+Extracting font_49 into extfiles/font_49.ext:
+Processing font_49
+Extracting font_22 into extfiles/font_22.ext:
+Processing font_22
+Extracting caravel_motto into extfiles/caravel_motto.ext:
+Processing caravel_motto
+Extracting open_source into extfiles/open_source.ext:
+Processing open_source
+Extracting gf180mcu_padframe into extfiles/gf180mcu_padframe.ext:
+Processing gf180mcu_padframe
