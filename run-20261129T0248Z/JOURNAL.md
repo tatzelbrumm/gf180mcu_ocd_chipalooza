@@ -13,3 +13,4 @@ Times UTC. Model claude-sonnet-5-5.
 - 03:0x user chose: change validate/run_klayout_drc_final.sh so the DRC asks for TOPCELL (default gf180mcu_ocd_chipalooza = the cell really in the file) instead of PROJECT; diff in /var/tmp/runs/fix_drc_final_topcell.patch; this ignores the PROJECT convention (note for Tim: NOTE_FOR_TIM_top_cell_name.md). gds-prefill rc 0 256 s, 1331 cells, 548 'Error while reading cell' lines (redefinition warnings).
 - 03:02 gds-final rc 0 105 s: final GDS 62 MB, top cell gf180mcu_ocd_chipalooza (not renamed), 1345 cells. drc-final started detached 03:03 with the TOPCELL change (parallel with the extraction steps).
 - 03:10 wrote RUN3_CHANGES.md (draft) and the two hand-edit patches PATCH_*.patch; extract-top started 03:03.
+- 03:20 user approved: created branch chipalooza_artifacts_run3 (pre-fill and final GDS packs, magic tarball, changes, fixes); update as results arrive. Pushed without --force (new branch).
