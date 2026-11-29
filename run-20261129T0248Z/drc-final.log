@@ -864,3 +864,6 @@ gf180mcu_ocd_chipalooza
 2026-11-29 07:33:39 +0000: Memory Usage (5382756K) : Executing deck mim_b from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/mim_b.rb
 2026-11-29 07:33:39 +0000: Memory Usage (5382756K) : MIM Capacitor Option B section
 2026-11-29 07:33:41 +0000: Memory Usage (5382816K) : Executing rule MIMTM.1
+2026-11-29 07:37:24 +0000: Memory Usage (4716912K) : Executing rule MIMTM.2
+2026-11-29 07:37:31 +0000: Memory Usage (4717152K) : Executing rule MIMTM.3
+2026-11-29 07:37:31 +0000: Memory Usage (4717152K) : Executing rule MIMTM.4
