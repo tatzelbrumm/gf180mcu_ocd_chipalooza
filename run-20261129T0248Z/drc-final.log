@@ -638,3 +638,72 @@ gf180mcu_ocd_chipalooza
 2026-11-29 06:43:41 +0000: Memory Usage (4448228K) : Executing rule DM4.2b
 2026-11-29 06:47:42 +0000: Memory Usage (4768256K) : Executing rule DM4.3
 2026-11-29 06:51:40 +0000: Memory Usage (4448364K) : Executing rule DM4.8
+2026-11-29 07:01:41 +0000: Memory Usage (4448260K) : Executing deck dummy_metal5 from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/dummy_metal.rb
+2026-11-29 07:01:41 +0000: Memory Usage (4448260K) : Executing rule DM5.2b
+2026-11-29 07:01:48 +0000: Memory Usage (4448368K) : Executing rule DM5.3
+2026-11-29 07:02:01 +0000: Memory Usage (4448376K) : Executing rule DM5.8
+2026-11-29 07:02:16 +0000: Memory Usage (4448348K) : Executing deck dummy_metal6 from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/dummy_metal.rb
+2026-11-29 07:02:16 +0000: Memory Usage (4448348K) : Executing deck dummy_poly2 from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/dummy_poly2.rb
+2026-11-29 07:02:16 +0000: Memory Usage (4448348K) : Starting Dummy Poly2 derivations
+2026-11-29 07:02:16 +0000: Memory Usage (4448348K) : Executing rule DPF.1
+2026-11-29 07:02:21 +0000: Memory Usage (4456924K) : Executing rule DPF.2b
+2026-11-29 07:02:22 +0000: Memory Usage (4456924K) : Executing rule DPF.4
+2026-11-29 07:02:24 +0000: Memory Usage (4456924K) : Executing rule DPF.5
+2026-11-29 07:02:26 +0000: Memory Usage (4456924K) : Executing rule DPF.6a
+2026-11-29 07:02:27 +0000: Memory Usage (4456924K) : Executing rule DPF.6b
+2026-11-29 07:02:28 +0000: Memory Usage (4456924K) : Executing rule DPF.6c
+2026-11-29 07:02:30 +0000: Memory Usage (4456924K) : Executing rule DPF.6d
+2026-11-29 07:02:31 +0000: Memory Usage (4456924K) : Executing rule DPF.8
+2026-11-29 07:02:33 +0000: Memory Usage (4456924K) : Executing rule DPF.9
+2026-11-29 07:02:35 +0000: Memory Usage (4456924K) : Executing rule DPF.11
+2026-11-29 07:02:36 +0000: Memory Usage (4456924K) : Executing rule DPF.14
+2026-11-29 07:02:36 +0000: Memory Usage (4456924K) : Executing rule DPF.16
+2026-11-29 07:02:36 +0000: Memory Usage (4456924K) : Executing rule DPF.19
+2026-11-29 07:02:38 +0000: Memory Usage (4456924K) : Executing deck efuse from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/efuse.rb
+2026-11-29 07:02:38 +0000: Memory Usage (4456924K) : Starting EFUSE derivations
+2026-11-29 07:02:38 +0000: Memory Usage (4456924K) : Executing rule EF.01
+2026-11-29 07:02:38 +0000: Memory Usage (4456924K) : Executing rule EF.02
+2026-11-29 07:02:39 +0000: Memory Usage (4457052K) : Executing rule EF.03
+2026-11-29 07:02:41 +0000: Memory Usage (4457052K) : Executing rule EF.04a
+2026-11-29 07:02:41 +0000: Memory Usage (4457052K) : Executing rule EF.04b
+2026-11-29 07:02:41 +0000: Memory Usage (4457052K) : Executing rule EF.04c
+2026-11-29 07:02:41 +0000: Memory Usage (4457052K) : Executing rule EF.04d
+2026-11-29 07:02:41 +0000: Memory Usage (4457052K) : Executing rule EF.05
+2026-11-29 07:02:41 +0000: Memory Usage (4457052K) : Executing rule EF.06
+2026-11-29 07:02:42 +0000: Memory Usage (4457052K) : Executing rule EF.07
+2026-11-29 07:02:42 +0000: Memory Usage (4457052K) : Executing rule EF.08
+2026-11-29 07:02:43 +0000: Memory Usage (4457052K) : Executing rule EF.09
+2026-11-29 07:02:43 +0000: Memory Usage (4457052K) : Executing rule EF.10
+2026-11-29 07:02:43 +0000: Memory Usage (4457052K) : Executing rule EF.11
+2026-11-29 07:02:43 +0000: Memory Usage (4457052K) : Executing rule EF.12
+2026-11-29 07:02:43 +0000: Memory Usage (4457052K) : Executing rule EF.13
+2026-11-29 07:02:43 +0000: Memory Usage (4457052K) : Executing rule EF.14
+2026-11-29 07:02:43 +0000: Memory Usage (4457052K) : Executing rule EF.15
+2026-11-29 07:02:43 +0000: Memory Usage (4457052K) : Executing rule EF.16a
+2026-11-29 07:02:43 +0000: Memory Usage (4457052K) : Executing rule EF.16b
+2026-11-29 07:02:43 +0000: Memory Usage (4457052K) : Executing rule EF.17
+2026-11-29 07:02:43 +0000: Memory Usage (4457052K) : Executing rule EF.18
+2026-11-29 07:02:47 +0000: Memory Usage (4457052K) : Executing rule EF.19
+2026-11-29 07:02:47 +0000: Memory Usage (4457052K) : Executing rule EF.20
+2026-11-29 07:02:49 +0000: Memory Usage (4457052K) : Executing rule EF.21
+2026-11-29 07:02:51 +0000: Memory Usage (4457052K) : Executing rule EF.22a
+2026-11-29 07:02:51 +0000: Memory Usage (4457052K) : Executing rule EF.22b
+2026-11-29 07:02:52 +0000: Memory Usage (4457052K) : Executing deck esd from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/esd.rb
+2026-11-29 07:02:52 +0000: Memory Usage (4457052K) : Starting ESD derivations
+2026-11-29 07:02:52 +0000: Memory Usage (4457052K) : Executing rule ESD.1
+2026-11-29 07:02:53 +0000: Memory Usage (4457052K) : Executing rule ESD.2
+2026-11-29 07:02:53 +0000: Memory Usage (4457052K) : Executing rule ESD.3a
+2026-11-29 07:02:53 +0000: Memory Usage (4457052K) : Executing rule ESD.3b
+2026-11-29 07:02:53 +0000: Memory Usage (4457052K) : Executing rule ESD.4a
+2026-11-29 07:02:53 +0000: Memory Usage (4457052K) : Executing rule ESD.4b
+2026-11-29 07:02:53 +0000: Memory Usage (4457052K) : Executing rule ESD.5a
+2026-11-29 07:02:53 +0000: Memory Usage (4457052K) : Executing rule ESD.5b
+2026-11-29 07:02:53 +0000: Memory Usage (4457052K) : Executing rule ESD.6
+2026-11-29 07:02:55 +0000: Memory Usage (4457052K) : Executing rule ESD.7
+2026-11-29 07:02:55 +0000: Memory Usage (4457052K) : Executing rule ESD.8
+2026-11-29 07:02:59 +0000: Memory Usage (4457052K) : Executing rule ESD.pl
+2026-11-29 07:03:00 +0000: Memory Usage (4457052K) : Executing rule ESD.9
+2026-11-29 07:03:01 +0000: Memory Usage (4457052K) : Executing rule ESD.10
+2026-11-29 07:03:01 +0000: Memory Usage (4457052K) : Executing deck guard_ring from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/guard_ring.rb
+2026-11-29 07:03:01 +0000: Memory Usage (4457180K) : Executing rule GR.1
+2026-11-29 07:03:01 +0000: Memory Usage (4457180K) : Executing rule GR.2
