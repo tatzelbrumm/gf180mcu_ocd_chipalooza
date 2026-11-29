@@ -403,3 +403,51 @@ gf180mcu_ocd_chipalooza
 2026-11-29 05:32:07 +0000: Memory Usage (3189132K) : Executing rule metal4_OFFGRID
 2026-11-29 05:32:09 +0000: Memory Usage (3189132K) : Executing rule metal4_ACUTE
 2026-11-29 05:32:10 +0000: Memory Usage (3189132K) : Executing rule metal4_dummy_OFFGRID
+2026-11-29 05:33:21 +0000: Memory Usage (3189132K) : Executing rule metal4_dummy_ACUTE
+2026-11-29 05:33:22 +0000: Memory Usage (3189132K) : Executing rule metal4_label_OFFGRID
+2026-11-29 05:33:23 +0000: Memory Usage (3189132K) : Executing rule metal4_label_ACUTE
+2026-11-29 05:33:23 +0000: Memory Usage (3189132K) : Executing rule metal4_blk_OFFGRID
+2026-11-29 05:33:23 +0000: Memory Usage (3189132K) : Executing rule metal4_blk_ACUTE
+2026-11-29 05:33:24 +0000: Memory Usage (3189132K) : Executing rule metal4_res_OFFGRID
+2026-11-29 05:33:24 +0000: Memory Usage (3189132K) : Executing rule metal4_res_ACUTE
+2026-11-29 05:33:25 +0000: Memory Usage (3189132K) : Executing deck geom_m5 from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/geom.rb
+2026-11-29 05:33:25 +0000: Memory Usage (3189132K) : OFFGRID-ANGLES section (geom_m5)
+2026-11-29 05:33:25 +0000: Memory Usage (3189132K) : Executing rule via4_OFFGRID
+2026-11-29 05:33:25 +0000: Memory Usage (3189132K) : Executing rule via4_ACUTE
+2026-11-29 05:33:29 +0000: Memory Usage (3189132K) : Executing rule metal5_OFFGRID
+2026-11-29 05:33:30 +0000: Memory Usage (3189132K) : Executing rule metal5_ACUTE
+2026-11-29 05:33:31 +0000: Memory Usage (3189132K) : Executing rule metal5_dummy_OFFGRID
+2026-11-29 05:33:33 +0000: Memory Usage (3189132K) : Executing rule metal5_dummy_ACUTE
+2026-11-29 05:33:34 +0000: Memory Usage (3189132K) : Executing rule metal5_label_OFFGRID
+2026-11-29 05:33:34 +0000: Memory Usage (3189132K) : Executing rule metal5_label_ACUTE
+2026-11-29 05:33:35 +0000: Memory Usage (3189132K) : Executing rule metal5_blk_OFFGRID
+2026-11-29 05:33:35 +0000: Memory Usage (3189132K) : Executing rule metal5_blk_ACUTE
+2026-11-29 05:33:36 +0000: Memory Usage (3189132K) : Executing rule metal5_res_OFFGRID
+2026-11-29 05:33:36 +0000: Memory Usage (3189132K) : Executing rule metal5_res_ACUTE
+2026-11-29 05:33:37 +0000: Memory Usage (3189132K) : Executing deck geom_metaltop from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/geom.rb
+2026-11-29 05:33:37 +0000: Memory Usage (3189132K) : Executing deck geom_topmarkers from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/geom.rb
+2026-11-29 05:33:37 +0000: Memory Usage (3189132K) : OFFGRID-ANGLES section (geom_topmarkers)
+2026-11-29 05:33:37 +0000: Memory Usage (3189132K) : Executing rule pad_OFFGRID
+2026-11-29 05:33:38 +0000: Memory Usage (3189132K) : Executing rule pad_ACUTE
+2026-11-29 05:33:38 +0000: Memory Usage (3189132K) : Executing rule ubmpperi_OFFGRID
+2026-11-29 05:33:38 +0000: Memory Usage (3189132K) : Executing rule ubmpperi_ACUTE
+2026-11-29 05:33:39 +0000: Memory Usage (3189132K) : Executing rule ubmparray_OFFGRID
+2026-11-29 05:33:39 +0000: Memory Usage (3189132K) : Executing rule ubmparray_ACUTE
+2026-11-29 05:33:40 +0000: Memory Usage (3189132K) : Executing rule ubmeplate_OFFGRID
+2026-11-29 05:33:40 +0000: Memory Usage (3189132K) : Executing rule ubmeplate_ACUTE
+2026-11-29 05:33:40 +0000: Memory Usage (3189132K) : Executing rule pr_bndry_OFFGRID
+2026-11-29 05:33:42 +0000: Memory Usage (3189132K) : Executing rule pr_bndry_ACUTE
+2026-11-29 05:33:43 +0000: Memory Usage (3189132K) : Executing rule border_OFFGRID
+2026-11-29 05:33:43 +0000: Memory Usage (3189132K) : Executing rule border_ACUTE
+2026-11-29 05:33:43 +0000: Memory Usage (3189132K) : Executing deck CO.10_no_contact_on_poly_gate from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/contact.rb
+2026-11-29 05:33:43 +0000: Memory Usage (3189132K) : Executing rule CO.10
+2026-11-29 05:33:43 +0000: Memory Usage (3189132K) : Executing deck CO.11_no_contact_on_field_oxide from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/contact.rb
+2026-11-29 05:33:43 +0000: Memory Usage (3189132K) : Executing rule CO.11
+2026-11-29 05:33:48 +0000: Memory Usage (2931432K) : Executing deck CO.1_min_max_contact_size from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/contact.rb
+2026-11-29 05:33:48 +0000: Memory Usage (2931432K) : Executing rule CO.1
+2026-11-29 05:33:49 +0000: Memory Usage (2931432K) : Executing deck CO.2a_min_contact_spacing from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/contact.rb
+2026-11-29 05:33:49 +0000: Memory Usage (2931432K) : Executing rule CO.2a
+2026-11-29 05:33:51 +0000: Memory Usage (2946408K) : Executing deck CO.2b_contact_array_spacing from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/contact.rb
+2026-11-29 05:33:51 +0000: Memory Usage (2946408K) : Executing rule CO.2b
+2026-11-29 05:34:04 +0000: Memory Usage (2946408K) : Executing deck CO.3_poly2_overlap from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/contact.rb
+2026-11-29 05:34:04 +0000: Memory Usage (2946408K) : Executing rule CO.3
