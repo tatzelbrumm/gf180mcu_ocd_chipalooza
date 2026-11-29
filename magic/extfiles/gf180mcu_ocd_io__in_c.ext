@@ -1,0 +1,392 @@
+timestamp 405076323
+version 8.3
+tech gf180mcuD
+style ngspice()
+scale 1000 1 0.5
+resistclasses 1000000 3250000 6300 7000 6300 7000 7300 1000000 60000 185000 60000 185000 6300 7000 6300 7000 6800 7300 350000 310000 1000000 90 90 90 90 40
+use GF_NI_IN_C_BASE GF_NI_IN_C_BASE_0 1 0 -32 0 1 12400
+use 5LM_METAL_RAIL_PAD_60 5LM_METAL_RAIL_PAD_60_0 1 0 0 0 1 0
+port "PAD" 3 1500 400 13500 12400 m5
+port "DVSS_uq0" 10 14000 14000 15000 17000 m5
+port "DVSS_uq0" 9 14000 14000 15000 17000 m5
+port "DVSS" 2 0 14000 1000 17000 m5
+port "DVSS_uq1" 12 14000 17200 15000 20200 m5
+port "DVSS_uq1" 11 14000 17200 15000 20200 m5
+port "DVSS_uq2" 14 0 17200 1000 20200 m5
+port "DVSS_uq2" 13 0 17200 1000 20200 m5
+port "DVSS_uq3" 16 14000 20400 15000 23400 m5
+port "DVSS_uq3" 15 14000 20400 15000 23400 m5
+port "DVSS_uq4" 18 0 20400 1000 23400 m5
+port "DVSS_uq4" 17 0 20400 1000 23400 m5
+port "DVDD_uq0" 48 14000 23600 15000 25000 m5
+port "DVDD_uq0" 47 14000 23600 15000 25000 m5
+port "DVDD" 1 0 23600 1000 25000 m5
+port "DVSS_uq5" 20 14000 25200 15000 26600 m5
+port "DVSS_uq5" 19 14000 25200 15000 26600 m5
+port "DVSS_uq6" 22 0 25200 1000 26600 m5
+port "DVSS_uq6" 21 0 25200 1000 26600 m5
+port "DVDD_uq1" 50 14000 26800 15000 29800 m5
+port "DVDD_uq1" 49 14000 26800 15000 29800 m5
+port "DVDD_uq2" 52 0 26800 1000 29800 m5
+port "DVDD_uq2" 51 0 26800 1000 29800 m5
+port "DVDD_uq3" 54 14000 30000 15000 33000 m5
+port "DVDD_uq3" 53 14000 30000 15000 33000 m5
+port "DVDD_uq4" 56 0 30000 1000 33000 m5
+port "DVDD_uq4" 55 0 30000 1000 33000 m5
+port "DVDD_uq5" 58 14000 33200 15000 36200 m5
+port "DVDD_uq5" 57 14000 33200 15000 36200 m5
+port "DVDD_uq6" 60 0 33200 1000 36200 m5
+port "DVDD_uq6" 59 0 33200 1000 36200 m5
+port "DVDD_uq7" 62 14000 36400 15000 39400 m5
+port "DVDD_uq7" 61 14000 36400 15000 39400 m5
+port "DVDD_uq8" 64 0 36400 1000 39400 m5
+port "DVDD_uq8" 63 0 36400 1000 39400 m5
+port "DVSS_uq7" 24 14000 39600 15000 41000 m5
+port "DVSS_uq7" 23 14000 39600 15000 41000 m5
+port "DVSS_uq8" 26 0 39600 1000 41000 m5
+port "DVSS_uq8" 25 0 39600 1000 41000 m5
+port "DVDD_uq9" 66 14000 41200 15000 42600 m5
+port "DVDD_uq9" 65 14000 41200 15000 42600 m5
+port "DVDD_uq10" 68 0 41200 1000 42600 m5
+port "DVDD_uq10" 67 0 41200 1000 42600 m5
+port "DVDD_uq11" 70 14000 42800 15000 45800 m5
+port "DVDD_uq11" 69 14000 42800 15000 45800 m5
+port "DVDD_uq12" 72 0 42800 1000 45800 m5
+port "DVDD_uq12" 71 0 42800 1000 45800 m5
+port "DVSS_uq9" 28 14000 46000 15000 49000 m5
+port "DVSS_uq9" 27 14000 46000 15000 49000 m5
+port "DVSS_uq10" 30 0 46000 1000 49000 m5
+port "DVSS_uq10" 29 0 46000 1000 49000 m5
+port "VSS_uq0" 94 14000 49200 15000 50600 m5
+port "VSS_uq0" 93 14000 49200 15000 50600 m5
+port "VSS" 7 0 49200 1000 50600 m5
+port "VDD_uq0" 100 14000 50800 15000 52200 m5
+port "VDD_uq0" 99 14000 50800 15000 52200 m5
+port "VDD" 6 0 50800 1000 52200 m5
+port "DVDD_uq13" 74 14000 52400 15000 53800 m5
+port "DVDD_uq13" 73 14000 52400 15000 53800 m5
+port "DVDD_uq14" 76 0 52400 1000 53800 m5
+port "DVDD_uq14" 75 0 52400 1000 53800 m5
+port "DVDD_uq15" 78 14000 54000 15000 55400 m5
+port "DVDD_uq15" 77 14000 54000 15000 55400 m5
+port "DVDD_uq16" 80 0 54000 1000 55400 m5
+port "DVDD_uq16" 79 0 54000 1000 55400 m5
+port "DVDD_uq17" 82 14000 55600 15000 57000 m5
+port "DVDD_uq17" 81 14000 55600 15000 57000 m5
+port "DVDD_uq18" 84 0 55600 1000 57000 m5
+port "DVDD_uq18" 83 0 55600 1000 57000 m5
+port "DVSS_uq11" 32 14000 57200 15000 58600 m5
+port "DVSS_uq11" 31 14000 57200 15000 58600 m5
+port "DVSS_uq12" 34 0 57200 1000 58600 m5
+port "DVSS_uq12" 33 0 57200 1000 58600 m5
+port "DVDD_uq19" 86 14000 58800 15000 60200 m5
+port "DVDD_uq19" 85 14000 58800 15000 60200 m5
+port "DVDD_uq20" 88 0 58800 1000 60200 m5
+port "DVDD_uq20" 87 0 58800 1000 60200 m5
+port "DVSS_uq13" 36 14000 60400 15000 61800 m5
+port "DVSS_uq13" 35 14000 60400 15000 61800 m5
+port "DVSS_uq14" 38 0 60400 1000 61800 m5
+port "DVSS_uq14" 37 0 60400 1000 61800 m5
+port "VDD_uq1" 102 14000 62000 15000 63400 m5
+port "VDD_uq1" 101 14000 62000 15000 63400 m5
+port "VDD_uq2" 104 0 62000 1000 63400 m5
+port "VDD_uq2" 103 0 62000 1000 63400 m5
+port "VSS_uq1" 96 14000 63600 15000 65000 m5
+port "VSS_uq1" 95 14000 63600 15000 65000 m5
+port "VSS_uq2" 98 0 63600 1000 65000 m5
+port "VSS_uq2" 97 0 63600 1000 65000 m5
+port "DVSS_uq15" 40 14000 65200 15000 66600 m5
+port "DVSS_uq15" 39 14000 65200 15000 66600 m5
+port "DVSS_uq16" 42 0 65200 1000 66600 m5
+port "DVSS_uq16" 41 0 65200 1000 66600 m5
+port "DVDD_uq21" 90 14000 66800 15000 68200 m5
+port "DVDD_uq21" 89 14000 66800 15000 68200 m5
+port "DVDD_uq22" 92 0 66800 1000 68200 m5
+port "DVDD_uq22" 91 0 66800 1000 68200 m5
+port "DVSS_uq17" 44 14000 68400 15000 69678 m5
+port "DVSS_uq17" 43 14000 68400 15000 69678 m5
+port "DVSS_uq18" 46 0 68400 1000 69678 m5
+port "DVSS_uq18" 45 0 68400 1000 69678 m5
+port "Y" 8 14172 69741 14248 69970 m2
+port "PD" 4 2066 69741 2142 69970 m2
+port "PU" 5 1193 69741 1269 69970 m2
+node "PAD" 0 0 1500 400 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVSS_uq0" 0 0 14000 14000 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVSS" 0 0 0 14000 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVSS_uq1" 0 0 14000 17200 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVSS_uq2" 0 0 0 17200 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVSS_uq3" 0 0 14000 20400 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVSS_uq4" 0 0 0 20400 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVDD_uq0" 0 0 14000 23600 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVDD" 0 0 0 23600 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVSS_uq5" 0 0 14000 25200 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVSS_uq6" 0 0 0 25200 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVDD_uq1" 0 0 14000 26800 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVDD_uq2" 0 0 0 26800 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVDD_uq3" 0 0 14000 30000 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVDD_uq4" 0 0 0 30000 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVDD_uq5" 0 0 14000 33200 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVDD_uq6" 0 0 0 33200 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVDD_uq7" 0 0 14000 36400 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVDD_uq8" 0 0 0 36400 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVSS_uq7" 0 0 14000 39600 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVSS_uq8" 0 0 0 39600 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVDD_uq9" 0 0 14000 41200 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVDD_uq10" 0 0 0 41200 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVDD_uq11" 0 0 14000 42800 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVDD_uq12" 0 0 0 42800 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVSS_uq9" 0 0 14000 46000 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVSS_uq10" 0 0 0 46000 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "VSS_uq0" 0 0 14000 49200 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "VSS" 0 0 0 49200 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "VDD_uq0" 0 0 14000 50800 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "VDD" 0 0 0 50800 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVDD_uq13" 0 0 14000 52400 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVDD_uq14" 0 0 0 52400 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVDD_uq15" 0 0 14000 54000 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVDD_uq16" 0 0 0 54000 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVDD_uq17" 0 0 14000 55600 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVDD_uq18" 0 0 0 55600 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVSS_uq11" 0 0 14000 57200 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVSS_uq12" 0 0 0 57200 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVDD_uq19" 0 0 14000 58800 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVDD_uq20" 0 0 0 58800 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVSS_uq13" 0 0 14000 60400 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVSS_uq14" 0 0 0 60400 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "VDD_uq1" 0 0 14000 62000 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "VDD_uq2" 0 0 0 62000 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "VSS_uq1" 0 0 14000 63600 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "VSS_uq2" 0 0 0 63600 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVSS_uq15" 0 0 14000 65200 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVSS_uq16" 0 0 0 65200 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVDD_uq21" 0 0 14000 66800 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVDD_uq22" 0 0 0 66800 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVSS_uq17" 0 0 14000 68400 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVSS_uq18" 0 0 0 68400 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "Y" 0 0 14172 69741 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "PD" 0 0 2066 69741 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "PU" 0 0 1193 69741 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_1964_14317#" 0 0 1964 14317 pw 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_505_24839#" 0 0 505 24839 pw 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_364_46274#" 0 0 364 46274 pw 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_853_49819#" 0 0 853 49819 pw 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_4468_55446#" 0 0 4468 55446 pw 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_10535_59154#" 0 0 10535 59154 pw 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_5002_59245#" 0 0 5002 59245 pw 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_878_62519#" 0 0 878 62519 pw 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_4711_65677#" 0 0 4711 65677 pw 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_2244_68371#" 0 0 2244 68371 pw 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/DVDD_uq4" "GF_NI_IN_C_BASE_0/m1_12682_54833#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "GF_NI_IN_C_BASE_0/m1_12682_54833#" "GF_NI_IN_C_BASE_0/comp018green_inpath_cms_smt_0/comp018green_sigbuf_2/DVDD"
+merge "GF_NI_IN_C_BASE_0/comp018green_inpath_cms_smt_0/comp018green_sigbuf_2/DVDD" "GF_NI_IN_C_BASE_0/comp018green_inpath_cms_smt_0/comp018green_sigbuf_0/DVDD"
+merge "GF_NI_IN_C_BASE_0/comp018green_inpath_cms_smt_0/comp018green_sigbuf_0/DVDD" "GF_NI_IN_C_BASE_0/comp018green_inpath_cms_smt_0/comp018green_sigbuf_3/DVDD"
+merge "GF_NI_IN_C_BASE_0/comp018green_inpath_cms_smt_0/comp018green_sigbuf_3/DVDD" "GF_NI_IN_C_BASE_0/comp018green_inpath_cms_smt_0/comp018green_sigbuf_1/DVDD"
+merge "GF_NI_IN_C_BASE_0/comp018green_inpath_cms_smt_0/comp018green_sigbuf_1/DVDD" "GF_NI_IN_C_BASE_0/m1_4774_54966#"
+merge "GF_NI_IN_C_BASE_0/m1_4774_54966#" "DVDD_uq21"
+merge "DVDD_uq21" "DVDD_uq22"
+merge "DVDD_uq22" "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/4LM_METAL_RAIL_0/DVDD_uq3"
+merge "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/4LM_METAL_RAIL_0/DVDD_uq3" "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/DVDD_uq0"
+merge "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/DVDD_uq0" "DVDD_uq19"
+merge "DVDD_uq19" "DVDD_uq20"
+merge "DVDD_uq20" "GF_NI_IN_C_BASE_0/comp018green_inpath_cms_smt_0/comp018green_in_pupd_0/DVDD"
+merge "GF_NI_IN_C_BASE_0/comp018green_inpath_cms_smt_0/comp018green_in_pupd_0/DVDD" "GF_NI_IN_C_BASE_0/m1_2113_50205#"
+merge "GF_NI_IN_C_BASE_0/m1_2113_50205#" "GF_NI_IN_C_BASE_0/m1_3608_46684#"
+merge "GF_NI_IN_C_BASE_0/m1_3608_46684#" "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/4LM_METAL_RAIL_0/DVDD_uq2"
+merge "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/4LM_METAL_RAIL_0/DVDD_uq2" "GF_NI_IN_C_BASE_0/comp018green_esd_cdm_0/w_454_3720#"
+merge "GF_NI_IN_C_BASE_0/comp018green_esd_cdm_0/w_454_3720#" "DVDD_uq17"
+merge "DVDD_uq17" "GF_NI_IN_C_BASE_0/m1_3608_43231#"
+merge "GF_NI_IN_C_BASE_0/m1_3608_43231#" "DVDD_uq18"
+merge "DVDD_uq18" "DVDD_uq15"
+merge "DVDD_uq15" "GF_NI_IN_C_BASE_0/a_12390_41548#"
+merge "GF_NI_IN_C_BASE_0/a_12390_41548#" "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/DVDD_uq3"
+merge "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/DVDD_uq3" "GF_NI_IN_C_BASE_0/comp018green_esd_cdm_0/DVDD"
+merge "GF_NI_IN_C_BASE_0/comp018green_esd_cdm_0/DVDD" "GF_NI_IN_C_BASE_0/m1_3608_41631#"
+merge "GF_NI_IN_C_BASE_0/m1_3608_41631#" "DVDD_uq16"
+merge "DVDD_uq16" "DVDD_uq14"
+merge "DVDD_uq14" "GF_NI_IN_C_BASE_0/m1_1836_41006#"
+merge "GF_NI_IN_C_BASE_0/m1_1836_41006#" "DVDD_uq13"
+merge "DVDD_uq13" "GF_NI_IN_C_BASE_0/comp018green_out_sigbuf_oe_2/DVDD"
+merge "GF_NI_IN_C_BASE_0/comp018green_out_sigbuf_oe_2/DVDD" "GF_NI_IN_C_BASE_0/m1_1338_39948#"
+merge "GF_NI_IN_C_BASE_0/m1_1338_39948#" "GF_NI_IN_C_BASE_0/comp018green_out_sigbuf_oe_1/DVDD"
+merge "GF_NI_IN_C_BASE_0/comp018green_out_sigbuf_oe_1/DVDD" "GF_NI_IN_C_BASE_0/comp018green_out_sigbuf_oe_0/DVDD"
+merge "GF_NI_IN_C_BASE_0/comp018green_out_sigbuf_oe_0/DVDD" "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/4LM_METAL_RAIL_0/DVDD_uq1"
+merge "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/4LM_METAL_RAIL_0/DVDD_uq1" "GF_NI_IN_C_BASE_0/comp018green_out_predrv_2/DVDD"
+merge "GF_NI_IN_C_BASE_0/comp018green_out_predrv_2/DVDD" "GF_NI_IN_C_BASE_0/m1_14020_30442#"
+merge "GF_NI_IN_C_BASE_0/m1_14020_30442#" "GF_NI_IN_C_BASE_0/m1_11724_31066#"
+merge "GF_NI_IN_C_BASE_0/m1_11724_31066#" "GF_NI_IN_C_BASE_0/m1_11236_31016#"
+merge "GF_NI_IN_C_BASE_0/m1_11236_31016#" "GF_NI_IN_C_BASE_0/m1_10760_31016#"
+merge "GF_NI_IN_C_BASE_0/m1_10760_31016#" "GF_NI_IN_C_BASE_0/m1_10272_31066#"
+merge "GF_NI_IN_C_BASE_0/m1_10272_31066#" "GF_NI_IN_C_BASE_0/m1_9784_31066#"
+merge "GF_NI_IN_C_BASE_0/m1_9784_31066#" "GF_NI_IN_C_BASE_0/m1_9368_31066#"
+merge "GF_NI_IN_C_BASE_0/m1_9368_31066#" "GF_NI_IN_C_BASE_0/m1_7976_30442#"
+merge "GF_NI_IN_C_BASE_0/m1_7976_30442#" "GF_NI_IN_C_BASE_0/m1_7012_30442#"
+merge "GF_NI_IN_C_BASE_0/m1_7012_30442#" "GF_NI_IN_C_BASE_0/m1_5620_31066#"
+merge "GF_NI_IN_C_BASE_0/m1_5620_31066#" "GF_NI_IN_C_BASE_0/m1_5204_31066#"
+merge "GF_NI_IN_C_BASE_0/m1_5204_31066#" "GF_NI_IN_C_BASE_0/m1_4716_31066#"
+merge "GF_NI_IN_C_BASE_0/m1_4716_31066#" "GF_NI_IN_C_BASE_0/m1_4228_31016#"
+merge "GF_NI_IN_C_BASE_0/m1_4228_31016#" "GF_NI_IN_C_BASE_0/m1_3752_31016#"
+merge "GF_NI_IN_C_BASE_0/m1_3752_31016#" "GF_NI_IN_C_BASE_0/m1_3264_31066#"
+merge "GF_NI_IN_C_BASE_0/m1_3264_31066#" "GF_NI_IN_C_BASE_0/m1_968_30442#"
+merge "GF_NI_IN_C_BASE_0/m1_968_30442#" "GF_NI_IN_C_BASE_0/m1_486_30043#"
+merge "GF_NI_IN_C_BASE_0/m1_486_30043#" "DVDD_uq11"
+merge "DVDD_uq11" "GF_NI_IN_C_BASE_0/comp018green_out_predrv_1/DVDD"
+merge "GF_NI_IN_C_BASE_0/comp018green_out_predrv_1/DVDD" "GF_NI_IN_C_BASE_0/m1_12628_30442#"
+merge "GF_NI_IN_C_BASE_0/m1_12628_30442#" "GF_NI_IN_C_BASE_0/m1_12212_30442#"
+merge "GF_NI_IN_C_BASE_0/m1_12212_30442#" "GF_NI_IN_C_BASE_0/m1_10998_30993#"
+merge "GF_NI_IN_C_BASE_0/m1_10998_30993#" "GF_NI_IN_C_BASE_0/comp018green_out_predrv_3/DVDD"
+merge "GF_NI_IN_C_BASE_0/comp018green_out_predrv_3/DVDD" "GF_NI_IN_C_BASE_0/m1_3990_30993#"
+merge "GF_NI_IN_C_BASE_0/m1_3990_30993#" "GF_NI_IN_C_BASE_0/m1_2776_30442#"
+merge "GF_NI_IN_C_BASE_0/m1_2776_30442#" "GF_NI_IN_C_BASE_0/m1_2360_30442#"
+merge "GF_NI_IN_C_BASE_0/m1_2360_30442#" "DVDD_uq12"
+merge "DVDD_uq12" "GF_NI_IN_C_BASE_0/comp018green_out_predrv_0/DVDD"
+merge "GF_NI_IN_C_BASE_0/comp018green_out_predrv_0/DVDD" "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/DVDD_uq2"
+merge "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/DVDD_uq2" "DVDD_uq9"
+merge "DVDD_uq9" "DVDD_uq10"
+merge "DVDD_uq10" "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/DVDD_uq1"
+merge "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/DVDD_uq1" "DVDD_uq7"
+merge "DVDD_uq7" "DVDD_uq8"
+merge "DVDD_uq8" "DVDD_uq5"
+merge "DVDD_uq5" "GF_NI_IN_C_BASE_0/comp018green_out_paddrv_16T_0/comp018green_out_paddrv_4T_PMOS_GROUP_0/PMOS_4T_metal_stack_0/m1_n44_0#"
+merge "GF_NI_IN_C_BASE_0/comp018green_out_paddrv_16T_0/comp018green_out_paddrv_4T_PMOS_GROUP_0/PMOS_4T_metal_stack_0/m1_n44_0#" "DVDD_uq6"
+merge "DVDD_uq6" "DVDD_uq3"
+merge "DVDD_uq3" "DVDD_uq4"
+merge "DVDD_uq4" "DVDD_uq2"
+merge "DVDD_uq2" "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/4LM_METAL_RAIL_0/DVDD"
+merge "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/4LM_METAL_RAIL_0/DVDD" "GF_NI_IN_C_BASE_0/comp018green_out_paddrv_16T_0/comp018green_out_paddrv_4T_PMOS_GROUP_0/PMOS_4T_metal_stack_5/m1_n44_0#"
+merge "GF_NI_IN_C_BASE_0/comp018green_out_paddrv_16T_0/comp018green_out_paddrv_4T_PMOS_GROUP_0/PMOS_4T_metal_stack_5/m1_n44_0#" "GF_NI_IN_C_BASE_0/comp018green_out_paddrv_16T_0/comp018green_out_paddrv_4T_PMOS_GROUP_0/PMOS_4T_metal_stack_4/m1_n44_0#"
+merge "GF_NI_IN_C_BASE_0/comp018green_out_paddrv_16T_0/comp018green_out_paddrv_4T_PMOS_GROUP_0/PMOS_4T_metal_stack_4/m1_n44_0#" "GF_NI_IN_C_BASE_0/comp018green_out_paddrv_16T_0/comp018green_out_paddrv_4T_PMOS_GROUP_0/PMOS_4T_metal_stack_3/m1_n44_0#"
+merge "GF_NI_IN_C_BASE_0/comp018green_out_paddrv_16T_0/comp018green_out_paddrv_4T_PMOS_GROUP_0/PMOS_4T_metal_stack_3/m1_n44_0#" "GF_NI_IN_C_BASE_0/comp018green_out_paddrv_16T_0/comp018green_out_paddrv_4T_PMOS_GROUP_0/PMOS_4T_metal_stack_2/m1_n44_0#"
+merge "GF_NI_IN_C_BASE_0/comp018green_out_paddrv_16T_0/comp018green_out_paddrv_4T_PMOS_GROUP_0/PMOS_4T_metal_stack_2/m1_n44_0#" "GF_NI_IN_C_BASE_0/comp018green_out_paddrv_16T_0/comp018green_out_paddrv_4T_PMOS_GROUP_0/PMOS_4T_metal_stack_1/m1_n44_0#"
+merge "GF_NI_IN_C_BASE_0/comp018green_out_paddrv_16T_0/comp018green_out_paddrv_4T_PMOS_GROUP_0/PMOS_4T_metal_stack_1/m1_n44_0#" "DVDD_uq1"
+merge "DVDD_uq1" "GF_NI_IN_C_BASE_0/comp018green_out_paddrv_16T_0/comp018green_out_paddrv_4T_PMOS_GROUP_0/w_n5_111#"
+merge "GF_NI_IN_C_BASE_0/comp018green_out_paddrv_16T_0/comp018green_out_paddrv_4T_PMOS_GROUP_0/w_n5_111#" "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/4LM_METAL_RAIL_0/3LM_METAL_RAIL_0/DVDD_uq0"
+merge "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/4LM_METAL_RAIL_0/3LM_METAL_RAIL_0/DVDD_uq0" "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/DVDD"
+merge "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/DVDD" "DVDD_uq0"
+merge "DVDD_uq0" "GF_NI_IN_C_BASE_0/a_2668_56489#"
+merge "GF_NI_IN_C_BASE_0/a_2668_56489#" "GF_NI_IN_C_BASE_0/comp018green_out_paddrv_16T_0/m1_11780_10058#"
+merge "GF_NI_IN_C_BASE_0/comp018green_out_paddrv_16T_0/m1_11780_10058#" "GF_NI_IN_C_BASE_0/comp018green_out_paddrv_16T_0/m1_843_10058#"
+merge "GF_NI_IN_C_BASE_0/comp018green_out_paddrv_16T_0/m1_843_10058#" "DVDD"
+merge "DVDD" "GF_NI_IN_C_BASE_0/comp018green_out_paddrv_16T_0/m1_n360_8434#"
+merge "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/DVSS_uq6" "DVSS_uq13" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "DVSS_uq13" "GF_NI_IN_C_BASE_0/m1_10782_48360#"
+merge "GF_NI_IN_C_BASE_0/m1_10782_48360#" "DVSS_uq14"
+merge "DVSS_uq14" "GF_NI_IN_C_BASE_0/comp018green_inpath_cms_smt_0/comp018green_in_pupd_0/DVSS"
+merge "GF_NI_IN_C_BASE_0/comp018green_inpath_cms_smt_0/comp018green_in_pupd_0/DVSS" "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/DVSS_uq5"
+merge "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/DVSS_uq5" "w_10535_59154#"
+merge "w_10535_59154#" "w_5002_59245#"
+merge "w_5002_59245#" "DVSS_uq11"
+merge "DVSS_uq11" "DVSS_uq12"
+merge "DVSS_uq12" "GF_NI_IN_C_BASE_0/comp018green_esd_cdm_0/DVSS"
+merge "GF_NI_IN_C_BASE_0/comp018green_esd_cdm_0/DVSS" "GF_NI_IN_C_BASE_0/dw_10564_42616#"
+merge "GF_NI_IN_C_BASE_0/dw_10564_42616#" "w_4468_55446#"
+merge "w_4468_55446#" "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/DVSS_uq4"
+merge "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/DVSS_uq4" "GF_NI_IN_C_BASE_0/m1_11896_34530#"
+merge "GF_NI_IN_C_BASE_0/m1_11896_34530#" "GF_NI_IN_C_BASE_0/m1_10100_34530#"
+merge "GF_NI_IN_C_BASE_0/m1_10100_34530#" "GF_NI_IN_C_BASE_0/m1_4888_34530#"
+merge "GF_NI_IN_C_BASE_0/m1_4888_34530#" "GF_NI_IN_C_BASE_0/m1_948_37495#"
+merge "GF_NI_IN_C_BASE_0/m1_948_37495#" "GF_NI_IN_C_BASE_0/comp018green_out_predrv_1/DVSS"
+merge "GF_NI_IN_C_BASE_0/comp018green_out_predrv_1/DVSS" "GF_NI_IN_C_BASE_0/comp018green_out_predrv_2/DVSS"
+merge "GF_NI_IN_C_BASE_0/comp018green_out_predrv_2/DVSS" "GF_NI_IN_C_BASE_0/comp018green_out_predrv_3/DVSS"
+merge "GF_NI_IN_C_BASE_0/comp018green_out_predrv_3/DVSS" "GF_NI_IN_C_BASE_0/comp018green_out_predrv_0/DVSS"
+merge "GF_NI_IN_C_BASE_0/comp018green_out_predrv_0/DVSS" "w_364_46274#"
+merge "w_364_46274#" "GF_NI_IN_C_BASE_0/m1_486_34114#"
+merge "GF_NI_IN_C_BASE_0/m1_486_34114#" "DVSS_uq9"
+merge "DVSS_uq9" "GF_NI_IN_C_BASE_0/m1_10998_33282#"
+merge "GF_NI_IN_C_BASE_0/m1_10998_33282#" "GF_NI_IN_C_BASE_0/m1_3990_33282#"
+merge "GF_NI_IN_C_BASE_0/m1_3990_33282#" "DVSS_uq10"
+merge "DVSS_uq10" "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/4LM_METAL_RAIL_0/DVSS_uq1"
+merge "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/4LM_METAL_RAIL_0/DVSS_uq1" "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/4LM_METAL_RAIL_0/DVSS"
+merge "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/4LM_METAL_RAIL_0/DVSS" "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/4LM_METAL_RAIL_0/3LM_METAL_RAIL_0/DVSS"
+merge "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/4LM_METAL_RAIL_0/3LM_METAL_RAIL_0/DVSS" "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/DVSS_uq0"
+merge "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/DVSS_uq0" "GF_NI_IN_C_BASE_0/comp018green_out_paddrv_16T_0/comp018green_out_paddrv_4T_PMOS_GROUP_0/a_n767_n1312#"
+merge "GF_NI_IN_C_BASE_0/comp018green_out_paddrv_16T_0/comp018green_out_paddrv_4T_PMOS_GROUP_0/a_n767_n1312#" "DVSS_uq5"
+merge "DVSS_uq5" "DVSS_uq6"
+merge "DVSS_uq6" "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/4LM_METAL_RAIL_0/3LM_METAL_RAIL_0/DVSS_uq1"
+merge "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/4LM_METAL_RAIL_0/3LM_METAL_RAIL_0/DVSS_uq1" "DVSS_uq7"
+merge "DVSS_uq7" "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/DVSS"
+merge "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/DVSS" "DVSS_uq8"
+merge "DVSS_uq8" "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/4LM_METAL_RAIL_0/DVSS_uq0"
+merge "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/4LM_METAL_RAIL_0/DVSS_uq0" "DVSS_uq3"
+merge "DVSS_uq3" "DVSS_uq4"
+merge "DVSS_uq4" "DVSS_uq1"
+merge "DVSS_uq1" "DVSS_uq2"
+merge "DVSS_uq2" "GF_NI_IN_C_BASE_0/comp018green_out_paddrv_16T_0/m1_11290_510#"
+merge "GF_NI_IN_C_BASE_0/comp018green_out_paddrv_16T_0/m1_11290_510#" "GF_NI_IN_C_BASE_0/comp018green_out_paddrv_16T_0/comp018green_out_paddrv_4T_NMOS_GROUP_0/nmos_4T_metal_stack_3/m1_n44_400#"
+merge "GF_NI_IN_C_BASE_0/comp018green_out_paddrv_16T_0/comp018green_out_paddrv_4T_NMOS_GROUP_0/nmos_4T_metal_stack_3/m1_n44_400#" "GF_NI_IN_C_BASE_0/comp018green_out_paddrv_16T_0/comp018green_out_paddrv_4T_NMOS_GROUP_0/nmos_4T_metal_stack_2/m1_n44_400#"
+merge "GF_NI_IN_C_BASE_0/comp018green_out_paddrv_16T_0/comp018green_out_paddrv_4T_NMOS_GROUP_0/nmos_4T_metal_stack_2/m1_n44_400#" "GF_NI_IN_C_BASE_0/comp018green_out_paddrv_16T_0/comp018green_out_paddrv_4T_NMOS_GROUP_0/nmos_4T_metal_stack_1/m1_n44_400#"
+merge "GF_NI_IN_C_BASE_0/comp018green_out_paddrv_16T_0/comp018green_out_paddrv_4T_NMOS_GROUP_0/nmos_4T_metal_stack_1/m1_n44_400#" "GF_NI_IN_C_BASE_0/comp018green_out_paddrv_16T_0/m1_1741_510#"
+merge "GF_NI_IN_C_BASE_0/comp018green_out_paddrv_16T_0/m1_1741_510#" "GF_NI_IN_C_BASE_0/m2_165_1600#"
+merge "GF_NI_IN_C_BASE_0/m2_165_1600#" "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/DVSS_uq3"
+merge "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/DVSS_uq3" "DVSS_uq0"
+merge "DVSS_uq0" "DVSS"
+merge "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/4LM_METAL_RAIL_0/3LM_METAL_RAIL_0/VSS" "GF_NI_IN_C_BASE_0/comp018green_inpath_cms_smt_0/comp018green_in_drv_0/VSS" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "GF_NI_IN_C_BASE_0/comp018green_inpath_cms_smt_0/comp018green_in_drv_0/VSS" "VSS_uq1"
+merge "VSS_uq1" "GF_NI_IN_C_BASE_0/comp018green_inpath_cms_smt_0/m3_9619_3696#"
+merge "GF_NI_IN_C_BASE_0/comp018green_inpath_cms_smt_0/m3_9619_3696#" "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/VSS"
+merge "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/VSS" "VSS_uq2"
+merge "VSS_uq2" "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/4LM_METAL_RAIL_0/VSS_uq0"
+merge "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/4LM_METAL_RAIL_0/VSS_uq0" "VSS_uq0"
+merge "VSS_uq0" "GF_NI_IN_C_BASE_0/m1_12541_37554#"
+merge "GF_NI_IN_C_BASE_0/m1_12541_37554#" "GF_NI_IN_C_BASE_0/a_11216_44103#"
+merge "GF_NI_IN_C_BASE_0/a_11216_44103#" "GF_NI_IN_C_BASE_0/m3_10025_37504#"
+merge "GF_NI_IN_C_BASE_0/m3_10025_37504#" "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/4LM_METAL_RAIL_0/3LM_METAL_RAIL_0/VSS_uq0"
+merge "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/4LM_METAL_RAIL_0/3LM_METAL_RAIL_0/VSS_uq0" "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/VSS_uq0"
+merge "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/VSS_uq0" "VSS"
+merge "VSS" "GF_NI_IN_C_BASE_0/m1_704_52935#"
+merge "GF_NI_IN_C_BASE_0/m1_704_52935#" "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/4LM_METAL_RAIL_0/3LM_METAL_RAIL_0/a_0_13097#"
+merge "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/4LM_METAL_RAIL_0/3LM_METAL_RAIL_0/a_0_13097#" "GF_NI_IN_C_BASE_0/a_189_1335#"
+merge "GF_NI_IN_C_BASE_0/a_189_1335#" "5LM_METAL_RAIL_PAD_60_0/VSUBS"
+merge "5LM_METAL_RAIL_PAD_60_0/VSUBS" "VSUBS"
+merge "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/4LM_METAL_RAIL_0/DVSS_uq6" "GF_NI_IN_C_BASE_0/dw_2276_55971#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "GF_NI_IN_C_BASE_0/dw_2276_55971#" "w_2244_68371#"
+merge "w_2244_68371#" "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/4LM_METAL_RAIL_0/DVSS_uq5"
+merge "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/4LM_METAL_RAIL_0/DVSS_uq5" "GF_NI_IN_C_BASE_0/comp018green_inpath_cms_smt_0/comp018green_sigbuf_2/DVSS"
+merge "GF_NI_IN_C_BASE_0/comp018green_inpath_cms_smt_0/comp018green_sigbuf_2/DVSS" "GF_NI_IN_C_BASE_0/comp018green_inpath_cms_smt_0/comp018green_sigbuf_0/DVSS"
+merge "GF_NI_IN_C_BASE_0/comp018green_inpath_cms_smt_0/comp018green_sigbuf_0/DVSS" "GF_NI_IN_C_BASE_0/comp018green_inpath_cms_smt_0/comp018green_sigbuf_3/DVSS"
+merge "GF_NI_IN_C_BASE_0/comp018green_inpath_cms_smt_0/comp018green_sigbuf_3/DVSS" "GF_NI_IN_C_BASE_0/comp018green_inpath_cms_smt_0/comp018green_sigbuf_1/DVSS"
+merge "GF_NI_IN_C_BASE_0/comp018green_inpath_cms_smt_0/comp018green_sigbuf_1/DVSS" "w_4711_65677#"
+merge "w_4711_65677#" "GF_NI_IN_C_BASE_0/m1_4570_52615#"
+merge "GF_NI_IN_C_BASE_0/m1_4570_52615#" "GF_NI_IN_C_BASE_0/m1_12682_53371#"
+merge "GF_NI_IN_C_BASE_0/m1_12682_53371#" "GF_NI_IN_C_BASE_0/m1_12498_53418#"
+merge "GF_NI_IN_C_BASE_0/m1_12498_53418#" "GF_NI_IN_C_BASE_0/m1_12010_53418#"
+merge "GF_NI_IN_C_BASE_0/m1_12010_53418#" "GF_NI_IN_C_BASE_0/m1_11522_53418#"
+merge "GF_NI_IN_C_BASE_0/m1_11522_53418#" "GF_NI_IN_C_BASE_0/m1_11340_53371#"
+merge "GF_NI_IN_C_BASE_0/m1_11340_53371#" "GF_NI_IN_C_BASE_0/m1_11158_53418#"
+merge "GF_NI_IN_C_BASE_0/m1_11158_53418#" "GF_NI_IN_C_BASE_0/m1_10670_53418#"
+merge "GF_NI_IN_C_BASE_0/m1_10670_53418#" "GF_NI_IN_C_BASE_0/m1_10182_53418#"
+merge "GF_NI_IN_C_BASE_0/m1_10182_53418#" "GF_NI_IN_C_BASE_0/m1_9998_53371#"
+merge "GF_NI_IN_C_BASE_0/m1_9998_53371#" "GF_NI_IN_C_BASE_0/m2_9149_48662#"
+merge "GF_NI_IN_C_BASE_0/m2_9149_48662#" "GF_NI_IN_C_BASE_0/m2_1886_52816#"
+merge "GF_NI_IN_C_BASE_0/m2_1886_52816#" "GF_NI_IN_C_BASE_0/comp018green_inpath_cms_smt_0/comp018green_in_drv_0/DVSS"
+merge "GF_NI_IN_C_BASE_0/comp018green_inpath_cms_smt_0/comp018green_in_drv_0/DVSS" "GF_NI_IN_C_BASE_0/comp018green_inpath_cms_smt_0/comp018green_in_cms_smt_0/DVSS"
+merge "GF_NI_IN_C_BASE_0/comp018green_inpath_cms_smt_0/comp018green_in_cms_smt_0/DVSS" "w_878_62519#"
+merge "GF_NI_IN_C_BASE_0/comp018green_sigbuf_1_0/DVSS" "GF_NI_IN_C_BASE_0/comp018green_out_sigbuf_a_0/DVSS" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "GF_NI_IN_C_BASE_0/comp018green_out_sigbuf_a_0/DVSS" "GF_NI_IN_C_BASE_0/comp018green_out_sigbuf_oe_2/DVSS"
+merge "GF_NI_IN_C_BASE_0/comp018green_out_sigbuf_oe_2/DVSS" "GF_NI_IN_C_BASE_0/comp018green_out_sigbuf_oe_1/DVSS"
+merge "GF_NI_IN_C_BASE_0/comp018green_out_sigbuf_oe_1/DVSS" "GF_NI_IN_C_BASE_0/comp018green_out_sigbuf_oe_0/DVSS"
+merge "GF_NI_IN_C_BASE_0/comp018green_out_sigbuf_oe_0/DVSS" "w_853_49819#"
+merge "GF_NI_IN_C_BASE_0/PU" "PU" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "GF_NI_IN_C_BASE_0/comp018green_out_paddrv_16T_0/dw_n257_10974#" "w_1964_14317#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "w_1964_14317#" "w_505_24839#"
+merge "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/4LM_METAL_RAIL_0/VDD" "VDD_uq1" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "VDD_uq1" "GF_NI_IN_C_BASE_0/comp018green_inpath_cms_smt_0/m1_10570_5335#"
+merge "GF_NI_IN_C_BASE_0/comp018green_inpath_cms_smt_0/m1_10570_5335#" "GF_NI_IN_C_BASE_0/m1_11743_48885#"
+merge "GF_NI_IN_C_BASE_0/m1_11743_48885#" "GF_NI_IN_C_BASE_0/comp018green_inpath_cms_smt_0/m3_9619_4882#"
+merge "GF_NI_IN_C_BASE_0/comp018green_inpath_cms_smt_0/m3_9619_4882#" "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/VDD_uq0"
+merge "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/VDD_uq0" "VDD_uq2"
+merge "VDD_uq2" "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/VDD"
+merge "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/VDD" "VDD_uq0"
+merge "VDD_uq0" "GF_NI_IN_C_BASE_0/m1_12796_38217#"
+merge "GF_NI_IN_C_BASE_0/m1_12796_38217#" "GF_NI_IN_C_BASE_0/w_11042_41027#"
+merge "GF_NI_IN_C_BASE_0/w_11042_41027#" "GF_NI_IN_C_BASE_0/m3_1771_39126#"
+merge "GF_NI_IN_C_BASE_0/m3_1771_39126#" "VDD"
+merge "VDD" "GF_NI_IN_C_BASE_0/m1_184_53815#"
+merge "5LM_METAL_RAIL_PAD_60_0/Bondpad_5LM_0/m2_n400_0#" "GF_NI_IN_C_BASE_0/comp018green_out_paddrv_16T_0/m2_1313_n1210#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "GF_NI_IN_C_BASE_0/comp018green_out_paddrv_16T_0/m2_1313_n1210#" "PAD"
+merge "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/DVSS_uq1" "DVSS_uq15" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "DVSS_uq15" "DVSS_uq16"
+merge "5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/DVSS_uq2" "DVSS_uq17" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "DVSS_uq17" "DVSS_uq18"
+merge "GF_NI_IN_C_BASE_0/Y" "Y" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "GF_NI_IN_C_BASE_0/PD" "PD" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0

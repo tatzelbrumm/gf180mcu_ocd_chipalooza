@@ -1,0 +1,127 @@
+timestamp 1764012043
+version 8.3
+tech gf180mcuD
+style ngspice()
+scale 1000 1 0.5
+resistclasses 1000000 3250000 6300 7000 6300 7000 7300 1000000 60000 185000 60000 185000 6300 7000 6300 7000 6800 7300 350000 310000 1000000 90 90 90 90 40
+use font_76 font_76_1 1 0 2300 0 1 720
+use font_76 font_76_0 1 0 3874 0 1 7307
+use font_75 font_75_1 1 0 7670 0 1 5172
+use font_74 font_74_0 1 0 9160 0 1 5172
+use font_73 font_73_3 1 0 12460 0 1 5162
+use font_72 font_72_3 1 0 10780 0 1 7300
+use font_72 font_72_2 1 0 5930 0 1 5182
+use font_72 font_72_0 1 0 2096 0 1 7307
+use font_70 font_70_2 1 0 7370 0 1 7300
+use font_70 font_70_1 1 0 1230 0 1 5162
+use font_70 font_70_0 1 0 9705 0 1 2905
+use font_69 font_69_3 1 0 13320 0 1 5162
+use font_69 font_69_2 1 0 8500 0 1 5172
+use font_69 font_69_1 1 0 5290 0 1 5172
+use font_67 font_67_1 1 0 13940 0 1 5162
+use font_66 font_66_1 1 0 9930 0 1 7300
+use font_65 font_65_8 1 0 13750 0 1 7300
+use font_65 font_65_7 1 0 8190 0 1 7300
+use font_65 font_65_6 1 0 11640 0 1 5162
+use font_65 font_65_4 1 0 2060 0 1 5162
+use font_65 font_65_3 1 0 10575 0 1 2907
+use font_65 font_65_0 1 0 4706 0 1 7305
+use font_63 font_63_1 1 0 6810 0 1 5172
+use font_63 font_63_0 1 0 18023 0 1 7496
+use font_61 font_61_4 1 0 11620 0 1 7300
+use font_61 font_61_1 1 0 2966 0 1 7307
+use font_61 font_61_0 1 0 1235 0 1 7307
+use font_55 font_55_0 1 0 6860 0 1 2912
+use font_50 font_50_0 1 0 13083 0 1 2917
+use font_47 font_47_3 1 0 15270 0 1 7310
+use font_47 font_47_0 1 0 390 0 1 2912
+use font_46 font_46_2 1 0 1250 0 1 2912
+use font_46 font_46_0 1 0 16150 0 1 7310
+use font_44 font_44_1 1 0 10800 0 1 5162
+use font_44 font_44_0 1 0 13944 0 1 2909
+use font_43 font_43_2 1 0 6020 0 1 2912
+use font_43 font_43_1 1 0 4440 0 1 5172
+use font_43 font_43_0 1 0 383 0 1 7306
+use font_38 font_38_0 1 0 2960 0 1 2902
+use font_35 font_35_0 1 0 7060 0 1 730
+use font_32 font_32_1 1 0 6232 0 1 734
+use font_32 font_32_0 1 0 4482 0 1 733
+use font_31 font_31_0 1 0 2110 0 1 2902
+use font_30 font_30_1 1 0 3840 0 1 2912
+use font_30 font_30_0 1 0 5352 0 1 732
+use font_29 font_29_0 1 0 18883 0 1 7308
+use font_28 font_28_0 1 0 17383 0 1 7316
+use font_6F font_6F_5 1 0 1440 0 1 720
+use font_6F font_6F_2 1 0 8844 0 1 2906
+use font_6E font_6E_4 1 0 14790 0 1 5172
+use font_6E font_6E_3 1 0 2940 0 1 5172
+use font_6E font_6E_1 1 0 9060 0 1 7300
+use font_6E font_6E_0 1 0 11427 0 1 2908
+use font_6D font_6D_0 1 0 12460 0 1 7300
+use font_6C font_6C_0 1 0 5567 0 1 7307
+use font_4F font_4F_1 1 0 6530 0 1 7300
+use font_4F font_4F_0 1 0 390 0 1 5162
+use font_4E font_4E_0 1 0 370 0 1 720
+use font_4D font_4D_0 1 0 4720 0 1 2912
+use font_4B font_4B_0 1 0 14804 0 1 2909
+substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "font_29_0/VSUBS" "font_63_0/VSUBS" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "font_63_0/VSUBS" "font_28_0/VSUBS"
+merge "font_28_0/VSUBS" "font_46_0/VSUBS"
+merge "font_46_0/VSUBS" "font_47_3/VSUBS"
+merge "font_47_3/VSUBS" "font_65_8/VSUBS"
+merge "font_65_8/VSUBS" "font_61_4/VSUBS"
+merge "font_61_4/VSUBS" "font_6D_0/VSUBS"
+merge "font_6D_0/VSUBS" "font_72_3/VSUBS"
+merge "font_72_3/VSUBS" "font_66_1/VSUBS"
+merge "font_66_1/VSUBS" "font_6E_1/VSUBS"
+merge "font_6E_1/VSUBS" "font_65_7/VSUBS"
+merge "font_65_7/VSUBS" "font_70_2/VSUBS"
+merge "font_70_2/VSUBS" "font_4F_1/VSUBS"
+merge "font_4F_1/VSUBS" "font_6C_0/VSUBS"
+merge "font_6C_0/VSUBS" "font_65_0/VSUBS"
+merge "font_65_0/VSUBS" "font_76_0/VSUBS"
+merge "font_76_0/VSUBS" "font_61_1/VSUBS"
+merge "font_61_1/VSUBS" "font_72_0/VSUBS"
+merge "font_72_0/VSUBS" "font_61_0/VSUBS"
+merge "font_61_0/VSUBS" "font_43_0/VSUBS"
+merge "font_43_0/VSUBS" "font_6E_4/VSUBS"
+merge "font_6E_4/VSUBS" "font_69_3/VSUBS"
+merge "font_69_3/VSUBS" "font_73_3/VSUBS"
+merge "font_73_3/VSUBS" "font_65_6/VSUBS"
+merge "font_65_6/VSUBS" "font_44_1/VSUBS"
+merge "font_44_1/VSUBS" "font_74_0/VSUBS"
+merge "font_74_0/VSUBS" "font_69_2/VSUBS"
+merge "font_69_2/VSUBS" "font_75_1/VSUBS"
+merge "font_75_1/VSUBS" "font_63_1/VSUBS"
+merge "font_63_1/VSUBS" "font_72_2/VSUBS"
+merge "font_72_2/VSUBS" "font_69_1/VSUBS"
+merge "font_69_1/VSUBS" "font_43_1/VSUBS"
+merge "font_43_1/VSUBS" "font_6E_3/VSUBS"
+merge "font_6E_3/VSUBS" "font_65_4/VSUBS"
+merge "font_65_4/VSUBS" "font_4F_0/VSUBS"
+merge "font_4F_0/VSUBS" "font_67_1/VSUBS"
+merge "font_67_1/VSUBS" "font_70_1/VSUBS"
+merge "font_70_1/VSUBS" "font_4B_0/VSUBS"
+merge "font_4B_0/VSUBS" "font_44_0/VSUBS"
+merge "font_44_0/VSUBS" "font_50_0/VSUBS"
+merge "font_50_0/VSUBS" "font_6E_0/VSUBS"
+merge "font_6E_0/VSUBS" "font_65_3/VSUBS"
+merge "font_65_3/VSUBS" "font_70_0/VSUBS"
+merge "font_70_0/VSUBS" "font_6F_2/VSUBS"
+merge "font_6F_2/VSUBS" "font_55_0/VSUBS"
+merge "font_55_0/VSUBS" "font_43_2/VSUBS"
+merge "font_43_2/VSUBS" "font_4D_0/VSUBS"
+merge "font_4D_0/VSUBS" "font_30_1/VSUBS"
+merge "font_30_1/VSUBS" "font_38_0/VSUBS"
+merge "font_38_0/VSUBS" "font_31_0/VSUBS"
+merge "font_31_0/VSUBS" "font_47_0/VSUBS"
+merge "font_47_0/VSUBS" "font_46_2/VSUBS"
+merge "font_46_2/VSUBS" "font_35_0/VSUBS"
+merge "font_35_0/VSUBS" "font_32_1/VSUBS"
+merge "font_32_1/VSUBS" "font_30_0/VSUBS"
+merge "font_30_0/VSUBS" "font_32_0/VSUBS"
+merge "font_32_0/VSUBS" "font_76_1/VSUBS"
+merge "font_76_1/VSUBS" "font_6F_5/VSUBS"
+merge "font_6F_5/VSUBS" "font_4E_0/VSUBS"
+merge "font_4E_0/VSUBS" "VSUBS"
