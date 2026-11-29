@@ -212,3 +212,20 @@ gf180mcu_ocd_chipalooza
 2026-11-29 05:23:48 +0000: Memory Usage (3171308K) : Executing rule ANT.16_ii_ANT.4
 2026-11-29 05:23:50 +0000: Memory Usage (3171308K) : Executing deck antenna_metal4 from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/antenna.rb
 2026-11-29 05:23:50 +0000: Memory Usage (3171308K) : Executing rule ANT.16_i_ANT.5
+2026-11-29 05:24:23 +0000: Memory Usage (3173356K) : Executing rule ANT.16_ii_ANT.5
+2026-11-29 05:24:28 +0000: Memory Usage (3173356K) : Executing rule ANT.16_iii_ANT.15_M4_MIMB
+2026-11-29 05:24:28 +0000: Memory Usage (3173356K) : Executing deck antenna_metal5 from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/antenna.rb
+2026-11-29 05:24:29 +0000: Memory Usage (3173356K) : Executing rule ANT.16_i_ANT.6
+2026-11-29 05:25:24 +0000: Memory Usage (3173356K) : Executing rule ANT.16_ii_ANT.6
+2026-11-29 05:25:28 +0000: Memory Usage (3173356K) : Executing rule ANT.16_iii_ANT.15_M5_MIMB
+2026-11-29 05:25:32 +0000: Memory Usage (3173356K) : Executing deck antenna_metaltop from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/antenna.rb
+2026-11-29 05:25:32 +0000: Memory Usage (3173356K) : Executing deck antenna_poly2 from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/antenna.rb
+2026-11-29 05:25:32 +0000: Memory Usage (3173356K) : Executing rule ANT.1
+2026-11-29 05:25:32 +0000: Memory Usage (3173356K) : Executing deck antenna_via1 from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/antenna.rb
+2026-11-29 05:25:33 +0000: Memory Usage (3173356K) : Executing rule ANT.16_i_ANT.9
+2026-11-29 05:25:43 +0000: Memory Usage (3173356K) : Executing rule ANT.16_ii_ANT.9
+2026-11-29 05:25:43 +0000: Memory Usage (3173356K) : Executing deck antenna_via2 from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/antenna.rb
+2026-11-29 05:25:44 +0000: Memory Usage (3173356K) : Executing rule ANT.16_i_ANT.10
+2026-11-29 05:26:01 +0000: Memory Usage (3173356K) : Executing rule ANT.16_ii_ANT.10
+2026-11-29 05:26:02 +0000: Memory Usage (3173356K) : Executing deck antenna_via3 from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/antenna.rb
+2026-11-29 05:26:02 +0000: Memory Usage (3173356K) : Executing rule ANT.16_i_ANT.11
