@@ -113,3 +113,18 @@ gf180mcu_ocd_chipalooza
 2026-11-29 03:02:50 +0000: Memory Usage (818204K) : metal5_blk has 0 polygons
 2026-11-29 03:02:51 +0000: Memory Usage (818204K) : metal5_label has 33397 polygons
 2026-11-29 03:02:51 +0000: Memory Usage (818204K) : metal5_res has 3 polygons
+2026-11-29 03:03:05 +0000: Memory Usage (947844K) : Rule requiring connectivity detected, constructing connectivity for the design.
+2026-11-29 03:03:05 +0000: Memory Usage (948012K) : Connectivity rules enabled, Netlist object will be generated.
+2026-11-29 03:03:57 +0000: Memory Usage (1169236K) : # Setup took 73.33830457 seconds
+2026-11-29 03:03:57 +0000: Memory Usage (1169236K) : Starting GF180MCU DRC rules.
+2026-11-29 03:03:57 +0000: Memory Usage (1169236K) : Starting DRC: executing 177 deck(s).
+2026-11-29 03:03:57 +0000: Memory Usage (1169236K) : Executing deck V1.1 from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-11-29 03:03:57 +0000: Memory Usage (1169236K) : Executing rule V1.1
+2026-11-29 03:04:16 +0000: Memory Usage (1843088K) : Executing deck V1.2a from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-11-29 03:04:16 +0000: Memory Usage (1843088K) : Executing rule V1.2a
+2026-11-29 03:04:17 +0000: Memory Usage (1855144K) : Executing deck V1.2b from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-11-29 03:04:17 +0000: Memory Usage (1855144K) : Executing rule V1.2b
+2026-11-29 03:04:30 +0000: Memory Usage (1911568K) : Executing deck V1.3a from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-11-29 03:04:30 +0000: Memory Usage (1911568K) : Executing rule V1.3a
+2026-11-29 03:04:33 +0000: Memory Usage (1917200K) : Executing deck V1.3c from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-11-29 03:04:33 +0000: Memory Usage (1917200K) : Executing rule V1.3c
