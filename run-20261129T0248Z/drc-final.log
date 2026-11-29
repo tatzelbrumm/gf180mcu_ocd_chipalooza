@@ -624,3 +624,4 @@ gf180mcu_ocd_chipalooza
 2026-11-29 05:43:42 +0000: Memory Usage (4531268K) : Executing rule DE.4
 2026-11-29 05:43:42 +0000: Memory Usage (4531268K) : Executing deck dummy_metal1 from /home/user/run3/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/dummy_metal.rb
 2026-11-29 05:43:42 +0000: Memory Usage (4531268K) : Executing rule DM1.2b
+2026-11-29 05:49:09 +0000: Memory Usage (4928448K) : Executing rule DM1.3
