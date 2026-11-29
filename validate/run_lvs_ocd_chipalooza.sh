@@ -49,7 +49,7 @@ for {set i 1} {\$i <= 18} {incr i} {
 # SRAM has been replaced with an abstract view and so the contents
 # will not be compared.
 
-readnet spice ${PDK_ROOT}/${PDK}/libs.ref/gf180mcu_ocd_ip_sram/cdl/gf180mcu_ocd_ip_sram__sram1024x8m8wm1.cdl \$circuit2
+readnet spice ${PDK_ROOT}/${PDK}/libs.ref/gf180mcu_ocd_ip_sram/spice/gf180mcu_ocd_ip_sram__sram1024x8m8wm1.spice \$circuit2
 
 # Read the project padframe
 readnet verilog ../verilog/gl/gf180mcu_padframe.v \$circuit2
