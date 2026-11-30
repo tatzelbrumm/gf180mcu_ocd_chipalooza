@@ -1,0 +1,159 @@
+timestamp 1793541270
+version 8.3
+tech gf180mcuD
+style ngspice()
+scale 1000 1 0.5
+resistclasses 1000000 3250000 6300 7000 6300 7000 7300 1000000 60000 185000 60000 185000 6300 7000 6300 7000 6800 7300 350000 310000 1000000 90 90 90 90 40
+use gf180mcu_as_sc_mcu7t3v3__diode_2 gf180mcu_as_sc_mcu7t3v3__diode_2_0 0 -1 13006 1 0 554
+use gf180mcu_as_sc_mcu7t3v3__fillcap_4 gf180mcu_as_sc_mcu7t3v3__fillcap_4_1 0 -1 13006 1 0 2346
+use gf180mcu_as_sc_mcu7t3v3__inv_4 gf180mcu_as_sc_mcu7t3v3__inv_4_0 0 -1 13006 1 0 778
+use gf180mcu_as_sc_mcu7t3v3__inv_4 gf180mcu_as_sc_mcu7t3v3__inv_4_1 0 -1 13006 1 0 1562
+use gf180mcu_as_sc_mcu7t3v3__tap_2 gf180mcu_as_sc_mcu7t3v3__tap_2_0 0 -1 13006 1 0 2794
+use gf180mcu_as_sc_mcu7t3v3__tap_2 gf180mcu_as_sc_mcu7t3v3__tap_2_1 0 -1 13006 1 0 330
+use sw_lvl_shift sw_lvl_shift_0 0 1 12845 -1 0 1336
+use asw_via1_10cut asw_via1_10cut_0 1 0 75 0 1 -2104
+use asw_via1_10cut asw_via1_10cut_1 1 0 299 0 1 -2104
+use asw_via1_10cut asw_via1_10cut_2 1 0 523 0 1 -2104
+use nfet_05v0_BXKAQ9 nfet_05v0_BXKAQ9_0 1 0 17168 0 1 1622
+use via_NN8LKN via_NN8LKN_1 1 0 17392 0 -1 1975
+use via_NN8LKN via_NN8LKN_2 1 0 16947 0 -1 1977
+use via_NN8LKN via_NN8LKN_3 1 0 17167 0 -1 1333
+use via_NN8LKN via_NN8LKN_4 1 0 16721 0 -1 1334
+use via_Y6ZD6N via_Y6ZD6N_7 -1 0 15885 0 -1 2186
+use via_Y6ZD6N via_Y6ZD6N_0 0 -1 18625 1 0 2267
+use via_NN8LKN via_NN8LKN_0 1 0 17621 0 -1 1333
+use asw_via1_10cut asw_via1_10cut_4 1 0 971 0 1 -2104
+use asw_via1_10cut asw_via1_10cut_3 1 0 747 0 1 -2104
+use via_NN8LKN via_NN8LKN_8 1 0 19498 0 1 1961
+use via_NN8LKN via_NN8LKN_7 1 0 19706 0 1 1340
+use via_NN8LKN via_NN8LKN_6 1 0 19299 0 1 1341
+use via_NN8LKN via_NN8LKN_5 1 0 19091 0 1 1971
+use pfet_05v0_5EY6NQ pfet_05v0_5EY6NQ_0 1 0 19499 0 1 1617
+use asw_via1_10cut asw_via1_10cut_8 1 0 3057 0 1 -2104
+use asw_via1_10cut asw_via1_10cut_7 1 0 2853 0 1 -2104
+use asw_via1_10cut asw_via1_10cut_6 1 0 2649 0 1 -2104
+use asw_via1_10cut asw_via1_10cut_5 1 0 2445 0 1 -2104
+use via_NN8LKN via_NN8LKN_9 1 0 19911 0 1 1970
+use asw_via1_10cut asw_via1_10cut_9 1 0 3261 0 1 -2104
+port "in" 0 20753 1239 21140 1592 m3
+port "out" 1 20786 1749 21123 2155 m3
+port "dvss" 3 12946 304 13296 573 m1
+port "enable" 5 11828 637 11909 688 m2
+port "dvdd" 2 11929 1935 12250 2880 m1
+port "avdd" 6 20807 356 21182 865 m2
+port "avss" 4 20901 2355 21182 2882 m2
+node "in" 0 0 20753 1239 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "out" 0 0 20786 1749 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_15890_2241#" 0 0 15890 2241 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_15210_1456#" 0 0 15210 1456 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_19045_2268#" 0 0 19045 2268 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_16670_2266#" 0 0 16670 2266 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dvss" 0 0 12946 304 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "enable" 0 0 11828 637 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_12489_1293#" 0 0 12489 1293 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_12516_2071#" 0 0 12516 2071 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dvdd" 0 0 11929 1935 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_19039_878#" 0 0 19039 878 nw 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "avdd" 0 0 20807 356 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dw_12652_244#" 0 0 12652 244 isosub 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+substrate "avss" 0 0 20901 2355 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "nfet_05v0_BXKAQ9_0/a_276_n692#" "nfet_05v0_BXKAQ9_0/a_52_n692#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "nfet_05v0_BXKAQ9_0/a_52_n692#" "nfet_05v0_BXKAQ9_0/a_n172_n692#"
+merge "nfet_05v0_BXKAQ9_0/a_n172_n692#" "nfet_05v0_BXKAQ9_0/a_n396_n692#"
+merge "nfet_05v0_BXKAQ9_0/a_n396_n692#" "sw_lvl_shift_0/asw_via1_3cut_3/m1_14784_3211#"
+merge "sw_lvl_shift_0/asw_via1_3cut_3/m1_14784_3211#" "m1_16670_2266#"
+merge "via_NN8LKN_9/VSUBS" "via_NN8LKN_5/VSUBS" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "via_NN8LKN_5/VSUBS" "via_NN8LKN_8/VSUBS"
+merge "via_NN8LKN_8/VSUBS" "via_Y6ZD6N_0/VSUBS"
+merge "via_Y6ZD6N_0/VSUBS" "via_NN8LKN_2/VSUBS"
+merge "via_NN8LKN_2/VSUBS" "via_NN8LKN_1/VSUBS"
+merge "via_NN8LKN_1/VSUBS" "via_Y6ZD6N_7/VSUBS"
+merge "via_Y6ZD6N_7/VSUBS" "asw_via1_10cut_9/VSUBS"
+merge "asw_via1_10cut_9/VSUBS" "asw_via1_10cut_5/VSUBS"
+merge "asw_via1_10cut_5/VSUBS" "asw_via1_10cut_6/VSUBS"
+merge "asw_via1_10cut_6/VSUBS" "asw_via1_10cut_7/VSUBS"
+merge "asw_via1_10cut_7/VSUBS" "asw_via1_10cut_8/VSUBS"
+merge "asw_via1_10cut_8/VSUBS" "pfet_05v0_5EY6NQ_0/VSUBS"
+merge "pfet_05v0_5EY6NQ_0/VSUBS" "via_NN8LKN_6/VSUBS"
+merge "via_NN8LKN_6/VSUBS" "via_NN8LKN_7/VSUBS"
+merge "via_NN8LKN_7/VSUBS" "asw_via1_10cut_4/VSUBS"
+merge "asw_via1_10cut_4/VSUBS" "via_NN8LKN_0/VSUBS"
+merge "via_NN8LKN_0/VSUBS" "asw_via1_10cut_3/VSUBS"
+merge "asw_via1_10cut_3/VSUBS" "via_NN8LKN_4/VSUBS"
+merge "via_NN8LKN_4/VSUBS" "via_NN8LKN_3/VSUBS"
+merge "via_NN8LKN_3/VSUBS" "nfet_05v0_BXKAQ9_0/a_n628_n824#"
+merge "nfet_05v0_BXKAQ9_0/a_n628_n824#" "asw_via1_10cut_2/VSUBS"
+merge "asw_via1_10cut_2/VSUBS" "asw_via1_10cut_1/VSUBS"
+merge "asw_via1_10cut_1/VSUBS" "asw_via1_10cut_0/VSUBS"
+merge "asw_via1_10cut_0/VSUBS" "sw_lvl_shift_0/a_n1295_530#"
+merge "sw_lvl_shift_0/a_n1295_530#" "avss"
+merge "via_Y6ZD6N_0/m2_n23_n128#" "via_Y6ZD6N_7/m2_n23_n128#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "via_Y6ZD6N_7/m2_n23_n128#" "m3_15890_2241#"
+merge "m3_15890_2241#" "sw_lvl_shift_0/asw_via1_3cut_1/m1_14784_3211#"
+merge "sw_lvl_shift_0/asw_via1_3cut_1/m1_14784_3211#" "m2_15210_1456#"
+merge "m2_15210_1456#" "pfet_05v0_5EY6NQ_0/a_256_n692#"
+merge "pfet_05v0_5EY6NQ_0/a_256_n692#" "pfet_05v0_5EY6NQ_0/a_52_n692#"
+merge "pfet_05v0_5EY6NQ_0/a_52_n692#" "pfet_05v0_5EY6NQ_0/a_n152_n692#"
+merge "pfet_05v0_5EY6NQ_0/a_n152_n692#" "pfet_05v0_5EY6NQ_0/a_n356_n692#"
+merge "pfet_05v0_5EY6NQ_0/a_n356_n692#" "m1_19045_2268#"
+merge "gf180mcu_as_sc_mcu7t3v3__tap_2_0/VDD" "gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VDD" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VDD" "gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VNW"
+merge "gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VNW" "gf180mcu_as_sc_mcu7t3v3__tap_2_1/VDD"
+merge "gf180mcu_as_sc_mcu7t3v3__tap_2_1/VDD" "gf180mcu_as_sc_mcu7t3v3__inv_4_1/VNW"
+merge "gf180mcu_as_sc_mcu7t3v3__inv_4_1/VNW" "gf180mcu_as_sc_mcu7t3v3__inv_4_0/VNW"
+merge "gf180mcu_as_sc_mcu7t3v3__inv_4_0/VNW" "gf180mcu_as_sc_mcu7t3v3__diode_2_0/VNW"
+merge "gf180mcu_as_sc_mcu7t3v3__diode_2_0/VNW" "gf180mcu_as_sc_mcu7t3v3__inv_4_1/VDD"
+merge "gf180mcu_as_sc_mcu7t3v3__inv_4_1/VDD" "gf180mcu_as_sc_mcu7t3v3__inv_4_0/VDD"
+merge "gf180mcu_as_sc_mcu7t3v3__inv_4_0/VDD" "gf180mcu_as_sc_mcu7t3v3__diode_2_0/VDD"
+merge "gf180mcu_as_sc_mcu7t3v3__diode_2_0/VDD" "dvdd"
+merge "gf180mcu_as_sc_mcu7t3v3__tap_2_0/VSS" "gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VPW" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VPW" "gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VSS"
+merge "gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VSS" "gf180mcu_as_sc_mcu7t3v3__tap_2_1/VSS"
+merge "gf180mcu_as_sc_mcu7t3v3__tap_2_1/VSS" "gf180mcu_as_sc_mcu7t3v3__inv_4_1/VSS"
+merge "gf180mcu_as_sc_mcu7t3v3__inv_4_1/VSS" "gf180mcu_as_sc_mcu7t3v3__inv_4_0/VSS"
+merge "gf180mcu_as_sc_mcu7t3v3__inv_4_0/VSS" "gf180mcu_as_sc_mcu7t3v3__diode_2_0/VSS"
+merge "gf180mcu_as_sc_mcu7t3v3__diode_2_0/VSS" "dvss"
+merge "dvss" "gf180mcu_as_sc_mcu7t3v3__inv_4_1/VPW"
+merge "gf180mcu_as_sc_mcu7t3v3__inv_4_1/VPW" "gf180mcu_as_sc_mcu7t3v3__inv_4_0/VPW"
+merge "gf180mcu_as_sc_mcu7t3v3__inv_4_0/VPW" "gf180mcu_as_sc_mcu7t3v3__diode_2_0/VPW"
+merge "gf180mcu_as_sc_mcu7t3v3__diode_2_0/VPW" "dw_12652_244#"
+merge "pfet_05v0_5EY6NQ_0/w_n620_n856#" "w_19039_878#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "w_19039_878#" "sw_lvl_shift_0/via_QP3U7V_2/m1_n35_n190#"
+merge "sw_lvl_shift_0/via_QP3U7V_2/m1_n35_n190#" "avdd"
+merge "asw_via1_10cut_9/m1_16620_3208#" "pfet_05v0_5EY6NQ_0/a_356_n600#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "pfet_05v0_5EY6NQ_0/a_356_n600#" "via_NN8LKN_9/m2_n70_n199#"
+merge "via_NN8LKN_9/m2_n70_n199#" "asw_via1_10cut_5/m1_16620_3208#"
+merge "asw_via1_10cut_5/m1_16620_3208#" "pfet_05v0_5EY6NQ_0/a_n444_n600#"
+merge "pfet_05v0_5EY6NQ_0/a_n444_n600#" "asw_via1_10cut_7/m1_16620_3208#"
+merge "asw_via1_10cut_7/m1_16620_3208#" "pfet_05v0_5EY6NQ_0/a_n52_n600#"
+merge "pfet_05v0_5EY6NQ_0/a_n52_n600#" "via_NN8LKN_5/m2_n70_n199#"
+merge "via_NN8LKN_5/m2_n70_n199#" "via_NN8LKN_8/m2_n70_n199#"
+merge "via_NN8LKN_8/m2_n70_n199#" "asw_via1_10cut_3/m1_16620_3208#"
+merge "asw_via1_10cut_3/m1_16620_3208#" "nfet_05v0_BXKAQ9_0/a_172_n600#"
+merge "nfet_05v0_BXKAQ9_0/a_172_n600#" "via_NN8LKN_2/m2_n70_n199#"
+merge "via_NN8LKN_2/m2_n70_n199#" "via_NN8LKN_1/m2_n70_n199#"
+merge "via_NN8LKN_1/m2_n70_n199#" "out"
+merge "out" "nfet_05v0_BXKAQ9_0/a_n276_n600#"
+merge "nfet_05v0_BXKAQ9_0/a_n276_n600#" "asw_via1_10cut_1/m1_16620_3208#"
+merge "asw_via1_10cut_6/m1_16620_3208#" "pfet_05v0_5EY6NQ_0/a_n256_n600#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "pfet_05v0_5EY6NQ_0/a_n256_n600#" "asw_via1_10cut_8/m1_16620_3208#"
+merge "asw_via1_10cut_8/m1_16620_3208#" "pfet_05v0_5EY6NQ_0/a_152_n600#"
+merge "pfet_05v0_5EY6NQ_0/a_152_n600#" "via_NN8LKN_6/m2_n70_n199#"
+merge "via_NN8LKN_6/m2_n70_n199#" "via_NN8LKN_7/m2_n70_n199#"
+merge "via_NN8LKN_7/m2_n70_n199#" "asw_via1_10cut_4/m1_16620_3208#"
+merge "asw_via1_10cut_4/m1_16620_3208#" "nfet_05v0_BXKAQ9_0/a_396_n600#"
+merge "nfet_05v0_BXKAQ9_0/a_396_n600#" "via_NN8LKN_0/m2_n70_n199#"
+merge "via_NN8LKN_0/m2_n70_n199#" "via_NN8LKN_4/m2_n70_n199#"
+merge "via_NN8LKN_4/m2_n70_n199#" "nfet_05v0_BXKAQ9_0/a_n484_n600#"
+merge "nfet_05v0_BXKAQ9_0/a_n484_n600#" "asw_via1_10cut_0/m1_16620_3208#"
+merge "asw_via1_10cut_0/m1_16620_3208#" "via_NN8LKN_3/m2_n70_n199#"
+merge "via_NN8LKN_3/m2_n70_n199#" "in"
+merge "in" "nfet_05v0_BXKAQ9_0/a_n52_n600#"
+merge "nfet_05v0_BXKAQ9_0/a_n52_n600#" "asw_via1_10cut_2/m1_16620_3208#"
+merge "gf180mcu_as_sc_mcu7t3v3__inv_4_0/A" "gf180mcu_as_sc_mcu7t3v3__diode_2_0/DIODE" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "gf180mcu_as_sc_mcu7t3v3__diode_2_0/DIODE" "enable"
+merge "sw_lvl_shift_0/in_p" "gf180mcu_as_sc_mcu7t3v3__inv_4_1/Y" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "gf180mcu_as_sc_mcu7t3v3__inv_4_1/Y" "m1_12516_2071#"
+merge "sw_lvl_shift_0/in_n" "gf180mcu_as_sc_mcu7t3v3__inv_4_1/A" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "gf180mcu_as_sc_mcu7t3v3__inv_4_1/A" "gf180mcu_as_sc_mcu7t3v3__inv_4_0/Y"
+merge "gf180mcu_as_sc_mcu7t3v3__inv_4_0/Y" "m1_12489_1293#"

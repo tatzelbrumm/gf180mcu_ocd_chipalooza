@@ -1,4 +1,4 @@
-** sch_path: /home/user/gf180mcu_ocd_chipalooza/xschem/chipalooza_frame.sch
+** sch_path: /home/user/run5/gf180mcu_ocd_chipalooza/xschem/chipalooza_frame.sch
 .subckt chipalooza_frame SDO_ie SDO_schmitt SDO_slew SDO_pullup SDO_pulldown SDO_zero clk_pullup clk_zero clk_pulldown SDI_pullup
 + SDI_pulldown SDI_zero SCK_pullup SCK_zero SCK_pulldown vdd5v0 vss5v0 CSB_pulldown CSB_zero vdd3v3 CSB_pullup CSB_one vss3v3 vddd gpio_out[11]
 + gpio_out[10] gpio_out[9] gpio_out[8] gpio_out[7] gpio_out[6] gpio_out[5] gpio_out[4] gpio_out[3] gpio_out[2] gpio_out[1] gpio_out[0]
@@ -503,8 +503,8 @@ XR14 SDO_zero SDO_ie rm2 r_width=0.38e-6 r_length=0.12e-6
 .ends
 
 * expanding   symbol:  gf180mcu_ocd_ip__biasgen.sym # of pins=24
-** sym_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/gf180mcu_ocd_ip__biasgen.sym
-** sch_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/gf180mcu_ocd_ip__biasgen.sch
+** sym_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/gf180mcu_ocd_ip__biasgen.sym
+** sch_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/gf180mcu_ocd_ip__biasgen.sch
 .subckt gf180mcu_ocd_ip__biasgen ena avdd avss ref_in dvdd vbg ref_sel_vbg dvss bandgap_sink2[1] bandgap_sink2[0]
 + voltgen_source[4] voltgen_source[3] voltgen_source[2] voltgen_source[1] voltgen_source[0] bandgap_sink2_ibias voltgen_sink1[2] voltgen_sink1[1]
 + voltgen_sink1[0] voltgen_source_ibias idac1_source[4] idac1_source[3] idac1_source[2] idac1_source[1] idac1_source[0] voltgen_sink1_ibias
@@ -546,8 +546,8 @@ x6 dvdd dvss avdd pcasc pbias idac2_source[4] idac2_source[3] idac2_source[2] id
 
 
 * expanding   symbol:  gf180mcu_ocd_ip__bandgap.sym # of pins=7
-** sym_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/gf180mcu_ocd_ip__bandgap.sym
-** sch_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/gf180mcu_ocd_ip__bandgap.sch
+** sym_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/gf180mcu_ocd_ip__bandgap.sym
+** sch_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/gf180mcu_ocd_ip__bandgap.sch
 .subckt gf180mcu_ocd_ip__bandgap vbg ibias1_250n trim[15] trim[14] trim[13] trim[12] trim[11] trim[10] trim[9] trim[8] trim[7]
 + trim[6] trim[5] trim[4] trim[3] trim[2] trim[1] trim[0] dvss dvdd ena ibias2_1u
 *.PININFO trim[15:0]:I ena:I vbg:O ibias2_1u:B ibias1_250n:B dvdd:B dvss:B
@@ -558,8 +558,8 @@ x3 dvdd vbg vbg_unbuf dvss ibias2_1u net1 gf180mcu_ocd_ip__classab_buffer
 
 
 * expanding   symbol:  analog_pswitch_small.sym # of pins=7
-** sym_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/analog_pswitch_small.sym
-** sch_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/analog_pswitch_small.sch
+** sym_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/analog_pswitch_small.sym
+** sch_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/analog_pswitch_small.sch
 .subckt analog_pswitch_small dvdd dvss avdd in avss enable out
 *.PININFO in:B out:B enable:I dvdd:B dvss:B avdd:B avss:B
 x5 net2 net1 net4 net3 avdd avss sw_lvl_shift
@@ -576,8 +576,8 @@ x3 dvdd dvdd dvss dvss gf180mcu_as_sc_mcu7t3v3__fillcap_4
 
 
 * expanding   symbol:  analog_switch_small.sym # of pins=7
-** sym_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/analog_switch_small.sym
-** sch_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/analog_switch_small.sch
+** sym_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/analog_switch_small.sym
+** sch_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/analog_switch_small.sch
 .subckt analog_switch_small dvdd dvss avdd in avss enable out
 *.PININFO in:B out:B enable:I dvdd:B dvss:B avdd:B avss:B
 x5 net4 net2 net3 net1 avdd avss sw_lvl_shift
@@ -595,8 +595,8 @@ x9 dvdd dvdd dvss dvss net4 net2 gf180mcu_as_sc_mcu7t3v3__inv_4
 
 
 * expanding   symbol:  analog_switch_med.sym # of pins=7
-** sym_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/analog_switch_med.sym
-** sch_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/analog_switch_med.sch
+** sym_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/analog_switch_med.sym
+** sch_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/analog_switch_med.sch
 .subckt analog_switch_med dvdd dvss avdd in avss enable out
 *.PININFO in:B out:B enable:I dvdd:B dvss:B avdd:B avss:B
 x1 net2 net4 net3 avdd avss net1 gate_drive_med
@@ -615,8 +615,8 @@ XM2 out net1 in avdd pfet_05v0 L=0.50u W=12.0u nf=1 ad='int((nf+1)/2) * W/nf * 0
 
 
 * expanding   symbol:  power_stage3v3.sym # of pins=4
-** sym_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/power_stage3v3.sym
-** sch_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/power_stage3v3.sch
+** sym_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/power_stage3v3.sym
+** sch_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/power_stage3v3.sch
 .subckt power_stage3v3 enable DVDD_IN DVSS DVDD_OUT
 *.PININFO enable:I DVDD_IN:I DVSS:I DVDD_OUT:O
 XM2 DVDD_OUT P_DRIVE DVDD_IN DVDD_IN pfet_03v3 L=0.28u W=10.0u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u'
@@ -626,8 +626,8 @@ x1 DVDD_IN DVSS P_DRIVE enable gate_drive_3v3
 
 
 * expanding   symbol:  power_stage.sym # of pins=6
-** sym_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/power_stage.sym
-** sch_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/power_stage.sch
+** sym_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/power_stage.sym
+** sch_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/power_stage.sch
 .subckt power_stage enable IOVDD_IN IOVSS DVSS DVDD IOVDD_OUT
 *.PININFO enable:I IOVDD_IN:I DVSS:I DVDD:I IOVSS:I IOVDD_OUT:O
 x2 net2 net1 P_DRIVE IOVDD_IN IOVSS gate_drive_large
@@ -644,8 +644,8 @@ x1 DVDD DVDD DVSS DVSS net2 net1 gf180mcu_as_sc_mcu7t3v3__inv_4
 
 
 * expanding   symbol:  gf180mcu_ocd_ip__por.sym # of pins=6
-** sym_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__por/xschem/gf180mcu_ocd_ip__por.sym
-** sch_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__por/xschem/gf180mcu_ocd_ip__por.sch
+** sym_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__por/xschem/gf180mcu_ocd_ip__por.sym
+** sch_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__por/xschem/gf180mcu_ocd_ip__por.sch
 .subckt gf180mcu_ocd_ip__por vdd3v3 ena por_unbuf vss porb por
 *.PININFO ena:I vdd3v3:B vss:B por_unbuf:O porb:O por:O
 x1 vdd3v3 vpb vref vfb ena vss net9 por_amp
@@ -726,8 +726,8 @@ XC3 vref vpb cap_mim_2f0_m4m5_noshield c_width=10e-6 c_length=10e-6 m=4
 
 
 * expanding   symbol:  gf180mcu_ocd_ip__voltgen.sym # of pins=15
-** sym_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/gf180mcu_ocd_ip__voltgen.sym
-** sch_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/gf180mcu_ocd_ip__voltgen.sch
+** sym_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/gf180mcu_ocd_ip__voltgen.sym
+** sch_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/gf180mcu_ocd_ip__voltgen.sch
 .subckt gf180mcu_ocd_ip__voltgen dvdd dvss vdd s[2] s[1] s[0] vbg vss ibias1u_1 vout_buf ibias1u_2 ena vout_unbuf ena1 ena2 high
 + vgen_ena2_h
 *.PININFO vdd:B vss:B vbg:I vout_unbuf:O ibias1u_1:B s[2:0]:I dvdd:B dvss:B ena:I vout_buf:O ibias1u_2:B ena1:I ena2:I high:I
@@ -815,8 +815,8 @@ x50 vdd vout_buf vout_unbuf vout_buf vss ibias1u_2 vgen_ena1_h se_folded_cascode
 
 
 * expanding   symbol:  gf180mcu_ocd_ip__classab_buffer.sym # of pins=6
-** sym_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/gf180mcu_ocd_ip__classab_buffer.sym
-** sch_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/gf180mcu_ocd_ip__classab_buffer.sch
+** sym_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/gf180mcu_ocd_ip__classab_buffer.sym
+** sch_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/gf180mcu_ocd_ip__classab_buffer.sch
 .subckt gf180mcu_ocd_ip__classab_buffer vdd out inp vss bias ena
 *.PININFO inp:I ena:I bias:B vdd:B vss:B out:O
 x1 vdd out inp out vss bias ena se_folded_cascode_np_ab
@@ -824,8 +824,8 @@ x1 vdd out inp out vss bias ena se_folded_cascode_np_ab
 
 
 * expanding   symbol:  bias_generator_fe.sym # of pins=19
-** sym_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_generator_fe.sym
-** sch_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_generator_fe.sch
+** sym_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_generator_fe.sym
+** sch_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_generator_fe.sch
 .subckt bias_generator_fe avdd ena vbg src_test0 avss dvdd ena_src_test0 ref_sel_vbg ref_in dvss nbias pcasc pbias snk_test0
 + ena_snk_test0 ncasc ref_sel_fine ref_sel_coarse shld2
 *.PININFO ref_in:I avss:B ref_sel_vbg:I avdd:B ena_src_test0:I ena_snk_test0:I src_test0:B snk_test0:B vbg:I ena:I dvdd:B dvss:B
@@ -933,8 +933,8 @@ x32[0] dvss dvdd gf180mcu_as_sc_mcu7t3v3__tap_2
 
 
 * expanding   symbol:  bias_generator_be0p.sym # of pins=10
-** sym_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_generator_be0p.sym
-** sch_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_generator_be0p.sch
+** sym_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_generator_be0p.sym
+** sch_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_generator_be0p.sch
 .subckt bias_generator_be0p dvdd dvss avdd pcasc pbias source_ena[4] source_ena[3] source_ena[2] source_ena[1] source_ena[0]
 + source_ibias avss shld2 shld3
 *.PININFO avss:B avdd:B dvdd:B dvss:B pcasc:I pbias:I source_ena[4:0]:I source_ibias:B shld2:B shld3:B
@@ -998,8 +998,8 @@ x4[0] dvss dvdd gf180mcu_as_sc_mcu7t3v3__tap_2
 
 
 * expanding   symbol:  bias_nstack.sym # of pins=7
-** sym_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_nstack.sym
-** sch_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_nstack.sch
+** sym_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_nstack.sym
+** sch_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_nstack.sch
 .subckt bias_nstack itail ena ncasc nbias avss shld2 shld3
 *.PININFO avss:B ena:I nbias:I itail:B ncasc:I shld2:B shld3:B
 XM1 itail ena net2 avss nfet_05v0 L=1.0u W=3.0u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
@@ -1012,8 +1012,8 @@ XM3 net1 nbias avss avss nfet_05v0 L=1.0u W=3.0u nf=1 ad='int((nf+1)/2) * W/nf *
 
 
 * expanding   symbol:  bias_pstack.sym # of pins=7
-** sym_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_pstack.sym
-** sch_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_pstack.sch
+** sym_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_pstack.sym
+** sch_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_pstack.sch
 .subckt bias_pstack avdd pbias pcasc enb itail shld2 shld3
 *.PININFO avdd:B itail:B enb:I pcasc:I pbias:I shld2:B shld3:B
 XM1 net1 pbias avdd avdd pfet_05v0 L=1.0u W=3.0u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
@@ -1026,8 +1026,8 @@ XM3 itail enb net2 avdd pfet_05v0 L=1.0u W=3.0u nf=1 ad='int((nf+1)/2) * W/nf * 
 
 
 * expanding   symbol:  bias_generator_ben1um.sym # of pins=10
-** sym_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_generator_ben1um.sym
-** sch_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_generator_ben1um.sch
+** sym_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_generator_ben1um.sym
+** sch_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_generator_ben1um.sch
 .subckt bias_generator_ben1um dvdd dvss avdd nbias avss sink_ena[2] sink_ena[1] sink_ena[0] sink_ibias ncasc shld2 shld3
 *.PININFO avss:B avdd:B dvdd:B dvss:B nbias:I ncasc:I sink_ibias:B sink_ena[2:0]:I shld2:B shld3:B
 x7[2] dvdd dvdd dvss dvss gf180mcu_as_sc_mcu7t3v3__fillcap_4
@@ -1064,8 +1064,8 @@ x3[0] dvss dvdd gf180mcu_as_sc_mcu7t3v3__tap_2
 
 
 * expanding   symbol:  bias_generator_ben250nm.sym # of pins=10
-** sym_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_generator_ben250nm.sym
-** sch_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_generator_ben250nm.sch
+** sym_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_generator_ben250nm.sym
+** sch_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_generator_ben250nm.sch
 .subckt bias_generator_ben250nm dvdd dvss avdd nbias avss sink_ena[1] sink_ena[0] sink_ibias ncasc shld2 shld3
 *.PININFO avss:B avdd:B dvdd:B dvss:B nbias:I ncasc:I sink_ibias:B sink_ena[1:0]:I shld2:B shld3:B
 x7[1] dvdd dvdd dvss dvss gf180mcu_as_sc_mcu7t3v3__fillcap_4
@@ -1092,8 +1092,8 @@ x2[0] dvss dvdd gf180mcu_as_sc_mcu7t3v3__tap_2
 
 
 * expanding   symbol:  bandgap_unbuffered.sym # of pins=7
-** sym_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bandgap_unbuffered.sym
-** sch_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bandgap_unbuffered.sch
+** sym_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bandgap_unbuffered.sym
+** sch_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bandgap_unbuffered.sch
 .subckt bandgap_unbuffered vbg bias trim[15] trim[14] trim[13] trim[12] trim[11] trim[10] trim[9] trim[8] trim[7] trim[6] trim[5]
 + trim[4] trim[3] trim[2] trim[1] trim[0] dvss dvdd ena ena_buf
 *.PININFO vbg:O bias:B trim[15:0]:I dvss:B dvdd:B ena:I ena_buf:O
@@ -1164,8 +1164,8 @@ x1[0] dvdd dvdd dvss dvss trim[0] net5_0 gf180mcu_as_sc_mcu7t3v3__buff_2
 
 
 * expanding   symbol:  sw_lvl_shift.sym # of pins=4
-** sym_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/sw_lvl_shift.sym
-** sch_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/sw_lvl_shift.sch
+** sym_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/sw_lvl_shift.sym
+** sch_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/sw_lvl_shift.sch
 .subckt sw_lvl_shift in_p in_n out outn avdd avss
 *.PININFO in_n:I in_p:I out:O outn:O
 XM9 net1 S1_N avdd avdd pfet_05v0 L=0.50u W=0.50u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
@@ -1188,8 +1188,8 @@ XM16 out outn avss avss nfet_05v0 L=0.60u W=1.0u nf=1 ad='int((nf+1)/2) * W/nf *
 
 
 * expanding   symbol:  gate_drive_med.sym # of pins=6
-** sym_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/gate_drive_med.sym
-** sch_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/gate_drive_med.sch
+** sym_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/gate_drive_med.sym
+** sch_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/gate_drive_med.sch
 .subckt gate_drive_med in_n in_p out vdd vss outn
 *.PININFO in_n:I in_p:I vdd:I vss:I out:O outn:O
 XM13 net1 S1_P vdd vdd pfet_05v0 L=0.50u W=0.50u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
@@ -1220,8 +1220,8 @@ XM4 out outn vdd vdd pfet_06v0 L=0.6u W=10.0u nf=1 ad='int((nf+1)/2) * W/nf * 0.
 
 
 * expanding   symbol:  gate_drive_3v3.sym # of pins=4
-** sym_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/gate_drive_3v3.sym
-** sch_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/gate_drive_3v3.sch
+** sym_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/gate_drive_3v3.sym
+** sch_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/gate_drive_3v3.sch
 .subckt gate_drive_3v3 dvdd dvss out in
 *.PININFO in:I dvdd:B dvss:B out:O
 XM1 net2 net1 dvdd dvdd pfet_03v3 L=0.28u W=11.04u nf=8 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
@@ -1242,8 +1242,8 @@ XM4 out net2 dvss dvss nfet_03v3 L=0.28u W=32.0u nf=32 ad='int((nf+1)/2) * W/nf 
 
 
 * expanding   symbol:  gate_drive_large.sym # of pins=5
-** sym_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/gate_drive_large.sym
-** sch_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/gate_drive_large.sch
+** sym_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/gate_drive_large.sym
+** sch_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/gate_drive_large.sch
 .subckt gate_drive_large in_n in_p out vdd vss
 *.PININFO in_n:I in_p:I vdd:I vss:I out:O
 XM13 net1 S1_N vdd vdd pfet_05v0 L=0.50u W=1.0u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
@@ -1274,8 +1274,8 @@ XM4 out S4_N vdd vdd pfet_06v0 L=0.6u W=10.0u nf=1 ad='int((nf+1)/2) * W/nf * 0.
 
 
 * expanding   symbol:  por_amp.sym # of pins=7
-** sym_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__por/xschem/por_amp.sym
-** sch_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__por/xschem/por_amp.sch
+** sym_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__por/xschem/por_amp.sym
+** sch_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__por/xschem/por_amp.sch
 .subckt por_amp vdd3v3 out inn inp ena vss nbias
 *.PININFO ena:I inp:I inn:I out:O vdd3v3:B vss:B nbias:I
 XM1 out net1 vdd3v3 vdd3v3 pfet_03v3 L=0.28u W=6u nf=6 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
@@ -1300,8 +1300,8 @@ XM9 nc vss vss vss nfet_03v3 L=0.28u W=2u nf=2 ad='int((nf+1)/2) * W/nf * 0.18u'
 
 
 * expanding   symbol:  por_3v3_schmitt_inv.sym # of pins=4
-** sym_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__por/xschem/por_3v3_schmitt_inv.sym
-** sch_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__por/xschem/por_3v3_schmitt_inv.sch
+** sym_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__por/xschem/por_3v3_schmitt_inv.sym
+** sch_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__por/xschem/por_3v3_schmitt_inv.sch
 .subckt por_3v3_schmitt_inv vdd3v3 in out vss
 *.PININFO vdd3v3:B vss:B in:I out:O
 XM1 out in n1 vss nfet_03v3 L=0.28u W=1.5u nf=2 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
@@ -1320,8 +1320,8 @@ XM6 p1 out vss vdd3v3 pfet_03v3 L=0.56u W=3u nf=1 ad='int((nf+1)/2) * W/nf * 0.1
 
 
 * expanding   symbol:  xgate.sym # of pins=6
-** sym_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/xgate.sym
-** sch_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/xgate.sch
+** sym_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/xgate.sym
+** sch_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/xgate.sch
 .subckt xgate ena_b vdd in out vss ena
 *.PININFO out:B in:B vdd:B vss:B ena_b:I ena:I
 XM3 in ena out vss nfet_05v0 L=0.60u W=2.0u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
@@ -1332,8 +1332,8 @@ XM4 in ena_b out vdd pfet_05v0 L=0.50u W=2.0u nf=1 ad='int((nf+1)/2) * W/nf * 0.
 
 
 * expanding   symbol:  hv_inv_1.sym # of pins=4
-** sym_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/hv_inv_1.sym
-** sch_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/hv_inv_1.sch
+** sym_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/hv_inv_1.sym
+** sch_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/hv_inv_1.sch
 .subckt hv_inv_1 vdd A X vss
 *.PININFO A:I vdd:B vss:B X:O
 XM3 X A vdd vdd pfet_05v0 L=0.50u W=2.00u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
@@ -1344,8 +1344,8 @@ XM4 X A vss vss nfet_05v0 L=0.60u W=1.00u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u'
 
 
 * expanding   symbol:  level_shift_5v.sym # of pins=3
-** sym_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/level_shift_5v.sym
-** sch_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/level_shift_5v.sch
+** sym_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/level_shift_5v.sym
+** sch_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/level_shift_5v.sch
 .subckt level_shift_5v in_n in_p out vdd vss
 *.PININFO in_n:I in_p:I out:O
 XM8 net1 in_p vss vss nfet_05v0 L=0.6u W=4.0u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
@@ -1368,8 +1368,8 @@ XM5 out S2_N vss vss nfet_05v0 L=0.6u W=1.0u nf=1 ad='int((nf+1)/2) * W/nf * 0.1
 
 
 * expanding   symbol:  n_amp_large.sym # of pins=7
-** sym_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/n_amp_large.sym
-** sch_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/n_amp_large.sch
+** sym_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/n_amp_large.sym
+** sch_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/n_amp_large.sch
 .subckt n_amp_large avdd out inn inp ibias avss ena
 *.PININFO inp:I inn:I out:O avdd:B avss:B ena:I ibias:B
 XM9 out outn avdd avdd pfet_05v0 L=0.50u W=10.0u nf=10 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
@@ -1394,8 +1394,8 @@ XM7 avss avss avss avss nfet_05v0 L=0.60u W=8.0u nf=8 ad='int((nf+1)/2) * W/nf *
 
 
 * expanding   symbol:  se_folded_cascode_p_5v.sym # of pins=7
-** sym_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/se_folded_cascode_p_5v.sym
-** sch_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/se_folded_cascode_p_5v.sch
+** sym_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/se_folded_cascode_p_5v.sym
+** sch_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/se_folded_cascode_p_5v.sch
 .subckt se_folded_cascode_p_5v vdd out inp inn vss bias ena
 *.PININFO inn:I inp:I out:O bias:B vdd:B vss:B ena:I
 XM16 vbn2 vbn2 vbn1 vss nfet_05v0 L=4.0u W=1.0u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
@@ -1444,8 +1444,8 @@ XM11 vss vss vss vss nfet_05v0 L=2.0u W=1.0u nf=1 ad='int((nf+1)/2) * W/nf * 0.1
 
 
 * expanding   symbol:  se_folded_cascode_np_ab.sym # of pins=7
-** sym_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/se_folded_cascode_np_ab.sym
-** sch_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/se_folded_cascode_np_ab.sch
+** sym_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/se_folded_cascode_np_ab.sym
+** sch_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/se_folded_cascode_np_ab.sch
 .subckt se_folded_cascode_np_ab vdd out inp inn vss bias ena
 *.PININFO vdd:B bias:B inp:I inn:I vss:B out:O ena:I
 XC2 out outs1 cap_mim_2f0_m4m5_noshield c_width=12.0e-6 c_length=19.0e-6 m=3
@@ -1511,8 +1511,8 @@ XM29 vdd vdd vdd vdd pfet_03v3 L=0.5u W=1.0u nf=1 ad='int((nf+1)/2) * W/nf * 0.1
 
 
 * expanding   symbol:  bias_nset.sym # of pins=7
-** sym_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_nset.sym
-** sch_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_nset.sch
+** sym_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_nset.sym
+** sch_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_nset.sch
 .subckt bias_nset itail ena ncasc nbias avss shld2 shld3
 *.PININFO avss:B ena:I itail:B nbias:O ncasc:O shld2:B shld3:B
 XM1 nbias nbias avss avss nfet_05v0 L=1.0u W=3.0u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
@@ -1525,8 +1525,8 @@ XM3 itail ena ncasc avss nfet_05v0 L=1.0u W=3.0u nf=1 ad='int((nf+1)/2) * W/nf *
 
 
 * expanding   symbol:  bias_pset.sym # of pins=6
-** sym_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_pset.sym
-** sch_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_pset.sch
+** sym_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_pset.sym
+** sch_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_pset.sch
 .subckt bias_pset avdd pbias pcasc enb itail shld3
 *.PININFO pbias:B itail:B enb:I pcasc:O avdd:B shld3:B
 XM1 pbias pbias avdd avdd pfet_05v0 L=1.0u W=3.0u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
@@ -1539,8 +1539,8 @@ XM3 itail enb pcasc avdd pfet_05v0 L=1.0u W=3.0u nf=1 ad='int((nf+1)/2) * W/nf *
 
 
 * expanding   symbol:  bias_amp_large.sym # of pins=7
-** sym_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_amp_large.sym
-** sch_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_amp_large.sch
+** sym_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_amp_large.sym
+** sch_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_amp_large.sch
 .subckt bias_amp_large avdd out inn inp nbias avss ena
 *.PININFO inp:I nbias:I inn:I out:O avdd:B avss:B ena:I
 XM8 out outn avdd avdd pfet_05v0 L=0.50u W=10.0u nf=10 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
@@ -1563,8 +1563,8 @@ XM6 avss nbias avss avss nfet_05v0 L=0.60u W=6.0u nf=6 ad='int((nf+1)/2) * W/nf 
 
 
 * expanding   symbol:  bias_pset2.sym # of pins=7
-** sym_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_pset2.sym
-** sch_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_pset2.sch
+** sym_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_pset2.sym
+** sch_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_pset2.sch
 .subckt bias_pset2 avdd pbias pcasc enb itail shld2 shld3
 *.PININFO pbias:B itail:B enb:I pcasc:O avdd:B shld2:B shld3:B
 XM1 pbias pbias avdd avdd pfet_05v0 L=1.0u W=3.0u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
@@ -1577,8 +1577,8 @@ XM3 itail enb pcasc avdd pfet_05v0 L=1.0u W=3.0u nf=1 ad='int((nf+1)/2) * W/nf *
 
 
 * expanding   symbol:  bg_res.sym # of pins=11
-** sym_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bg_res.sym
-** sch_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bg_res.sch
+** sym_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bg_res.sym
+** sch_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bg_res.sch
 .subckt bg_res b a d c vss f h k e g j
 *.PININFO a:I b:I c:O d:O vss:B f:O e:I h:O g:I k:O j:I
 XR28 f e vss ppolyf_u r_width=1.0e-6 r_length=15.00e-6
@@ -1612,8 +1612,8 @@ XR26 k j vss ppolyf_u r_width=1.0e-6 r_length=15.00e-6
 
 
 * expanding   symbol:  bg_trim.sym # of pins=4
-** sym_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bg_trim.sym
-** sch_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bg_trim.sch
+** sym_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bg_trim.sym
+** sch_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bg_trim.sch
 .subckt bg_trim top bot ctrl[15] ctrl[14] ctrl[13] ctrl[12] ctrl[11] ctrl[10] ctrl[9] ctrl[8] ctrl[7] ctrl[6] ctrl[5] ctrl[4]
 + ctrl[3] ctrl[2] ctrl[1] ctrl[0] vss
 *.PININFO vss:B ctrl[15:0]:I bot:B top:B
@@ -1673,8 +1673,8 @@ XM16 net1 ctrl[0] bot vss nfet_03v3 L=0.28u W=3.1u nf=1 ad='int((nf+1)/2) * W/nf
 
 
 * expanding   symbol:  se_folded_cascode_p.sym # of pins=7
-** sym_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/se_folded_cascode_p.sym
-** sch_path: /home/user/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/se_folded_cascode_p.sch
+** sym_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/se_folded_cascode_p.sym
+** sch_path: /home/user/run5/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/se_folded_cascode_p.sch
 .subckt se_folded_cascode_p vdd out inp inn vss bias ena
 *.PININFO inn:I inp:I out:O bias:B vdd:B vss:B ena:I
 XM14 vbp1 vbp1 vdd vdd pfet_03v3 L=1u W=1u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'

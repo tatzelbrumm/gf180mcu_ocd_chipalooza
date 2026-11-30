@@ -1,0 +1,820 @@
+timestamp 1793544738
+version 8.3
+tech gf180mcuD
+style ngspice()
+scale 1000 1 0.5
+resistclasses 1000000 3250000 6300 7000 6300 7000 7300 1000000 60000 185000 60000 185000 6300 7000 6300 7000 6800 7300 350000 310000 1000000 90 90 90 90 40
+use user_project_control user_project_control_0 0 -1 233420 -1 0 649516
+use power_stage power_stage_0 1 0 191809 0 1 663437
+use power_stage3v3 power_stage3v3_0 1 0 187909 0 -1 634788
+node "vdd_3v3" 0 0 187880 616112 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "vdd_5v0" 0 0 187880 664566 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "AVDD" 0 0 209409 664524 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_211090_659018#" 0 0 211090 659018 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "AVSS" 0 0 200598 688126 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+equiv "AVSS" "vss_5v0"
+node "m3_222716_614188#" 0 0 222716 614188 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_222596_614188#" 0 0 222596 614188 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_222476_614188#" 0 0 222476 614188 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_222356_614188#" 0 0 222356 614188 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_222236_614188#" 0 0 222236 614188 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_222116_614188#" 0 0 222116 614188 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_221996_614188#" 0 0 221996 614188 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_221876_614188#" 0 0 221876 614188 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_221756_614188#" 0 0 221756 614188 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_221636_614188#" 0 0 221636 614188 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_221516_614188#" 0 0 221516 614188 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_221396_614188#" 0 0 221396 614188 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "vbias" 0 0 187880 649751 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "ibias0" 0 0 187880 650430 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_236477_649612#" 0 0 236477 649612 v3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "ibias1" 0 0 187880 651108 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "analog_bus3" 0 0 187880 653031 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "analog_bus2" 0 0 187880 653709 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "analog_bus1" 0 0 187880 654388 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "analog_bus0" 0 0 187880 655066 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_187880_649613#" 0 0 187880 649613 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_218053_629686#" 0 0 218053 629686 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dig_out[0]" 0 0 218053 630086 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233266_630482#" 0 0 233266 630482 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dig_out[1]" 0 0 218053 630485 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233266_630882#" 0 0 233266 630882 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dig_out[2]" 0 0 218053 630885 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233266_631282#" 0 0 233266 631282 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dig_out[3]" 0 0 218053 631288 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233266_631682#" 0 0 233266 631682 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dig_out[4]" 0 0 218053 631688 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233266_632082#" 0 0 233266 632082 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dig_out[5]" 0 0 218053 632087 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dig_out[6]" 0 0 218053 632487 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233338_632487#" 0 0 233338 632487 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dig_out[7]" 0 0 218053 632884 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233338_632886#" 0 0 233338 632886 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dig_out[8]" 0 0 218053 633286 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233353_633280#" 0 0 233353 633280 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dig_out[9]" 0 0 218053 633690 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233333_633686#" 0 0 233333 633686 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233369_633977#" 0 0 233369 633977 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dig_out[10]" 0 0 218053 634089 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_244831_645626#" 0 0 244831 645626 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_241778_645754#" 0 0 241778 645754 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_240773_645807#" 0 0 240773 645807 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_238705_645756#" 0 0 238705 645756 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233360_634486#" 0 0 233360 634486 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dig_out[11]" 0 0 218053 634488 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233359_634886#" 0 0 233359 634886 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dig_in[0]" 0 0 218053 634888 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233351_635286#" 0 0 233351 635286 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dig_in[1]" 0 0 218053 635288 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233349_635686#" 0 0 233349 635686 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dig_in[2]" 0 0 218053 635689 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233360_636086#" 0 0 233360 636086 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dig_in[3]" 0 0 218053 636089 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233360_636486#" 0 0 233360 636486 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dig_in[4]" 0 0 218053 636488 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233351_636887#" 0 0 233351 636887 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dig_in[5]" 0 0 218053 636888 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233356_637291#" 0 0 233356 637291 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dig_in[6]" 0 0 218053 637287 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233372_637688#" 0 0 233372 637688 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dig_in[7]" 0 0 218053 637689 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233353_638086#" 0 0 233353 638086 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dig_in[8]" 0 0 218053 638090 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233344_638492#" 0 0 233344 638492 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dig_in[9]" 0 0 218053 638490 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233353_638889#" 0 0 233353 638889 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dig_in[10]" 0 0 218053 638890 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233367_639286#" 0 0 233367 639286 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dig_in[11]" 0 0 218053 639289 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233346_639692#" 0 0 233346 639692 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dig_in[12]" 0 0 218053 639689 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233344_640090#" 0 0 233344 640090 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dig_in[13]" 0 0 218053 640088 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233349_640489#" 0 0 233349 640489 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dig_in[14]" 0 0 218053 640488 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233351_640889#" 0 0 233351 640889 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dig_in[15]" 0 0 218053 640887 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233353_641288#" 0 0 233353 641288 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dig_in[16]" 0 0 218053 641289 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233346_641692#" 0 0 233346 641692 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dig_in[17]" 0 0 218053 641688 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233342_642087#" 0 0 233342 642087 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dig_in[18]" 0 0 217659 642088 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233356_642493#" 0 0 233356 642493 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dig_in[19]" 0 0 217765 642487 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233328_642891#" 0 0 233328 642891 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dig_in[20]" 0 0 217881 642887 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233337_643288#" 0 0 233337 643288 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dig_in[21]" 0 0 217997 643286 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233335_643687#" 0 0 233335 643687 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dig_in[22]" 0 0 218109 643688 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233342_644089#" 0 0 233342 644089 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dig_in[23]" 0 0 218201 644086 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233356_644485#" 0 0 233356 644485 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233358_644884#" 0 0 233358 644884 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233353_645290#" 0 0 233353 645290 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233358_645687#" 0 0 233358 645687 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233340_646087#" 0 0 233340 646087 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233340_646484#" 0 0 233340 646484 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233346_646888#" 0 0 233346 646888 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233337_647287#" 0 0 233337 647287 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233349_647686#" 0 0 233349 647686 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233333_648085#" 0 0 233333 648085 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233337_648486#" 0 0 233337 648486 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "reset" 0 0 217892 648087 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_233335_648886#" 0 0 233335 648886 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "enable" 0 0 218042 648486 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_219300_645286#" 0 0 219300 645286 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "clk" 0 0 218252 648886 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_219165_644892#" 0 0 219165 644892 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_219024_644490#" 0 0 219024 644490 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_218875_645690#" 0 0 218875 645690 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_218748_646089#" 0 0 218748 646089 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_218640_646489#" 0 0 218640 646489 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_218494_646888#" 0 0 218494 646888 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_222716_651055#" 0 0 222716 651055 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_222596_650935#" 0 0 222596 650935 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_222476_650815#" 0 0 222476 650815 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_222356_650695#" 0 0 222356 650695 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_222236_650575#" 0 0 222236 650575 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_222116_650455#" 0 0 222116 650455 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_221996_650335#" 0 0 221996 650335 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_221876_650215#" 0 0 221876 650215 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_221756_650095#" 0 0 221756 650095 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_221636_649975#" 0 0 221636 649975 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_221516_649855#" 0 0 221516 649855 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_221396_649735#" 0 0 221396 649735 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_218384_647687#" 0 0 218384 647687 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVDD" 0 0 238750 639508 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVSS" 0 0 238592 640734 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+equiv "DVSS" "vss_3v3"
+node "w_188225_616055#" 0 0 188225 616055 pw 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_210309_658707#" 0 0 210309 658707 pw 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dw_219305_625010#" 0 0 219305 625010 isosub 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+substrate "a_n65606_696879#" 0 0 -65606 696879 mvppd 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_ibias_ena[0]" "m2_219165_644892#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_dig_in[1]" "dig_in[1]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_analog_ena[2]" "m2_218640_646489#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "power_stage_0/DVSS" "user_project_control_0/ANTENNA__25__B/VPW" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/ANTENNA__25__B/VPW" "user_project_control_0/PHY_EDGE_ROW_0_Left_16/VSS"
+merge "user_project_control_0/PHY_EDGE_ROW_0_Left_16/VSS" "user_project_control_0/ANTENNA__21__B/VPW"
+merge "user_project_control_0/ANTENNA__21__B/VPW" "user_project_control_0/FILLER_2_2/VPW"
+merge "user_project_control_0/FILLER_2_2/VPW" "user_project_control_0/PHY_EDGE_ROW_1_Left_17/VSS"
+merge "user_project_control_0/PHY_EDGE_ROW_1_Left_17/VSS" "user_project_control_0/ANTENNA__19__B/VPW"
+merge "user_project_control_0/ANTENNA__19__B/VPW" "user_project_control_0/FILLER_3_2/VPW"
+merge "user_project_control_0/FILLER_3_2/VPW" "user_project_control_0/FILLER_4_2/VPW"
+merge "user_project_control_0/FILLER_4_2/VPW" "user_project_control_0/_52_/VPW"
+merge "user_project_control_0/_52_/VPW" "user_project_control_0/ANTENNA__20__B/VPW"
+merge "user_project_control_0/ANTENNA__20__B/VPW" "user_project_control_0/ANTENNA__17__A/VPW"
+merge "user_project_control_0/ANTENNA__17__A/VPW" "user_project_control_0/_17_/VPW"
+merge "user_project_control_0/_17_/VPW" "user_project_control_0/PHY_EDGE_ROW_6_Left_22/VSS"
+merge "user_project_control_0/PHY_EDGE_ROW_6_Left_22/VSS" "user_project_control_0/ANTENNA__31__A/VPW"
+merge "user_project_control_0/ANTENNA__31__A/VPW" "user_project_control_0/ANTENNA_clkbuf_regs_0_clk_A/VPW"
+merge "user_project_control_0/ANTENNA_clkbuf_regs_0_clk_A/VPW" "user_project_control_0/clkbuf_regs_0_clk/VPW"
+merge "user_project_control_0/clkbuf_regs_0_clk/VPW" "user_project_control_0/_31_/VPW"
+merge "user_project_control_0/_31_/VPW" "user_project_control_0/ANTENNA__31__A/VSS"
+merge "user_project_control_0/ANTENNA__31__A/VSS" "user_project_control_0/switchbuffers\[5\]/VPW"
+merge "user_project_control_0/switchbuffers\[5\]/VPW" "user_project_control_0/clockgate_and/VPW"
+merge "user_project_control_0/clockgate_and/VPW" "user_project_control_0/PHY_EDGE_ROW_9_Left_25/VSS"
+merge "user_project_control_0/PHY_EDGE_ROW_9_Left_25/VSS" "user_project_control_0/PHY_EDGE_ROW_11_Left_27/VSS"
+merge "user_project_control_0/PHY_EDGE_ROW_11_Left_27/VSS" "user_project_control_0/FILLER_12_8/VPW"
+merge "user_project_control_0/FILLER_12_8/VPW" "user_project_control_0/FILLER_12_6/VPW"
+merge "user_project_control_0/FILLER_12_6/VPW" "user_project_control_0/FILLER_12_2/VPW"
+merge "user_project_control_0/FILLER_12_2/VPW" "user_project_control_0/FILLER_11_6/VPW"
+merge "user_project_control_0/FILLER_11_6/VPW" "user_project_control_0/FILLER_11_2/VPW"
+merge "user_project_control_0/FILLER_11_2/VPW" "user_project_control_0/ANTENNA_clkbuf_0_clk_A/VPW"
+merge "user_project_control_0/ANTENNA_clkbuf_0_clk_A/VPW" "user_project_control_0/PHY_EDGE_ROW_12_Left_28/VSS"
+merge "user_project_control_0/PHY_EDGE_ROW_12_Left_28/VSS" "user_project_control_0/FILLER_14_2/VPW"
+merge "user_project_control_0/FILLER_14_2/VPW" "user_project_control_0/FILLER_13_2/VPW"
+merge "user_project_control_0/FILLER_13_2/VPW" "user_project_control_0/FILLER_15_8/VPW"
+merge "user_project_control_0/FILLER_15_8/VPW" "user_project_control_0/FILLER_15_6/VPW"
+merge "user_project_control_0/FILLER_15_6/VPW" "user_project_control_0/FILLER_15_2/VPW"
+merge "user_project_control_0/FILLER_15_2/VPW" "user_project_control_0/PHY_EDGE_ROW_15_Left_31/VSS"
+merge "user_project_control_0/PHY_EDGE_ROW_15_Left_31/VSS" "user_project_control_0/clkload0/VPW"
+merge "user_project_control_0/clkload0/VPW" "user_project_control_0/_22_/VPW"
+merge "user_project_control_0/_22_/VPW" "user_project_control_0/_20_/VPW"
+merge "user_project_control_0/_20_/VPW" "user_project_control_0/_21_/VPW"
+merge "user_project_control_0/_21_/VPW" "user_project_control_0/clkbuf_1_1__f_clk_regs/VPW"
+merge "user_project_control_0/clkbuf_1_1__f_clk_regs/VPW" "user_project_control_0/clkbuf_0_clk/VPW"
+merge "user_project_control_0/clkbuf_0_clk/VPW" "user_project_control_0/userbuffers\[26\]/VPW"
+merge "user_project_control_0/userbuffers\[26\]/VPW" "user_project_control_0/clkbuf_1_1__f_clk/VPW"
+merge "user_project_control_0/clkbuf_1_1__f_clk/VPW" "user_project_control_0/FILLER_14_10/VPW"
+merge "user_project_control_0/FILLER_14_10/VPW" "user_project_control_0/FILLER_14_14/VPW"
+merge "user_project_control_0/FILLER_14_14/VPW" "user_project_control_0/FILLER_14_16/VPW"
+merge "user_project_control_0/FILLER_14_16/VPW" "user_project_control_0/FILLER_0_33/VPW"
+merge "user_project_control_0/FILLER_0_33/VPW" "user_project_control_0/_15_/VPW"
+merge "user_project_control_0/_15_/VPW" "user_project_control_0/clkbuf_1_0__f_clk_regs/VPW"
+merge "user_project_control_0/clkbuf_1_0__f_clk_regs/VPW" "user_project_control_0/_24_/VPW"
+merge "user_project_control_0/_24_/VPW" "user_project_control_0/_23_/VPW"
+merge "user_project_control_0/_23_/VPW" "user_project_control_0/_19_/VPW"
+merge "user_project_control_0/_19_/VPW" "user_project_control_0/_32_/VPW"
+merge "user_project_control_0/_32_/VPW" "user_project_control_0/clkbuf_1_0__f_clk/VPW"
+merge "user_project_control_0/clkbuf_1_0__f_clk/VPW" "user_project_control_0/clkbuf_0_clk_regs/VPW"
+merge "user_project_control_0/clkbuf_0_clk_regs/VPW" "user_project_control_0/clockgate_latch/VPW"
+merge "user_project_control_0/clockgate_latch/VPW" "user_project_control_0/FILLER_12_27/VPW"
+merge "user_project_control_0/FILLER_12_27/VPW" "user_project_control_0/FILLER_11_29/VPW"
+merge "user_project_control_0/FILLER_11_29/VPW" "user_project_control_0/FILLER_11_27/VPW"
+merge "user_project_control_0/FILLER_11_27/VPW" "user_project_control_0/userbuffers\[25\]/VPW"
+merge "user_project_control_0/userbuffers\[25\]/VPW" "user_project_control_0/FILLER_15_33/VPW"
+merge "user_project_control_0/FILLER_15_33/VPW" "user_project_control_0/FILLER_15_31/VPW"
+merge "user_project_control_0/FILLER_15_31/VPW" "user_project_control_0/FILLER_15_27/VPW"
+merge "user_project_control_0/FILLER_15_27/VPW" "user_project_control_0/userbuffers\[24\]/VPW"
+merge "user_project_control_0/userbuffers\[24\]/VPW" "user_project_control_0/FILLER_15_33/VSS"
+merge "user_project_control_0/FILLER_15_33/VSS" "user_project_control_0/_25_/VPW"
+merge "user_project_control_0/_25_/VPW" "user_project_control_0/TAP_TAPCELL_ROW_0_32/VSS"
+merge "user_project_control_0/TAP_TAPCELL_ROW_0_32/VSS" "user_project_control_0/_26_/VPW"
+merge "user_project_control_0/_26_/VPW" "user_project_control_0/_24_/VSS"
+merge "user_project_control_0/_24_/VSS" "user_project_control_0/ANTENNA__53__RN/VPW"
+merge "user_project_control_0/ANTENNA__53__RN/VPW" "user_project_control_0/hold8/VPW"
+merge "user_project_control_0/hold8/VPW" "user_project_control_0/_36_/VSS"
+merge "user_project_control_0/_36_/VSS" "user_project_control_0/_53__6/VPW"
+merge "user_project_control_0/_53__6/VPW" "user_project_control_0/_28_/VPW"
+merge "user_project_control_0/_28_/VPW" "user_project_control_0/_53_/VPW"
+merge "user_project_control_0/_53_/VPW" "user_project_control_0/TAP_TAPCELL_ROW_6_49/VSS"
+merge "user_project_control_0/TAP_TAPCELL_ROW_6_49/VSS" "user_project_control_0/switchbuffers\[3\]/VPW"
+merge "user_project_control_0/switchbuffers\[3\]/VPW" "user_project_control_0/switchbuffers\[6\]/VPW"
+merge "user_project_control_0/switchbuffers\[6\]/VPW" "user_project_control_0/FILLER_8_34/VPW"
+merge "user_project_control_0/FILLER_8_34/VPW" "user_project_control_0/FILLER_8_37/VPW"
+merge "user_project_control_0/FILLER_8_37/VPW" "user_project_control_0/switchbuffers\[1\]/VPW"
+merge "user_project_control_0/switchbuffers\[1\]/VPW" "user_project_control_0/FILLER_9_45/VPW"
+merge "user_project_control_0/FILLER_9_45/VPW" "user_project_control_0/_30_/VPW"
+merge "user_project_control_0/_30_/VPW" "user_project_control_0/ANTENNA__30__A/VPW"
+merge "user_project_control_0/ANTENNA__30__A/VPW" "user_project_control_0/FILLER_10_39/VPW"
+merge "user_project_control_0/FILLER_10_39/VPW" "user_project_control_0/FILLER_10_41/VPW"
+merge "user_project_control_0/FILLER_10_41/VPW" "user_project_control_0/userbuffers\[23\]/VPW"
+merge "user_project_control_0/userbuffers\[23\]/VPW" "user_project_control_0/switchbuffers\[2\]/VPW"
+merge "user_project_control_0/switchbuffers\[2\]/VPW" "user_project_control_0/TAP_TAPCELL_ROW_10_59/VSS"
+merge "user_project_control_0/TAP_TAPCELL_ROW_10_59/VSS" "user_project_control_0/switchbuffers\[4\]/VPW"
+merge "user_project_control_0/switchbuffers\[4\]/VPW" "user_project_control_0/fanout2/VPW"
+merge "user_project_control_0/fanout2/VPW" "user_project_control_0/TAP_TAPCELL_ROW_12_64/VSS"
+merge "user_project_control_0/TAP_TAPCELL_ROW_12_64/VSS" "user_project_control_0/FILLER_13_43/VPW"
+merge "user_project_control_0/FILLER_13_43/VPW" "user_project_control_0/FILLER_14_37/VPW"
+merge "user_project_control_0/FILLER_14_37/VPW" "user_project_control_0/userbuffers\[22\]/VPW"
+merge "user_project_control_0/userbuffers\[22\]/VPW" "user_project_control_0/FILLER_14_45/VPW"
+merge "user_project_control_0/FILLER_14_45/VPW" "user_project_control_0/FILLER_13_43/VSS"
+merge "user_project_control_0/FILLER_13_43/VSS" "user_project_control_0/FILLER_15_36/VPW"
+merge "user_project_control_0/FILLER_15_36/VPW" "user_project_control_0/FILLER_15_44/VPW"
+merge "user_project_control_0/FILLER_15_44/VPW" "user_project_control_0/TAP_TAPCELL_ROW_15_72/VSS"
+merge "user_project_control_0/TAP_TAPCELL_ROW_15_72/VSS" "user_project_control_0/_18_/VPW"
+merge "user_project_control_0/_18_/VPW" "user_project_control_0/_37_/VPW"
+merge "user_project_control_0/_37_/VPW" "user_project_control_0/ANTENNA__37__A/VPW"
+merge "user_project_control_0/ANTENNA__37__A/VPW" "user_project_control_0/ANTENNA__24__A/VPW"
+merge "user_project_control_0/ANTENNA__24__A/VPW" "user_project_control_0/_27_/VPW"
+merge "user_project_control_0/_27_/VPW" "user_project_control_0/ANTENNA__36__A/VPW"
+merge "user_project_control_0/ANTENNA__36__A/VPW" "user_project_control_0/_29_/VPW"
+merge "user_project_control_0/_29_/VPW" "user_project_control_0/_36_/VPW"
+merge "user_project_control_0/_36_/VPW" "user_project_control_0/_38_/VPW"
+merge "user_project_control_0/_38_/VPW" "user_project_control_0/ANTENNA__38__A/VPW"
+merge "user_project_control_0/ANTENNA__38__A/VPW" "user_project_control_0/switchbuffers\[0\]/VPW"
+merge "user_project_control_0/switchbuffers\[0\]/VPW" "user_project_control_0/FILLER_5_52/VPW"
+merge "user_project_control_0/FILLER_5_52/VPW" "user_project_control_0/fanout5/VPW"
+merge "user_project_control_0/fanout5/VPW" "user_project_control_0/ANTENNA__39__A/VPW"
+merge "user_project_control_0/ANTENNA__39__A/VPW" "user_project_control_0/ANTENNA__35__A/VPW"
+merge "user_project_control_0/ANTENNA__35__A/VPW" "user_project_control_0/ANTENNA__28__A/VPW"
+merge "user_project_control_0/ANTENNA__28__A/VPW" "user_project_control_0/_39_/VPW"
+merge "user_project_control_0/_39_/VPW" "user_project_control_0/ANTENNA__34__A/VPW"
+merge "user_project_control_0/ANTENNA__34__A/VPW" "user_project_control_0/_34_/VPW"
+merge "user_project_control_0/_34_/VPW" "user_project_control_0/FILLER_7_49/VPW"
+merge "user_project_control_0/FILLER_7_49/VPW" "user_project_control_0/FILLER_8_56/VPW"
+merge "user_project_control_0/FILLER_8_56/VPW" "user_project_control_0/switchbuffers\[8\]/VPW"
+merge "user_project_control_0/switchbuffers\[8\]/VPW" "user_project_control_0/userbuffers\[21\]/VPW"
+merge "user_project_control_0/userbuffers\[21\]/VPW" "user_project_control_0/FILLER_12_50/VPW"
+merge "user_project_control_0/FILLER_12_50/VPW" "user_project_control_0/FILLER_12_46/VPW"
+merge "user_project_control_0/FILLER_12_46/VPW" "user_project_control_0/FILLER_11_50/VPW"
+merge "user_project_control_0/FILLER_11_50/VPW" "user_project_control_0/FILLER_11_48/VPW"
+merge "user_project_control_0/FILLER_11_48/VPW" "user_project_control_0/FILLER_13_47/VPW"
+merge "user_project_control_0/FILLER_13_47/VPW" "user_project_control_0/FILLER_15_48/VPW"
+merge "user_project_control_0/FILLER_15_48/VPW" "user_project_control_0/userbuffers\[20\]/VPW"
+merge "user_project_control_0/userbuffers\[20\]/VPW" "user_project_control_0/ANTENNA__16__A/VPW"
+merge "user_project_control_0/ANTENNA__16__A/VPW" "user_project_control_0/_16_/VPW"
+merge "user_project_control_0/_16_/VPW" "user_project_control_0/ANTENNA__18__A/VPW"
+merge "user_project_control_0/ANTENNA__18__A/VPW" "user_project_control_0/ANTENNA__18__B/VPW"
+merge "user_project_control_0/ANTENNA__18__B/VPW" "user_project_control_0/FILLER_0_67/VPW"
+merge "user_project_control_0/FILLER_0_67/VPW" "user_project_control_0/ANTENNA__15__A/VPW"
+merge "user_project_control_0/ANTENNA__15__A/VPW" "user_project_control_0/ANTENNA__16__A/VSS"
+merge "user_project_control_0/ANTENNA__16__A/VSS" "user_project_control_0/ANTENNA__23__A/VPW"
+merge "user_project_control_0/ANTENNA__23__A/VPW" "user_project_control_0/ANTENNA__22__A/VPW"
+merge "user_project_control_0/ANTENNA__22__A/VPW" "user_project_control_0/ANTENNA__23__C/VPW"
+merge "user_project_control_0/ANTENNA__23__C/VPW" "user_project_control_0/ANTENNA__24__B/VPW"
+merge "user_project_control_0/ANTENNA__24__B/VPW" "user_project_control_0/ANTENNA__22__B/VPW"
+merge "user_project_control_0/ANTENNA__22__B/VPW" "user_project_control_0/ANTENNA__19__A/VPW"
+merge "user_project_control_0/ANTENNA__19__A/VPW" "user_project_control_0/ANTENNA__20__A/VPW"
+merge "user_project_control_0/ANTENNA__20__A/VPW" "user_project_control_0/ANTENNA__21__A/VPW"
+merge "user_project_control_0/ANTENNA__21__A/VPW" "user_project_control_0/dig_in_gen\[17\].dig_in_latch/VPW"
+merge "user_project_control_0/dig_in_gen\[17\].dig_in_latch/VPW" "user_project_control_0/FILLER_2_64/VPW"
+merge "user_project_control_0/FILLER_2_64/VPW" "user_project_control_0/FILLER_2_66/VPW"
+merge "user_project_control_0/FILLER_2_66/VPW" "user_project_control_0/ANTENNA__23__A/VSS"
+merge "user_project_control_0/ANTENNA__23__A/VSS" "user_project_control_0/ANTENNA__29__A/VPW"
+merge "user_project_control_0/ANTENNA__29__A/VPW" "user_project_control_0/ANTENNA__52__RN/VPW"
+merge "user_project_control_0/ANTENNA__52__RN/VPW" "user_project_control_0/FILLER_3_64/VPW"
+merge "user_project_control_0/FILLER_3_64/VPW" "user_project_control_0/FILLER_3_68/VPW"
+merge "user_project_control_0/FILLER_3_68/VPW" "user_project_control_0/_33_/VPW"
+merge "user_project_control_0/_33_/VPW" "user_project_control_0/ANTENNA__33__A/VPW"
+merge "user_project_control_0/ANTENNA__33__A/VPW" "user_project_control_0/FILLER_4_59/VPW"
+merge "user_project_control_0/FILLER_4_59/VPW" "user_project_control_0/_52__7/VPW"
+merge "user_project_control_0/_52__7/VPW" "user_project_control_0/FILLER_6_59/VPW"
+merge "user_project_control_0/FILLER_6_59/VPW" "user_project_control_0/FILLER_5_69/VPW"
+merge "user_project_control_0/FILLER_5_69/VPW" "user_project_control_0/FILLER_5_61/VPW"
+merge "user_project_control_0/FILLER_5_61/VPW" "user_project_control_0/ANTENNA__32__A/VPW"
+merge "user_project_control_0/ANTENNA__32__A/VPW" "user_project_control_0/TAP_TAPCELL_ROW_5_47/VSS"
+merge "user_project_control_0/TAP_TAPCELL_ROW_5_47/VSS" "user_project_control_0/_35_/VPW"
+merge "user_project_control_0/_35_/VPW" "user_project_control_0/FILLER_7_64/VPW"
+merge "user_project_control_0/FILLER_7_64/VPW" "user_project_control_0/FILLER_7_68/VPW"
+merge "user_project_control_0/FILLER_7_68/VPW" "user_project_control_0/_35_/VSS"
+merge "user_project_control_0/_35_/VSS" "user_project_control_0/FILLER_9_61/VPW"
+merge "user_project_control_0/FILLER_9_61/VPW" "user_project_control_0/FILLER_9_69/VPW"
+merge "user_project_control_0/FILLER_9_69/VPW" "user_project_control_0/FILLER_10_60/VPW"
+merge "user_project_control_0/FILLER_10_60/VPW" "user_project_control_0/FILLER_9_61/VSS"
+merge "user_project_control_0/FILLER_9_61/VSS" "user_project_control_0/TAP_TAPCELL_ROW_11_62/VSS"
+merge "user_project_control_0/TAP_TAPCELL_ROW_11_62/VSS" "user_project_control_0/dig_in_gen\[21\].dig_in_latch/VPW"
+merge "user_project_control_0/dig_in_gen\[21\].dig_in_latch/VPW" "user_project_control_0/dig_in_gen\[20\].dig_in_latch/VPW"
+merge "user_project_control_0/dig_in_gen\[20\].dig_in_latch/VPW" "user_project_control_0/ANTENNA_dig_in_gen\[21\].dig_in_latch_D/VPW"
+merge "user_project_control_0/ANTENNA_dig_in_gen\[21\].dig_in_latch_D/VPW" "user_project_control_0/ANTENNA_dig_in_gen\[22\].dig_in_latch_D/VPW"
+merge "user_project_control_0/ANTENNA_dig_in_gen\[22\].dig_in_latch_D/VPW" "user_project_control_0/dig_in_gen\[22\].dig_in_latch/VPW"
+merge "user_project_control_0/dig_in_gen\[22\].dig_in_latch/VPW" "user_project_control_0/FILLER_13_69/VPW"
+merge "user_project_control_0/FILLER_13_69/VPW" "user_project_control_0/dig_in_gen\[23\].dig_in_latch/VPW"
+merge "user_project_control_0/dig_in_gen\[23\].dig_in_latch/VPW" "user_project_control_0/userbuffers\[19\]/VPW"
+merge "user_project_control_0/userbuffers\[19\]/VPW" "user_project_control_0/ANTENNA_dig_in_gen\[22\].dig_in_latch_D/VSS"
+merge "user_project_control_0/ANTENNA_dig_in_gen\[22\].dig_in_latch_D/VSS" "user_project_control_0/ANTENNA_dig_in_gen\[23\].dig_in_latch_D/VPW"
+merge "user_project_control_0/ANTENNA_dig_in_gen\[23\].dig_in_latch_D/VPW" "user_project_control_0/ANTENNA_dig_in_gen\[23\].dig_in_latch_D/VSS"
+merge "user_project_control_0/ANTENNA_dig_in_gen\[23\].dig_in_latch_D/VSS" "user_project_control_0/FILLER_0_72/VPW"
+merge "user_project_control_0/FILLER_0_72/VPW" "user_project_control_0/FILLER_0_82/VPW"
+merge "user_project_control_0/FILLER_0_82/VPW" "user_project_control_0/FILLER_0_80/VPW"
+merge "user_project_control_0/FILLER_0_80/VPW" "user_project_control_0/FILLER_1_72/VPW"
+merge "user_project_control_0/FILLER_1_72/VPW" "user_project_control_0/fanout1/VPW"
+merge "user_project_control_0/fanout1/VPW" "user_project_control_0/FILLER_1_83/VPW"
+merge "user_project_control_0/FILLER_1_83/VPW" "user_project_control_0/FILLER_1_79/VPW"
+merge "user_project_control_0/FILLER_1_79/VPW" "user_project_control_0/dig_in_gen\[18\].dig_in_latch/VPW"
+merge "user_project_control_0/dig_in_gen\[18\].dig_in_latch/VPW" "user_project_control_0/FILLER_5_72/VPW"
+merge "user_project_control_0/FILLER_5_72/VPW" "user_project_control_0/FILLER_6_75/VPW"
+merge "user_project_control_0/FILLER_6_75/VPW" "user_project_control_0/FILLER_5_76/VPW"
+merge "user_project_control_0/FILLER_5_76/VPW" "user_project_control_0/dig_in_gen\[13\].dig_in_latch/VPW"
+merge "user_project_control_0/dig_in_gen\[13\].dig_in_latch/VPW" "user_project_control_0/FILLER_5_78/VPW"
+merge "user_project_control_0/FILLER_5_78/VPW" "user_project_control_0/FILLER_7_72/VPW"
+merge "user_project_control_0/FILLER_7_72/VPW" "user_project_control_0/FILLER_8_72/VPW"
+merge "user_project_control_0/FILLER_8_72/VPW" "user_project_control_0/FILLER_9_72/VPW"
+merge "user_project_control_0/FILLER_9_72/VPW" "user_project_control_0/FILLER_9_80/VPW"
+merge "user_project_control_0/FILLER_9_80/VPW" "user_project_control_0/dig_in_gen\[19\].dig_in_latch/VPW"
+merge "user_project_control_0/dig_in_gen\[19\].dig_in_latch/VPW" "user_project_control_0/ANTENNA_dig_in_gen\[19\].dig_in_latch_D/VPW"
+merge "user_project_control_0/ANTENNA_dig_in_gen\[19\].dig_in_latch_D/VPW" "user_project_control_0/FILLER_10_83/VPW"
+merge "user_project_control_0/FILLER_10_83/VPW" "user_project_control_0/FILLER_12_72/VPW"
+merge "user_project_control_0/FILLER_12_72/VPW" "user_project_control_0/FILLER_11_74/VPW"
+merge "user_project_control_0/FILLER_11_74/VPW" "user_project_control_0/ANTENNA_dig_in_gen\[20\].dig_in_latch_D/VPW"
+merge "user_project_control_0/ANTENNA_dig_in_gen\[20\].dig_in_latch_D/VPW" "user_project_control_0/FILLER_12_80/VPW"
+merge "user_project_control_0/FILLER_12_80/VPW" "user_project_control_0/FILLER_11_78/VPW"
+merge "user_project_control_0/FILLER_11_78/VPW" "user_project_control_0/dig_in_gen\[15\].dig_in_latch/VPW"
+merge "user_project_control_0/dig_in_gen\[15\].dig_in_latch/VPW" "user_project_control_0/FILLER_13_72/VPW"
+merge "user_project_control_0/FILLER_13_72/VPW" "user_project_control_0/FILLER_13_76/VPW"
+merge "user_project_control_0/FILLER_13_76/VPW" "user_project_control_0/userbuffers\[16\]/VPW"
+merge "user_project_control_0/userbuffers\[16\]/VPW" "user_project_control_0/FILLER_14_83/VPW"
+merge "user_project_control_0/FILLER_14_83/VPW" "user_project_control_0/FILLER_15_72/VPW"
+merge "user_project_control_0/FILLER_15_72/VPW" "user_project_control_0/FILLER_15_80/VPW"
+merge "user_project_control_0/FILLER_15_80/VPW" "user_project_control_0/FILLER_1_94/VPW"
+merge "user_project_control_0/FILLER_1_94/VPW" "user_project_control_0/FILLER_1_92/VPW"
+merge "user_project_control_0/FILLER_1_92/VPW" "user_project_control_0/FILLER_1_88/VPW"
+merge "user_project_control_0/FILLER_1_88/VPW" "user_project_control_0/FILLER_1_85/VPW"
+merge "user_project_control_0/FILLER_1_85/VPW" "user_project_control_0/ANTENNA_dig_in_gen\[17\].dig_in_latch_D/VPW"
+merge "user_project_control_0/ANTENNA_dig_in_gen\[17\].dig_in_latch_D/VPW" "user_project_control_0/dig_in_gen\[9\].dig_in_latch/VPW"
+merge "user_project_control_0/dig_in_gen\[9\].dig_in_latch/VPW" "user_project_control_0/dig_in_gen\[10\].dig_in_latch/VPW"
+merge "user_project_control_0/dig_in_gen\[10\].dig_in_latch/VPW" "user_project_control_0/ANTENNA_dig_in_gen\[18\].dig_in_latch_D/VPW"
+merge "user_project_control_0/ANTENNA_dig_in_gen\[18\].dig_in_latch_D/VPW" "user_project_control_0/FILLER_3_93/VPW"
+merge "user_project_control_0/FILLER_3_93/VPW" "user_project_control_0/userbuffers\[18\]/VPW"
+merge "user_project_control_0/userbuffers\[18\]/VPW" "user_project_control_0/userbuffers\[17\]/VPW"
+merge "user_project_control_0/userbuffers\[17\]/VPW" "user_project_control_0/FILLER_6_91/VPW"
+merge "user_project_control_0/FILLER_6_91/VPW" "user_project_control_0/dig_in_gen\[16\].dig_in_latch/VPW"
+merge "user_project_control_0/dig_in_gen\[16\].dig_in_latch/VPW" "user_project_control_0/ANTENNA_dig_in_gen\[16\].dig_in_latch_D/VPW"
+merge "user_project_control_0/ANTENNA_dig_in_gen\[16\].dig_in_latch_D/VPW" "user_project_control_0/FILLER_8_94/VPW"
+merge "user_project_control_0/FILLER_8_94/VPW" "user_project_control_0/dig_in_gen\[12\].dig_in_latch/VPW"
+merge "user_project_control_0/dig_in_gen\[12\].dig_in_latch/VPW" "user_project_control_0/FILLER_10_85/VPW"
+merge "user_project_control_0/FILLER_10_85/VPW" "user_project_control_0/FILLER_12_86/VPW"
+merge "user_project_control_0/FILLER_12_86/VPW" "user_project_control_0/FILLER_12_84/VPW"
+merge "user_project_control_0/FILLER_12_84/VPW" "user_project_control_0/userbuffers\[14\]/VPW"
+merge "user_project_control_0/userbuffers\[14\]/VPW" "user_project_control_0/FILLER_13_95/VPW"
+merge "user_project_control_0/FILLER_13_95/VPW" "user_project_control_0/userbuffers\[11\]/VPW"
+merge "user_project_control_0/userbuffers\[11\]/VPW" "user_project_control_0/FILLER_0_106/VPW"
+merge "user_project_control_0/FILLER_0_106/VPW" "user_project_control_0/ANTENNA_dig_in_gen\[11\].dig_in_latch_D/VPW"
+merge "user_project_control_0/ANTENNA_dig_in_gen\[11\].dig_in_latch_D/VPW" "user_project_control_0/dig_in_gen\[11\].dig_in_latch/VPW"
+merge "user_project_control_0/dig_in_gen\[11\].dig_in_latch/VPW" "user_project_control_0/TAP_TAPCELL_ROW_0_34/VSS"
+merge "user_project_control_0/TAP_TAPCELL_ROW_0_34/VSS" "user_project_control_0/ANTENNA_dig_in_gen\[10\].dig_in_latch_D/VPW"
+merge "user_project_control_0/ANTENNA_dig_in_gen\[10\].dig_in_latch_D/VPW" "user_project_control_0/dig_in_gen\[9\].dig_in_latch/VSS"
+merge "user_project_control_0/dig_in_gen\[9\].dig_in_latch/VSS" "user_project_control_0/userbuffers\[8\]/VPW"
+merge "user_project_control_0/userbuffers\[8\]/VPW" "user_project_control_0/dig_in_gen\[8\].dig_in_latch/VSS"
+merge "user_project_control_0/dig_in_gen\[8\].dig_in_latch/VSS" "user_project_control_0/ANTENNA_dig_in_gen\[13\].dig_in_latch_D/VPW"
+merge "user_project_control_0/ANTENNA_dig_in_gen\[13\].dig_in_latch_D/VPW" "user_project_control_0/dig_in_gen\[7\].dig_in_latch/VPW"
+merge "user_project_control_0/dig_in_gen\[7\].dig_in_latch/VPW" "user_project_control_0/FILLER_6_99/VPW"
+merge "user_project_control_0/FILLER_6_99/VPW" "user_project_control_0/FILLER_6_103/VPW"
+merge "user_project_control_0/FILLER_6_103/VPW" "user_project_control_0/ANTENNA_dig_in_gen\[13\].dig_in_latch_D/VSS"
+merge "user_project_control_0/ANTENNA_dig_in_gen\[13\].dig_in_latch_D/VSS" "user_project_control_0/FILLER_7_98/VPW"
+merge "user_project_control_0/FILLER_7_98/VPW" "user_project_control_0/FILLER_7_102/VPW"
+merge "user_project_control_0/FILLER_7_102/VPW" "user_project_control_0/userbuffers\[13\]/VPW"
+merge "user_project_control_0/userbuffers\[13\]/VPW" "user_project_control_0/FILLER_8_102/VPW"
+merge "user_project_control_0/FILLER_8_102/VPW" "user_project_control_0/FILLER_8_104/VPW"
+merge "user_project_control_0/FILLER_8_104/VPW" "user_project_control_0/FILLER_8_107/VPW"
+merge "user_project_control_0/FILLER_8_107/VPW" "user_project_control_0/userbuffers\[6\]/VPW"
+merge "user_project_control_0/userbuffers\[6\]/VPW" "user_project_control_0/FILLER_7_98/VSS"
+merge "user_project_control_0/FILLER_7_98/VSS" "user_project_control_0/dig_in_gen\[14\].dig_in_latch/VPW"
+merge "user_project_control_0/dig_in_gen\[14\].dig_in_latch/VPW" "user_project_control_0/FILLER_9_103/VPW"
+merge "user_project_control_0/FILLER_9_103/VPW" "user_project_control_0/ANTENNA_dig_in_gen\[12\].dig_in_latch_D/VPW"
+merge "user_project_control_0/ANTENNA_dig_in_gen\[12\].dig_in_latch_D/VPW" "user_project_control_0/ANTENNA_dig_in_gen\[14\].dig_in_latch_D/VPW"
+merge "user_project_control_0/ANTENNA_dig_in_gen\[14\].dig_in_latch_D/VPW" "user_project_control_0/TAP_TAPCELL_ROW_10_60/VSS"
+merge "user_project_control_0/TAP_TAPCELL_ROW_10_60/VSS" "user_project_control_0/FILLER_12_107/VPW"
+merge "user_project_control_0/FILLER_12_107/VPW" "user_project_control_0/userbuffers\[12\]/VPW"
+merge "user_project_control_0/userbuffers\[12\]/VPW" "user_project_control_0/TAP_TAPCELL_ROW_12_65/VSS"
+merge "user_project_control_0/TAP_TAPCELL_ROW_12_65/VSS" "user_project_control_0/ANTENNA_dig_in_gen\[15\].dig_in_latch_D/VPW"
+merge "user_project_control_0/ANTENNA_dig_in_gen\[15\].dig_in_latch_D/VPW" "user_project_control_0/FILLER_13_97/VPW"
+merge "user_project_control_0/FILLER_13_97/VPW" "user_project_control_0/userbuffers\[10\]/VPW"
+merge "user_project_control_0/userbuffers\[10\]/VPW" "user_project_control_0/userbuffers\[9\]/VPW"
+merge "user_project_control_0/userbuffers\[9\]/VPW" "user_project_control_0/ANTENNA_dig_in_gen\[15\].dig_in_latch_D/VSS"
+merge "user_project_control_0/ANTENNA_dig_in_gen\[15\].dig_in_latch_D/VSS" "user_project_control_0/userbuffers\[15\]/VPW"
+merge "user_project_control_0/userbuffers\[15\]/VPW" "user_project_control_0/FILLER_15_104/VPW"
+merge "user_project_control_0/FILLER_15_104/VPW" "user_project_control_0/ANTENNA_dig_in_gen\[9\].dig_in_latch_D/VPW"
+merge "user_project_control_0/ANTENNA_dig_in_gen\[9\].dig_in_latch_D/VPW" "user_project_control_0/FILLER_0_120/VPW"
+merge "user_project_control_0/FILLER_0_120/VPW" "user_project_control_0/FILLER_0_116/VPW"
+merge "user_project_control_0/FILLER_0_116/VPW" "user_project_control_0/fanout3/VPW"
+merge "user_project_control_0/fanout3/VPW" "user_project_control_0/FILLER_2_109/VPW"
+merge "user_project_control_0/FILLER_2_109/VPW" "user_project_control_0/FILLER_2_113/VPW"
+merge "user_project_control_0/FILLER_2_113/VPW" "user_project_control_0/dig_in_gen\[4\].dig_in_latch/VPW"
+merge "user_project_control_0/dig_in_gen\[4\].dig_in_latch/VPW" "user_project_control_0/dig_in_gen\[8\].dig_in_latch/VPW"
+merge "user_project_control_0/dig_in_gen\[8\].dig_in_latch/VPW" "user_project_control_0/ANTENNA_dig_in_gen\[8\].dig_in_latch_D/VPW"
+merge "user_project_control_0/ANTENNA_dig_in_gen\[8\].dig_in_latch_D/VPW" "user_project_control_0/userbuffers\[5\]/VPW"
+merge "user_project_control_0/userbuffers\[5\]/VPW" "user_project_control_0/dig_in_gen\[3\].dig_in_latch/VPW"
+merge "user_project_control_0/dig_in_gen\[3\].dig_in_latch/VPW" "user_project_control_0/userbuffers\[7\]/VPW"
+merge "user_project_control_0/userbuffers\[7\]/VPW" "user_project_control_0/FILLER_9_119/VPW"
+merge "user_project_control_0/FILLER_9_119/VPW" "user_project_control_0/FILLER_10_109/VPW"
+merge "user_project_control_0/FILLER_10_109/VPW" "user_project_control_0/FILLER_12_115/VPW"
+merge "user_project_control_0/FILLER_12_115/VPW" "user_project_control_0/FILLER_12_119/VPW"
+merge "user_project_control_0/FILLER_12_119/VPW" "user_project_control_0/FILLER_11_120/VPW"
+merge "user_project_control_0/FILLER_11_120/VPW" "user_project_control_0/FILLER_11_116/VPW"
+merge "user_project_control_0/FILLER_11_116/VPW" "user_project_control_0/FILLER_13_118/VPW"
+merge "user_project_control_0/FILLER_13_118/VPW" "user_project_control_0/FILLER_15_120/VPW"
+merge "user_project_control_0/FILLER_15_120/VPW" "power_stage3v3_0/DVSS"
+merge "power_stage3v3_0/DVSS" "user_project_control_0/ANTENNA__51__A/VPW"
+merge "user_project_control_0/ANTENNA__51__A/VPW" "user_project_control_0/_51_/VPW"
+merge "user_project_control_0/_51_/VPW" "user_project_control_0/dig_in_gen\[5\].dig_in_latch/VPW"
+merge "user_project_control_0/dig_in_gen\[5\].dig_in_latch/VPW" "user_project_control_0/ANTENNA_dig_in_gen\[5\].dig_in_latch_D/VPW"
+merge "user_project_control_0/ANTENNA_dig_in_gen\[5\].dig_in_latch_D/VPW" "user_project_control_0/ANTENNA_dig_in_gen\[7\].dig_in_latch_D/VPW"
+merge "user_project_control_0/ANTENNA_dig_in_gen\[7\].dig_in_latch_D/VPW" "user_project_control_0/FILLER_4_127/VPW"
+merge "user_project_control_0/FILLER_4_127/VPW" "user_project_control_0/FILLER_4_131/VPW"
+merge "user_project_control_0/FILLER_4_131/VPW" "user_project_control_0/FILLER_4_133/VPW"
+merge "user_project_control_0/FILLER_4_133/VPW" "user_project_control_0/dig_in_gen\[6\].dig_in_latch/VPW"
+merge "user_project_control_0/dig_in_gen\[6\].dig_in_latch/VPW" "user_project_control_0/FILLER_6_128/VPW"
+merge "user_project_control_0/FILLER_6_128/VPW" "user_project_control_0/ANTENNA_dig_in_gen\[6\].dig_in_latch_D/VPW"
+merge "user_project_control_0/ANTENNA_dig_in_gen\[6\].dig_in_latch_D/VPW" "user_project_control_0/FILLER_7_121/VPW"
+merge "user_project_control_0/FILLER_7_121/VPW" "user_project_control_0/FILLER_10_125/VPW"
+merge "user_project_control_0/FILLER_10_125/VPW" "user_project_control_0/FILLER_12_121/VPW"
+merge "user_project_control_0/FILLER_12_121/VPW" "user_project_control_0/userbuffers\[1\]/VPW"
+merge "user_project_control_0/userbuffers\[1\]/VPW" "user_project_control_0/FILLER_14_125/VPW"
+merge "user_project_control_0/FILLER_14_125/VPW" "user_project_control_0/userbuffers\[2\]/VPW"
+merge "user_project_control_0/userbuffers\[2\]/VPW" "user_project_control_0/FILLER_0_142/VPW"
+merge "user_project_control_0/FILLER_0_142/VPW" "user_project_control_0/ANTENNA__51__B/VPW"
+merge "user_project_control_0/ANTENNA__51__B/VPW" "user_project_control_0/ANTENNA__50__A/VPW"
+merge "user_project_control_0/ANTENNA__50__A/VPW" "user_project_control_0/TAP_TAPCELL_ROW_0_35/VSS"
+merge "user_project_control_0/TAP_TAPCELL_ROW_0_35/VSS" "user_project_control_0/FILLER_1_135/VPW"
+merge "user_project_control_0/FILLER_1_135/VPW" "user_project_control_0/ANTENNA_dig_in_gen\[4\].dig_in_latch_D/VPW"
+merge "user_project_control_0/ANTENNA_dig_in_gen\[4\].dig_in_latch_D/VPW" "user_project_control_0/ANTENNA__50__B/VPW"
+merge "user_project_control_0/ANTENNA__50__B/VPW" "user_project_control_0/_50_/VPW"
+merge "user_project_control_0/_50_/VPW" "user_project_control_0/userbuffers\[4\]/VPW"
+merge "user_project_control_0/userbuffers\[4\]/VPW" "user_project_control_0/TAP_TAPCELL_ROW_1_38/VSS"
+merge "user_project_control_0/TAP_TAPCELL_ROW_1_38/VSS" "user_project_control_0/ANTENNA__49__A/VPW"
+merge "user_project_control_0/ANTENNA__49__A/VPW" "user_project_control_0/ANTENNA__49__B/VPW"
+merge "user_project_control_0/ANTENNA__49__B/VPW" "user_project_control_0/_48_/VPW"
+merge "user_project_control_0/_48_/VPW" "user_project_control_0/ANTENNA__48__A/VPW"
+merge "user_project_control_0/ANTENNA__48__A/VPW" "user_project_control_0/_49_/VPW"
+merge "user_project_control_0/_49_/VPW" "user_project_control_0/FILLER_6_136/VPW"
+merge "user_project_control_0/FILLER_6_136/VPW" "user_project_control_0/ANTENNA_dig_in_gen\[3\].dig_in_latch_D/VPW"
+merge "user_project_control_0/ANTENNA_dig_in_gen\[3\].dig_in_latch_D/VPW" "user_project_control_0/ANTENNA__47__A/VPW"
+merge "user_project_control_0/ANTENNA__47__A/VPW" "user_project_control_0/ANTENNA__46__A/VPW"
+merge "user_project_control_0/ANTENNA__46__A/VPW" "user_project_control_0/_47_/VPW"
+merge "user_project_control_0/_47_/VPW" "user_project_control_0/_46_/VPW"
+merge "user_project_control_0/_46_/VPW" "user_project_control_0/TAP_TAPCELL_ROW_5_48/VSS"
+merge "user_project_control_0/TAP_TAPCELL_ROW_5_48/VSS" "user_project_control_0/ANTENNA__45__A/VPW"
+merge "user_project_control_0/ANTENNA__45__A/VPW" "user_project_control_0/FILLER_7_137/VPW"
+merge "user_project_control_0/FILLER_7_137/VPW" "user_project_control_0/FILLER_7_139/VPW"
+merge "user_project_control_0/FILLER_7_139/VPW" "user_project_control_0/FILLER_7_142/VPW"
+merge "user_project_control_0/FILLER_7_142/VPW" "user_project_control_0/FILLER_7_144/VPW"
+merge "user_project_control_0/FILLER_7_144/VPW" "user_project_control_0/fanout4/VPW"
+merge "user_project_control_0/fanout4/VPW" "user_project_control_0/userbuffers\[3\]/VPW"
+merge "user_project_control_0/userbuffers\[3\]/VPW" "user_project_control_0/ANTENNA__45__A/VSS"
+merge "user_project_control_0/ANTENNA__45__A/VSS" "user_project_control_0/FILLER_9_142/VPW"
+merge "user_project_control_0/FILLER_9_142/VPW" "user_project_control_0/FILLER_9_139/VPW"
+merge "user_project_control_0/FILLER_9_139/VPW" "user_project_control_0/FILLER_9_135/VPW"
+merge "user_project_control_0/FILLER_9_135/VPW" "user_project_control_0/FILLER_10_141/VPW"
+merge "user_project_control_0/FILLER_10_141/VPW" "user_project_control_0/TAP_TAPCELL_ROW_9_58/VSS"
+merge "user_project_control_0/TAP_TAPCELL_ROW_9_58/VSS" "user_project_control_0/TAP_TAPCELL_ROW_11_63/VSS"
+merge "user_project_control_0/TAP_TAPCELL_ROW_11_63/VSS" "user_project_control_0/ANTENNA_dig_in_gen\[1\].dig_in_latch_D/VPW"
+merge "user_project_control_0/ANTENNA_dig_in_gen\[1\].dig_in_latch_D/VPW" "user_project_control_0/dig_in_gen\[2\].dig_in_latch/VPW"
+merge "user_project_control_0/dig_in_gen\[2\].dig_in_latch/VPW" "user_project_control_0/dig_in_gen\[1\].dig_in_latch/VPW"
+merge "user_project_control_0/dig_in_gen\[1\].dig_in_latch/VPW" "user_project_control_0/FILLER_11_144/VPW"
+merge "user_project_control_0/FILLER_11_144/VPW" "user_project_control_0/ANTENNA_dig_in_gen\[2\].dig_in_latch_D/VPW"
+merge "user_project_control_0/ANTENNA_dig_in_gen\[2\].dig_in_latch_D/VPW" "user_project_control_0/FILLER_13_144/VPW"
+merge "user_project_control_0/FILLER_13_144/VPW" "user_project_control_0/userbuffers\[0\]/VPW"
+merge "user_project_control_0/userbuffers\[0\]/VPW" "user_project_control_0/ANTENNA_dig_in_gen\[2\].dig_in_latch_D/VSS"
+merge "user_project_control_0/ANTENNA_dig_in_gen\[2\].dig_in_latch_D/VSS" "user_project_control_0/FILLER_15_138/VPW"
+merge "user_project_control_0/FILLER_15_138/VPW" "user_project_control_0/FILLER_15_138/VSS"
+merge "user_project_control_0/FILLER_15_138/VSS" "user_project_control_0/FILLER_0_158/VPW"
+merge "user_project_control_0/FILLER_0_158/VPW" "user_project_control_0/FILLER_1_154/VPW"
+merge "user_project_control_0/FILLER_1_154/VPW" "user_project_control_0/FILLER_2_157/VPW"
+merge "user_project_control_0/FILLER_2_157/VPW" "user_project_control_0/FILLER_3_154/VPW"
+merge "user_project_control_0/FILLER_3_154/VPW" "user_project_control_0/ANTENNA__48__B/VPW"
+merge "user_project_control_0/ANTENNA__48__B/VPW" "user_project_control_0/FILLER_4_150/VPW"
+merge "user_project_control_0/FILLER_4_150/VPW" "user_project_control_0/ANTENNA__47__B/VPW"
+merge "user_project_control_0/ANTENNA__47__B/VPW" "user_project_control_0/switchbuffers\[7\]/VPW"
+merge "user_project_control_0/switchbuffers\[7\]/VPW" "user_project_control_0/FILLER_5_158/VPW"
+merge "user_project_control_0/FILLER_5_158/VPW" "user_project_control_0/ANTENNA__46__B/VPW"
+merge "user_project_control_0/ANTENNA__46__B/VPW" "user_project_control_0/_45_/VPW"
+merge "user_project_control_0/_45_/VPW" "user_project_control_0/_44_/VPW"
+merge "user_project_control_0/_44_/VPW" "user_project_control_0/FILLER_9_150/VPW"
+merge "user_project_control_0/FILLER_9_150/VPW" "user_project_control_0/FILLER_9_146/VPW"
+merge "user_project_control_0/FILLER_9_146/VPW" "user_project_control_0/ANTENNA__44__A/VPW"
+merge "user_project_control_0/ANTENNA__44__A/VPW" "user_project_control_0/ANTENNA__43__A/VPW"
+merge "user_project_control_0/ANTENNA__43__A/VPW" "user_project_control_0/_43_/VPW"
+merge "user_project_control_0/_43_/VPW" "user_project_control_0/ANTENNA__42__A/VPW"
+merge "user_project_control_0/ANTENNA__42__A/VPW" "user_project_control_0/FILLER_10_149/VPW"
+merge "user_project_control_0/FILLER_10_149/VPW" "user_project_control_0/FILLER_10_153/VPW"
+merge "user_project_control_0/FILLER_10_153/VPW" "user_project_control_0/_42_/VPW"
+merge "user_project_control_0/_42_/VPW" "user_project_control_0/FILLER_11_152/VPW"
+merge "user_project_control_0/FILLER_11_152/VPW" "user_project_control_0/ANTENNA__41__A/VPW"
+merge "user_project_control_0/ANTENNA__41__A/VPW" "user_project_control_0/_41_/VPW"
+merge "user_project_control_0/_41_/VPW" "user_project_control_0/FILLER_13_152/VPW"
+merge "user_project_control_0/FILLER_13_152/VPW" "user_project_control_0/FILLER_13_156/VPW"
+merge "user_project_control_0/FILLER_13_156/VPW" "user_project_control_0/FILLER_15_154/VPW"
+merge "user_project_control_0/FILLER_15_154/VPW" "user_project_control_0/FILLER_0_166/VPW"
+merge "user_project_control_0/FILLER_0_166/VPW" "user_project_control_0/FILLER_0_158/VSS"
+merge "user_project_control_0/FILLER_0_158/VSS" "user_project_control_0/FILLER_1_170/VPW"
+merge "user_project_control_0/FILLER_1_170/VPW" "user_project_control_0/FILLER_3_170/VPW"
+merge "user_project_control_0/FILLER_3_170/VPW" "user_project_control_0/FILLER_4_166/VPW"
+merge "user_project_control_0/FILLER_4_166/VPW" "user_project_control_0/outbuffers\[6\]/VPW"
+merge "user_project_control_0/outbuffers\[6\]/VPW" "user_project_control_0/FILLER_6_165/VPW"
+merge "user_project_control_0/FILLER_6_165/VPW" "user_project_control_0/ANTENNA__45__B/VPW"
+merge "user_project_control_0/ANTENNA__45__B/VPW" "user_project_control_0/FILLER_7_161/VPW"
+merge "user_project_control_0/FILLER_7_161/VPW" "user_project_control_0/ANTENNA__44__B/VPW"
+merge "user_project_control_0/ANTENNA__44__B/VPW" "user_project_control_0/FILLER_8_164/VPW"
+merge "user_project_control_0/FILLER_8_164/VPW" "user_project_control_0/ANTENNA__43__B/VPW"
+merge "user_project_control_0/ANTENNA__43__B/VPW" "user_project_control_0/FILLER_9_167/VPW"
+merge "user_project_control_0/FILLER_9_167/VPW" "user_project_control_0/ANTENNA__42__B/VPW"
+merge "user_project_control_0/ANTENNA__42__B/VPW" "user_project_control_0/FILLER_10_170/VPW"
+merge "user_project_control_0/FILLER_10_170/VPW" "user_project_control_0/dig_in_gen\[0\].dig_in_latch/VPW"
+merge "user_project_control_0/dig_in_gen\[0\].dig_in_latch/VPW" "user_project_control_0/_40_/VPW"
+merge "user_project_control_0/_40_/VPW" "user_project_control_0/ANTENNA__41__B/VPW"
+merge "user_project_control_0/ANTENNA__41__B/VPW" "user_project_control_0/ANTENNA__40__A/VPW"
+merge "user_project_control_0/ANTENNA__40__A/VPW" "user_project_control_0/ANTENNA_dig_in_gen\[0\].dig_in_latch_D/VPW"
+merge "user_project_control_0/ANTENNA_dig_in_gen\[0\].dig_in_latch_D/VPW" "user_project_control_0/FILLER_13_162/VPW"
+merge "user_project_control_0/FILLER_13_162/VPW" "user_project_control_0/FILLER_14_162/VPW"
+merge "user_project_control_0/FILLER_14_162/VPW" "user_project_control_0/FILLER_14_170/VPW"
+merge "user_project_control_0/FILLER_14_170/VPW" "user_project_control_0/vssd"
+merge "user_project_control_0/vssd" "user_project_control_0/FILLER_15_154/VSS"
+merge "user_project_control_0/FILLER_15_154/VSS" "DVSS"
+merge "DVSS" "user_project_control_0/FILLER_0_172/VPW"
+merge "user_project_control_0/FILLER_0_172/VPW" "user_project_control_0/FILLER_1_178/VPW"
+merge "user_project_control_0/FILLER_1_178/VPW" "user_project_control_0/outbuffers\[11\]/VPW"
+merge "user_project_control_0/outbuffers\[11\]/VPW" "user_project_control_0/FILLER_2_173/VPW"
+merge "user_project_control_0/FILLER_2_173/VPW" "user_project_control_0/FILLER_2_177/VPW"
+merge "user_project_control_0/FILLER_2_177/VPW" "user_project_control_0/FILLER_2_179/VPW"
+merge "user_project_control_0/FILLER_2_179/VPW" "user_project_control_0/outbuffers\[10\]/VPW"
+merge "user_project_control_0/outbuffers\[10\]/VPW" "user_project_control_0/FILLER_1_170/VSS"
+merge "user_project_control_0/FILLER_1_170/VSS" "user_project_control_0/FILLER_3_178/VPW"
+merge "user_project_control_0/FILLER_3_178/VPW" "user_project_control_0/outbuffers\[9\]/VPW"
+merge "user_project_control_0/outbuffers\[9\]/VPW" "user_project_control_0/FILLER_4_174/VPW"
+merge "user_project_control_0/FILLER_4_174/VPW" "user_project_control_0/FILLER_4_177/VPW"
+merge "user_project_control_0/FILLER_4_177/VPW" "user_project_control_0/FILLER_4_179/VPW"
+merge "user_project_control_0/FILLER_4_179/VPW" "user_project_control_0/outbuffers\[8\]/VPW"
+merge "user_project_control_0/outbuffers\[8\]/VPW" "user_project_control_0/FILLER_3_170/VSS"
+merge "user_project_control_0/FILLER_3_170/VSS" "user_project_control_0/outbuffers\[7\]/VPW"
+merge "user_project_control_0/outbuffers\[7\]/VPW" "user_project_control_0/FILLER_6_177/VPW"
+merge "user_project_control_0/FILLER_6_177/VPW" "user_project_control_0/FILLER_5_178/VPW"
+merge "user_project_control_0/FILLER_5_178/VPW" "user_project_control_0/FILLER_5_174/VPW"
+merge "user_project_control_0/FILLER_5_174/VPW" "user_project_control_0/TAP_TAPCELL_ROW_6_51/VSS"
+merge "user_project_control_0/TAP_TAPCELL_ROW_6_51/VSS" "user_project_control_0/FILLER_7_177/VPW"
+merge "user_project_control_0/FILLER_7_177/VPW" "user_project_control_0/FILLER_7_179/VPW"
+merge "user_project_control_0/FILLER_7_179/VPW" "user_project_control_0/outbuffers\[5\]/VPW"
+merge "user_project_control_0/outbuffers\[5\]/VPW" "user_project_control_0/FILLER_8_172/VPW"
+merge "user_project_control_0/FILLER_8_172/VPW" "user_project_control_0/FILLER_8_174/VPW"
+merge "user_project_control_0/FILLER_8_174/VPW" "user_project_control_0/FILLER_8_177/VPW"
+merge "user_project_control_0/FILLER_8_177/VPW" "user_project_control_0/outbuffers\[4\]/VPW"
+merge "user_project_control_0/outbuffers\[4\]/VPW" "user_project_control_0/FILLER_7_177/VSS"
+merge "user_project_control_0/FILLER_7_177/VSS" "user_project_control_0/FILLER_9_179/VPW"
+merge "user_project_control_0/FILLER_9_179/VPW" "user_project_control_0/outbuffers\[3\]/VPW"
+merge "user_project_control_0/outbuffers\[3\]/VPW" "user_project_control_0/FILLER_10_174/VPW"
+merge "user_project_control_0/FILLER_10_174/VPW" "user_project_control_0/FILLER_10_177/VPW"
+merge "user_project_control_0/FILLER_10_177/VPW" "user_project_control_0/FILLER_10_179/VPW"
+merge "user_project_control_0/FILLER_10_179/VPW" "user_project_control_0/outbuffers\[2\]/VPW"
+merge "user_project_control_0/outbuffers\[2\]/VPW" "user_project_control_0/FILLER_9_175/VPW"
+merge "user_project_control_0/FILLER_9_175/VPW" "user_project_control_0/TAP_TAPCELL_ROW_10_61/VSS"
+merge "user_project_control_0/TAP_TAPCELL_ROW_10_61/VSS" "user_project_control_0/outbuffers\[1\]/VPW"
+merge "user_project_control_0/outbuffers\[1\]/VPW" "user_project_control_0/outbuffers\[0\]/VPW"
+merge "user_project_control_0/outbuffers\[0\]/VPW" "user_project_control_0/FILLER_12_179/VPW"
+merge "user_project_control_0/FILLER_12_179/VPW" "user_project_control_0/FILLER_12_177/VPW"
+merge "user_project_control_0/FILLER_12_177/VPW" "user_project_control_0/FILLER_12_174/VPW"
+merge "user_project_control_0/FILLER_12_174/VPW" "user_project_control_0/FILLER_11_172/VPW"
+merge "user_project_control_0/FILLER_11_172/VPW" "user_project_control_0/ANTENNA__40__B/VPW"
+merge "user_project_control_0/ANTENNA__40__B/VPW" "user_project_control_0/TAP_TAPCELL_ROW_12_66/VSS"
+merge "user_project_control_0/TAP_TAPCELL_ROW_12_66/VSS" "user_project_control_0/FILLER_14_174/VPW"
+merge "user_project_control_0/FILLER_14_174/VPW" "user_project_control_0/FILLER_14_177/VPW"
+merge "user_project_control_0/FILLER_14_177/VPW" "user_project_control_0/FILLER_13_178/VPW"
+merge "user_project_control_0/FILLER_13_178/VPW" "user_project_control_0/FILLER_15_172/VPW"
+merge "user_project_control_0/FILLER_15_172/VPW" "user_project_control_0/FILLER_0_188/VPW"
+merge "user_project_control_0/FILLER_0_188/VPW" "user_project_control_0/FILLER_1_189/VPW"
+merge "user_project_control_0/FILLER_1_189/VPW" "user_project_control_0/FILLER_2_189/VPW"
+merge "user_project_control_0/FILLER_2_189/VPW" "user_project_control_0/FILLER_3_189/VPW"
+merge "user_project_control_0/FILLER_3_189/VPW" "user_project_control_0/FILLER_4_189/VPW"
+merge "user_project_control_0/FILLER_4_189/VPW" "user_project_control_0/FILLER_5_189/VPW"
+merge "user_project_control_0/FILLER_5_189/VPW" "user_project_control_0/FILLER_6_193/VPW"
+merge "user_project_control_0/FILLER_6_193/VPW" "user_project_control_0/FILLER_7_189/VPW"
+merge "user_project_control_0/FILLER_7_189/VPW" "user_project_control_0/FILLER_8_187/VPW"
+merge "user_project_control_0/FILLER_8_187/VPW" "user_project_control_0/FILLER_8_195/VPW"
+merge "user_project_control_0/FILLER_8_195/VPW" "user_project_control_0/FILLER_9_189/VPW"
+merge "user_project_control_0/FILLER_9_189/VPW" "user_project_control_0/FILLER_10_189/VPW"
+merge "user_project_control_0/FILLER_10_189/VPW" "user_project_control_0/FILLER_12_189/VPW"
+merge "user_project_control_0/FILLER_12_189/VPW" "user_project_control_0/FILLER_11_189/VPW"
+merge "user_project_control_0/FILLER_11_189/VPW" "user_project_control_0/FILLER_13_194/VPW"
+merge "user_project_control_0/FILLER_13_194/VPW" "user_project_control_0/FILLER_14_193/VPW"
+merge "user_project_control_0/FILLER_14_193/VPW" "user_project_control_0/FILLER_15_188/VPW"
+merge "user_project_control_0/FILLER_15_188/VPW" "user_project_control_0/FILLER_0_196/VPW"
+merge "user_project_control_0/FILLER_0_196/VPW" "user_project_control_0/FILLER_0_196/VSS"
+merge "user_project_control_0/FILLER_0_196/VSS" "user_project_control_0/FILLER_1_197/VPW"
+merge "user_project_control_0/FILLER_1_197/VPW" "user_project_control_0/FILLER_1_199/VPW"
+merge "user_project_control_0/FILLER_1_199/VPW" "user_project_control_0/FILLER_2_197/VPW"
+merge "user_project_control_0/FILLER_2_197/VPW" "user_project_control_0/FILLER_2_199/VPW"
+merge "user_project_control_0/FILLER_2_199/VPW" "user_project_control_0/FILLER_1_197/VSS"
+merge "user_project_control_0/FILLER_1_197/VSS" "user_project_control_0/FILLER_3_197/VPW"
+merge "user_project_control_0/FILLER_3_197/VPW" "user_project_control_0/FILLER_3_199/VPW"
+merge "user_project_control_0/FILLER_3_199/VPW" "user_project_control_0/FILLER_4_197/VPW"
+merge "user_project_control_0/FILLER_4_197/VPW" "user_project_control_0/FILLER_4_199/VPW"
+merge "user_project_control_0/FILLER_4_199/VPW" "user_project_control_0/FILLER_3_197/VSS"
+merge "user_project_control_0/FILLER_3_197/VSS" "user_project_control_0/FILLER_5_197/VPW"
+merge "user_project_control_0/FILLER_5_197/VPW" "user_project_control_0/FILLER_5_199/VPW"
+merge "user_project_control_0/FILLER_5_199/VPW" "user_project_control_0/FILLER_6_197/VPW"
+merge "user_project_control_0/FILLER_6_197/VPW" "user_project_control_0/FILLER_6_199/VPW"
+merge "user_project_control_0/FILLER_6_199/VPW" "user_project_control_0/FILLER_5_197/VSS"
+merge "user_project_control_0/FILLER_5_197/VSS" "user_project_control_0/FILLER_7_197/VPW"
+merge "user_project_control_0/FILLER_7_197/VPW" "user_project_control_0/FILLER_7_199/VPW"
+merge "user_project_control_0/FILLER_7_199/VPW" "user_project_control_0/FILLER_8_199/VPW"
+merge "user_project_control_0/FILLER_8_199/VPW" "user_project_control_0/FILLER_7_197/VSS"
+merge "user_project_control_0/FILLER_7_197/VSS" "user_project_control_0/FILLER_9_197/VPW"
+merge "user_project_control_0/FILLER_9_197/VPW" "user_project_control_0/FILLER_9_199/VPW"
+merge "user_project_control_0/FILLER_9_199/VPW" "user_project_control_0/FILLER_10_197/VPW"
+merge "user_project_control_0/FILLER_10_197/VPW" "user_project_control_0/FILLER_10_199/VPW"
+merge "user_project_control_0/FILLER_10_199/VPW" "user_project_control_0/FILLER_9_197/VSS"
+merge "user_project_control_0/FILLER_9_197/VSS" "user_project_control_0/PHY_EDGE_ROW_11_Right_11/VSS"
+merge "user_project_control_0/PHY_EDGE_ROW_11_Right_11/VSS" "user_project_control_0/FILLER_11_197/VPW"
+merge "user_project_control_0/FILLER_11_197/VPW" "user_project_control_0/FILLER_11_199/VPW"
+merge "user_project_control_0/FILLER_11_199/VPW" "user_project_control_0/FILLER_12_197/VPW"
+merge "user_project_control_0/FILLER_12_197/VPW" "user_project_control_0/FILLER_12_199/VPW"
+merge "user_project_control_0/FILLER_12_199/VPW" "user_project_control_0/FILLER_11_197/VSS"
+merge "user_project_control_0/FILLER_11_197/VSS" "user_project_control_0/FILLER_13_198/VPW"
+merge "user_project_control_0/FILLER_13_198/VPW" "user_project_control_0/FILLER_14_197/VPW"
+merge "user_project_control_0/FILLER_14_197/VPW" "user_project_control_0/FILLER_14_199/VPW"
+merge "user_project_control_0/FILLER_14_199/VPW" "user_project_control_0/FILLER_13_198/VSS"
+merge "user_project_control_0/FILLER_13_198/VSS" "user_project_control_0/FILLER_15_196/VPW"
+merge "user_project_control_0/FILLER_15_196/VPW" "user_project_control_0/FILLER_15_196/VSS"
+merge "user_project_control_0/FILLER_15_196/VSS" "dw_219305_625010#"
+merge "user_project_control_0/dig_in[20]" "m2_233349_640489#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_dig_out[3]" "dig_out[3]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_dig_out[6]" "dig_out[6]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_out[6]" "m3_222116_614188#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_dig_in[0]" "dig_in[0]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_clk" "clk" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_analog_ena[1]" "m2_218748_646089#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_dig_out[2]" "dig_out[2]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_dig_out[5]" "dig_out[5]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_out[2]" "m3_221636_614188#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_in[3]" "m2_233333_633686#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_in[9]" "m2_233360_636086#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_out[5]" "m3_221996_614188#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/clkbuf_0_clk/VDD" "user_project_control_0/_30_/VDD" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/_30_/VDD" "user_project_control_0/FILLER_12_27/VDD"
+merge "user_project_control_0/FILLER_12_27/VDD" "user_project_control_0/userbuffers\[22\]/VDD"
+merge "user_project_control_0/userbuffers\[22\]/VDD" "user_project_control_0/ANTENNA__44__B/VDD"
+merge "user_project_control_0/ANTENNA__44__B/VDD" "user_project_control_0/_42_/VDD"
+merge "user_project_control_0/_42_/VDD" "user_project_control_0/_40_/VDD"
+merge "user_project_control_0/_40_/VDD" "user_project_control_0/FILLER_14_162/VDD"
+merge "user_project_control_0/FILLER_14_162/VDD" "user_project_control_0/vddd"
+merge "user_project_control_0/vddd" "power_stage3v3_0/DVDD_IN"
+merge "power_stage3v3_0/DVDD_IN" "DVDD"
+merge "user_project_control_0/proj_analog_ena[0]" "m2_218875_645690#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "power_stage_0/DVDD" "m4_211090_659018#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_dig_out[1]" "dig_out[1]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_dig_out[4]" "dig_out[4]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_in[8]" "m2_233349_635686#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_out[4]" "m3_221876_614188#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "power_stage_0/enable" "user_project_control_0/proj_5v0_ena" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_5v0_ena" "m2_218384_647687#"
+merge "user_project_control_0/dig_out[8]" "m3_222356_614188#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_dig_out[0]" "dig_out[0]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_sel[1]" "m2_233337_647287#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_in[7]" "m2_233351_635286#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_out[3]" "m3_221756_614188#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_ena" "m2_233340_646484#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_in[6]" "m2_233359_634886#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_in[4]" "m2_233369_633977#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_in[5]" "m2_233360_634486#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_reset" "reset" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_out[1]" "m3_221516_614188#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_in[21]" "m2_233351_640889#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_out_relay[7]" "m2_222236_650575#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_out_relay[10]" "m2_222596_650935#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "power_stage_0/gf180mcu_as_sc_mcu7t3v3__tap_2_0/VSS" "power_stage_0/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VPW" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "power_stage_0/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VPW" "power_stage_0/gf180mcu_as_sc_mcu7t3v3__fillcap_4_0/VPW"
+merge "power_stage_0/gf180mcu_as_sc_mcu7t3v3__fillcap_4_0/VPW" "power_stage_0/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VPW"
+merge "power_stage_0/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VPW" "power_stage_0/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VPW"
+merge "power_stage_0/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VPW" "power_stage_0/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VPW"
+merge "power_stage_0/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VPW" "power_stage_0/dw_18500_n4730#"
+merge "power_stage_0/dw_18500_n4730#" "power_stage_0/gf180mcu_as_sc_mcu7t3v3__tap_2_1/VSS"
+merge "power_stage_0/gf180mcu_as_sc_mcu7t3v3__tap_2_1/VSS" "w_210309_658707#"
+merge "user_project_control_0/dig_out[0]" "m3_221396_614188#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_sel[3]" "m2_233333_648085#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_out_relay[2]" "m2_221636_649975#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/ibias_ena[1]" "m2_233335_643687#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_dig_in[19]" "dig_in[19]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "power_stage_0/IOVDD_OUT" "vdd_5v0" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/reset" "m2_233358_645687#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/enable" "m2_233340_646087#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "power_stage3v3_0/enable" "user_project_control_0/proj_3v3_ena" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_3v3_ena" "m2_218053_629686#"
+merge "user_project_control_0/dig_in[2]" "m2_233353_633280#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_dig_in[18]" "dig_in[18]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_out[9]" "m3_222476_614188#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "power_stage3v3_0/gate_drive_3v3_0/gf180mcu_as_sc_mcu7t3v3__fillcap_4_0/VPW" "power_stage3v3_0/gate_drive_3v3_0/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VPW" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "power_stage3v3_0/gate_drive_3v3_0/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VPW" "power_stage3v3_0/gate_drive_3v3_0/gf180mcu_as_sc_mcu7t3v3__tap_2_0/VSS"
+merge "power_stage3v3_0/gate_drive_3v3_0/gf180mcu_as_sc_mcu7t3v3__tap_2_0/VSS" "power_stage3v3_0/gate_drive_3v3_0/gf180mcu_as_sc_mcu7t3v3__inv_2_1/VPW"
+merge "power_stage3v3_0/gate_drive_3v3_0/gf180mcu_as_sc_mcu7t3v3__inv_2_1/VPW" "power_stage3v3_0/gate_drive_3v3_0/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VPW"
+merge "power_stage3v3_0/gate_drive_3v3_0/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VPW" "power_stage3v3_0/gate_drive_3v3_0/gf180mcu_as_sc_mcu7t3v3__tap_2_1/VSS"
+merge "power_stage3v3_0/gate_drive_3v3_0/gf180mcu_as_sc_mcu7t3v3__tap_2_1/VSS" "power_stage3v3_0/dw_316_n1720#"
+merge "power_stage3v3_0/dw_316_n1720#" "w_188225_616055#"
+merge "user_project_control_0/dig_out_relay[5]" "m2_221996_650335#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/analog_ena[0]" "m2_233342_644089#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_in[1]" "m2_233338_632886#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_dig_in[17]" "dig_in[17]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "power_stage_0/IOVDD_IN" "AVDD" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/analog_ena[2]" "m2_233358_644884#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_in[0]" "m2_233338_632487#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_dig_in[16]" "dig_in[16]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/ibias_ena[0]" "m2_233337_643288#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_in[19]" "m2_233344_640090#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_out[11]" "m3_222716_614188#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_in[10]" "m2_233360_636486#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_dig_in[15]" "dig_in[15]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_addr[1]" "m2_233266_630882#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/vbias_ena" "m2_233328_642891#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_in[18]" "m2_233346_639692#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_out_relay[11]" "m2_222716_651055#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_in[22]" "m2_233353_641288#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_addr[3]" "m2_233266_631682#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_dig_in[14]" "dig_in[14]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_in[17]" "m2_233367_639286#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/clk" "m2_233335_648886#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_sel[0]" "m2_233346_646888#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_dig_in[13]" "dig_in[13]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_in[16]" "m2_233353_638889#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_dig_in[9]" "dig_in[9]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_out[10]" "m3_222596_614188#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_dig_in[12]" "dig_in[12]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/analog_ena[1]" "m2_233356_644485#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_in[15]" "m2_233344_638492#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_dig_in[8]" "dig_in[8]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_dig_in[11]" "dig_in[11]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_in[14]" "m2_233353_638086#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_dig_in[7]" "dig_in[7]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_dig_in[10]" "dig_in[10]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_dig_in[6]" "dig_in[6]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_in[13]" "m2_233372_637688#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_sel[4]" "m2_233337_648486#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_in[12]" "m2_233356_637291#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_dig_in[5]" "dig_in[5]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_ena" "enable" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "power_stage_0/IOVSS" "m3_187880_649613#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/power_5v0_ena" "m2_233356_642493#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_in[11]" "m2_233351_636887#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_dig_in[4]" "dig_in[4]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "power_stage_0/a_n1884_486#" "power_stage3v3_0/VSUBS" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "power_stage3v3_0/VSUBS" "a_n65606_696879#"
+merge "user_project_control_0/proj_dig_in[3]" "dig_in[3]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_out_relay[8]" "m2_222356_650695#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_dig_in[2]" "dig_in[2]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_addr[4]" "m2_233266_632082#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_out_relay[0]" "m2_221396_649735#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_vbias_ena" "m2_219024_644490#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_out_relay[3]" "m2_221756_650095#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/power_3v3_ena" "m2_233342_642087#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_addr[2]" "m2_233266_631282#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_sel[2]" "m2_233349_647686#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_dig_out[11]" "dig_out[11]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_dig_out[10]" "dig_out[10]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_addr[0]" "m2_233266_630482#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_out_relay[9]" "m2_222476_650815#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_analog_ena[3]" "m2_218494_646888#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/analog_ena[3]" "m2_233353_645290#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_out_relay[6]" "m2_222116_650455#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_out_relay[1]" "m2_221516_649855#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "power_stage3v3_0/DVDD_OUT" "vdd_3v3" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_dig_in[23]" "dig_in[23]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_dig_out[9]" "dig_out[9]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_in[23]" "m2_233346_641692#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_out_relay[4]" "m2_221876_650215#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_dig_in[22]" "dig_in[22]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_dig_out[8]" "dig_out[8]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_dig_in[21]" "dig_in[21]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_dig_out[7]" "dig_out[7]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_dig_in[20]" "dig_in[20]" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/dig_out[7]" "m3_222236_614188#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "user_project_control_0/proj_ibias_ena[1]" "m2_219300_645286#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0

@@ -1,0 +1,192 @@
+timestamp 1792625928
+version 8.3
+tech gf180mcuD
+style ngspice()
+scale 1000 1 0.5
+resistclasses 1000000 3250000 6300 7000 6300 7000 7300 1000000 60000 185000 60000 185000 6300 7000 6300 7000 6800 7300 350000 310000 1000000 90 90 90 90 40
+use via_Y6HG9Q via_Y6HG9Q_0 1 0 1384 0 1 2664
+use via_Y6HE6N via_Y6HE6N_17 1 0 1317 0 1 2427
+use via_Y6HE6N via_Y6HE6N_16 1 0 1458 0 1 2218
+use via_Y6HE6N via_Y6HE6N_15 1 0 1317 0 1 1986
+use via_Y6HE6N via_Y6HE6N_14 1 0 1458 0 1 1769
+use via_Y6HE6N via_Y6HE6N_13 1 0 1317 0 1 1538
+use via_Y6HE6N via_Y6HE6N_12 1 0 1458 0 1 1321
+use via_Y6HE6N via_Y6HE6N_11 1 0 1317 0 1 1089
+use via_Y6HE6N via_Y6HE6N_10 1 0 1458 0 1 873
+use via_Y6HE6N via_Y6HE6N_9 1 0 1317 0 1 642
+use via_Y6HE6N via_Y6HE6N_8 1 0 1458 0 1 424
+use via_Y6HE6N via_Y6HE6N_7 1 0 1317 0 1 194
+use via_Y6HE6N via_Y6HE6N_6 1 0 1458 0 1 -23
+use via_Y6HE6N via_Y6HE6N_5 1 0 1317 0 1 -254
+use via_Y6HE6N via_Y6HE6N_4 1 0 1458 0 1 -471
+use via_Y6HE6N via_Y6HE6N_3 1 0 1317 0 1 -702
+use via_Y6HE6N via_Y6HE6N_2 1 0 1458 0 1 -920
+use via_Y6HE6N via_Y6HE6N_1 1 0 1317 0 1 -1150
+use via_Y6HE6N via_Y6HE6N_0 1 0 1458 0 1 -1368
+use via_Y6H4DQ via_Y6H4DQ_0 1 0 1386 0 1 2664
+use pfet_06v0_3RDKLZ pfet_06v0_3RDKLZ_0[0:8:-448][0:0:508] 0 1 1360 -1 0 -1262
+use bias_stack_via bias_stack_via_17 1 0 375 0 1 -3595
+use bias_stack_via bias_stack_via_16 1 0 375 0 1 -3291
+use bias_stack_via bias_stack_via_15 1 0 375 0 1 -3147
+use bias_stack_via bias_stack_via_14 1 0 375 0 1 -2843
+use bias_stack_via bias_stack_via_13 1 0 375 0 1 -2699
+use bias_stack_via bias_stack_via_12 1 0 375 0 1 -2395
+use bias_stack_via bias_stack_via_11 1 0 375 0 1 -2251
+use bias_stack_via bias_stack_via_10 1 0 375 0 1 -1947
+use bias_stack_via bias_stack_via_9 1 0 375 0 1 -1803
+use bias_stack_via bias_stack_via_8 1 0 375 0 1 -1499
+use bias_stack_via bias_stack_via_7 1 0 375 0 1 -1355
+use bias_stack_via bias_stack_via_6 1 0 375 0 1 -1051
+use bias_stack_via bias_stack_via_5 1 0 375 0 1 -907
+use bias_stack_via bias_stack_via_4 1 0 375 0 1 -603
+use bias_stack_via bias_stack_via_3 1 0 375 0 1 -459
+use bias_stack_via bias_stack_via_2 1 0 375 0 1 -155
+use bias_stack_via bias_stack_via_1 1 0 375 0 1 293
+use bias_stack_via bias_stack_via_0 1 0 375 0 1 -11
+port "shld3" 10 1389 -582 1389 -582 m4
+port "shld2" 9 1382 750 1382 750 m4
+port "itail" 4 1419 -1598 1520 -1367 m3
+port "avdd" 0 1269 2584 1500 2739 m3
+port "enb" 3 1241 -1288 1472 -1223 m1
+port "pcasc" 2 1258 56 1489 129 m1
+port "pbias" 1 1255 1401 1486 1463 m1
+node "shld3" 0 0 1389 -582 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "shld2" 0 0 1382 750 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_1187_1287#" 0 0 1187 1287 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "itail" 0 0 1419 -1598 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_1419_n103#" 0 0 1419 -103 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_1254_n1472#" 0 0 1254 -1472 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "avdd" 0 0 1269 2584 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_1188_2583#" 0 0 1188 2583 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "enb" 0 0 1241 -1288 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_1297_355#" 0 0 1297 355 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_1297_803#" 0 0 1297 803 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "pcasc" 0 0 1258 56 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "pbias" 0 0 1255 1401 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_1036_n1733#" 0 0 1036 -1733 nw 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "via_Y6H4DQ_0/VSUBS" "via_Y6HG9Q_0/VSUBS" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "via_Y6HG9Q_0/VSUBS" "bias_stack_via_1/VSUBS"
+merge "bias_stack_via_1/VSUBS" "via_Y6HE6N_17/VSUBS"
+merge "via_Y6HE6N_17/VSUBS" "bias_stack_via_0/VSUBS"
+merge "bias_stack_via_0/VSUBS" "via_Y6HE6N_16/VSUBS"
+merge "via_Y6HE6N_16/VSUBS" "bias_stack_via_2/VSUBS"
+merge "bias_stack_via_2/VSUBS" "via_Y6HE6N_15/VSUBS"
+merge "via_Y6HE6N_15/VSUBS" "bias_stack_via_3/VSUBS"
+merge "bias_stack_via_3/VSUBS" "bias_stack_via_4/VSUBS"
+merge "bias_stack_via_4/VSUBS" "via_Y6HE6N_14/VSUBS"
+merge "via_Y6HE6N_14/VSUBS" "via_Y6HE6N_13/VSUBS"
+merge "via_Y6HE6N_13/VSUBS" "bias_stack_via_5/VSUBS"
+merge "bias_stack_via_5/VSUBS" "via_Y6HE6N_12/VSUBS"
+merge "via_Y6HE6N_12/VSUBS" "bias_stack_via_6/VSUBS"
+merge "bias_stack_via_6/VSUBS" "via_Y6HE6N_11/VSUBS"
+merge "via_Y6HE6N_11/VSUBS" "bias_stack_via_7/VSUBS"
+merge "bias_stack_via_7/VSUBS" "via_Y6HE6N_10/VSUBS"
+merge "via_Y6HE6N_10/VSUBS" "bias_stack_via_8/VSUBS"
+merge "bias_stack_via_8/VSUBS" "via_Y6HE6N_9/VSUBS"
+merge "via_Y6HE6N_9/VSUBS" "via_Y6HE6N_8/VSUBS"
+merge "via_Y6HE6N_8/VSUBS" "bias_stack_via_9/VSUBS"
+merge "bias_stack_via_9/VSUBS" "bias_stack_via_10/VSUBS"
+merge "bias_stack_via_10/VSUBS" "bias_stack_via_11/VSUBS"
+merge "bias_stack_via_11/VSUBS" "via_Y6HE6N_7/VSUBS"
+merge "via_Y6HE6N_7/VSUBS" "via_Y6HE6N_6/VSUBS"
+merge "via_Y6HE6N_6/VSUBS" "bias_stack_via_12/VSUBS"
+merge "bias_stack_via_12/VSUBS" "pfet_06v0_3RDKLZ_0[8]/VSUBS"
+merge "pfet_06v0_3RDKLZ_0[8]/VSUBS" "pfet_06v0_3RDKLZ_0[7]/VSUBS"
+merge "pfet_06v0_3RDKLZ_0[7]/VSUBS" "pfet_06v0_3RDKLZ_0[6]/VSUBS"
+merge "pfet_06v0_3RDKLZ_0[6]/VSUBS" "pfet_06v0_3RDKLZ_0[5]/VSUBS"
+merge "pfet_06v0_3RDKLZ_0[5]/VSUBS" "pfet_06v0_3RDKLZ_0[4]/VSUBS"
+merge "pfet_06v0_3RDKLZ_0[4]/VSUBS" "pfet_06v0_3RDKLZ_0[3]/VSUBS"
+merge "pfet_06v0_3RDKLZ_0[3]/VSUBS" "pfet_06v0_3RDKLZ_0[2]/VSUBS"
+merge "pfet_06v0_3RDKLZ_0[2]/VSUBS" "pfet_06v0_3RDKLZ_0[1]/VSUBS"
+merge "pfet_06v0_3RDKLZ_0[1]/VSUBS" "pfet_06v0_3RDKLZ_0[0]/VSUBS"
+merge "pfet_06v0_3RDKLZ_0[0]/VSUBS" "via_Y6HE6N_5/VSUBS"
+merge "via_Y6HE6N_5/VSUBS" "via_Y6HE6N_4/VSUBS"
+merge "via_Y6HE6N_4/VSUBS" "bias_stack_via_13/VSUBS"
+merge "bias_stack_via_13/VSUBS" "bias_stack_via_14/VSUBS"
+merge "bias_stack_via_14/VSUBS" "via_Y6HE6N_3/VSUBS"
+merge "via_Y6HE6N_3/VSUBS" "via_Y6HE6N_2/VSUBS"
+merge "via_Y6HE6N_2/VSUBS" "bias_stack_via_15/VSUBS"
+merge "bias_stack_via_15/VSUBS" "bias_stack_via_16/VSUBS"
+merge "bias_stack_via_16/VSUBS" "via_Y6HE6N_1/VSUBS"
+merge "via_Y6HE6N_1/VSUBS" "via_Y6HE6N_0/VSUBS"
+merge "via_Y6HE6N_0/VSUBS" "bias_stack_via_17/VSUBS"
+merge "bias_stack_via_17/VSUBS" "VSUBS"
+merge "pfet_06v0_3RDKLZ_0[0]/a_100_n76#" "pfet_06v0_3RDKLZ_0[1]/a_100_n76#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "pfet_06v0_3RDKLZ_0[1]/a_100_n76#" "pfet_06v0_3RDKLZ_0[2]/a_100_n76#"
+merge "pfet_06v0_3RDKLZ_0[2]/a_100_n76#" "via_Y6HE6N_4/m2_n28_n80#"
+merge "via_Y6HE6N_4/m2_n28_n80#" "bias_stack_via_13/m1_922_2155#"
+merge "bias_stack_via_13/m1_922_2155#" "via_Y6HE6N_2/m2_n28_n80#"
+merge "via_Y6HE6N_2/m2_n28_n80#" "bias_stack_via_15/m1_922_2155#"
+merge "bias_stack_via_15/m1_922_2155#" "via_Y6HE6N_0/m2_n28_n80#"
+merge "via_Y6HE6N_0/m2_n28_n80#" "itail"
+merge "itail" "bias_stack_via_17/m1_922_2155#"
+merge "pfet_06v0_3RDKLZ_0[5]/a_n188_n63#" "bias_stack_via_6/m1_922_2155#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "bias_stack_via_6/m1_922_2155#" "pfet_06v0_3RDKLZ_0[2]/a_n188_n63#"
+merge "pfet_06v0_3RDKLZ_0[2]/a_n188_n63#" "pfet_06v0_3RDKLZ_0[3]/a_n100_n168#"
+merge "pfet_06v0_3RDKLZ_0[3]/a_n100_n168#" "pfet_06v0_3RDKLZ_0[3]/a_n188_n63#"
+merge "pfet_06v0_3RDKLZ_0[3]/a_n188_n63#" "pfet_06v0_3RDKLZ_0[4]/a_n100_n168#"
+merge "pfet_06v0_3RDKLZ_0[4]/a_n100_n168#" "pfet_06v0_3RDKLZ_0[4]/a_n188_n63#"
+merge "pfet_06v0_3RDKLZ_0[4]/a_n188_n63#" "pfet_06v0_3RDKLZ_0[5]/a_n100_n168#"
+merge "pfet_06v0_3RDKLZ_0[5]/a_n100_n168#" "via_Y6HE6N_11/m2_n28_n80#"
+merge "via_Y6HE6N_11/m2_n28_n80#" "bias_stack_via_8/m1_922_2155#"
+merge "bias_stack_via_8/m1_922_2155#" "via_Y6HE6N_9/m2_n28_n80#"
+merge "via_Y6HE6N_9/m2_n28_n80#" "bias_stack_via_10/m1_922_2155#"
+merge "bias_stack_via_10/m1_922_2155#" "pcasc"
+merge "pcasc" "via_Y6HE6N_7/m2_n28_n80#"
+merge "via_Y6HE6N_7/m2_n28_n80#" "bias_stack_via_12/m1_922_2155#"
+merge "bias_stack_via_12/m1_922_2155#" "via_Y6HE6N_5/m2_n28_n80#"
+merge "via_Y6HE6N_5/m2_n28_n80#" "pfet_06v0_3RDKLZ_0[0]/a_n188_n63#"
+merge "pfet_06v0_3RDKLZ_0[0]/a_n188_n63#" "pfet_06v0_3RDKLZ_0[1]/a_n188_n63#"
+merge "pfet_06v0_3RDKLZ_0[1]/a_n188_n63#" "bias_stack_via_14/m1_922_2155#"
+merge "bias_stack_via_14/m1_922_2155#" "via_Y6HE6N_3/m2_n28_n80#"
+merge "via_Y6HE6N_3/m2_n28_n80#" "bias_stack_via_16/m1_922_2155#"
+merge "bias_stack_via_16/m1_922_2155#" "via_Y6HE6N_1/m2_n28_n80#"
+merge "via_Y6HE6N_1/m2_n28_n80#" "m3_1254_n1472#"
+merge "pfet_06v0_3RDKLZ_0[8]/w_n274_n254#" "via_Y6H4DQ_0/m1_n80_n71#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "via_Y6H4DQ_0/m1_n80_n71#" "m2_1188_2583#"
+merge "m2_1188_2583#" "pfet_06v0_3RDKLZ_0[5]/w_n274_n254#"
+merge "pfet_06v0_3RDKLZ_0[5]/w_n274_n254#" "pfet_06v0_3RDKLZ_0[2]/w_n274_n254#"
+merge "pfet_06v0_3RDKLZ_0[2]/w_n274_n254#" "pfet_06v0_3RDKLZ_0[0]/w_n274_n254#"
+merge "pfet_06v0_3RDKLZ_0[0]/w_n274_n254#" "w_1036_n1733#"
+merge "w_1036_n1733#" "via_Y6HG9Q_0/m3_n128_n70#"
+merge "via_Y6HG9Q_0/m3_n128_n70#" "m4_1187_1287#"
+merge "m4_1187_1287#" "pfet_06v0_3RDKLZ_0[6]/a_n188_n63#"
+merge "pfet_06v0_3RDKLZ_0[6]/a_n188_n63#" "pfet_06v0_3RDKLZ_0[7]/a_n188_n63#"
+merge "pfet_06v0_3RDKLZ_0[7]/a_n188_n63#" "pfet_06v0_3RDKLZ_0[8]/a_n188_n63#"
+merge "pfet_06v0_3RDKLZ_0[8]/a_n188_n63#" "bias_stack_via_1/m1_922_2155#"
+merge "bias_stack_via_1/m1_922_2155#" "via_Y6HE6N_17/m2_n28_n80#"
+merge "via_Y6HE6N_17/m2_n28_n80#" "bias_stack_via_2/m1_922_2155#"
+merge "bias_stack_via_2/m1_922_2155#" "via_Y6HE6N_15/m2_n28_n80#"
+merge "via_Y6HE6N_15/m2_n28_n80#" "bias_stack_via_4/m1_922_2155#"
+merge "bias_stack_via_4/m1_922_2155#" "via_Y6HE6N_13/m2_n28_n80#"
+merge "via_Y6HE6N_13/m2_n28_n80#" "avdd"
+merge "pfet_06v0_3RDKLZ_0[0]/a_n100_n168#" "pfet_06v0_3RDKLZ_0[1]/a_n100_n168#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "pfet_06v0_3RDKLZ_0[1]/a_n100_n168#" "pfet_06v0_3RDKLZ_0[2]/a_n100_n168#"
+merge "pfet_06v0_3RDKLZ_0[2]/a_n100_n168#" "enb"
+merge "pfet_06v0_3RDKLZ_0[6]/a_100_n76#" "pfet_06v0_3RDKLZ_0[6]/a_n100_n168#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "pfet_06v0_3RDKLZ_0[6]/a_n100_n168#" "pfet_06v0_3RDKLZ_0[7]/a_100_n76#"
+merge "pfet_06v0_3RDKLZ_0[7]/a_100_n76#" "pfet_06v0_3RDKLZ_0[7]/a_n100_n168#"
+merge "pfet_06v0_3RDKLZ_0[7]/a_n100_n168#" "pfet_06v0_3RDKLZ_0[8]/a_100_n76#"
+merge "pfet_06v0_3RDKLZ_0[8]/a_100_n76#" "pfet_06v0_3RDKLZ_0[8]/a_n100_n168#"
+merge "pfet_06v0_3RDKLZ_0[8]/a_n100_n168#" "bias_stack_via_0/m1_922_2155#"
+merge "bias_stack_via_0/m1_922_2155#" "via_Y6HE6N_16/m2_n28_n80#"
+merge "via_Y6HE6N_16/m2_n28_n80#" "bias_stack_via_3/m1_922_2155#"
+merge "bias_stack_via_3/m1_922_2155#" "via_Y6HE6N_14/m2_n28_n80#"
+merge "via_Y6HE6N_14/m2_n28_n80#" "bias_stack_via_5/m1_922_2155#"
+merge "bias_stack_via_5/m1_922_2155#" "pbias"
+merge "pbias" "via_Y6HE6N_12/m2_n28_n80#"
+merge "via_Y6HE6N_12/m2_n28_n80#" "pfet_06v0_3RDKLZ_0[3]/a_100_n76#"
+merge "pfet_06v0_3RDKLZ_0[3]/a_100_n76#" "pfet_06v0_3RDKLZ_0[4]/a_100_n76#"
+merge "pfet_06v0_3RDKLZ_0[4]/a_100_n76#" "pfet_06v0_3RDKLZ_0[5]/a_100_n76#"
+merge "pfet_06v0_3RDKLZ_0[5]/a_100_n76#" "bias_stack_via_7/m1_922_2155#"
+merge "bias_stack_via_7/m1_922_2155#" "m1_1297_803#"
+merge "m1_1297_803#" "via_Y6HE6N_10/m2_n28_n80#"
+merge "via_Y6HE6N_10/m2_n28_n80#" "via_Y6HE6N_8/m2_n28_n80#"
+merge "via_Y6HE6N_8/m2_n28_n80#" "bias_stack_via_9/m1_922_2155#"
+merge "bias_stack_via_9/m1_922_2155#" "m1_1297_355#"
+merge "m1_1297_355#" "bias_stack_via_11/m1_922_2155#"
+merge "bias_stack_via_11/m1_922_2155#" "via_Y6HE6N_6/m2_n28_n80#"
+merge "via_Y6HE6N_6/m2_n28_n80#" "m3_1419_n103#"
+merge "pfet_06v0_3RDKLZ_0[1]/VSUBS" "VSUBS" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "pfet_06v0_3RDKLZ_0[1:8]/w_n274_n254#" "pfet_06v0_3RDKLZ_0[0:7]/w_n274_n254#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0

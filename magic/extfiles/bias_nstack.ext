@@ -1,0 +1,179 @@
+timestamp 1792625928
+version 8.3
+tech gf180mcuD
+style ngspice()
+scale 1000 1 0.5
+resistclasses 1000000 3250000 6300 7000 6300 7000 7300 1000000 60000 185000 60000 185000 6300 7000 6300 7000 6800 7300 350000 310000 1000000 90 90 90 90 40
+use via_Y6HG9Q via_Y6HG9Q_0 1 0 1384 0 1 2657
+use via_Y6HE6N via_Y6HE6N_17 1 0 1317 0 1 2430
+use via_Y6HE6N via_Y6HE6N_16 1 0 1458 0 1 2207
+use via_Y6HE6N via_Y6HE6N_15 1 0 1317 0 1 1981
+use via_Y6HE6N via_Y6HE6N_14 1 0 1458 0 1 1758
+use via_Y6HE6N via_Y6HE6N_13 1 0 1317 0 1 1533
+use via_Y6HE6N via_Y6HE6N_12 1 0 1458 0 1 1310
+use via_Y6HE6N via_Y6HE6N_11 1 0 1317 0 1 1095
+use via_Y6HE6N via_Y6HE6N_10 1 0 1458 0 1 873
+use via_Y6HE6N via_Y6HE6N_9 1 0 1317 0 1 647
+use via_Y6HE6N via_Y6HE6N_8 1 0 1458 0 1 424
+use via_Y6HE6N via_Y6HE6N_7 1 0 1317 0 1 199
+use via_Y6HE6N via_Y6HE6N_6 1 0 1458 0 1 -23
+use via_Y6HE6N via_Y6HE6N_5 1 0 1317 0 1 -249
+use via_Y6HE6N via_Y6HE6N_4 1 0 1458 0 1 -471
+use via_Y6HE6N via_Y6HE6N_3 1 0 1317 0 1 -697
+use via_Y6HE6N via_Y6HE6N_2 1 0 1458 0 1 -920
+use via_Y6HE6N via_Y6HE6N_1 1 0 1317 0 1 -1145
+use via_Y6HE6N via_Y6HE6N_0 1 0 1458 0 1 -1368
+use via_Y6H4DQ via_Y6H4DQ_0 1 0 1386 0 1 2667
+use nfet_06v0_6R5Q3A nfet_06v0_6R5Q3A_0[0:8:-448][0:0:400] 0 1 1388 -1 0 -1253
+use bias_stack_via bias_stack_via_17 1 0 403 0 1 -3586
+use bias_stack_via bias_stack_via_16 1 0 403 0 1 -3282
+use bias_stack_via bias_stack_via_15 1 0 403 0 1 -3138
+use bias_stack_via bias_stack_via_14 1 0 403 0 1 -2834
+use bias_stack_via bias_stack_via_13 1 0 403 0 1 -2690
+use bias_stack_via bias_stack_via_12 1 0 403 0 1 -2386
+use bias_stack_via bias_stack_via_11 1 0 403 0 1 -2242
+use bias_stack_via bias_stack_via_10 1 0 403 0 1 -1938
+use bias_stack_via bias_stack_via_9 1 0 403 0 1 -1794
+use bias_stack_via bias_stack_via_8 1 0 403 0 1 -1490
+use bias_stack_via bias_stack_via_7 1 0 403 0 1 -1346
+use bias_stack_via bias_stack_via_6 1 0 403 0 1 -1042
+use bias_stack_via bias_stack_via_5 1 0 403 0 1 -898
+use bias_stack_via bias_stack_via_4 1 0 403 0 1 -594
+use bias_stack_via bias_stack_via_3 1 0 403 0 1 -450
+use bias_stack_via bias_stack_via_2 1 0 403 0 1 -2
+use bias_stack_via bias_stack_via_1 1 0 403 0 1 -146
+use bias_stack_via bias_stack_via_0 1 0 403 0 1 302
+port "shld3" 7 1386 -582 1386 -582 m4
+port "shld2" 6 1382 768 1382 768 m4
+port "itail" 4 1419 -1598 1520 -1367 m3
+port "avss" 0 1269 2588 1500 2743 m3
+port "ena" 3 1241 -1288 1472 -1223 m1
+port "ncasc" 2 1258 56 1489 129 m1
+port "nbias" 1 1255 1401 1486 1463 m1
+node "shld3" 0 0 1386 -582 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "shld2" 0 0 1382 768 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_1171_1296#" 0 0 1171 1296 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "itail" 0 0 1419 -1598 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_1419_n103#" 0 0 1419 -103 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_1254_n1472#" 0 0 1254 -1472 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "avss" 0 0 1269 2588 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_1171_2587#" 0 0 1171 2587 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "ena" 0 0 1241 -1288 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "ncasc" 0 0 1258 56 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "nbias" 0 0 1255 1401 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+substrate "a_1173_n1590#" 0 0 1173 -1590 mvppd 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "nfet_06v0_6R5Q3A_0[0]/a_100_n76#" "nfet_06v0_6R5Q3A_0[1]/a_100_n76#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "nfet_06v0_6R5Q3A_0[1]/a_100_n76#" "nfet_06v0_6R5Q3A_0[2]/a_100_n76#"
+merge "nfet_06v0_6R5Q3A_0[2]/a_100_n76#" "bias_stack_via_13/m1_922_2155#"
+merge "bias_stack_via_13/m1_922_2155#" "via_Y6HE6N_4/m2_n28_n80#"
+merge "via_Y6HE6N_4/m2_n28_n80#" "bias_stack_via_15/m1_922_2155#"
+merge "bias_stack_via_15/m1_922_2155#" "via_Y6HE6N_2/m2_n28_n80#"
+merge "via_Y6HE6N_2/m2_n28_n80#" "bias_stack_via_17/m1_922_2155#"
+merge "bias_stack_via_17/m1_922_2155#" "via_Y6HE6N_0/m2_n28_n80#"
+merge "via_Y6HE6N_0/m2_n28_n80#" "itail"
+merge "nfet_06v0_6R5Q3A_0[6]/a_n188_n63#" "nfet_06v0_6R5Q3A_0[7]/a_n188_n63#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "nfet_06v0_6R5Q3A_0[7]/a_n188_n63#" "nfet_06v0_6R5Q3A_0[8]/a_n188_n63#"
+merge "nfet_06v0_6R5Q3A_0[8]/a_n188_n63#" "bias_stack_via_0/VSUBS"
+merge "bias_stack_via_0/VSUBS" "bias_stack_via_0/m1_922_2155#"
+merge "bias_stack_via_0/m1_922_2155#" "via_Y6H4DQ_0/VSUBS"
+merge "via_Y6H4DQ_0/VSUBS" "via_Y6H4DQ_0/m1_n80_n71#"
+merge "via_Y6H4DQ_0/m1_n80_n71#" "via_Y6HG9Q_0/m3_n128_n70#"
+merge "via_Y6HG9Q_0/m3_n128_n70#" "m4_1171_1296#"
+merge "m4_1171_1296#" "via_Y6HE6N_17/m2_n28_n80#"
+merge "via_Y6HE6N_17/m2_n28_n80#" "bias_stack_via_1/m1_922_2155#"
+merge "bias_stack_via_1/m1_922_2155#" "via_Y6HE6N_15/m2_n28_n80#"
+merge "via_Y6HE6N_15/m2_n28_n80#" "bias_stack_via_4/m1_922_2155#"
+merge "bias_stack_via_4/m1_922_2155#" "via_Y6HE6N_13/m2_n28_n80#"
+merge "via_Y6HE6N_13/m2_n28_n80#" "avss"
+merge "avss" "m2_1171_2587#"
+merge "m2_1171_2587#" "via_Y6HG9Q_0/VSUBS"
+merge "via_Y6HG9Q_0/VSUBS" "via_Y6HE6N_17/VSUBS"
+merge "via_Y6HE6N_17/VSUBS" "bias_stack_via_2/VSUBS"
+merge "bias_stack_via_2/VSUBS" "via_Y6HE6N_16/VSUBS"
+merge "via_Y6HE6N_16/VSUBS" "bias_stack_via_1/VSUBS"
+merge "bias_stack_via_1/VSUBS" "via_Y6HE6N_15/VSUBS"
+merge "via_Y6HE6N_15/VSUBS" "bias_stack_via_3/VSUBS"
+merge "bias_stack_via_3/VSUBS" "bias_stack_via_4/VSUBS"
+merge "bias_stack_via_4/VSUBS" "via_Y6HE6N_14/VSUBS"
+merge "via_Y6HE6N_14/VSUBS" "via_Y6HE6N_13/VSUBS"
+merge "via_Y6HE6N_13/VSUBS" "bias_stack_via_5/VSUBS"
+merge "bias_stack_via_5/VSUBS" "via_Y6HE6N_12/VSUBS"
+merge "via_Y6HE6N_12/VSUBS" "bias_stack_via_6/VSUBS"
+merge "bias_stack_via_6/VSUBS" "via_Y6HE6N_11/VSUBS"
+merge "via_Y6HE6N_11/VSUBS" "bias_stack_via_7/VSUBS"
+merge "bias_stack_via_7/VSUBS" "bias_stack_via_8/VSUBS"
+merge "bias_stack_via_8/VSUBS" "via_Y6HE6N_10/VSUBS"
+merge "via_Y6HE6N_10/VSUBS" "via_Y6HE6N_9/VSUBS"
+merge "via_Y6HE6N_9/VSUBS" "bias_stack_via_9/VSUBS"
+merge "bias_stack_via_9/VSUBS" "via_Y6HE6N_8/VSUBS"
+merge "via_Y6HE6N_8/VSUBS" "bias_stack_via_10/VSUBS"
+merge "bias_stack_via_10/VSUBS" "via_Y6HE6N_7/VSUBS"
+merge "via_Y6HE6N_7/VSUBS" "bias_stack_via_11/VSUBS"
+merge "bias_stack_via_11/VSUBS" "via_Y6HE6N_6/VSUBS"
+merge "via_Y6HE6N_6/VSUBS" "nfet_06v0_6R5Q3A_0[8]/VSUBS"
+merge "nfet_06v0_6R5Q3A_0[8]/VSUBS" "nfet_06v0_6R5Q3A_0[7]/VSUBS"
+merge "nfet_06v0_6R5Q3A_0[7]/VSUBS" "nfet_06v0_6R5Q3A_0[6]/VSUBS"
+merge "nfet_06v0_6R5Q3A_0[6]/VSUBS" "nfet_06v0_6R5Q3A_0[5]/VSUBS"
+merge "nfet_06v0_6R5Q3A_0[5]/VSUBS" "nfet_06v0_6R5Q3A_0[4]/VSUBS"
+merge "nfet_06v0_6R5Q3A_0[4]/VSUBS" "nfet_06v0_6R5Q3A_0[3]/VSUBS"
+merge "nfet_06v0_6R5Q3A_0[3]/VSUBS" "nfet_06v0_6R5Q3A_0[2]/VSUBS"
+merge "nfet_06v0_6R5Q3A_0[2]/VSUBS" "nfet_06v0_6R5Q3A_0[1]/VSUBS"
+merge "nfet_06v0_6R5Q3A_0[1]/VSUBS" "nfet_06v0_6R5Q3A_0[0]/VSUBS"
+merge "nfet_06v0_6R5Q3A_0[0]/VSUBS" "bias_stack_via_12/VSUBS"
+merge "bias_stack_via_12/VSUBS" "via_Y6HE6N_5/VSUBS"
+merge "via_Y6HE6N_5/VSUBS" "bias_stack_via_13/VSUBS"
+merge "bias_stack_via_13/VSUBS" "via_Y6HE6N_4/VSUBS"
+merge "via_Y6HE6N_4/VSUBS" "bias_stack_via_14/VSUBS"
+merge "bias_stack_via_14/VSUBS" "via_Y6HE6N_3/VSUBS"
+merge "via_Y6HE6N_3/VSUBS" "bias_stack_via_15/VSUBS"
+merge "bias_stack_via_15/VSUBS" "via_Y6HE6N_2/VSUBS"
+merge "via_Y6HE6N_2/VSUBS" "bias_stack_via_16/VSUBS"
+merge "bias_stack_via_16/VSUBS" "via_Y6HE6N_1/VSUBS"
+merge "via_Y6HE6N_1/VSUBS" "bias_stack_via_17/VSUBS"
+merge "bias_stack_via_17/VSUBS" "via_Y6HE6N_0/VSUBS"
+merge "via_Y6HE6N_0/VSUBS" "a_1173_n1590#"
+merge "nfet_06v0_6R5Q3A_0[0]/a_n100_n168#" "nfet_06v0_6R5Q3A_0[1]/a_n100_n168#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "nfet_06v0_6R5Q3A_0[1]/a_n100_n168#" "nfet_06v0_6R5Q3A_0[2]/a_n100_n168#"
+merge "nfet_06v0_6R5Q3A_0[2]/a_n100_n168#" "ena"
+merge "nfet_06v0_6R5Q3A_0[3]/a_n188_n63#" "nfet_06v0_6R5Q3A_0[4]/a_n188_n63#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "nfet_06v0_6R5Q3A_0[4]/a_n188_n63#" "nfet_06v0_6R5Q3A_0[5]/a_n188_n63#"
+merge "nfet_06v0_6R5Q3A_0[5]/a_n188_n63#" "bias_stack_via_6/m1_922_2155#"
+merge "bias_stack_via_6/m1_922_2155#" "via_Y6HE6N_11/m2_n28_n80#"
+merge "via_Y6HE6N_11/m2_n28_n80#" "bias_stack_via_8/m1_922_2155#"
+merge "bias_stack_via_8/m1_922_2155#" "via_Y6HE6N_9/m2_n28_n80#"
+merge "via_Y6HE6N_9/m2_n28_n80#" "bias_stack_via_10/m1_922_2155#"
+merge "bias_stack_via_10/m1_922_2155#" "via_Y6HE6N_7/m2_n28_n80#"
+merge "via_Y6HE6N_7/m2_n28_n80#" "nfet_06v0_6R5Q3A_0[0]/a_n188_n63#"
+merge "nfet_06v0_6R5Q3A_0[0]/a_n188_n63#" "nfet_06v0_6R5Q3A_0[1]/a_n188_n63#"
+merge "nfet_06v0_6R5Q3A_0[1]/a_n188_n63#" "nfet_06v0_6R5Q3A_0[2]/a_n188_n63#"
+merge "nfet_06v0_6R5Q3A_0[2]/a_n188_n63#" "bias_stack_via_12/m1_922_2155#"
+merge "bias_stack_via_12/m1_922_2155#" "via_Y6HE6N_5/m2_n28_n80#"
+merge "via_Y6HE6N_5/m2_n28_n80#" "bias_stack_via_14/m1_922_2155#"
+merge "bias_stack_via_14/m1_922_2155#" "via_Y6HE6N_3/m2_n28_n80#"
+merge "via_Y6HE6N_3/m2_n28_n80#" "bias_stack_via_16/m1_922_2155#"
+merge "bias_stack_via_16/m1_922_2155#" "via_Y6HE6N_1/m2_n28_n80#"
+merge "via_Y6HE6N_1/m2_n28_n80#" "m3_1254_n1472#"
+merge "nfet_06v0_6R5Q3A_0[6]/a_100_n76#" "nfet_06v0_6R5Q3A_0[7]/a_100_n76#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "nfet_06v0_6R5Q3A_0[7]/a_100_n76#" "nfet_06v0_6R5Q3A_0[8]/a_100_n76#"
+merge "nfet_06v0_6R5Q3A_0[8]/a_100_n76#" "bias_stack_via_2/m1_922_2155#"
+merge "bias_stack_via_2/m1_922_2155#" "via_Y6HE6N_16/m2_n28_n80#"
+merge "via_Y6HE6N_16/m2_n28_n80#" "bias_stack_via_3/m1_922_2155#"
+merge "bias_stack_via_3/m1_922_2155#" "via_Y6HE6N_14/m2_n28_n80#"
+merge "via_Y6HE6N_14/m2_n28_n80#" "bias_stack_via_5/m1_922_2155#"
+merge "bias_stack_via_5/m1_922_2155#" "via_Y6HE6N_12/m2_n28_n80#"
+merge "via_Y6HE6N_12/m2_n28_n80#" "nfet_06v0_6R5Q3A_0[3]/a_100_n76#"
+merge "nfet_06v0_6R5Q3A_0[3]/a_100_n76#" "nfet_06v0_6R5Q3A_0[4]/a_100_n76#"
+merge "nfet_06v0_6R5Q3A_0[4]/a_100_n76#" "nfet_06v0_6R5Q3A_0[5]/a_100_n76#"
+merge "nfet_06v0_6R5Q3A_0[5]/a_100_n76#" "bias_stack_via_7/m1_922_2155#"
+merge "bias_stack_via_7/m1_922_2155#" "via_Y6HE6N_10/m2_n28_n80#"
+merge "via_Y6HE6N_10/m2_n28_n80#" "bias_stack_via_9/m1_922_2155#"
+merge "bias_stack_via_9/m1_922_2155#" "via_Y6HE6N_8/m2_n28_n80#"
+merge "via_Y6HE6N_8/m2_n28_n80#" "bias_stack_via_11/m1_922_2155#"
+merge "bias_stack_via_11/m1_922_2155#" "via_Y6HE6N_6/m2_n28_n80#"
+merge "via_Y6HE6N_6/m2_n28_n80#" "m3_1419_n103#"
+merge "nfet_06v0_6R5Q3A_0[6]/a_n100_n168#" "nfet_06v0_6R5Q3A_0[7]/a_n100_n168#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "nfet_06v0_6R5Q3A_0[7]/a_n100_n168#" "nfet_06v0_6R5Q3A_0[8]/a_n100_n168#"
+merge "nfet_06v0_6R5Q3A_0[8]/a_n100_n168#" "nbias"
+merge "nfet_06v0_6R5Q3A_0[3]/a_n100_n168#" "nfet_06v0_6R5Q3A_0[4]/a_n100_n168#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "nfet_06v0_6R5Q3A_0[4]/a_n100_n168#" "nfet_06v0_6R5Q3A_0[5]/a_n100_n168#"
+merge "nfet_06v0_6R5Q3A_0[5]/a_n100_n168#" "ncasc"
