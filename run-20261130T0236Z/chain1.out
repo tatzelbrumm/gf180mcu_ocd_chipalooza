@@ -23,3 +23,7 @@ blob of final/gds/slot_16.gds: a17433f89b6fdc7314229e005e98f4ad4aaf14e6
 5:slot_1: ERROR no slot_1.gds or slot_1.gds.gz anywhere in dependencies/slot_1/
 6:slot_5: ERROR no slot_5.gds or slot_5.gds.gz anywhere in dependencies/slot_5/
 7:slot_8: ERROR no slot_8.gds or slot_8.gds.gz anywhere in dependencies/slot_8/
+== gds-prefill: END 02:42:59 rc=0 seconds=276
+4625:Error while reading cell "Bandgap_Core_Res" (byte position 15764112): Warning:  Cell Bandgap_Core_Res boundary was redefined.
+4626:Error while reading cell "Bandgap_Core_Res" (byte position 15764112): Warning:  Cell Bandgap_Core_Res boundary was redefined.
+4627:Error while reading cell "Bandgap_Core_Res" (byte position 15764112): Warning:  Cell Bandgap_Core_Res boundary was redefined.
