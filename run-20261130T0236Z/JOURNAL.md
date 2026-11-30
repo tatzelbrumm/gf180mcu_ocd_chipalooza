@@ -5,3 +5,8 @@ Decisions by the user (2026-11-30): slot 16 comes from tatzelbrumm/gf180_cm_slot
 Purpose: first harness run with the hand-over repository as the slot 16 source (no hand copy of slot_16.gds), and with the Aloisius art cell without NDMY and with its drawn COMP/Pplus grid. Question to answer after gds-final: where does the fill put dummies in the art boxes.
 Tools: run_step.sh copied to /var/tmp/run5/run_step5.sh with two lines changed (env file /var/tmp/env_run5.sh, log directory /var/tmp/runs5); the original is untouched.
 
+
+## 02:5x UTC  chain 1 done; fill result; first push
+Chain 1 (through extract-sch-top) done 02:45:06. slot16-check.log: dependencies/slot_16 at 0033b252f692, one candidate final/gds/slot_16.gds, blob a17433f89b6f (as pinned). user_projects.tcl places slot_16/final/gds/slot_16.gds from the hand-over repository (same 7 slots as run 4: 2, 4, 6, 7, 15, 16, 17). projects rc 2 (slot 13, as before); projects-gds rc 2 (slots without GDS, as before); gds-prefill 276 s and gds-final 116 s, rc 0.
+Fill measured in the final GDS (slot_16 placed at 375.76, 1755.65 um): Aloisius box 6936 drawn COMP squares + Pplus present, 0 COMP dummy and 0 dummy shapes on any layer, no NDMY; text box: 5 COMP dummy squares touching it (94.8 um2 inside), 2 NDMY tiles.
+Pushed chipalooza_artifacts_run5 8867432 (first version: GDS, Magic files, cells.tsv, config, user_projects.tcl, RUN5_CHANGES.md). Chain 2 (extraction steps) running.
