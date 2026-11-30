@@ -837,3 +837,24 @@ gf180mcu_ocd_chipalooza
 2026-11-30 08:15:55 +0000: Memory Usage (4623564K) : Executing rule M1.2a
 2026-11-30 08:16:09 +0000: Memory Usage (4623564K) : Executing rule M1.2b
 2026-11-30 08:16:20 +0000: Memory Usage (4623564K) : Executing rule M1.3
+2026-11-30 08:16:20 +0000: Memory Usage (4623564K) : Executing deck metal2 from /home/user/run5/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/metal.rb
+2026-11-30 08:16:20 +0000: Memory Usage (4623564K) : Executing rule M2.1
+2026-11-30 08:16:21 +0000: Memory Usage (4623564K) : Executing rule M2.2a
+2026-11-30 08:16:23 +0000: Memory Usage (4623564K) : Executing rule M2.2b
+2026-11-30 08:16:28 +0000: Memory Usage (4623564K) : Executing rule M2.3
+2026-11-30 08:16:28 +0000: Memory Usage (4623564K) : Executing deck metal3 from /home/user/run5/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/metal.rb
+2026-11-30 08:16:28 +0000: Memory Usage (4623564K) : Executing rule M3.1
+2026-11-30 08:16:28 +0000: Memory Usage (4623564K) : Executing rule M3.2a
+2026-11-30 08:16:31 +0000: Memory Usage (4623564K) : Executing rule M3.2b
+2026-11-30 08:16:40 +0000: Memory Usage (4623564K) : Executing rule M3.3
+2026-11-30 08:16:40 +0000: Memory Usage (4623564K) : Executing deck metal4 from /home/user/run5/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/metal.rb
+2026-11-30 08:16:40 +0000: Memory Usage (4623564K) : Executing rule M4.1
+2026-11-30 08:16:40 +0000: Memory Usage (4623564K) : Executing rule M4.2a
+2026-11-30 08:16:48 +0000: Memory Usage (4623564K) : Executing rule M4.2b
+2026-11-30 08:17:06 +0000: Memory Usage (4623596K) : Executing rule M4.3
+2026-11-30 08:17:06 +0000: Memory Usage (4623596K) : Executing deck metal5 from /home/user/run5/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/metal.rb
+2026-11-30 08:17:06 +0000: Memory Usage (4623596K) : Executing deck metaltop from /home/user/run5/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/metaltop.rb
+2026-11-30 08:17:06 +0000: Memory Usage (4623596K) : MetalTop thickness 9k/11k section
+2026-11-30 08:17:06 +0000: Memory Usage (4623596K) : Executing rule MT.1
+2026-11-30 08:17:06 +0000: Memory Usage (4623596K) : Executing rule MT.2a
+2026-11-30 08:17:28 +0000: Memory Usage (4623648K) : Executing rule MT.2b
