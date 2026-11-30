@@ -20,3 +20,6 @@ Same clone, same overlay, same log directory. Order: lvs-top (43 s in run 3), th
 
 ## 04:05 UTC  lvs-top done, drc-final started
 lvs-top: rc 0, 27 s, "Netlists do not match"; validate/comp_gf180mcu_ocd_chipalooza.out has no line differing from run 3's comp_gf180mcu_ocd_chipalooza.out after removing the clone paths (35 mismatch lines in both, grep -i). drc-final started 04:04:30 UTC (run 3: 16879 s, i.e. about 4 h 41 min).
+
+## 08:50 UTC  run 5 finished
+drc-final: rc 0, 16120 s (04:04:30 - 08:33:10 UTC), 3289 violations in 17 rules, same per-rule counts as run 3 (cell names differ where other slots were renamed). Published: chipalooza_artifacts_run5 -> b648d13 (replaced 6d3d687, same lease-protected push), custom_padframe_run5_tree -> 7745447 (normal push, third commit with validate/ files). Rule times: results/drc_final_rule_times.txt in the artifacts branch.
