@@ -2,3 +2,7 @@
 1471:comp018green_inpath_cms_smt: 3 errors
 1476:GF_NI_BI_24T_BASE: 7 errors
 1503:GF_NI_IN_C_BASE: 6 errors
+== extract-sch: END 03:13:10 rc=0 seconds=1
+14:Error: Symbol /home/user/run5/gf180mcu_ocd_chipalooza/xschem/chipalooza_frame.sym: Unmatched subcircuit schematic pin direction: s16_an_0_outp
+16:Error: Symbol /home/user/run5/gf180mcu_ocd_chipalooza/xschem/chipalooza_frame.sym: Unmatched subcircuit schematic pin direction: s16_an_0_outn
+18:Error: Symbol /home/user/run5/gf180mcu_ocd_chipalooza/xschem/chipalooza_frame.sym: Unmatched subcircuit schematic pin direction: s16_an_0_vcm
