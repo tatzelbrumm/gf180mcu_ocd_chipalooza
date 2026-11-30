@@ -174,3 +174,7 @@ gf180mcu_ocd_chipalooza
 2026-11-30 04:32:18 +0000: Memory Usage (2425844K) : Executing rule V3.4c
 2026-11-30 04:32:28 +0000: Memory Usage (2429940K) : Executing deck V4.1 from /home/user/run5/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
 2026-11-30 04:32:28 +0000: Memory Usage (2429940K) : Executing rule V4.1
+2026-11-30 05:53:30 +0000: Memory Usage (3301324K) : Executing deck V4.2a from /home/user/run5/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-11-30 05:53:30 +0000: Memory Usage (3301324K) : Executing rule V4.2a
+2026-11-30 05:53:33 +0000: Memory Usage (3301324K) : Executing deck V4.2b from /home/user/run5/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-11-30 05:53:33 +0000: Memory Usage (3301324K) : Executing rule V4.2b
