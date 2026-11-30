@@ -17,3 +17,6 @@ Published: chipalooza_artifacts_run5 6d3d687 (second version, replaced 8867432 b
 
 ## 2026-11-30 04:03 UTC  lvs-top and drc-final (user: "continue with the lvs-top and drc-final steps, while I take a break")
 Same clone, same overlay, same log directory. Order: lvs-top (43 s in run 3), then drc-final (16879 s in run 3). The log pusher of this run is restarted so the logs reach chipalooza_logs (same run folder). When both are done: results added to chipalooza_artifacts_run5 (replacing 6d3d687 with a superset, lease-protected) and as a third commit to custom_padframe_run5_tree; the user is notified.
+
+## 04:05 UTC  lvs-top done, drc-final started
+lvs-top: rc 0, 27 s, "Netlists do not match"; validate/comp_gf180mcu_ocd_chipalooza.out has no line differing from run 3's comp_gf180mcu_ocd_chipalooza.out after removing the clone paths (35 mismatch lines in both, grep -i). drc-final started 04:04:30 UTC (run 3: 16879 s, i.e. about 4 h 41 min).

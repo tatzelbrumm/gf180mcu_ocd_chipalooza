@@ -1,0 +1,3 @@
+== lvs-top: END 04:04:26 rc=0 seconds=27
+113:Improper assignment;  right-hand side cannot be parsed.
+116:Module 'user_id_programming' cannot be read by netgen (expression in 'assign');  it will be elaborated by yosys.
