@@ -230,3 +230,26 @@ gf180mcu_ocd_chipalooza
 2026-11-30 06:05:21 +0000: Memory Usage (3298200K) : Executing deck antenna_via3 from /home/user/run5/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/antenna.rb
 2026-11-30 06:05:21 +0000: Memory Usage (3298200K) : Executing rule ANT.16_i_ANT.11
 2026-11-30 06:06:16 +0000: Memory Usage (3298132K) : Executing rule ANT.16_ii_ANT.11
+2026-11-30 06:06:51 +0000: Memory Usage (3298108K) : Executing rule ANT.16_iii_ANT.15_V3_MIMB
+2026-11-30 06:06:51 +0000: Memory Usage (3298108K) : Executing deck antenna_via4 from /home/user/run5/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/antenna.rb
+2026-11-30 06:06:51 +0000: Memory Usage (3298108K) : Executing rule ANT.16_i_ANT.12
+2026-11-30 06:08:05 +0000: Memory Usage (3298164K) : Executing rule ANT.16_ii_ANT.12
+2026-11-30 06:08:37 +0000: Memory Usage (3298164K) : Executing rule ANT.16_iii_ANT.15_V4_MIMB
+2026-11-30 06:08:38 +0000: Memory Usage (3298164K) : Executing deck antenna_via5 from /home/user/run5/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/antenna.rb
+2026-11-30 06:08:38 +0000: Memory Usage (3298164K) : Executing deck geom_base_1 from /home/user/run5/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/geom.rb
+2026-11-30 06:08:38 +0000: Memory Usage (3298164K) : OFFGRID-ANGLES section (geom_base_1)
+2026-11-30 06:08:38 +0000: Memory Usage (3298164K) : Executing rule comp_OFFGRID
+2026-11-30 06:08:40 +0000: Memory Usage (3298164K) : Executing rule comp_ACUTE
+2026-11-30 06:08:41 +0000: Memory Usage (3298164K) : Executing rule dnwell_OFFGRID
+2026-11-30 06:08:41 +0000: Memory Usage (3298164K) : Executing rule dnwell_ACUTE
+2026-11-30 06:08:42 +0000: Memory Usage (3298164K) : Executing rule nwell_OFFGRID
+2026-11-30 06:08:42 +0000: Memory Usage (3298164K) : Executing rule nwell_ACUTE
+2026-11-30 06:08:43 +0000: Memory Usage (3298164K) : Executing rule lvpwell_OFFGRID
+2026-11-30 06:08:43 +0000: Memory Usage (3211228K) : Executing rule lvpwell_ACUTE
+2026-11-30 06:08:44 +0000: Memory Usage (3211228K) : Executing rule dualgate_OFFGRID
+2026-11-30 06:08:46 +0000: Memory Usage (3211228K) : Executing rule dualgate_ACUTE
+2026-11-30 06:08:47 +0000: Memory Usage (3211228K) : Executing rule poly2_OFFGRID
+2026-11-30 06:08:48 +0000: Memory Usage (3211228K) : Executing rule poly2_ACUTE
+2026-11-30 06:08:49 +0000: Memory Usage (3211228K) : Executing rule nplus_OFFGRID
+2026-11-30 06:08:51 +0000: Memory Usage (3211228K) : Executing rule nplus_ACUTE
+2026-11-30 06:08:52 +0000: Memory Usage (3211228K) : Executing rule pplus_OFFGRID
