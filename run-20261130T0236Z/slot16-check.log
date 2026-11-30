@@ -1,0 +1,5 @@
+dependencies/slot_16 HEAD: 0033b252f692557745f122a4a7292470979a73c6
+origin: https://github.com/tatzelbrumm/gf180_cm_slot16
+slot_16.gds candidates:
+dependencies/slot_16/final/gds/slot_16.gds
+blob of final/gds/slot_16.gds: a17433f89b6fdc7314229e005e98f4ad4aaf14e6
