@@ -28,3 +28,8 @@ blob of final/gds/slot_16.gds: a17433f89b6fdc7314229e005e98f4ad4aaf14e6
 4626:Error while reading cell "Bandgap_Core_Res" (byte position 15764112): Warning:  Cell Bandgap_Core_Res boundary was redefined.
 4627:Error while reading cell "Bandgap_Core_Res" (byte position 15764112): Warning:  Cell Bandgap_Core_Res boundary was redefined.
 == gds-final: END 02:44:59 rc=0 seconds=116
+== extract-sch-top: END 02:45:03 rc=0 seconds=1
+70:Error: Symbol chipalooza_frame.sym: Unmatched subcircuit schematic pin direction: s16_an_0_outp
+72:Error: Symbol chipalooza_frame.sym: Unmatched subcircuit schematic pin direction: s16_an_0_outn
+74:Error: Symbol chipalooza_frame.sym: Unmatched subcircuit schematic pin direction: s16_an_0_vcm
+CHAIN1_DONE 02:45:06
