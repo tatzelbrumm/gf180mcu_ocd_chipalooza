@@ -1087,3 +1087,57 @@ gf180mcu_ocd_chipalooza
 2026-11-30 08:32:37 +0000: Memory Usage (4621520K) : Executing rule SB.16
 2026-11-30 08:32:38 +0000: Memory Usage (4621520K) : Executing deck sram_3p3 from /home/user/run5/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/sram_3p3.rb
 2026-11-30 08:32:38 +0000: Memory Usage (4621520K) : Starting 3.3V SRAM derivations
+2026-11-30 08:32:44 +0000: Memory Usage (4665640K) : Executing rule S.DF.4c_LV
+2026-11-30 08:32:48 +0000: Memory Usage (4621584K) : Executing rule S.DF.16_LV
+2026-11-30 08:32:50 +0000: Memory Usage (4621584K) : Executing rule S.CO.3_LV
+2026-11-30 08:32:53 +0000: Memory Usage (4621584K) : Executing rule S.CO.4_LV
+2026-11-30 08:32:55 +0000: Memory Usage (4621584K) : Executing rule S.CO.6_ii_LV
+2026-11-30 08:33:00 +0000: Memory Usage (4621584K) : Executing rule S.M1.1_LV
+2026-11-30 08:33:02 +0000: Memory Usage (4621584K) : Executing deck sram_5p0 from /home/user/run5/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/sram_5p0.rb
+2026-11-30 08:33:02 +0000: Memory Usage (4621584K) : Starting 5V SRAM derivations
+2026-11-30 08:33:03 +0000: Memory Usage (4621584K) : Executing rule S.DF.4c_MV
+2026-11-30 08:33:04 +0000: Memory Usage (4621584K) : Executing rule S.DF.6_MV
+2026-11-30 08:33:04 +0000: Memory Usage (4621584K) : Executing rule S.DF.7_MV
+2026-11-30 08:33:04 +0000: Memory Usage (4621712K) : Executing rule S.DF.8_MV
+2026-11-30 08:33:04 +0000: Memory Usage (4621712K) : Executing rule S.DF.16_MV
+2026-11-30 08:33:06 +0000: Memory Usage (4621712K) : Executing rule S.PL.5a_MV
+2026-11-30 08:33:06 +0000: Memory Usage (4621712K) : Executing rule S.PL.5b_MV
+2026-11-30 08:33:06 +0000: Memory Usage (4621712K) : Executing rule S.CO.4_MV
+2026-11-30 08:33:06 +0000: Memory Usage (4621712K) : Executing deck ymtp_mk from /home/user/run5/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/ymtp_mk.rb
+2026-11-30 08:33:06 +0000: Memory Usage (4621712K) : Starting YMTP_MK derivations
+2026-11-30 08:33:06 +0000: Memory Usage (4621712K) : Executing rule Y.NW.2b_LV
+2026-11-30 08:33:06 +0000: Memory Usage (4621712K) : Executing rule Y.NW.2b_MV
+2026-11-30 08:33:06 +0000: Memory Usage (4621712K) : Executing rule Y.DF.6_MV
+2026-11-30 08:33:07 +0000: Memory Usage (4621712K) : Executing rule Y.DF.16_LV
+2026-11-30 08:33:07 +0000: Memory Usage (4621712K) : Executing rule Y.DF.16_MV
+2026-11-30 08:33:07 +0000: Memory Usage (4621712K) : Executing rule Y.PL.1_LV
+2026-11-30 08:33:07 +0000: Memory Usage (4621712K) : Executing rule Y.PL.1_MV
+2026-11-30 08:33:07 +0000: Memory Usage (4621712K) : Executing rule Y.PL.2_LV
+2026-11-30 08:33:08 +0000: Memory Usage (4621712K) : Executing rule Y.PL.2_MV
+2026-11-30 08:33:09 +0000: Memory Usage (4621712K) : Executing rule Y.PL.4_MV
+2026-11-30 08:33:09 +0000: Memory Usage (4621712K) : Executing rule Y.PL.5a_LV
+2026-11-30 08:33:09 +0000: Memory Usage (4621712K) : Executing rule Y.PL.5a_MV
+2026-11-30 08:33:09 +0000: Memory Usage (4621712K) : Executing rule Y.PL.5b_LV
+2026-11-30 08:33:09 +0000: Memory Usage (4621712K) : Executing rule Y.PL.5b_MV
+2026-11-30 08:33:09 +0000: Memory Usage (4622444K) : 
+2026-11-30 08:33:09 +0000: Memory Usage (4622444K) : DRC RESULT: FAILURE (3289 violation(s))
+2026-11-30 08:33:09 +0000: Memory Usage (4622444K) : Violated Rules:
+2026-11-30 08:33:09 +0000: Memory Usage (4622444K) :   'ANT.16_i_ANT.4'     :    13 violation(s)
+2026-11-30 08:33:09 +0000: Memory Usage (4622444K) :   'ANT.16_i_ANT.6'     :     5 violation(s)
+2026-11-30 08:33:09 +0000: Memory Usage (4622444K) :   'DCF.4'              :    41 violation(s)
+2026-11-30 08:33:09 +0000: Memory Usage (4622444K) :   'DF.18'              :    12 violation(s)
+2026-11-30 08:33:09 +0000: Memory Usage (4622444K) :   'DPF.1'              :   336 violation(s)
+2026-11-30 08:33:09 +0000: Memory Usage (4622444K) :   'DPF.4'              :    16 violation(s)
+2026-11-30 08:33:09 +0000: Memory Usage (4622444K) :   'DV.8'               :   206 violation(s)
+2026-11-30 08:33:09 +0000: Memory Usage (4622444K) :   'M3.2a'              :   105 violation(s)
+2026-11-30 08:33:09 +0000: Memory Usage (4622444K) :   'M4.2a'              :     4 violation(s)
+2026-11-30 08:33:09 +0000: Memory Usage (4622444K) :   'MT.2a'              :     3 violation(s)
+2026-11-30 08:33:09 +0000: Memory Usage (4622444K) :   'PL.2_MV'            :  1050 violation(s)
+2026-11-30 08:33:09 +0000: Memory Usage (4622444K) :   'PL.9'               :   206 violation(s)
+2026-11-30 08:33:09 +0000: Memory Usage (4622444K) :   'PP.2'               :     4 violation(s)
+2026-11-30 08:33:09 +0000: Memory Usage (4622444K) :   'V2.1'               :    80 violation(s)
+2026-11-30 08:33:09 +0000: Memory Usage (4622444K) :   'V2.2a'              :   148 violation(s)
+2026-11-30 08:33:09 +0000: Memory Usage (4622444K) :   'V3.2b'              :   940 violation(s)
+2026-11-30 08:33:09 +0000: Memory Usage (4622444K) :   'V4.2b'              :   120 violation(s)
+2026-11-30 08:33:09 +0000: Memory Usage (4622444K) : # DRC Total Run time 16116.603400279 seconds
+Done!
