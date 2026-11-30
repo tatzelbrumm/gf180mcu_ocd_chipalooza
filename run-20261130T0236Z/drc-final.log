@@ -900,3 +900,68 @@ gf180mcu_ocd_chipalooza
 2026-11-30 08:26:25 +0000: Memory Usage (4621164K) : Executing deck mslot3 from /home/user/run5/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/mslot.rb
 2026-11-30 08:26:25 +0000: Memory Usage (4621164K) : Starting Metal Slotting rules derivations
 2026-11-30 08:26:31 +0000: Memory Usage (4621064K) : Checking slots for Metal3
+2026-11-30 08:26:37 +0000: Memory Usage (4621064K) : Executing rule MSLOT3.1
+2026-11-30 08:26:37 +0000: Memory Usage (4621064K) : Executing rule MSLOT3.2
+2026-11-30 08:26:38 +0000: Memory Usage (4621064K) : Executing rule MSLOT3.3
+2026-11-30 08:26:38 +0000: Memory Usage (4621064K) : Executing rule MSLOT3.4
+2026-11-30 08:26:38 +0000: Memory Usage (4621064K) : Executing rule MSLOT3.5
+2026-11-30 08:26:38 +0000: Memory Usage (4621064K) : Executing rule MSLOT3.7
+2026-11-30 08:26:39 +0000: Memory Usage (4621064K) : Executing rule MSLOT3.8
+2026-11-30 08:26:39 +0000: Memory Usage (4621064K) : Executing rule MSLOT3.9
+2026-11-30 08:26:39 +0000: Memory Usage (4621064K) : Executing deck mslot4 from /home/user/run5/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/mslot.rb
+2026-11-30 08:26:39 +0000: Memory Usage (4621064K) : Starting Metal Slotting rules derivations
+2026-11-30 08:26:45 +0000: Memory Usage (4620976K) : Checking slots for Metal4
+2026-11-30 08:26:58 +0000: Memory Usage (4621104K) : Executing rule MSLOT4.1
+2026-11-30 08:27:00 +0000: Memory Usage (4621104K) : Executing rule MSLOT4.2
+2026-11-30 08:27:01 +0000: Memory Usage (4621104K) : Executing rule MSLOT4.3
+2026-11-30 08:27:01 +0000: Memory Usage (4621104K) : Executing rule MSLOT4.4
+2026-11-30 08:27:01 +0000: Memory Usage (4621104K) : Executing rule MSLOT4.5
+2026-11-30 08:27:01 +0000: Memory Usage (4621104K) : Executing rule MSLOT4.7
+2026-11-30 08:27:01 +0000: Memory Usage (4621104K) : Executing rule MSLOT4.8
+2026-11-30 08:27:01 +0000: Memory Usage (4621232K) : Executing rule MSLOT4.9
+2026-11-30 08:27:02 +0000: Memory Usage (4621232K) : Executing deck mslot5 from /home/user/run5/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/mslot.rb
+2026-11-30 08:27:02 +0000: Memory Usage (4621232K) : Starting Metal Slotting rules derivations
+2026-11-30 08:27:08 +0000: Memory Usage (4621344K) : Checking slots for Metal5
+2026-11-30 08:27:19 +0000: Memory Usage (4621344K) : Executing rule MSLOT5.1
+2026-11-30 08:27:20 +0000: Memory Usage (4621344K) : Executing rule MSLOT5.2
+2026-11-30 08:27:21 +0000: Memory Usage (4621344K) : Executing rule MSLOT5.3
+2026-11-30 08:27:21 +0000: Memory Usage (4621344K) : Executing rule MSLOT5.4
+2026-11-30 08:27:21 +0000: Memory Usage (4621344K) : Executing rule MSLOT5.5
+2026-11-30 08:27:22 +0000: Memory Usage (4621344K) : Executing rule MSLOT5.7
+2026-11-30 08:27:22 +0000: Memory Usage (4621344K) : Executing rule MSLOT5.8
+2026-11-30 08:27:22 +0000: Memory Usage (4621344K) : Executing rule MSLOT5.9
+2026-11-30 08:27:22 +0000: Memory Usage (4621344K) : Executing deck mslot6 from /home/user/run5/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/mslot.rb
+2026-11-30 08:27:22 +0000: Memory Usage (4621344K) : Executing deck nat from /home/user/run5/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/nat.rb
+2026-11-30 08:27:22 +0000: Memory Usage (4621344K) : Starting NAT derivations
+2026-11-30 08:27:22 +0000: Memory Usage (4621344K) : Executing rule NAT.1
+2026-11-30 08:27:23 +0000: Memory Usage (4621344K) : Executing rule NAT.2
+2026-11-30 08:27:24 +0000: Memory Usage (4621344K) : Executing rule NAT.3
+2026-11-30 08:27:24 +0000: Memory Usage (4621344K) : Executing rule NAT.4
+2026-11-30 08:27:25 +0000: Memory Usage (4621344K) : Executing rule NAT.5
+2026-11-30 08:27:27 +0000: Memory Usage (4621344K) : Executing rule NAT.6
+2026-11-30 08:27:27 +0000: Memory Usage (4621344K) : Executing rule NAT.7
+2026-11-30 08:27:27 +0000: Memory Usage (4621344K) : Executing rule NAT.8
+2026-11-30 08:27:27 +0000: Memory Usage (4621344K) : Executing rule NAT.9
+2026-11-30 08:27:28 +0000: Memory Usage (4621344K) : Executing rule NAT.10
+2026-11-30 08:27:28 +0000: Memory Usage (4621344K) : Executing rule NAT.11
+2026-11-30 08:27:28 +0000: Memory Usage (4621344K) : Executing rule NAT.12
+2026-11-30 08:27:28 +0000: Memory Usage (4621344K) : Executing deck nplus from /home/user/run5/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/nplus.rb
+2026-11-30 08:27:28 +0000: Memory Usage (4621344K) : Starting NPLUS derivations
+2026-11-30 08:27:32 +0000: Memory Usage (4621344K) : Executing rule NP.1
+2026-11-30 08:27:33 +0000: Memory Usage (4621344K) : Executing rule NP.2
+2026-11-30 08:27:35 +0000: Memory Usage (4621344K) : Executing rule NP.3a
+2026-11-30 08:27:41 +0000: Memory Usage (4621344K) : Executing rule NP.3bi
+2026-11-30 08:27:42 +0000: Memory Usage (4621344K) : Executing rule NP.3bii
+2026-11-30 08:27:44 +0000: Memory Usage (4621344K) : Executing rule NP.3ci
+2026-11-30 08:27:47 +0000: Memory Usage (4621344K) : Executing rule NP.3cii
+2026-11-30 08:27:51 +0000: Memory Usage (4621344K) : Executing rule NP.3d
+2026-11-30 08:27:51 +0000: Memory Usage (4621344K) : Executing rule NP.3e
+2026-11-30 08:27:52 +0000: Memory Usage (4621344K) : Executing rule NP.4a
+2026-11-30 08:27:58 +0000: Memory Usage (4621344K) : Executing rule NP.4b
+2026-11-30 08:27:59 +0000: Memory Usage (4621344K) : Executing rule NP.5a
+2026-11-30 08:28:03 +0000: Memory Usage (4621344K) : Executing rule PP.5b
+2026-11-30 08:28:09 +0000: Memory Usage (4621344K) : Executing rule NP.5ci
+2026-11-30 08:28:14 +0000: Memory Usage (4621472K) : Executing rule NP.5cii
+2026-11-30 08:28:20 +0000: Memory Usage (4621344K) : Executing rule NP.5di
+2026-11-30 08:28:27 +0000: Memory Usage (4621344K) : Executing rule NP.5dii
+2026-11-30 08:28:33 +0000: Memory Usage (4621344K) : Executing rule NP.6
