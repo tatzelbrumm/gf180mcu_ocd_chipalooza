@@ -688,3 +688,22 @@ gf180mcu_ocd_chipalooza
 2026-11-30 07:46:06 +0000: Memory Usage (4431696K) : Executing rule EF.21
 2026-11-30 07:46:08 +0000: Memory Usage (4431696K) : Executing rule EF.22a
 2026-11-30 07:46:08 +0000: Memory Usage (4431696K) : Executing rule EF.22b
+2026-11-30 07:46:09 +0000: Memory Usage (4431824K) : Executing deck esd from /home/user/run5/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/esd.rb
+2026-11-30 07:46:09 +0000: Memory Usage (4431824K) : Starting ESD derivations
+2026-11-30 07:46:09 +0000: Memory Usage (4431824K) : Executing rule ESD.1
+2026-11-30 07:46:10 +0000: Memory Usage (4431824K) : Executing rule ESD.2
+2026-11-30 07:46:10 +0000: Memory Usage (4431824K) : Executing rule ESD.3a
+2026-11-30 07:46:10 +0000: Memory Usage (4431824K) : Executing rule ESD.3b
+2026-11-30 07:46:10 +0000: Memory Usage (4431824K) : Executing rule ESD.4a
+2026-11-30 07:46:11 +0000: Memory Usage (4431824K) : Executing rule ESD.4b
+2026-11-30 07:46:11 +0000: Memory Usage (4431824K) : Executing rule ESD.5a
+2026-11-30 07:46:11 +0000: Memory Usage (4431824K) : Executing rule ESD.5b
+2026-11-30 07:46:11 +0000: Memory Usage (4431824K) : Executing rule ESD.6
+2026-11-30 07:46:12 +0000: Memory Usage (4431824K) : Executing rule ESD.7
+2026-11-30 07:46:12 +0000: Memory Usage (4431824K) : Executing rule ESD.8
+2026-11-30 07:46:16 +0000: Memory Usage (4431824K) : Executing rule ESD.pl
+2026-11-30 07:46:18 +0000: Memory Usage (4431696K) : Executing rule ESD.9
+2026-11-30 07:46:18 +0000: Memory Usage (4431696K) : Executing rule ESD.10
+2026-11-30 07:46:18 +0000: Memory Usage (4431696K) : Executing deck guard_ring from /home/user/run5/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/guard_ring.rb
+2026-11-30 07:46:18 +0000: Memory Usage (4431696K) : Executing rule GR.1
+2026-11-30 07:46:19 +0000: Memory Usage (4431696K) : Executing rule GR.2
