@@ -2,3 +2,4 @@
 == check: END 02:36:28 rc=0 seconds=1
 == clean-config: END 02:36:30 rc=0 seconds=0
 == config: END 02:36:33 rc=0 seconds=0
+== padframe: END 02:36:42 rc=0 seconds=6
