@@ -12,3 +12,6 @@
 == extract-frame: END 03:14:42 rc=0 seconds=84
 2328:gf180mcu_ocd_ip__biasgen: 16 errors
 2644:Total of 16 errors (check feedback entries).
+== lvs-frame: END 03:14:53 rc=0 seconds=7
+76:Improper assignment;  right-hand side cannot be parsed.
+79:Module 'user_id_programming' cannot be read by netgen (expression in 'assign');  it will be elaborated by yosys.
