@@ -1,0 +1,7 @@
+# Run 5 journal (minesweeping run of custom_padframe c66d733; slot 16 from the hand-over repository gf180_cm_slot16)
+
+Started 2026-11-30 02:36 UTC, same container as runs 3 and 4. Log directory /var/tmp/runs5 (runs 3 and 4: /var/tmp/runs and /var/tmp/runs4, untouched). Clone /home/user/run5/gf180mcu_ocd_chipalooza (single-branch clone of custom_padframe, c66d733). PDK overlay /home/user/run5/pdk_overlay (alpha_misc from RTimothyEdwards/gf180mcu_ocd_alpha at 0597ebd).
+Decisions by the user (2026-11-30): slot 16 comes from tatzelbrumm/gf180_cm_slot16 (s16_source), commit 0033b252f692557745f122a4a7292470979a73c6 of main; newest commit of every other project (their s<N>_version lines are "- -", so make projects takes the branch tip); scope as run 4 (every step except lvs-top and drc-final); slot 13 stays empty; results to chipalooza_artifacts_run5 and custom_padframe_run5_tree (new branches; never an existing one); runs 3 and 4 and their branches are not touched; the Stop hook stays.
+Purpose: first harness run with the hand-over repository as the slot 16 source (no hand copy of slot_16.gds), and with the Aloisius art cell without NDMY and with its drawn COMP/Pplus grid. Question to answer after gds-final: where does the fill put dummies in the art boxes.
+Tools: run_step.sh copied to /var/tmp/run5/run_step5.sh with two lines changed (env file /var/tmp/env_run5.sh, log directory /var/tmp/runs5); the original is untouched.
+
