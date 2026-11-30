@@ -607,3 +607,20 @@ gf180mcu_ocd_chipalooza
 2026-11-30 06:25:12 +0000: Memory Usage (4438372K) : Executing rule DV.7
 2026-11-30 06:25:13 +0000: Memory Usage (4438372K) : Executing rule DV.8
 2026-11-30 06:25:19 +0000: Memory Usage (4438372K) : Executing rule DV.9
+2026-11-30 06:25:22 +0000: Memory Usage (4438372K) : Executing deck dummy_comp from /home/user/run5/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/dummy_comp.rb
+2026-11-30 06:25:22 +0000: Memory Usage (4438372K) : Executing rule DCF.2b
+2026-11-30 06:25:24 +0000: Memory Usage (4438372K) : Executing rule DCF.4
+2026-11-30 06:25:26 +0000: Memory Usage (4438372K) : Executing rule DCF.5
+2026-11-30 06:25:28 +0000: Memory Usage (4438372K) : Executing rule DCF.6a
+2026-11-30 06:25:29 +0000: Memory Usage (4438372K) : Executing rule DCF.6b
+2026-11-30 06:25:30 +0000: Memory Usage (4438372K) : Executing rule DCF.6c
+2026-11-30 06:25:32 +0000: Memory Usage (4438372K) : Executing rule DCF.6d
+2026-11-30 06:25:33 +0000: Memory Usage (4438372K) : Executing rule DCF.8a
+2026-11-30 06:25:35 +0000: Memory Usage (4438372K) : Executing rule DCF.11a
+2026-11-30 06:25:36 +0000: Memory Usage (4438372K) : Executing rule DCF.12
+2026-11-30 06:25:36 +0000: Memory Usage (4438372K) : Executing deck dummy_exclude from /home/user/run5/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/dummy_exclude.rb
+2026-11-30 06:25:36 +0000: Memory Usage (4438372K) : Executing rule DE.2
+2026-11-30 06:25:37 +0000: Memory Usage (4438372K) : Executing rule DE.3
+2026-11-30 06:25:37 +0000: Memory Usage (4438372K) : Executing rule DE.4
+2026-11-30 06:25:37 +0000: Memory Usage (4438372K) : Executing deck dummy_metal1 from /home/user/run5/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/dummy_metal.rb
+2026-11-30 06:25:37 +0000: Memory Usage (4438372K) : Executing rule DM1.2b
