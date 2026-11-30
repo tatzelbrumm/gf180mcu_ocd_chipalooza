@@ -1,0 +1,7 @@
+Run 5: minesweeping run of branch custom_padframe (base commit in BASE_COMMIT.txt: c66d733) of tatzelbrumm/gf180mcu_ocd_chipalooza, fresh clone, newest commit of every project repository except slot 16, which comes from tatzelbrumm/gf180_cm_slot16 @ 0033b252f692557745f122a4a7292470979a73c6 (hand edit of config.txt, see fixes/RUN5_CHANGES.md; no hand copy of slot_16.gds). Slot 13 is empty (its repository cannot be cloned).
+THIRD VERSION, after all steps including lvs-top and drc-final; earlier versions replaced, same GDS files.
+final_gds/, prefill_gds/: the final (filled) and the pre-fill GDS as xz chunks (each is a .gds.gz inside the xz) + SHA256SUMS (of the original and of the chunks) + MANIFEST.txt + gds_unpack.sh. Unpack: ./gds_unpack.sh <dir with the chunks> [output dir]. Top cell of both: gf180mcu_ocd_chipalooza (not renamed).
+mag_files.tar.xz: magic/*.mag and archive/*.mag of the clone (not magic/extfiles). cells.tsv: per-cell fingerprints of the FINAL GDS (tools: cell_hashes.py).
+config.txt.run5, user_projects.tcl: the config and the slot placements used. fixes/RUN5_CHANGES.md: every change made by hand.
+Fill result in the final GDS (measured): Aloisius art box: 0 COMP dummy squares and no dummy on any layer; text box: 5 COMP dummy squares touching it (94.8 um2 inside), in the gap between its two NDMY tiles.
+Not in this branch: logs (branch chipalooza_logs, run folder run-20261130T0236Z), lvs-top and drc-final are in results/ (see RUN5_RESULTS.md). results/RUN5_RESULTS.md: what each step did.
