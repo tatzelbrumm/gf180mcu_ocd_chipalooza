@@ -65,3 +65,13 @@ The make steps exit 0 even when something is wrong, so after `make clean-config 
   must end with `custom_bad 0`;
 - `python3 -I custom_pads/tools/pad_edge_check.py --pins custom_pads/gf180_cm_io/gds/<cell>.gds.gz <cell>` must print
   `EDGE_SUMMARY <cell> ok` (warnings about the Metal2 VSS rails shifted by 0.15 / 0.24 um come from the PDK pads).
+
+## Wide custom pads (`absorb=<lo>,<hi>`)
+
+A custom pad may take the room of whole `fill10` cells beside it (README, "Wide custom pads"; `scripts/wide_pads.py`):
+`config.txt` line ending in `absorb=<lo>,<hi>` (or `absorb=<n>` for `<n>,<n>`), cell made by `python3 scripts/make_wide_pad.py
+custom_pads/<lib>/mag/<cell>.mag <lo> <hi>` (`<cell>_w<lo>_<hi>`: the pad instanced unchanged, rails-only stripes beside
+it, the pad's port labels, the renamed verilog module). The rails cell `magic/gf180mcu_padframe_fill10_rails.mag` is made
+by `scripts/gen_fill10_rails.tcl` (sourced by `gen_padframe.tcl` when a wide pad is declared). Checks:
+`tools/pad_abutment_check_custom.tcl` accepts the box `(-10 lo, 0, 75 + 10 hi, 350)` (prints `WIDE`, skips `*_rails`);
+`tools/pad_edge_check.py --absorb <lo>,<hi>` compares an absorbed side edge with `fill10`'s rails.
