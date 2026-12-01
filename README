@@ -294,6 +294,26 @@ To create a new Chipalooza test chip with custom user analog projects:
 
      All pads in this library are the same size.
 
+     Wide custom pads:  a custom pad may be wider than 75um by taking the
+     room of whole gf180mcu_ocd_io__fill10 cells beside it.  Its line in
+     config.txt then ends in "absorb=<lo>,<hi>" (fill10 cells on the pad's
+     own low-x and high-x side;  "absorb=<n>" is short for <n>,<n>), e.g.
+
+	s16_an[1]:	my_wide_pad		s16_an_1	absorb=4,4
+
+     The pad cell has the abutment box (-10*lo, 0, 75+10*hi, 350), so its
+     bond pad stays where the 75um pad had it and no other pad moves.  It
+     carries the ring's Metal3-Metal5 buses over its whole width by
+     abutment:  it places gf180mcu_padframe_fill10_rails (fill10 without
+     anything below the rails, made in magic/ from the PDK's fill10 by
+     scripts/gen_fill10_rails.tcl, which gen_padframe.tcl runs when a wide
+     pad is declared) in the absorbed room.  scripts/make_wide_pad.py builds
+     such a cell around a 75um pad.  The fill5 / fill1 of every spacer run
+     stay.  make config stops if the two pads beside a run take more from
+     it than it has, if a run with a ring break (brk5) would be absorbed
+     into, or if the cell's box does not match.  Without "absorb=" nothing
+     changes (scripts/wide_pads.py).
+
 -----------------------------------------------------------------------
 The following steps are for rebuilding the chip top-level with custom
 padframe changes due to users who have specified non-default I/O cell
