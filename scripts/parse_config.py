@@ -71,7 +71,10 @@ if os.path.exists(wrapper_out_file):
     print('        Remove it or rename it before running this script.')
     sys.exit(1)
 
-idxrex = re.compile(r'^s([0-9]+)_an\[([0-9]+)\]:[ \t]+([^ \t]+)[ \t]+([^ \t]+)$')
+# An optional last field "absorb=<lo>,<hi>" makes a wide custom pad (see wide_pads.py)
+idxrex = re.compile(r'^s([0-9]+)_an\[([0-9]+)\]:[ \t]+([^ \t]+)[ \t]+([^ \t]+)(?:[ \t]+([^ \t]+))?[ \t]*$')
+import wide_pads
+wide_pad_errors = 0
 
 # Create a dictionary of pad types and signal names, indexed by tuple of slot
 # and pin number
@@ -86,7 +89,15 @@ with open(config_file, 'r') as ifile:
             pin_index = imatch.group(2)
             pad_type = imatch.group(3)
             signal_name = imatch.group(4)
-            padlist[slot_index, pin_index] = [pad_type, signal_name]
+            try:
+                absorb = wide_pads.parse_absorb(imatch.group(5))
+            except ValueError as err:
+                print('Error:  s' + slot_index + '_an[' + pin_index + ']: ' + str(err))
+                wide_pad_errors += 1
+                absorb = (0, 0)
+            padlist[slot_index, pin_index] = [pad_type, signal_name, absorb]
+
+wide_pad_errors += wide_pads.check_cells(padlist, project_path)
 
 #-----------------------------------------------------------------
 # Prepare the chipalooza_frame_wrapper.v netlist
@@ -453,11 +464,18 @@ with open(tcl_in_file, 'r') as ifile:
         else:
             tcl_lines.append(line)
 
+tcl_lines, errors = wide_pads.absorb_fillers(tcl_lines, padlist)
+wide_pad_errors += errors
+
 with open(tcl_out_file, 'w') as ofile:
     for line in tcl_lines:
         print(line, file=ofile)
 
 print('Done with generating layout Tcl script')
+
+if wide_pad_errors > 0:
+    print('Error:  ' + str(wide_pad_errors) + ' wide pad error(s) (absorb=);  the generated files are not usable.')
+    sys.exit(1)
 
 print('Done with generating all files')
 
