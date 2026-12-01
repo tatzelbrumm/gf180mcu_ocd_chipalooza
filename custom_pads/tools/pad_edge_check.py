@@ -1,6 +1,9 @@
 # SPDX-License-Identifier: Apache-2.0
 # pad_edge_check.py --- compare the abutting-edge geometry of a custom pad cell with gf180mcu_ocd_io__asig_5p0.
-# usage: python3 -I pad_edge_check.py [--pins] <custom.gds> <cell> [<pdk gds>]
+# usage: python3 -I pad_edge_check.py [--pins] [--absorb <lo>,<hi>] <custom.gds> <cell> [<pdk gds>]
+#   --absorb: a wide pad (config.txt absorb=, scripts/make_wide_pad.py): abutment box (-10*lo,0)-(75+10*hi,350);
+#     a side edge with absorbed stripes is compared with gf180mcu_ocd_io__fill10's edge on the rail layers 42/0 46/0 81/0
+#     (the rails-only stripes carry nothing else), a side edge without them with the pad's as below.
 #   --pins: a pad with labelled core-side pins (custom pad class of parse_config.py) instead of the asig-like class:
 #     rule 3 becomes: every Metal2 label (36/10) at the core edge sits on Metal2 that reaches y = 350, unlabelled Metal2
 #     at the core edge is only a warning, and no Metal3 at the core edge (label_*_signal paints Metal3 there).
@@ -13,17 +16,22 @@
 #     and no Metal3 (42/0) at that edge (label_left/right_analog paints m2 AND m3 across that strip).
 # It does not check nets (that needs extraction): the core-edge Metal2 must be the ASIG5V net, and that is LVS's job.
 import sys, klayout.db as db
-args = [a for a in sys.argv[1:] if a != '--pins']
+argv = sys.argv[1:]
+lo = hi = 0
+if '--absorb' in argv:
+    k = argv.index('--absorb'); lo, hi = map(int, argv[k + 1].split(',')); del argv[k:k + 2]
+args = [a for a in argv if a != '--pins']
 pins_mode = '--pins' in sys.argv[1:]
 cgds, cell = args[0], args[1]
 pdk = args[2] if len(args) > 2 else '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_ocd_io/gds/gf180mcu_ocd_io.gds'
 W, H, e = 75.0, 350.0, 0.001
 def load(f, c):
     ly = db.Layout(); ly.read(f); return ly, ly.cell(c)
-def spans(ly, c, layer, side):
+def spans(ly, c, layer, side, xw=0.0, xe=None):
+    xe = W if xe is None else xe
     li = ly.find_layer(*layer)
     if li is None: return []
-    b = {'W': db.DBox(-e, 0, e, H), 'E': db.DBox(W - e, 0, W + e, H), 'N': db.DBox(0, H - e, W, H + e)}[side]
+    b = {'W': db.DBox(xw - e, 0, xw + e, H), 'E': db.DBox(xe - e, 0, xe + e, H), 'N': db.DBox(0, H - e, W, H + e)}[side]
     r = db.Region(c.begin_shapes_rec(li)).merged() & db.Region(db.Box(b.to_itype(ly.dbu)))
     out = []
     for p in r.merged().each():
@@ -33,16 +41,23 @@ def spans(ly, c, layer, side):
 lc, cc = load(cgds, cell); lp, cp = load(pdk, 'gf180mcu_ocd_io__asig_5p0')
 bad = []
 bb = cc.dbbox()
-if bb.left < -0.16 - e or bb.right > 75.16 + e or bb.bottom < -e or bb.top > 350 + e: bad.append(f'bbox {bb} outside (-0.16,0;75.16,350)')
+X0, X1 = (-10.0 * lo if lo else 0.0), 75.0 + 10.0 * hi   # (no '-0' in the boundary string)
+lf, cf = load(pdk, 'gf180mcu_ocd_io__fill10')
+if bb.left < X0 - 0.16 - e or bb.right > X1 + 0.16 + e or bb.bottom < -e or bb.top > 350 + e: bad.append(f'bbox {bb} outside ({X0 - 0.16:g},0;{X1 + 0.16:g},350)')
 pr = [str(s.dbbox()) for s in cc.shapes(lc.find_layer(0, 0)).each()] if lc.find_layer(0, 0) is not None else []
-if pr != ['(0,0;75,350)']: bad.append(f'PR boundary 0/0 in top cell: {pr} (PDK pad: [(0,0;75,350)])')
+if pr != [f'({X0:g},0;{X1:g},350)']: bad.append(f'PR boundary 0/0 in top cell: {pr} (expected [({X0:g},0;{X1:g},350)])')
 layers = sorted({(lp.get_info(i).layer, lp.get_info(i).datatype) for i in lp.layer_indexes()} |
                 {(lc.get_info(i).layer, lc.get_info(i).datatype) for i in lc.layer_indexes()})
 warn = []
 for L in layers:
     if L[1] != 0: continue   # text/label datatypes (36/10, 81/10, ...) are not geometry that abuts
     for s in 'WE':
-        a, b = spans(lc, cc, L, s), spans(lp, cp, L, s)
+        if (s == 'W' and lo) or (s == 'E' and hi):
+            if L not in ((42, 0), (46, 0), (81, 0)): continue
+            a, b = spans(lc, cc, L, s, X0, X1), spans(lf, cf, L, s, 0.0, 10.0)
+            if a != b: bad.append(f'side {s} (absorbed stripes) layer {L[0]}/{L[1]}: {a[:6]} != fill10 {b[:6]}')
+            continue
+        a, b = spans(lc, cc, L, s, X0, X1), spans(lp, cp, L, s)
         if a != b and L == (36, 0) and len(a) == len(b) and all(min(x1, y1) - max(x0, y0) > 6.5 for (x0, x1), (y0, y1) in zip(a, b)):
             # The PDK's own pads differ here: bi_24t has its Metal2 VSS rails 0.24 um lower, in_c 0.15 um. Overlap suffices.
             warn.append(f'side {s} layer 36/0 shifted but overlapping: {a} vs PDK {b}'); continue
