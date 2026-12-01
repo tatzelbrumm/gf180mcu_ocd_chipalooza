@@ -1,50 +1,58 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: Apache-2.0
 #
-# wide_pads.py:  wide custom pads that absorb pad-frame filler cells.
+# wide_pads.py:  wide custom pads that take the room of pad-frame filler cells.
 #
 # Used by parse_config.py.  A dedicated pad line of config.txt may end in an
-# optional field "absorb=<n>":
+# optional field "absorb=<lo>,<hi>" ("absorb=<n>" is short for "absorb=<n>,<n>"):
 #
-#	s16_an[1]:	my_wide_pad		s16_an_1	absorb=3
+#	s16_an[1]:	my_wide_pad		s16_an_1	absorb=4,4
 #
-# The pad then takes the room of <n> gf180mcu_ocd_io__fill10 cells (10 um each)
-# on EACH side, so it is 75 + 20*n um wide.  The spacer runs on both sides of
-# the pad lose <n> fill10 each;  the fill5 (or brk5) and fill1 cells of every
-# run stay, so neighbouring pads never abut, and every other pad keeps its
-# position.  The bond pad of the wide cell must stay centred (at x 10*n to
-# 10*n+75 of its abutment box), so it stays exactly where the 75 um pad was.
-# The wide cell must carry the pad ring's Metal3-Metal5 rails over its whole
-# width (magic/gf180mcu_padframe_fill10_rails.mag is a rails-only fill10).
+# The pad takes the room of <lo> gf180mcu_ocd_io__fill10 cells (10 um each)
+# on its pad-local low-x side and <hi> on its high-x side ("pad-local" as in
+# the pad cell:  x 0..75 is the 75 um pad, y = 350 is the core edge), so it is
+# 75 + 10*(lo+hi) um wide, with its abutment box at (-10*lo, 0, 75+10*hi, 350):
+# the bond pad stays exactly where the 75 um pad had it, and no other pad
+# moves.  Whole fill10 cells only;  the fill5 and fill1 cells of every spacer
+# run stay, so pads never abut.  The wide cell must carry the pad ring's
+# Metal3-Metal5 rails over its whole width (magic/gf180mcu_padframe_fill10_rails
+# is fill10 with only those rails).
 #
-# Without any "absorb=" field (or with absorb=0) nothing here changes a byte of
-# the generated files.
+# Refused (make config stops):  a spacer run from which the pads on its two
+# sides take more fill10 together than it has (overlap), a run holding a ring
+# break (brk5, the "s" runs of place_spacers_*:  supply domains are separated
+# there on purpose), a pad cell whose width or abutment box does not match.
+#
+# Without any "absorb=" field (or with absorb=0,0) nothing here changes a byte
+# of the generated files.
 
 import os
 import re
 
-absorbrex = re.compile(r'^absorb=([0-9]+)$')
-placerex = re.compile(r'^place_pad_(bottom|right|top|left)[ \t]+pad_s([0-9]+)_an_([0-9]+)[ \t]')
+absorbrex = re.compile(r'^absorb=([0-9]+)(?:,([0-9]+))?$')    # absorb=<n> is short for absorb=<n>,<n>
+placerex = re.compile(r'^place_pad_(bottom|right|top|left)[ \t]+(pad_[^ \t]+)[ \t]+([^ \t]+)')
 spacerex = re.compile(r'^place_spacers_(bottom|right|top|left)[ \t]+([0-9]+)(?:[ \t]+([0-9s]+))?[ \t]*$')
+slotrex = re.compile(r'^pad_s([0-9]+)_an_([0-9]+)$')
 
 # fill10 cells per spacer run (scripts/gen_padframe_template.tcl, place_spacers_*)
 FILL10_PER_RUN = {'bottom': 12, 'top': 12, 'right': 9, 'left': 9}
 
 
 def parse_absorb(field):
-    """Return the absorbed fill10 count per side of an optional 'absorb=<n>' field."""
+    """(lo, hi) of an optional 'absorb=<lo>,<hi>' field."""
     if field is None or field == '':
-        return 0
+        return (0, 0)
     amatch = re.match(absorbrex, field)
     if not amatch:
-        raise ValueError('bad field "' + field + '" (expected absorb=<n>)')
-    return int(amatch.group(1))
+        raise ValueError('bad field "' + field + '" (expected absorb=<lo>,<hi> or absorb=<n>)')
+    lo = int(amatch.group(1))
+    return (lo, int(amatch.group(2)) if amatch.group(2) is not None else lo)
 
 
-def pad_width(cellname, project_path):
-    """Width in um of a custom pad cell's abutment box, or None if no view is found.
+def pad_box(cellname, project_path):
+    """Abutment box (x0, y0, x1, y1) in um of a custom pad cell, or (None, width) from LEF, or None.
     Looks at FIXED_BBOX of magic/custom_io/<cell>.mag (scripts/setup_custom.sh) and of
-    custom_pads/*/mag/<cell>.mag, then at SIZE in a LEF view next to them."""
+    custom_pads/*/mag/<cell>.mag, then at SIZE of a LEF view next to them."""
     dirs = [os.path.join(project_path, 'magic', 'custom_io')]
     cpath = os.path.join(project_path, 'custom_pads')
     if os.path.isdir(cpath):
@@ -59,43 +67,47 @@ def pad_width(cellname, project_path):
             if bmatch:
                 # gf180mcuD: 1 lambda = 0.05 um, internal unit = lambda * a / b
                 a, b = (int(smatch.group(1)), int(smatch.group(2))) if smatch else (1, 1)
-                return (int(bmatch.group(3)) - int(bmatch.group(1))) * 0.05 * a / b
+                return tuple(round(int(v) * 0.05 * a / b, 3) for v in bmatch.groups())
         leffile = os.path.join(os.path.dirname(d), 'lef', cellname + '.lef')
         if os.path.isfile(leffile):
             with open(leffile, 'r') as ifile:
                 lmatch = re.search(r'^\s*SIZE\s+([0-9.]+)\s+BY', ifile.read(), re.M)
             if lmatch:
-                return float(lmatch.group(1))
+                return (None, float(lmatch.group(1)))
     return None
 
 
-def check_widths(padlist, project_path):
-    """padlist[slot, pin] = [pad_type, signal_name, absorb].  Returns the number of errors."""
+def check_cells(padlist, project_path):
+    """padlist[slot, pin] = [pad_type, signal_name, (lo, hi)].  Returns the number of errors."""
     errors = 0
     for (slot, pin), rec in sorted(padlist.items()):
-        n = rec[2]
-        if n == 0:
+        lo, hi = rec[2]
+        if (lo, hi) == (0, 0):
             continue
-        want = 75 + 20 * n
-        width = pad_width(rec[0], project_path)
-        name = 's' + slot + '_an[' + pin + ']'
-        if width is None:
-            print('Warning:  ' + name + ' absorb=' + str(n) + ':  no view of ' + rec[0]
-                  + ' found, width not checked (must be ' + str(want) + ' um)')
-        elif abs(width - want) > 0.001:
-            print('Error:  ' + name + ' absorb=' + str(n) + ' needs a ' + str(want) + ' um wide pad, but '
-                  + rec[0] + ' is ' + str(width) + ' um wide')
+        name = 's' + slot + '_an[' + pin + '] absorb=' + str(lo) + ',' + str(hi)
+        want = (-10.0 * lo, 0.0, 75.0 + 10.0 * hi, 350.0)
+        box = pad_box(rec[0], project_path)
+        if box is None:
+            print('Warning:  ' + name + ':  no view of ' + rec[0] + ' found, its abutment box ' + str(want)
+                  + ' is not checked')
+        elif box[0] is None:
+            if abs(box[1] - (want[2] - want[0])) > 0.001:
+                print('Error:  ' + name + ' needs a ' + str(want[2] - want[0]) + ' um wide pad, but ' + rec[0]
+                      + ' is ' + str(box[1]) + ' um wide (LEF)')
+                errors += 1
+        elif any(abs(u - v) > 0.001 for u, v in zip(box, want)):
+            print('Error:  ' + name + ' needs the abutment box ' + str(want) + ' (bond pad in place), but '
+                  + rec[0] + ' has ' + str(box))
             errors += 1
     return errors
 
 
 def spacer_lines(side, idx, extra, trim):
     """The place_pad_<side> lines that place_spacers_<side> would run, with 'trim' fewer fill10."""
-    nfill = FILL10_PER_RUN[side]
     lines = []
     def put(i, cell):
         lines.append('place_pad_' + side + ' spacer_' + idx + chr(i + 97) + '\tgf180mcu_ocd_io__' + cell)
-    n10 = nfill - trim
+    n10 = FILL10_PER_RUN[side] - trim
     for i in range(n10):
         put(i, 'fill10')
     i = n10
@@ -114,34 +126,56 @@ def spacer_lines(side, idx, extra, trim):
     return lines
 
 
+def pad_label(inst):
+    smatch = re.match(slotrex, inst)
+    return 's' + smatch.group(1) + '_an[' + smatch.group(2) + ']' if smatch else inst
+
+
 def absorb_fillers(tcl_lines, padlist):
     """Shorten the spacer runs beside wide pads in the lines of gen_padframe.tcl.
     Returns (new lines, number of errors).  Unchanged if no pad absorbs anything."""
-    trims = {}
+    takers = {}         # spacer line index -> [(pad, stripes), ...]
     for k, line in enumerate(tcl_lines):
         pmatch = re.match(placerex, line)
         if not pmatch:
             continue
-        n = padlist[pmatch.group(2), pmatch.group(3)][2]
-        if n == 0:
+        smatch = re.match(slotrex, pmatch.group(2))
+        if not smatch or (smatch.group(1), smatch.group(2)) not in padlist:
             continue
-        for rng in (range(k - 1, -1, -1), range(k + 1, len(tcl_lines))):
+        side = pmatch.group(1)
+        lo, hi = padlist[smatch.group(1), smatch.group(2)][2]
+        # Pad-local low x faces the previous run on the bottom and right sides
+        # (rotation 0 resp. 270) and the next run on the top and left sides
+        # (rotation 180 resp. 90).
+        before, after = (lo, hi) if side in ('bottom', 'right') else (hi, lo)
+        for n, rng in ((before, range(k - 1, -1, -1)), (after, range(k + 1, len(tcl_lines)))):
+            if n == 0:
+                continue
             j = next(j for j in rng if re.match(spacerex, tcl_lines[j]))
-            trims[j] = trims.get(j, 0) + n
+            takers.setdefault(j, []).append((pad_label(pmatch.group(2)), n))
     errors = 0
     out = []
     for k, line in enumerate(tcl_lines):
-        if k not in trims:
+        if k not in takers:
             out.append(line)
             continue
         smatch = re.match(spacerex, line)
         side, idx, extra = smatch.group(1), smatch.group(2), smatch.group(3)
-        if trims[k] > FILL10_PER_RUN[side]:
-            print('Error:  spacer run ' + idx + ' has ' + str(FILL10_PER_RUN[side]) + ' fill10, wide pads absorb '
-                  + str(trims[k]))
+        total = sum(n for _, n in takers[k])
+        who = ' and '.join(p + ' (' + str(n) + ')' for p, n in takers[k])
+        if extra == 's':
+            print('Error:  spacer run ' + idx + ' (' + side + ') holds the ring break brk5;  it separates supply '
+                  + 'domains and must not be absorbed:  ' + who)
             errors += 1
             out.append(line)
             continue
-        out.append('# ' + line.strip() + '\t(' + str(trims[k]) + ' fill10 absorbed by wide pads, wide_pads.py)')
-        out += spacer_lines(side, idx, extra, trims[k])
+        if total > FILL10_PER_RUN[side]:
+            print('Error:  spacer run ' + idx + ' (' + side + ') has ' + str(FILL10_PER_RUN[side])
+                  + ' fill10, but ' + who + ' take ' + str(total) + ' (the pads would overlap)')
+            errors += 1
+            out.append(line)
+            continue
+        out.append('# ' + line.strip() + '\t(' + str(total) + ' fill10 taken by ' + who + ';  wide_pads.py)')
+        out += spacer_lines(side, idx, extra, total)
     return out, errors
+

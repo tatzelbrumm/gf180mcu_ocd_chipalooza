@@ -116,7 +116,7 @@ if os.path.isdir(custom_pads_path):
                         if x not in supply_pins and x != padpin[0]]
                 custom_pad_types[cellname] = {'pad': padpin[0], 'pins': pins}
 
-# An optional last field "absorb=<n>" makes a wide custom pad (see wide_pads.py)
+# An optional last field "absorb=<lo>,<hi>" makes a wide custom pad (see wide_pads.py)
 idxrex = re.compile(r'^s([0-9]+)_an\[([0-9]+)\]:[ \t]+([^ \t]+)[ \t]+([^ \t]+)(?:[ \t]+([^ \t]+))?[ \t]*$')
 import wide_pads
 wide_pad_errors = 0
@@ -143,10 +143,10 @@ with open(config_file, 'r') as ifile:
             except ValueError as err:
                 print('Error:  s' + slot_index + '_an[' + pin_index + ']: ' + str(err))
                 wide_pad_errors += 1
-                absorb = 0
+                absorb = (0, 0)
             padlist[slot_index, pin_index] = [pad_type, signal_name, absorb]
 
-wide_pad_errors += wide_pads.check_widths(padlist, project_path)
+wide_pad_errors += wide_pads.check_cells(padlist, project_path)
 
 #-----------------------------------------------------------------
 # Prepare the chipalooza_frame_wrapper.v netlist
