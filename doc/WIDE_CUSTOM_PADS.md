@@ -1,59 +1,57 @@
 # Wide custom pads: a proposal for the harness
 
-For the harness maintainer. From the owner of slot 16 (fork `tatzelbrumm/gf180mcu_ocd_chipalooza`), 2026-12-01.
+For the harness maintainer, from the owner of slot 16 (fork `tatzelbrumm/gf180mcu_ocd_chipalooza`), 2026-12-01.
+Branch `wide-custom-pads` (generic, starts at upstream `main` `fd1c3ba`) and branch `wide-custom-pads-cm` (the owner's
+setup, on the fork's `custom_padframe`). The first commits of both introduced a one-count version (`absorb=<n>`); the
+later commits on top of them make it two counts per pad with the checks below. The history is kept as it was pushed.
 
 ## What and why
 
-Slot 16's analog pads hold a class-AB amplifier each. The circuits do not fit a 75 x 350 um pad (about 13900 um2
-needed against about 8000 um2 free under the rails of a gutted `gf180mcu_ocd_io` pad). Every pad of the frame stands
-between runs of filler cells (95 um, `9 x fill10 + fill5`, on the left and right edges; 127 um on top and bottom). The
-proposal: a custom pad may take the room of `n` `fill10` cells **on each side** and so be `75 + 20 n` um wide.
+Slot 16's analog pads hold an amplifier each, which does not fit a 75 x 350 um pad (about 13900 um2 needed against
+about 8000 um2 free under the rails of a gutted `gf180mcu_ocd_io` pad). Every pad of the frame stands between spacer
+runs of filler cells (`9 x fill10 + fill5` = 95 um on the left and right edges, `12 x fill10 + fill5 + 2 x fill1` on top
+and bottom). Proposal: a custom pad may take the room of whole `fill10` cells beside it.
 
-- One optional field per pad line in `config.txt`: `absorb=<n>`, e.g. `s16_an[1]:  my_pad  s16_an_1  absorb=3`.
-- The bond pad stays centred in the wide cell, so it stays **exactly where it was**; **no other pad moves**; the `fill5`
-  (or `brk5`) and `fill1` of every spacer run stay, so pads never abut. Up to 9 per side on the left/right edges, 12 on
-  top/bottom; a run between two wide pads gives up both counts.
-- The wide cell must carry the ring's Metal3 to Metal5 rails over its full width. `gf180mcu_padframe_fill10_rails`
-  (`magic/` and `gds/`) is `fill10` with only Metal3, Via3, Metal4, Via4, Metal5 (XOR against the PDK cell: 0 on those
-  layers), for the designer to place in the absorbed room; the space under it is free for the pad's circuits. The
-  absorbed fillers' MOS decoupling between the rails is lost there.
+- **One optional field** on the pad's `config.txt` line: `absorb=<lo>,<hi>`, the `fill10` count taken on the pad's own
+  low-x and high-x side (pad-local, as in the cell); `absorb=<n>` is short for `<n>,<n>`. Example:
+  `s16_an[1]:  my_pad  s16_an_1  absorb=4,4`.
+- The pad cell has the abutment box `(-10 lo, 0, 75 + 10 hi, 350)`: **its bond pad stays exactly where the 75 um pad had
+  it, and no other pad moves.** Whole `fill10` cells only; the `fill5` / `fill1` of every run stay, so pads never abut.
+- **Buses by abutment only:** the wide cell places `gf180mcu_padframe_fill10_rails` (the PDK `fill10` with only Metal3,
+  Via3, Metal4, Via4, Metal5) exactly where the `fill10` cells were; no straps. The rails cell is **generated** in
+  `magic/` from the PDK's `fill10` by `scripts/gen_fill10_rails.tcl` (sourced by `gen_padframe.tcl` only when a wide pad
+  is declared; also runnable alone), instead of committing a 712 KB GDS and a 29900-line `.mag`. If the generated
+  `magic/*.mag` of the frame are committed, commit `magic/gf180mcu_padframe_fill10_rails.mag` with them. Below the
+  rails the room is free for the pad's circuits; the absorbed fillers' MOS decoupling between the rails is lost.
+- `scripts/make_wide_pad.py <pad.mag> <lo> <hi>` builds `<cell>_w<lo>_<hi>`: it **instances** the 75 um pad unchanged
+  (so the pad keeps its own views and its GDS) plus the stripes, and repeats the pad's port labels (sticky boxes) so the
+  frame generator finds the pins.
+- `make config` **refuses**: two pads taking more from one run than it has (the message names the run and both pads);
+  any absorption from a run holding the ring break `brk5` (on Metal3-5 it keeps only the two VSS bands and cuts all
+  DVDD, DVSS and VDD bands: the two `brk5` of the frame, in runs 17 and 82, separate the bottom edge's housekeeping
+  domain from the project domain); a pad cell whose abutment box does not match the field (FIXED_BBOX of its `.mag` in
+  `magic/custom_io/`, else LEF width; a warning if no view exists yet); a malformed field.
 
-## How to review: branch `wide-custom-pads` (from upstream `main` `fd1c3ba`)
+## How to review (generic branch)
 
-Three small commits, no slot-specific files:
+`scripts/wide_pads.py` (new) and three hooks in `scripts/parse_config.py`; `scripts/gen_fill10_rails.tcl` (new);
+`scripts/make_wide_pad.py` (new); README ("Wide custom pads") and a comment in the `config.txt` header. **The template
+is not changed**: the `place_spacers_<side>` line beside a wide pad is replaced in `gen_padframe.tcl` by the
+`place_pad_<side>` lines that procedure would run, with fewer `fill10`, so `wide_pads.py` repeats the composition of
+`place_spacers_*` (`FILL10_PER_RUN`, `spacer_lines()`), which must follow if the template's runs change.
 
-1. `eeb6596` the rails-only cell (`magic/gf180mcu_padframe_fill10_rails.mag`, `gds/gf180mcu_padframe_fill10_rails.gds`).
-2. `135b8ad` `scripts/wide_pads.py` (new, about 150 lines) and three hooks in `scripts/parse_config.py` (+20 / -2):
-   parse the optional field; check the pad cell's width (`FIXED_BBOX` of its `.mag` in `magic/custom_io/`, else LEF
-   `SIZE`; a warning if no view is found yet); in `gen_padframe.tcl` replace the `place_spacers_<side>` line on each side
-   of a wide pad by the `place_pad_<side>` lines that procedure would run, with `n` fewer `fill10`. **The template and
-   its procedures are not changed.** Errors (bad field, wrong width, more stripes than a run has) stop `make config`.
-3. `5719015` the field documented in the header of `config.txt` (comment only).
+## Evidence (Magic 8.3.706, PDK gf180mcuD open_pdks e7a6777)
 
-Evidence (runs in a clean clone, Magic 8.3.706, PDK gf180mcuD open_pdks `e7a6777`):
-
-- **Default unchanged, byte for byte:** `make clean-config config` with the patched scripts on the unmodified
-  `config.txt` (and on the comment-patched one) writes `scripts/gen_padframe.tcl`, `verilog/gl/gf180mcu_padframe.v` and
-  `verilog/gl/chipalooza_frame_wrapper.v` identical (`cmp`) to those of the unpatched scripts; the console output is the
-  same. Shown on upstream `main` and on the fork's `custom_padframe`.
-- With `absorb=3` on two pads: the three runs beside them are written as 6, 3 and 6 + fill5 cells (`gen_padframe.tcl`);
-  `absorb=x` stops `make config`.
-- The expanded runs place the same cells as the procedures: `absorb=1` on a plain 75 um pad of the right edge moves the
-  following pads by exactly 10 and 20 um (padframe inventory), as it must when the pad itself is not wider.
-- Not run: full-chip DRC and LVS. A wide pad's own views (gds, lef, spice) come with the pad as for any custom pad.
-
-Review risk: the only behaviour change is behind the new field. `wide_pads.py` duplicates the spacer composition of
-`place_spacers_*` (`FILL10_PER_RUN` and `spacer_lines()`); if the template's runs change, that function must follow.
-
-## Branch `wide-custom-pads-cm` (on the fork's `custom_padframe` `c66d733`): the owner's setup
-
-The same three commits (cherry-picked, `parse_config.py` hooks re-applied to that branch's version), then:
-
-4. `035b4f2` `custom_pads/tools`: `pad_abutment_check_custom.tcl` and `pad_edge_check.py --absorb <n>` accept the wide
-   box (-10n, 0, 75+10n, 350); `make_wide_pad.py <lib> <cell> <n>` builds a wide pad from a 75 um one.
-5. `ce71601` slot 16's placeholder pads at `absorb=3` (135 um). `make config padframe wrappers` pass; only those two
-   pads and the runs beside them change, the bond pads stay at their old positions, the wrapper labels of slots 15, 16
-   and 17 are unchanged; both custom-pad checks pass on the wide and the plain pads.
-6. This note.
-
-To take only the generic part: `git pull <fork> wide-custom-pads` (or cherry-pick its three commits) onto `main`.
+- **Default byte for byte:** `make clean-config config` with the patched scripts on the unmodified `config.txt` writes
+  `scripts/gen_padframe.tcl`, `verilog/gl/gf180mcu_padframe.v` and `verilog/gl/chipalooza_frame_wrapper.v` identical
+  (`cmp`) to those of the unpatched scripts, same console output; on upstream `main` and on `custom_padframe`.
+- Refusals shown: `absorb=5,5` on two pads sharing a 9-cell run stops `make config` naming the run and both pads; a run
+  with `brk5` is refused (direct call; no dedicated pad is next to a `brk5` today).
+- Owner's setup (slot 16 at `absorb=4,4`, 155 um): `make config padframe wrappers` pass; only the two pads and the runs
+  beside them change, the bond pads stay, the wrapper labels of slots 15, 16 and 17 are unchanged, both custom-pad
+  checks pass. **Extraction** (Magic `extract all`, `ext2spice lvs`) of the frame segment from `vss3v3_5` to
+  `s15_an[1]` (19 cells, both wide pads): DVDD, DVSS, VDD and VSS are one net each across all 19 cells.
+- `make_wide_pad.py` on the gutted pads (with GDS views): flat XOR of the wide cell against the 75 um pad over the pad's
+  area is 0 on every mask layer (ESD_MK 24/5 included); only the repeated pin boxes appear on the label datatype 36/10;
+  the stripes equal four `fill10`'s rails.
+- Not run: frame LVS, DRC, full-chip DRC.
