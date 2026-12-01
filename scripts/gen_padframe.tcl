@@ -567,11 +567,11 @@ place_spacers_left 77
 place_pad_left	 pad_s17_an_0	gf180mcu_ocd_io__asig_5p0	 	 pad_73
 place_spacers_left 76
 place_pad_left	 pad_vss3v3_5	gf180mcu_ocd_io__vss	 pad_72
-place_spacers_left 75
-place_pad_left	 pad_s16_an_1	gf180_cm_io__asig_out		 pad_71
-place_spacers_left 74
-place_pad_left	 pad_s16_an_0	gf180_cm_io__asig_in	 	 pad_70
-place_spacers_left 73
+place_spacers_left 75 0 3	;# 3 fill10 absorbed by wide pad(s)
+place_pad_left	 pad_s16_an_1	gf180_cm_io__asig_out_w3_3		 pad_71
+place_spacers_left 74 0 6	;# 6 fill10 absorbed by wide pad(s)
+place_pad_left	 pad_s16_an_0	gf180_cm_io__asig_in_w3_3	 	 pad_70
+place_spacers_left 73 0 3	;# 3 fill10 absorbed by wide pad(s)
 place_pad_left	 pad_s15_an_1	gf180mcu_ocd_io__asig_5p0	 	 pad_69
 place_spacers_left 72
 place_pad_left	 pad_s15_an_0	gf180mcu_ocd_io__asig_5p0	 	 pad_68
