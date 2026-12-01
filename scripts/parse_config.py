@@ -466,6 +466,7 @@ with open(tcl_in_file, 'r') as ifile:
 
 tcl_lines, errors = wide_pads.absorb_fillers(tcl_lines, padlist)
 wide_pad_errors += errors
+tcl_lines = wide_pads.add_rails_cell(tcl_lines, padlist)
 
 with open(tcl_out_file, 'w') as ofile:
     for line in tcl_lines:

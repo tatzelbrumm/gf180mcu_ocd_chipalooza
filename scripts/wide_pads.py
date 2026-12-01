@@ -15,8 +15,10 @@
 # the bond pad stays exactly where the 75 um pad had it, and no other pad
 # moves.  Whole fill10 cells only;  the fill5 and fill1 cells of every spacer
 # run stay, so pads never abut.  The wide cell must carry the pad ring's
-# Metal3-Metal5 rails over its whole width (magic/gf180mcu_padframe_fill10_rails
-# is fill10 with only those rails).
+# Metal3-Metal5 rails over its whole width (magic/gf180mcu_padframe_fill10_rails,
+# fill10 with only those rails, made from the PDK's fill10 by
+# scripts/gen_fill10_rails.tcl, which gen_padframe.tcl sources when a wide pad
+# is declared;  scripts/make_wide_pad.py builds the wide cell).
 #
 # Refused (make config stops):  a spacer run from which the pads on its two
 # sides take more fill10 together than it has (overlap), a run holding a ring
@@ -179,3 +181,12 @@ def absorb_fillers(tcl_lines, padlist):
         out += spacer_lines(side, idx, extra, total)
     return out, errors
 
+
+def add_rails_cell(tcl_lines, padlist):
+    """If a wide pad is declared, have gen_padframe.tcl make magic/gf180mcu_padframe_fill10_rails.mag from the PDK's
+    fill10 (scripts/gen_fill10_rails.tcl) before it creates the pad frame.  Unchanged otherwise."""
+    if all(rec[2] == (0, 0) for rec in padlist.values()):
+        return tcl_lines
+    k = next(k for k, line in enumerate(tcl_lines) if line.startswith('load gf180mcu_padframe'))
+    return tcl_lines[:k] + ['# Rails-only fill10 for the wide custom pads (wide_pads.py)', 'set ::wide_pads_inline 1',
+                            'source ../scripts/gen_fill10_rails.tcl', ''] + tcl_lines[k:]
