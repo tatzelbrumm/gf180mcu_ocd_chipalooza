@@ -61,6 +61,12 @@
 #    B. The "core signal name" is an arbitrary name for the core signal
 #	(root name) at each pin.
 #
+#    C. Optional, custom pads only:  "absorb=<lo>,<hi>" makes a wide pad
+#	that takes the room of <lo> and <hi> gf180mcu_ocd_io__fill10 filler
+#	cells on its own low-x and high-x side (width 75 + 10*(lo+hi) um, bond
+#	pad in place, no other pad moves).  See README ("Wide custom pads")
+#	and scripts/wide_pads.py.
+#
 # Do *not* change the key values (e.g., "project_id" or "s*_an[x]"), which are
 # parsed by various scripts.
 #--------------------------------------------------------------------------------------
