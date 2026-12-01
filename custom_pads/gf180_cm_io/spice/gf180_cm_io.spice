@@ -1,12 +1,131 @@
-* gf180_cm_io: placeholder custom pads (copies of PDK digital pads, new core-side pins unconnected)
-* needs $PDK_ROOT/$PDK/libs.ref/gf180mcu_ocd_io/spice/gf180mcu_ocd_io.spice
+* gf180_cm_io: gutted custom pads of slot 16 (macros/gf180_cm_io of tatzelbrumm/gf180_cm_ip__single2diff2single)
+* devices of the pad only (output transistors, resistor-and-diode block); core-side pins not yet connected
+* models: $PDK_ROOT/$PDK/libs.tech/ngspice/sm141064.ngspice
 
 .subckt gf180_cm_io__asig_in DVDD DVSS VDD VSS pad outp outn vcm vref iref en_3v3 en_3v3_b
-X0 DVDD DVSS pad nc_PD nc_PU VDD VSS nc_Y gf180mcu_ocd_io__in_c
+XMN0 pad ng0 DVSS DVSS nfet_06v0_dss L=1.15u W=38u  nf=1 ad=156.18p as=30.02p pd=46.22u ps=77.58u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=3.78u s_sab=0.28u  m=1 par=1
+XMN1 pad ng1 DVSS DVSS nfet_06v0_dss L=1.15u W=38u  nf=1 ad=156.18p as=23.18p pd=46.22u ps=39.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=3.78u s_sab=0.28u  m=1 par=1
+XMN2 pad ng2 DVSS DVSS nfet_06v0_dss L=1.15u W=38u  nf=1 ad=156.18p as=23.18p pd=46.22u ps=39.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=3.78u s_sab=0.28u  m=1 par=1
+XMN3 pad ng3 DVSS DVSS nfet_06v0_dss L=1.15u W=38u  nf=1 ad=156.18p as=23.18p pd=46.22u ps=39.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=3.78u s_sab=0.28u  m=1 par=1
+XMN4 pad ng4 DVSS DVSS nfet_06v0_dss L=1.15u W=38u  nf=1 ad=156.18p as=23.18p pd=46.22u ps=39.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=3.78u s_sab=0.28u  m=1 par=1
+XMN5 pad ng5 DVSS DVSS nfet_06v0_dss L=1.15u W=38u  nf=1 ad=156.18p as=23.18p pd=46.22u ps=39.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=3.78u s_sab=0.28u  m=1 par=1
+XMN6 pad ng6 DVSS DVSS nfet_06v0_dss L=1.15u W=38u  nf=1 ad=156.18p as=23.18p pd=46.22u ps=39.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=3.78u s_sab=0.28u  m=1 par=1
+XMN7 pad ng7 DVSS DVSS nfet_06v0_dss L=1.15u W=38u  nf=1 ad=156.18p as=30.02p pd=46.22u ps=77.58u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=3.78u s_sab=0.28u  m=1 par=1
+XMP0 pad pg0 DVDD DVDD pfet_06v0_dss L=0.7u W=40u  nf=1 ad=124.4p as=31.6p pd=46.22u ps=81.58u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP1 pad pg0 DVDD DVDD pfet_06v0_dss L=0.7u W=40u  nf=1 ad=124.4p as=24.4p pd=46.22u ps=41.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP2 pad pg1 DVDD DVDD pfet_06v0_dss L=0.7u W=40u  nf=1 ad=124.4p as=24.4p pd=46.22u ps=41.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP3 pad pg2 DVDD DVDD pfet_06v0_dss L=0.7u W=40u  nf=1 ad=124.4p as=24.4p pd=46.22u ps=41.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP4 pad pg3 DVDD DVDD pfet_06v0_dss L=0.7u W=40u  nf=1 ad=124.4p as=24.4p pd=46.22u ps=41.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP5 pad pg3 DVDD DVDD pfet_06v0_dss L=0.7u W=40u  nf=1 ad=124.4p as=24.4p pd=46.22u ps=41.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP6 pad pg4 DVDD DVDD pfet_06v0_dss L=0.7u W=40u  nf=1 ad=124.4p as=24.4p pd=46.22u ps=41.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP7 pad pg4 DVDD DVDD pfet_06v0_dss L=0.7u W=40u  nf=1 ad=124.4p as=24.4p pd=46.22u ps=41.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP8 pad pg5 DVDD DVDD pfet_06v0_dss L=0.7u W=40u  nf=1 ad=124.4p as=24.4p pd=46.22u ps=41.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP9 pad pg6 DVDD DVDD pfet_06v0_dss L=0.7u W=40u  nf=1 ad=124.4p as=24.4p pd=46.22u ps=41.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP10 pad pg7 DVDD DVDD pfet_06v0_dss L=0.7u W=40u  nf=1 ad=124.4p as=24.4p pd=46.22u ps=41.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP11 pad pg7 DVDD DVDD pfet_06v0_dss L=0.7u W=40u  nf=1 ad=124.4p as=31.6p pd=46.22u ps=81.58u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XR1 ana pad DVDD ppolyf_u r_width=2.5e-6 r_length=2.8e-6 m=1
+XR2 ana pad DVDD ppolyf_u r_width=2.5e-6 r_length=2.8e-6 m=1
+XR3 ana pad DVDD ppolyf_u r_width=2.5e-6 r_length=2.8e-6 m=1
+XR4 ana pad DVDD ppolyf_u r_width=2.5e-6 r_length=2.8e-6 m=1
+DN1 DVSS ana diode_nd2ps_06v0 area='20u * 1u ' pj='2*20u + 2*1u ' m=1
+DP1 ana DVDD diode_pd2nw_06v0 area='20u * 1u ' pj='2*20u + 2*1u ' m=1
+DN2 DVSS ana diode_nd2ps_06v0 area='20u * 1u ' pj='2*20u + 2*1u ' m=1
+DP2 ana DVDD diode_pd2nw_06v0 area='20u * 1u ' pj='2*20u + 2*1u ' m=1
 * noconn outp outn vcm vref iref en_3v3 en_3v3_b
 .ends
 
 .subckt gf180_cm_io__asig_out DVDD DVSS VDD VSS pad vinp vinn vref iref en_3v3 en_3v3_b
-X0 nc_A nc_CS DVDD DVSS nc_IE nc_OE pad nc_PD nc_PU nc_SL VDD VSS nc_Y gf180mcu_ocd_io__bi_24t
+XMN0 pad ng0 DVSS DVSS nfet_06v0_dss L=0.8u W=37u  nf=1 ad=152.07p as=29.23p pd=45.22u ps=75.58u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=3.78u s_sab=0.28u  m=1 par=1
+XMN1 pad ng1 DVSS DVSS nfet_06v0_dss L=0.8u W=37u  nf=1 ad=152.07p as=22.57p pd=45.22u ps=38.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=3.78u s_sab=0.28u  m=1 par=1
+XMNREP1_0 nrep nrep DVSS DVSS nfet_06v0_dss L=0.8u W=37u  nf=1 ad=152.07p as=22.57p pd=45.22u ps=38.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=3.78u s_sab=0.28u  m=1 par=1
+XMNREP1_1 nrep nrep DVSS DVSS nfet_06v0_dss L=0.8u W=37u  nf=1 ad=152.07p as=22.57p pd=45.22u ps=38.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=3.78u s_sab=0.28u  m=1 par=1
+XMN4 pad ng4 DVSS DVSS nfet_06v0_dss L=0.8u W=37u  nf=1 ad=152.07p as=22.57p pd=45.22u ps=38.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=3.78u s_sab=0.28u  m=1 par=1
+XMN5 pad ng5 DVSS DVSS nfet_06v0_dss L=0.8u W=37u  nf=1 ad=152.07p as=22.57p pd=45.22u ps=38.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=3.78u s_sab=0.28u  m=1 par=1
+XMN6 pad ng6 DVSS DVSS nfet_06v0_dss L=0.8u W=37u  nf=1 ad=152.07p as=22.57p pd=45.22u ps=38.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=3.78u s_sab=0.28u  m=1 par=1
+XMN7 pad ng7 DVSS DVSS nfet_06v0_dss L=0.8u W=37u  nf=1 ad=152.07p as=29.23p pd=45.22u ps=75.58u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=3.78u s_sab=0.28u  m=1 par=1
+XMP0 pad pg0 DVDD DVDD pfet_06v0_dss L=0.7u W=60u  nf=1 ad=186.6p as=47.4p pd=66.22u ps=121.58u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP1 pad pg0 DVDD DVDD pfet_06v0_dss L=0.7u W=60u  nf=1 ad=186.6p as=36.6p pd=66.22u ps=61.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP2 pad pg1 DVDD DVDD pfet_06v0_dss L=0.7u W=60u  nf=1 ad=186.6p as=36.6p pd=66.22u ps=61.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP3 pad pg2 DVDD DVDD pfet_06v0_dss L=0.7u W=60u  nf=1 ad=186.6p as=36.6p pd=66.22u ps=61.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMPREP2_0 prep prep DVDD DVDD pfet_06v0_dss L=0.7u W=60u  nf=1 ad=186.6p as=36.6p pd=66.22u ps=61.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMPREP2_1 prep prep DVDD DVDD pfet_06v0_dss L=0.7u W=60u  nf=1 ad=186.6p as=36.6p pd=66.22u ps=61.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP6 pad pg4 DVDD DVDD pfet_06v0_dss L=0.7u W=60u  nf=1 ad=186.6p as=36.6p pd=66.22u ps=61.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP7 pad pg4 DVDD DVDD pfet_06v0_dss L=0.7u W=60u  nf=1 ad=186.6p as=36.6p pd=66.22u ps=61.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP8 pad pg5 DVDD DVDD pfet_06v0_dss L=0.7u W=60u  nf=1 ad=186.6p as=36.6p pd=66.22u ps=61.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP9 pad pg6 DVDD DVDD pfet_06v0_dss L=0.7u W=60u  nf=1 ad=186.6p as=36.6p pd=66.22u ps=61.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP10 pad pg7 DVDD DVDD pfet_06v0_dss L=0.7u W=60u  nf=1 ad=186.6p as=36.6p pd=66.22u ps=61.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP11 pad pg7 DVDD DVDD pfet_06v0_dss L=0.7u W=60u  nf=1 ad=186.6p as=47.4p pd=66.22u ps=121.58u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XR1 ana pad DVDD ppolyf_u r_width=2.5e-6 r_length=2.8e-6 m=1
+XR2 ana pad DVDD ppolyf_u r_width=2.5e-6 r_length=2.8e-6 m=1
+XR3 ana pad DVDD ppolyf_u r_width=2.5e-6 r_length=2.8e-6 m=1
+XR4 ana pad DVDD ppolyf_u r_width=2.5e-6 r_length=2.8e-6 m=1
+DN1 DVSS ana diode_nd2ps_06v0 area='20u * 1u ' pj='2*20u + 2*1u ' m=1
+DP1 ana DVDD diode_pd2nw_06v0 area='20u * 1u ' pj='2*20u + 2*1u ' m=1
+DN2 DVSS ana diode_nd2ps_06v0 area='20u * 1u ' pj='2*20u + 2*1u ' m=1
+DP2 ana DVDD diode_pd2nw_06v0 area='20u * 1u ' pj='2*20u + 2*1u ' m=1
+* noconn vinp vinn vref iref en_3v3 en_3v3_b
+.ends
+
+.subckt gf180_cm_io__asig_in_w4_4 DVDD DVSS VDD VSS pad outp outn vcm vref iref en_3v3 en_3v3_b
+XMN0 pad ng0 DVSS DVSS nfet_06v0_dss L=1.15u W=38u  nf=1 ad=156.18p as=30.02p pd=46.22u ps=77.58u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=3.78u s_sab=0.28u  m=1 par=1
+XMN1 pad ng1 DVSS DVSS nfet_06v0_dss L=1.15u W=38u  nf=1 ad=156.18p as=23.18p pd=46.22u ps=39.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=3.78u s_sab=0.28u  m=1 par=1
+XMN2 pad ng2 DVSS DVSS nfet_06v0_dss L=1.15u W=38u  nf=1 ad=156.18p as=23.18p pd=46.22u ps=39.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=3.78u s_sab=0.28u  m=1 par=1
+XMN3 pad ng3 DVSS DVSS nfet_06v0_dss L=1.15u W=38u  nf=1 ad=156.18p as=23.18p pd=46.22u ps=39.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=3.78u s_sab=0.28u  m=1 par=1
+XMN4 pad ng4 DVSS DVSS nfet_06v0_dss L=1.15u W=38u  nf=1 ad=156.18p as=23.18p pd=46.22u ps=39.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=3.78u s_sab=0.28u  m=1 par=1
+XMN5 pad ng5 DVSS DVSS nfet_06v0_dss L=1.15u W=38u  nf=1 ad=156.18p as=23.18p pd=46.22u ps=39.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=3.78u s_sab=0.28u  m=1 par=1
+XMN6 pad ng6 DVSS DVSS nfet_06v0_dss L=1.15u W=38u  nf=1 ad=156.18p as=23.18p pd=46.22u ps=39.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=3.78u s_sab=0.28u  m=1 par=1
+XMN7 pad ng7 DVSS DVSS nfet_06v0_dss L=1.15u W=38u  nf=1 ad=156.18p as=30.02p pd=46.22u ps=77.58u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=3.78u s_sab=0.28u  m=1 par=1
+XMP0 pad pg0 DVDD DVDD pfet_06v0_dss L=0.7u W=40u  nf=1 ad=124.4p as=31.6p pd=46.22u ps=81.58u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP1 pad pg0 DVDD DVDD pfet_06v0_dss L=0.7u W=40u  nf=1 ad=124.4p as=24.4p pd=46.22u ps=41.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP2 pad pg1 DVDD DVDD pfet_06v0_dss L=0.7u W=40u  nf=1 ad=124.4p as=24.4p pd=46.22u ps=41.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP3 pad pg2 DVDD DVDD pfet_06v0_dss L=0.7u W=40u  nf=1 ad=124.4p as=24.4p pd=46.22u ps=41.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP4 pad pg3 DVDD DVDD pfet_06v0_dss L=0.7u W=40u  nf=1 ad=124.4p as=24.4p pd=46.22u ps=41.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP5 pad pg3 DVDD DVDD pfet_06v0_dss L=0.7u W=40u  nf=1 ad=124.4p as=24.4p pd=46.22u ps=41.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP6 pad pg4 DVDD DVDD pfet_06v0_dss L=0.7u W=40u  nf=1 ad=124.4p as=24.4p pd=46.22u ps=41.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP7 pad pg4 DVDD DVDD pfet_06v0_dss L=0.7u W=40u  nf=1 ad=124.4p as=24.4p pd=46.22u ps=41.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP8 pad pg5 DVDD DVDD pfet_06v0_dss L=0.7u W=40u  nf=1 ad=124.4p as=24.4p pd=46.22u ps=41.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP9 pad pg6 DVDD DVDD pfet_06v0_dss L=0.7u W=40u  nf=1 ad=124.4p as=24.4p pd=46.22u ps=41.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP10 pad pg7 DVDD DVDD pfet_06v0_dss L=0.7u W=40u  nf=1 ad=124.4p as=24.4p pd=46.22u ps=41.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP11 pad pg7 DVDD DVDD pfet_06v0_dss L=0.7u W=40u  nf=1 ad=124.4p as=31.6p pd=46.22u ps=81.58u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XR1 ana pad DVDD ppolyf_u r_width=2.5e-6 r_length=2.8e-6 m=1
+XR2 ana pad DVDD ppolyf_u r_width=2.5e-6 r_length=2.8e-6 m=1
+XR3 ana pad DVDD ppolyf_u r_width=2.5e-6 r_length=2.8e-6 m=1
+XR4 ana pad DVDD ppolyf_u r_width=2.5e-6 r_length=2.8e-6 m=1
+DN1 DVSS ana diode_nd2ps_06v0 area='20u * 1u ' pj='2*20u + 2*1u ' m=1
+DP1 ana DVDD diode_pd2nw_06v0 area='20u * 1u ' pj='2*20u + 2*1u ' m=1
+DN2 DVSS ana diode_nd2ps_06v0 area='20u * 1u ' pj='2*20u + 2*1u ' m=1
+DP2 ana DVDD diode_pd2nw_06v0 area='20u * 1u ' pj='2*20u + 2*1u ' m=1
+* noconn outp outn vcm vref iref en_3v3 en_3v3_b
+.ends
+
+.subckt gf180_cm_io__asig_out_w4_4 DVDD DVSS VDD VSS pad vinp vinn vref iref en_3v3 en_3v3_b
+XMN0 pad ng0 DVSS DVSS nfet_06v0_dss L=0.8u W=37u  nf=1 ad=152.07p as=29.23p pd=45.22u ps=75.58u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=3.78u s_sab=0.28u  m=1 par=1
+XMN1 pad ng1 DVSS DVSS nfet_06v0_dss L=0.8u W=37u  nf=1 ad=152.07p as=22.57p pd=45.22u ps=38.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=3.78u s_sab=0.28u  m=1 par=1
+XMNREP1_0 nrep nrep DVSS DVSS nfet_06v0_dss L=0.8u W=37u  nf=1 ad=152.07p as=22.57p pd=45.22u ps=38.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=3.78u s_sab=0.28u  m=1 par=1
+XMNREP1_1 nrep nrep DVSS DVSS nfet_06v0_dss L=0.8u W=37u  nf=1 ad=152.07p as=22.57p pd=45.22u ps=38.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=3.78u s_sab=0.28u  m=1 par=1
+XMN4 pad ng4 DVSS DVSS nfet_06v0_dss L=0.8u W=37u  nf=1 ad=152.07p as=22.57p pd=45.22u ps=38.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=3.78u s_sab=0.28u  m=1 par=1
+XMN5 pad ng5 DVSS DVSS nfet_06v0_dss L=0.8u W=37u  nf=1 ad=152.07p as=22.57p pd=45.22u ps=38.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=3.78u s_sab=0.28u  m=1 par=1
+XMN6 pad ng6 DVSS DVSS nfet_06v0_dss L=0.8u W=37u  nf=1 ad=152.07p as=22.57p pd=45.22u ps=38.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=3.78u s_sab=0.28u  m=1 par=1
+XMN7 pad ng7 DVSS DVSS nfet_06v0_dss L=0.8u W=37u  nf=1 ad=152.07p as=29.23p pd=45.22u ps=75.58u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=3.78u s_sab=0.28u  m=1 par=1
+XMP0 pad pg0 DVDD DVDD pfet_06v0_dss L=0.7u W=60u  nf=1 ad=186.6p as=47.4p pd=66.22u ps=121.58u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP1 pad pg0 DVDD DVDD pfet_06v0_dss L=0.7u W=60u  nf=1 ad=186.6p as=36.6p pd=66.22u ps=61.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP2 pad pg1 DVDD DVDD pfet_06v0_dss L=0.7u W=60u  nf=1 ad=186.6p as=36.6p pd=66.22u ps=61.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP3 pad pg2 DVDD DVDD pfet_06v0_dss L=0.7u W=60u  nf=1 ad=186.6p as=36.6p pd=66.22u ps=61.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMPREP2_0 prep prep DVDD DVDD pfet_06v0_dss L=0.7u W=60u  nf=1 ad=186.6p as=36.6p pd=66.22u ps=61.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMPREP2_1 prep prep DVDD DVDD pfet_06v0_dss L=0.7u W=60u  nf=1 ad=186.6p as=36.6p pd=66.22u ps=61.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP6 pad pg4 DVDD DVDD pfet_06v0_dss L=0.7u W=60u  nf=1 ad=186.6p as=36.6p pd=66.22u ps=61.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP7 pad pg4 DVDD DVDD pfet_06v0_dss L=0.7u W=60u  nf=1 ad=186.6p as=36.6p pd=66.22u ps=61.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP8 pad pg5 DVDD DVDD pfet_06v0_dss L=0.7u W=60u  nf=1 ad=186.6p as=36.6p pd=66.22u ps=61.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP9 pad pg6 DVDD DVDD pfet_06v0_dss L=0.7u W=60u  nf=1 ad=186.6p as=36.6p pd=66.22u ps=61.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP10 pad pg7 DVDD DVDD pfet_06v0_dss L=0.7u W=60u  nf=1 ad=186.6p as=36.6p pd=66.22u ps=61.22u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XMP11 pad pg7 DVDD DVDD pfet_06v0_dss L=0.7u W=60u  nf=1 ad=186.6p as=47.4p pd=66.22u ps=121.58u  nrd=0 nrs=0 sa=0 sb=0 sd=0  d_sab=2.78u s_sab=0.28u  m=1 par=1
+XR1 ana pad DVDD ppolyf_u r_width=2.5e-6 r_length=2.8e-6 m=1
+XR2 ana pad DVDD ppolyf_u r_width=2.5e-6 r_length=2.8e-6 m=1
+XR3 ana pad DVDD ppolyf_u r_width=2.5e-6 r_length=2.8e-6 m=1
+XR4 ana pad DVDD ppolyf_u r_width=2.5e-6 r_length=2.8e-6 m=1
+DN1 DVSS ana diode_nd2ps_06v0 area='20u * 1u ' pj='2*20u + 2*1u ' m=1
+DP1 ana DVDD diode_pd2nw_06v0 area='20u * 1u ' pj='2*20u + 2*1u ' m=1
+DN2 DVSS ana diode_nd2ps_06v0 area='20u * 1u ' pj='2*20u + 2*1u ' m=1
+DP2 ana DVDD diode_pd2nw_06v0 area='20u * 1u ' pj='2*20u + 2*1u ' m=1
 * noconn vinp vinn vref iref en_3v3 en_3v3_b
 .ends
