@@ -280,6 +280,10 @@ proc add_constant_top {cellname instname} {
 }
 
 # Create the new padframe cell.
+# Rails-only fill10 for the wide custom pads (wide_pads.py)
+set ::wide_pads_inline 1
+source ../scripts/gen_fill10_rails.tcl
+
 load gf180mcu_padframe -silent
 
 # The Pad corner is at the origin
@@ -546,29 +550,25 @@ place_spacers_left 77
 place_pad_left	 pad_s17_an_0	gf180mcu_ocd_io__asig_5p0	 	 pad_73
 place_spacers_left 76
 place_pad_left	 pad_vss3v3_5	gf180mcu_ocd_io__vss	 pad_72
-# place_spacers_left 75	(3 fill10 absorbed by wide pads, wide_pads.py)
+# place_spacers_left 75	(4 fill10 taken by s16_an[1] (4);  wide_pads.py)
 place_pad_left spacer_75a	gf180mcu_ocd_io__fill10
 place_pad_left spacer_75b	gf180mcu_ocd_io__fill10
 place_pad_left spacer_75c	gf180mcu_ocd_io__fill10
 place_pad_left spacer_75d	gf180mcu_ocd_io__fill10
 place_pad_left spacer_75e	gf180mcu_ocd_io__fill10
-place_pad_left spacer_75f	gf180mcu_ocd_io__fill10
-place_pad_left spacer_75g	gf180mcu_ocd_io__fill5
-place_pad_left	 pad_s16_an_1	gf180_cm_io__asig_out_w3		 pad_71
-# place_spacers_left 74	(6 fill10 absorbed by wide pads, wide_pads.py)
+place_pad_left spacer_75f	gf180mcu_ocd_io__fill5
+place_pad_left	 pad_s16_an_1	gf180_cm_io__asig_out_w4_4		 pad_71
+# place_spacers_left 74	(8 fill10 taken by s16_an[1] (4) and s16_an[0] (4);  wide_pads.py)
 place_pad_left spacer_74a	gf180mcu_ocd_io__fill10
-place_pad_left spacer_74b	gf180mcu_ocd_io__fill10
-place_pad_left spacer_74c	gf180mcu_ocd_io__fill10
-place_pad_left spacer_74d	gf180mcu_ocd_io__fill5
-place_pad_left	 pad_s16_an_0	gf180_cm_io__asig_in_w3	 	 pad_70
-# place_spacers_left 73	(3 fill10 absorbed by wide pads, wide_pads.py)
+place_pad_left spacer_74b	gf180mcu_ocd_io__fill5
+place_pad_left	 pad_s16_an_0	gf180_cm_io__asig_in_w4_4	 	 pad_70
+# place_spacers_left 73	(4 fill10 taken by s16_an[0] (4);  wide_pads.py)
 place_pad_left spacer_73a	gf180mcu_ocd_io__fill10
 place_pad_left spacer_73b	gf180mcu_ocd_io__fill10
 place_pad_left spacer_73c	gf180mcu_ocd_io__fill10
 place_pad_left spacer_73d	gf180mcu_ocd_io__fill10
 place_pad_left spacer_73e	gf180mcu_ocd_io__fill10
-place_pad_left spacer_73f	gf180mcu_ocd_io__fill10
-place_pad_left spacer_73g	gf180mcu_ocd_io__fill5
+place_pad_left spacer_73f	gf180mcu_ocd_io__fill5
 place_pad_left	 pad_s15_an_1	gf180mcu_ocd_io__asig_5p0	 	 pad_69
 place_spacers_left 72
 place_pad_left	 pad_s15_an_0	gf180mcu_ocd_io__asig_5p0	 	 pad_68

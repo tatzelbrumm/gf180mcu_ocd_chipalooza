@@ -137,14 +137,14 @@ module gf180mcu_padframe (
     inout wire s16_an_0_iref,
     input wire s16_an_0_en_3v3,
     input wire s16_an_0_en_3v3_b,
-    // (custom pad gf180_cm_io__asig_in_w3)
+    // (custom pad gf180_cm_io__asig_in_w4_4)
     input wire s16_an_1_vinp,
     input wire s16_an_1_vinn,
     input wire s16_an_1_vref,
     inout wire s16_an_1_iref,
     input wire s16_an_1_en_3v3,
     input wire s16_an_1_en_3v3_b
-    // (custom pad gf180_cm_io__asig_out_w3)
+    // (custom pad gf180_cm_io__asig_out_w4_4)
     // (analog core pin = pad pin)
     // (analog core pin = pad pin)
     // (analog core pin = pad pin)
@@ -1037,7 +1037,7 @@ module gf180mcu_padframe (
 	// (core signal name = pad name)
     );
 
-    gf180_cm_io__asig_in_w3 pad_s16_an_0 (
+    gf180_cm_io__asig_in_w4_4 pad_s16_an_0 (
 	`ifdef USE_POWER_PINS
 	    .DVDD(vdd5v0),
 	    .DVSS(vss5v0),
@@ -1054,7 +1054,7 @@ module gf180mcu_padframe (
 	.en_3v3_b(s16_an_0_en_3v3_b)
     );
 
-    gf180_cm_io__asig_out_w3 pad_s16_an_1 (
+    gf180_cm_io__asig_out_w4_4 pad_s16_an_1 (
 	`ifdef USE_POWER_PINS
 	    .DVDD(vdd5v0),
 	    .DVSS(vss5v0),
