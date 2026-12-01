@@ -116,7 +116,25 @@ if os.path.isdir(custom_pads_path):
                         if x not in supply_pins and x != padpin[0]]
                 custom_pad_types[cellname] = {'pad': padpin[0], 'pins': pins}
 
-idxrex = re.compile(r'^s([0-9]+)_an\[([0-9]+)\]:[ \t]+([^ \t]+)[ \t]+([^ \t]+)$')
+idxrex = re.compile(r'^s([0-9]+)_an\[([0-9]+)\]:[ \t]+([^ \t]+)[ \t]+([^ \t]+)(?:[ \t]+absorb=([0-9]+),([0-9]+))?[ \t]*$')
+
+# Wide custom pads (optional 4th field "absorb=<lo>,<hi>" of an s<N>_an[k] line):
+# the pad takes the room of <lo> filler stripes (10 um each, gf180mcu_ocd_io__fill10)
+# on its pad-local low-x side and <hi> on its high-x side.  Its abutment box must
+# then be (-10*lo, 0, 75+10*hi, 350) (checked against FIXED_BBOX of its .mag), and
+# the spacer runs beside it in gen_padframe.tcl are shortened by as many stripes.
+# Without the field a pad must be 75 um wide, as before.
+def custom_pad_abutment(cellname):
+    for lib in sorted(os.listdir(custom_pads_path)) if os.path.isdir(custom_pads_path) else []:
+        magfile = os.path.join(custom_pads_path, lib, 'mag', cellname + '.mag')
+        if os.path.isfile(magfile):
+            with open(magfile, 'r') as ifile:
+                bmatch = re.search(r'^string FIXED_BBOX (-?[0-9]+) (-?[0-9]+) (-?[0-9]+) (-?[0-9]+)', ifile.read(), re.M)
+            if bmatch:
+                # magscale 1 10 in gf180mcuD: 200 internal units per um
+                return tuple(int(x) / 200 for x in bmatch.groups())
+    return None
+
 
 # Create a dictionary of pad types and signal names, indexed by tuple of slot
 # and pin number
@@ -135,7 +153,18 @@ with open(config_file, 'r') as ifile:
             pin_index = imatch.group(2)
             pad_type = imatch.group(3)
             signal_name = imatch.group(4)
-            padlist[slot_index, pin_index] = [pad_type, signal_name]
+            absorb = (int(imatch.group(5) or 0), int(imatch.group(6) or 0))
+            if pad_type in custom_pad_types:
+                abut = custom_pad_abutment(pad_type)
+                want = (-10.0 * absorb[0], 0.0, 75.0 + 10.0 * absorb[1], 350.0)
+                if abut != want:
+                    print('Error:  custom pad ' + pad_type + ' of s' + slot_index + '_an[' + pin_index + '] has abutment box '
+                          + str(abut) + ', but absorb=' + str(absorb[0]) + ',' + str(absorb[1]) + ' needs ' + str(want))
+                    bad_pad_types += 1
+            elif absorb != (0, 0):
+                print('Error:  absorb= is only for custom pads (s' + slot_index + '_an[' + pin_index + '] is ' + pad_type + ')')
+                bad_pad_types += 1
+            padlist[slot_index, pin_index] = [pad_type, signal_name, absorb]
 
 #-----------------------------------------------------------------
 # Prepare the chipalooza_frame_wrapper.v netlist
@@ -550,6 +579,31 @@ with open(tcl_in_file, 'r') as ifile:
                     tcl_lines.append(newline)
         else:
             tcl_lines.append(line)
+
+# Shorten the spacer runs beside wide custom pads.  Pad-local low x faces the
+# previous spacer run on the bottom and right sides (placed east resp. north,
+# rotation 0 resp. 270) and the next one on the top and left sides (rotation
+# 180 resp. 90).  A run shared by two wide pads loses the stripes of both.
+spacer_trim = {}
+placerex = re.compile(r'^place_pad_(bottom|right|top|left)[ \t]+pad_s([0-9]+)_an_([0-9]+)[ \t]')
+spacerex = re.compile(r'^place_spacers_(bottom|right|top|left)[ \t]+([0-9]+)')
+for k, line in enumerate(tcl_lines):
+    pmatch = re.match(placerex, line)
+    if not pmatch:
+        continue
+    side = pmatch.group(1)
+    lo, hi = padlist[pmatch.group(2), pmatch.group(3)][2]
+    before, after = (lo, hi) if side in ('bottom', 'right') else (hi, lo)
+    for trim, rng in ((before, range(k - 1, -1, -1)), (after, range(k + 1, len(tcl_lines)))):
+        if trim == 0:
+            continue
+        j = next(j for j in rng if re.match(spacerex, tcl_lines[j]))
+        spacer_trim[j] = spacer_trim.get(j, 0) + trim
+for j, trim in spacer_trim.items():
+    words = tcl_lines[j].split()
+    if len(words) == 2:
+        words.append('0')
+    tcl_lines[j] = ' '.join(words[:3]) + ' ' + str(trim) + '	;# ' + str(trim) + ' fill10 absorbed by wide pad(s)'
 
 with open(tcl_out_file, 'w') as ofile:
     for line in tcl_lines:

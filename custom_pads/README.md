@@ -65,3 +65,26 @@ The make steps exit 0 even when something is wrong, so after `make clean-config 
   must end with `custom_bad 0`;
 - `python3 -I custom_pads/tools/pad_edge_check.py --pins custom_pads/gf180_cm_io/gds/<cell>.gds.gz <cell>` must print
   `EDGE_SUMMARY <cell> ok` (warnings about the Metal2 VSS rails shifted by 0.15 / 0.24 um come from the PDK pads).
+
+## Wide custom pads: absorbed filler stripes (`absorb=`)
+
+Every pad of the frame stands between runs of filler cells: 95 um (`9 x fill10 + fill5`) on the left and right sides,
+127 um (`12 x fill10 + fill5 + 2 x fill1`) on top and bottom. A custom pad may take some of the `fill10` stripes beside it
+and grow by 10 um per stripe, **per pad and per side**, without moving any other pad or its own bond pad:
+
+- `config.txt`: an optional 4th field on the pad's line, `absorb=<lo>,<hi>`: `<lo>` stripes on the pad's pad-local low-x
+  side, `<hi>` on its high-x side (pad-local as in the cell: x 0..75 is the pad, y = 350 the core edge). Example:
+  `s16_an[1]:  gf180_cm_io__asig_out_w3_3  s16_an_1  absorb=3,3`. Without the field a pad stays 75 um wide.
+- The cell's abutment box must be `(-10*lo, 0, 75+10*hi, 350)` (`FIXED_BBOX` of its `.mag`); `scripts/parse_config.py`
+  checks it and stops (`make config` exits 1) if the cell and the field disagree.
+- `scripts/parse_config.py` shortens the spacer runs beside the pad in `gen_padframe.tcl` (third argument of
+  `place_spacers_<side>`, the number of `fill10` left out); a run shared by two wide pads loses the stripes of both, and
+  `place_spacers_*` prints `Bad spacer trim` if more stripes are asked than the run has (9 left/right, 12 top/bottom).
+  Pad-local low x faces the previous run on the bottom and right sides and the next run on the top and left sides.
+- The wide cell must carry the ring's Metal3 to Metal5 rails over its whole width. `tools/make_wide_pad.py <lib> <cell>
+  <lo> <hi>` writes `<cell>_w<lo>_<hi>` (`.mag` and verilog module): the pad unchanged plus instances of
+  `gf180_cm_io__fill10_rails` (the rails, Via3 and Via4 of `gf180mcu_ocd_io__fill10`, nothing below, XOR 0 against the
+  PDK cell), so Metal1, Metal2 and the devices under the absorbed stripes are free for the pad's own circuits. The
+  fillers' MOS decoupling between the rails is lost there.
+- Checks: `tools/pad_abutment_check_custom.tcl` accepts the widened abutment box (prints `WIDE <cell> absorbs lo + hi`);
+  `tools/pad_edge_check.py --absorb <lo>,<hi>` compares an absorbed side edge with `fill10`'s rails.

@@ -288,9 +288,15 @@ box values 0 0 0 0
 # Procedure to add spacers.
 # Top and bottom: 127um = 12x fill10, 1x fill5, 2x fill1
 # Left and right: 95um = 9x fill10, 1x fill5
+# minus "trim" fill10 stripes where a wide custom pad absorbs them (config.txt absorb=)
 
-proc place_spacers_bottom {idx {extra 0}} {
-    for {set i 0} {$i < 12} {incr i} {
+proc place_spacers_bottom {idx {extra 0} {trim 0}} {
+    # trim: fill10 stripes taken by wide custom pads beside this run (parse_config.py, absorb=)
+    if {$trim > 12} {
+        puts stderr "Bad spacer trim: spacer run $idx has 12 fill10, $trim requested"
+        set trim 12
+    }
+    for {set i 0} {$i < [expr 12 - $trim]} {incr i} {
         set letter [format %c [expr $i + 97]]
         place_pad_bottom spacer_${idx}${letter}	gf180mcu_ocd_io__fill10
     }
@@ -309,8 +315,13 @@ proc place_spacers_bottom {idx {extra 0}} {
     }
 }
 
-proc place_spacers_right {idx {extra 0}} {
-    for {set i 0} {$i < 9} {incr i} {
+proc place_spacers_right {idx {extra 0} {trim 0}} {
+    # trim: fill10 stripes taken by wide custom pads beside this run (parse_config.py, absorb=)
+    if {$trim > 9} {
+        puts stderr "Bad spacer trim: spacer run $idx has 9 fill10, $trim requested"
+        set trim 9
+    }
+    for {set i 0} {$i < [expr 9 - $trim]} {incr i} {
         set letter [format %c [expr $i + 97]]
         place_pad_right spacer_${idx}${letter}	gf180mcu_ocd_io__fill10
     }
@@ -328,8 +339,13 @@ proc place_spacers_right {idx {extra 0}} {
     }
 }
 
-proc place_spacers_top {idx {extra 0}} {
-    for {set i 0} {$i < 12} {incr i} {
+proc place_spacers_top {idx {extra 0} {trim 0}} {
+    # trim: fill10 stripes taken by wide custom pads beside this run (parse_config.py, absorb=)
+    if {$trim > 12} {
+        puts stderr "Bad spacer trim: spacer run $idx has 12 fill10, $trim requested"
+        set trim 12
+    }
+    for {set i 0} {$i < [expr 12 - $trim]} {incr i} {
         set letter [format %c [expr $i + 97]]
         place_pad_top spacer_${idx}${letter}	gf180mcu_ocd_io__fill10
     }
@@ -348,8 +364,13 @@ proc place_spacers_top {idx {extra 0}} {
     }
 }
 
-proc place_spacers_left {idx {extra 0}} {
-    for {set i 0} {$i < 9} {incr i} {
+proc place_spacers_left {idx {extra 0} {trim 0}} {
+    # trim: fill10 stripes taken by wide custom pads beside this run (parse_config.py, absorb=)
+    if {$trim > 9} {
+        puts stderr "Bad spacer trim: spacer run $idx has 9 fill10, $trim requested"
+        set trim 9
+    }
+    for {set i 0} {$i < [expr 9 - $trim]} {incr i} {
         set letter [format %c [expr $i + 97]]
         place_pad_left spacer_${idx}${letter}	gf180mcu_ocd_io__fill10
     }
