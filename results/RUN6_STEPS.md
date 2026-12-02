@@ -1,6 +1,6 @@
 # Run 6 steps (the exit code is NOT the verdict; see RUN6_RESULTS.md)
 
-State at publication stage 'stage2-lvs', 2026-12-02T00:29Z. Not run: pre-fill drc, sim, synth-hk, synth-ctrl, setup-custom.
+State at publication stage 'stage2b-lvs-fix', 2026-12-02T00:29Z. Not run: pre-fill drc, sim, synth-hk, synth-ctrl, setup-custom.
 
 | step | rc | seconds |
 |---|---|---|
