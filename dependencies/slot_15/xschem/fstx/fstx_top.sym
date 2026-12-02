@@ -1,0 +1,53 @@
+v {xschem version=3.4.8RC file_version=1.3}
+G {}
+K {type=subcircuit
+format="@name @pinlist @symname"
+spectre_format="@name ( @pinlist ) @symname"
+template="name=x1"
+}
+V {}
+S {}
+F {}
+E {}
+L 4 -150 -10 -130 -10 {}
+L 4 -150 10 -130 10 {}
+L 4 130 -10 150 -10 {}
+L 4 -150 50 -130 50 {}
+L 4 -150 70 -130 70 {}
+L 4 -150 90 -130 90 {}
+L 4 -150 110 -130 110 {}
+L 4 130 -70 150 -70 {}
+L 4 -150 -70 -130 -70 {}
+L 4 -150 -50 -130 -50 {}
+L 4 -150 -130 -130 -130 {}
+L 4 -150 -110 -130 -110 {}
+L 4 -150 150 -130 150 {}
+B 5 -152.5 -12.5 -147.5 -7.5 {name=cal_d dir=in sim_pinnumber=2}
+B 5 -152.5 7.5 -147.5 12.5 {name=cal_oe dir=in sim_pinnumber=2}
+B 5 147.5 -12.5 152.5 -7.5 {name=cal_out dir=out}
+B 5 -152.5 47.5 -147.5 52.5 {name=trim3 dir=in sim_pinnumber=2}
+B 5 -152.5 67.5 -147.5 72.5 {name=trim2 dir=in sim_pinnumber=2}
+B 5 -152.5 87.5 -147.5 92.5 {name=trim1 dir=in sim_pinnumber=2}
+B 5 -152.5 107.5 -147.5 112.5 {name=trim0 dir=in sim_pinnumber=2}
+B 5 147.5 -72.5 152.5 -67.5 {name=out dir=out}
+B 5 -152.5 -72.5 -147.5 -67.5 {name=d dir=in sim_pinnumber=2}
+B 5 -152.5 -52.5 -147.5 -47.5 {name=oe dir=in sim_pinnumber=2}
+B 5 -152.5 -132.5 -147.5 -127.5 {name=VDD dir=in sim_pinnumber=2}
+B 5 -152.5 -112.5 -147.5 -107.5 {name=VNW dir=in sim_pinnumber=2}
+B 5 -152.5 147.5 -147.5 152.5 {name=GND dir=in sim_pinnumber=1}
+P 4 5 130 -140 -130 -140 -130 160 130 160 130 -140 {}
+T {@symname} -34 -6 0 0 0.3 0.3 {}
+T {@name} 135 -152 0 0 0.2 0.2 {}
+T {cal_d} -125 -14 0 0 0.2 0.2 {}
+T {cal_oe} -125 6 0 0 0.2 0.2 {}
+T {cal_out} 125 -14 0 1 0.2 0.2 {}
+T {trim3} -125 46 0 0 0.2 0.2 {}
+T {trim2} -125 66 0 0 0.2 0.2 {}
+T {trim1} -125 86 0 0 0.2 0.2 {}
+T {trim0} -125 106 0 0 0.2 0.2 {}
+T {out} 125 -74 0 1 0.2 0.2 {}
+T {d} -125 -74 0 0 0.2 0.2 {}
+T {oe} -125 -54 0 0 0.2 0.2 {}
+T {VDD} -125 -134 0 0 0.2 0.2 {}
+T {VNW} -125 -114 0 0 0.2 0.2 {}
+T {GND} -125 146 0 0 0.2 0.2 {}
