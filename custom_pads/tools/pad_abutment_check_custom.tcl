@@ -2,8 +2,7 @@
 # pad_abutment_check_custom.tcl --- extension of sudelbuecher/harness_tools/pad_abutment_check.tcl (harness fork tatzelbrumm/gf180mcu_ocd_chipalooza, branch sudel_buecher).
 # 1. First-call abutment box of every gf180mcu_ocd_io__* pad cell AND of every custom pad *.mag in $CUSTOM_PAD_DIRS, read
 #    the way scripts/gen_padframe_template.tcl reads it (getcell, identify, `instance list abutment`, units microns).
-# 2. For each custom pad: its abutment box must equal that of gf180mcu_ocd_io__asig_5p0 (75 x 350 um), or be widened by
-#    whole fill10 stripes on either side (wide pads, config.txt absorb=), and it must have
+# 2. For each custom pad: its abutment box must equal that of gf180mcu_ocd_io__asig_5p0 (75 x 350 um), and it must have
 #    the ports DVDD DVSS VDD VSS and a bond pad port pad (or PAD); its other ports are listed (the core-side pins).
 # usage: CUSTOM_PAD_DIRS="<dir> ..." PDK_ROOT=... PDK=gf180mcuD magic -dnull -noconsole \
 #            -rcfile $PDK_ROOT/$PDK/libs.tech/magic/$PDK.magicrc pad_abutment_check_custom.tcl
@@ -17,8 +16,7 @@ if {[info exists env(CUSTOM_PAD_DIRS)]} {set dirs $env(CUSTOM_PAD_DIRS)}
 foreach d $dirs {addpath $d}
 set files [lsort [glob $env(PDK_ROOT)/$env(PDK)/libs.ref/gf180mcu_ocd_io/mag/gf180mcu_ocd_io__*.mag]]
 set custom {}
-# *_rails.mag are the rails-only filler stripes of the wide pads, not pads
-foreach d $dirs {foreach f [lsort [glob -nocomplain $d/*.mag]] {lappend files $f; if {![string match *_rails [file rootname [file tail $f]]]} {lappend custom [file rootname [file tail $f]]}}}
+foreach d $dirs {foreach f [lsort [glob -nocomplain $d/*.mag]] {lappend files $f; lappend custom [file rootname [file tail $f]]}}
 # Ports read from the .mag text (label line followed by its "port <index> <dirs> <class> <use>" line).
 # (Magic's own "port first/last" returned empty strings for these GDS-backed pad views in Magic 8.3.706.)
 proc ports_of {f} {
@@ -55,18 +53,7 @@ foreach c $custom {
     set p [ports_of $path($c)]
     puts "PORTS $c: $p"
     set why {}
-    # A wide pad (config.txt absorb=<lo>,<hi>, scripts/make_wide_pad.py) has the abutment box
-    # (-10*lo, 0, 75+10*hi, 350): whole fill10 stripes on either side of the 75 x 350 pad.
-    # (read from FIXED_BBOX in the .mag: "instance list abutment" is relative to where getcell put the cell)
-    set fh [open $path($c) r]; set txt [read $fh]; close $fh
-    if {[regexp -line {^string FIXED_BBOX (-?\d+) (-?\d+) (-?\d+) (-?\d+)} $txt -> ax0 ay0 ax1 ay1]} {
-        # magscale 1 10: 200 internal units per um
-        foreach v {ax0 ay0 ax1 ay1} {set $v [expr {[set $v] / 200.0}]}
-    } else {lassign $abut($c) ax0 ay0 ax1 ay1}
-    set lo [expr {-$ax0 / 10.0}]; set hi [expr {($ax1 - 75) / 10.0}]
-    if {$ay0 != 0 || $ay1 != 350 || $lo < 0 || $hi < 0 || $lo != int($lo) || $hi != int($hi)} {
-        lappend why "abutment $abut($c) is not (-10*lo, 0, 75+10*hi, 350)"
-    } elseif {$lo > 0 || $hi > 0} {puts "WIDE $c absorbs [expr int($lo)] + [expr int($hi)] fill10"}
+    if {$abut($c) ne $abut($ref)} {lappend why "abutment $abut($c) != $abut($ref)"}
     set names {}
     foreach q $p {lappend names [lindex $q 0]}
     foreach r {DVDD DVSS VDD VSS} {if {[lsearch -exact $names $r] < 0} {lappend why "no port $r"}}
