@@ -1,0 +1,1 @@
+7019c7a custom_pads/gf180_cm_io: the gutted slot 16 pads (75 um and wide _w4_4 views) from the design repository

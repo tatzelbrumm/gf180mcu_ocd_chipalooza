@@ -1,0 +1,8 @@
+101c101
+< s16_source:	https://github.com/tatzelbrumm/gf180_cm_ip__single2diff2single
+---
+> s16_source:	file:///var/tmp/run6/gf180_cm_slot16
+123c123
+< s16_version:	-		-
+---
+> s16_version:	main		0662b7b262f3eaf23db953c1f04e8b7928fa8a9a

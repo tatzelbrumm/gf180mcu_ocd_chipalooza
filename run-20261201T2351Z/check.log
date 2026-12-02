@@ -1,0 +1,7 @@
+== check START 23:51:47 cmd: make check
+NOT BUILT
+   validate/lvs/comp.out
+        build with:  make lvs   (in validate/lvs)
+
+0 stale, 1 not built, 46 checked
+== check: END 23:51:47 rc=0 seconds=0
