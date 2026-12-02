@@ -19,7 +19,6 @@ MACRO gf180_cm_io__asig_in
     END
   END pad
   PIN DVDD
-    DIRECTION INOUT ;
     USE POWER ;
     PORT
       LAYER Metal5 ;
@@ -119,7 +118,6 @@ MACRO gf180_cm_io__asig_in
     END
   END DVDD
   PIN DVSS
-    DIRECTION INOUT ;
     USE GROUND ;
     PORT
       LAYER Metal5 ;
@@ -203,7 +201,6 @@ MACRO gf180_cm_io__asig_in
     END
   END DVSS
   PIN VDD
-    DIRECTION INOUT ;
     USE POWER ;
     PORT
       LAYER Metal5 ;
@@ -223,7 +220,6 @@ MACRO gf180_cm_io__asig_in
     END
   END VDD
   PIN VSS
-    DIRECTION INOUT ;
     USE GROUND ;
     PORT
       LAYER Metal5 ;
@@ -300,7 +296,7 @@ MACRO gf180_cm_io__asig_in
   END en_3v3_b
   OBS
       LAYER Nwell ;
-        RECT 1.630 68.745 73.195 346.385 ;
+        RECT 3.670 68.745 71.150 309.725 ;
       LAYER Metal1 ;
         RECT -0.160 65.540 75.160 349.785 ;
       LAYER Metal2 ;

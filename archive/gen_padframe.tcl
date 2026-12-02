@@ -546,11 +546,25 @@ place_spacers_left 77
 place_pad_left	 pad_s17_an_0	gf180mcu_ocd_io__asig_5p0	 	 pad_73
 place_spacers_left 76
 place_pad_left	 pad_vss3v3_5	gf180mcu_ocd_io__vss	 pad_72
-place_spacers_left 75
-place_pad_left	 pad_s16_an_1	gf180_cm_io__asig_out		 pad_71
-place_spacers_left 74
-place_pad_left	 pad_s16_an_0	gf180_cm_io__asig_in	 	 pad_70
-place_spacers_left 73
+# place_spacers_left 75	(4 fill10 widths taken by s16_an[1] (4))
+place_pad_left spacer_75a	gf180mcu_ocd_io__fill10
+place_pad_left spacer_75b	gf180mcu_ocd_io__fill10
+place_pad_left spacer_75c	gf180mcu_ocd_io__fill10
+place_pad_left spacer_75d	gf180mcu_ocd_io__fill10
+place_pad_left spacer_75e	gf180mcu_ocd_io__fill10
+place_pad_left spacer_75f	gf180mcu_ocd_io__fill5
+place_pad_left	 pad_s16_an_1	gf180mcu_IOPadDiff2Single		 pad_71
+# place_spacers_left 74	(8 fill10 widths taken by s16_an[1] (4) and s16_an[0] (4))
+place_pad_left spacer_74a	gf180mcu_ocd_io__fill10
+place_pad_left spacer_74b	gf180mcu_ocd_io__fill5
+place_pad_left	 pad_s16_an_0	gf180mcu_IOPadSingle2Diff	 	 pad_70
+# place_spacers_left 73	(4 fill10 widths taken by s16_an[0] (4))
+place_pad_left spacer_73a	gf180mcu_ocd_io__fill10
+place_pad_left spacer_73b	gf180mcu_ocd_io__fill10
+place_pad_left spacer_73c	gf180mcu_ocd_io__fill10
+place_pad_left spacer_73d	gf180mcu_ocd_io__fill10
+place_pad_left spacer_73e	gf180mcu_ocd_io__fill10
+place_pad_left spacer_73f	gf180mcu_ocd_io__fill5
 place_pad_left	 pad_s15_an_1	gf180mcu_ocd_io__asig_5p0	 	 pad_69
 place_spacers_left 72
 place_pad_left	 pad_s15_an_0	gf180mcu_ocd_io__asig_5p0	 	 pad_68

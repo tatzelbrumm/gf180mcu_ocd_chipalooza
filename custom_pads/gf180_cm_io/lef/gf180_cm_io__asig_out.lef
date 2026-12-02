@@ -12,14 +12,13 @@ MACRO gf180_cm_io__asig_out
   PIN pad
     DIRECTION INOUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 335.279999 ;
+    ANTENNADIFFAREA 271.259979 ;
     PORT
       LAYER Metal5 ;
         RECT 7.500 2.000 67.500 62.000 ;
     END
   END pad
   PIN DVDD
-    DIRECTION INOUT ;
     USE POWER ;
     PORT
       LAYER Metal5 ;
@@ -115,7 +114,6 @@ MACRO gf180_cm_io__asig_out
     END
   END DVDD
   PIN DVSS
-    DIRECTION INOUT ;
     USE GROUND ;
     PORT
       LAYER Metal5 ;
@@ -199,7 +197,6 @@ MACRO gf180_cm_io__asig_out
     END
   END DVSS
   PIN VDD
-    DIRECTION INOUT ;
     USE POWER ;
     PORT
       LAYER Metal5 ;
@@ -215,7 +212,6 @@ MACRO gf180_cm_io__asig_out
     END
   END VDD
   PIN VSS
-    DIRECTION INOUT ;
     USE GROUND ;
     PORT
       LAYER Metal5 ;
@@ -284,7 +280,7 @@ MACRO gf180_cm_io__asig_out
   END en_3v3_b
   OBS
       LAYER Nwell ;
-        RECT 1.805 67.400 73.195 346.295 ;
+        RECT 4.735 67.400 69.790 309.635 ;
       LAYER Metal1 ;
         RECT -0.160 65.540 75.160 349.785 ;
       LAYER Metal2 ;

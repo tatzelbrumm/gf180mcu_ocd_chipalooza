@@ -1,0 +1,19 @@
+magic
+tech gf180mcuD
+magscale 1 10
+timestamp 1101513275
+<< checkpaint >>
+rect -10042 -2010 25042 71978
+use 5LM_METAL_RAIL_wro4_4 5LM_METAL_RAIL_wro4_4_0
+timestamp 942670525
+transform 1 0 0 0 1 0
+box -8032 13097 23032 69968
+use Bondpad_5LM Bondpad_5LM_0 $PDKPATH/libs.ref/gf180mcu_ocd_io/mag
+timestamp 896284963
+transform 1 0 1100 0 1 0
+box -400 0 13200 13065
+<< properties >>
+string GDS_END 8939016
+string GDS_FILE ../gds/gf180mcu_IOPadDiff2Single.gds
+string GDS_START 8938930
+<< end >>

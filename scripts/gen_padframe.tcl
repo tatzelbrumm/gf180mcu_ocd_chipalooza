@@ -280,30 +280,6 @@ proc add_constant_top {cellname instname} {
 }
 
 # Create the new padframe cell.
-# Rails-only fill10 for wide custom pads (absorb= in config.txt)
-load gf180mcu_ocd_io__fill10 -silent
-select top cell
-expand
-flatten gf180mcu_padframe_fill10_rails
-load gf180mcu_padframe_fill10_rails -silent
-select top cell
-box values -1 -1 11 351
-erase *,-m3,-via3,-m4,-via4,-m5
-foreach t {m1 m2 via1 via2} {catch {erase $t}}
-erase labels
-property FIXED_BBOX "0 0 10 350"
-save gf180mcu_padframe_fill10_rails
-set fh [open gf180mcu_padframe_fill10_rails.mag r]; set text [read $fh]; close $fh
-set out {}; set keep 1
-foreach line [split $text "\n"] {
-    if {[regexp {^<< (.*) >>$} $line -> layer]} {
-	set keep [expr {[lsearch -exact {checkpaint metal3 via3 metal4 via4 metal5 properties end} $layer] >= 0}]
-    }
-    if {$keep || [regexp {^(magic|tech|magscale|timestamp)} $line]} {lappend out $line}
-}
-set fh [open gf180mcu_padframe_fill10_rails.mag w]; puts -nonewline $fh [join $out "\n"]; close $fh
-load gf180mcu_padframe_fill10_rails -silent
-
 load gf180mcu_padframe -silent
 
 # The Pad corner is at the origin
@@ -577,28 +553,12 @@ place_pad_left spacer_75c	gf180mcu_ocd_io__fill10
 place_pad_left spacer_75d	gf180mcu_ocd_io__fill10
 place_pad_left spacer_75e	gf180mcu_ocd_io__fill10
 place_pad_left spacer_75f	gf180mcu_ocd_io__fill5
-place_pad_left spacer_75_wb0	gf180mcu_padframe_fill10_rails
-place_pad_left spacer_75_wb1	gf180mcu_padframe_fill10_rails
-place_pad_left spacer_75_wb2	gf180mcu_padframe_fill10_rails
-place_pad_left spacer_75_wb3	gf180mcu_padframe_fill10_rails
-place_pad_left	 pad_s16_an_1	gf180_cm_io__asig_out		 pad_71
+place_pad_left	 pad_s16_an_1	gf180mcu_IOPadDiff2Single		 pad_71
 # place_spacers_left 74	(8 fill10 widths taken by s16_an[1] (4) and s16_an[0] (4))
-place_pad_left spacer_74_wa0	gf180mcu_padframe_fill10_rails
-place_pad_left spacer_74_wa1	gf180mcu_padframe_fill10_rails
-place_pad_left spacer_74_wa2	gf180mcu_padframe_fill10_rails
-place_pad_left spacer_74_wa3	gf180mcu_padframe_fill10_rails
 place_pad_left spacer_74a	gf180mcu_ocd_io__fill10
 place_pad_left spacer_74b	gf180mcu_ocd_io__fill5
-place_pad_left spacer_74_wb0	gf180mcu_padframe_fill10_rails
-place_pad_left spacer_74_wb1	gf180mcu_padframe_fill10_rails
-place_pad_left spacer_74_wb2	gf180mcu_padframe_fill10_rails
-place_pad_left spacer_74_wb3	gf180mcu_padframe_fill10_rails
-place_pad_left	 pad_s16_an_0	gf180_cm_io__asig_in	 	 pad_70
+place_pad_left	 pad_s16_an_0	gf180mcu_IOPadSingle2Diff	 	 pad_70
 # place_spacers_left 73	(4 fill10 widths taken by s16_an[0] (4))
-place_pad_left spacer_73_wa0	gf180mcu_padframe_fill10_rails
-place_pad_left spacer_73_wa1	gf180mcu_padframe_fill10_rails
-place_pad_left spacer_73_wa2	gf180mcu_padframe_fill10_rails
-place_pad_left spacer_73_wa3	gf180mcu_padframe_fill10_rails
 place_pad_left spacer_73a	gf180mcu_ocd_io__fill10
 place_pad_left spacer_73b	gf180mcu_ocd_io__fill10
 place_pad_left spacer_73c	gf180mcu_ocd_io__fill10

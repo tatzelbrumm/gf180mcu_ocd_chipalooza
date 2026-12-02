@@ -1,0 +1,413 @@
+VERSION 5.7 ;
+  NOWIREEXTENSIONATPIN ON ;
+  DIVIDERCHAR "/" ;
+  BUSBITCHARS "[]" ;
+MACRO gf180mcu_IOPadDiff2Single
+  CLASS PAD INOUT ;
+  FOREIGN gf180mcu_IOPadDiff2Single ;
+  ORIGIN 40.000 0.000 ;
+  SIZE 155.000 BY 350.000 ;
+  SYMMETRY X Y R90 ;
+  SITE GF_IO_Site ;
+  PIN pad
+    DIRECTION INOUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 271.259979 ;
+    PORT
+      LAYER Metal2 ;
+        RECT 36.500 199.235 38.500 259.300 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 37.280 1.510 37.710 62.605 ;
+    END
+  END pad
+  PIN vinp
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 20.000000 ;
+    PORT
+      LAYER Metal2 ;
+        RECT 19.940 348.400 20.440 350.000 ;
+    END
+  END vinp
+  PIN vinn
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 20.000000 ;
+    PORT
+      LAYER Metal2 ;
+        RECT 24.940 348.400 25.440 350.000 ;
+    END
+  END vinn
+  PIN vref
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 80.000000 ;
+    PORT
+      LAYER Metal2 ;
+        RECT 29.940 348.590 30.440 350.000 ;
+    END
+  END vref
+  PIN iref
+    DIRECTION INOUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 1.440000 ;
+    PORT
+      LAYER Metal2 ;
+        RECT 34.940 348.320 35.440 350.000 ;
+    END
+  END iref
+  PIN en_3v3
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 51.332798 ;
+    ANTENNADIFFAREA 0.240000 ;
+    PORT
+      LAYER Metal2 ;
+        RECT 39.940 348.590 40.440 350.000 ;
+    END
+  END en_3v3
+  PIN en_3v3_b
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+        RECT 44.940 349.600 45.440 350.000 ;
+    END
+  END en_3v3_b
+  PIN DVDD
+    USE POWER ;
+    PORT
+      LAYER Metal5 ;
+        RECT 72.085 334.000 72.515 341.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 72.085 294.000 72.515 301.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 72.085 278.000 72.515 285.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 72.085 270.000 72.515 277.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 72.085 214.000 72.515 229.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 72.085 206.000 72.515 213.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 72.085 182.000 72.515 197.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 72.085 166.000 72.515 181.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 72.085 150.000 72.515 165.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 72.085 134.000 72.515 149.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 72.085 118.000 72.515 125.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT -0.470 337.305 72.085 337.735 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT -0.470 297.305 72.085 297.735 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT -0.470 281.305 72.085 281.735 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT -0.470 273.265 72.085 273.695 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT -0.470 265.305 75.570 265.735 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 2.225 221.325 2.505 221.605 ;
+      LAYER Metal5 ;
+        RECT 2.225 221.325 2.505 221.605 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT -0.470 209.265 72.085 209.695 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 2.225 189.330 2.505 189.610 ;
+      LAYER Metal5 ;
+        RECT 2.225 189.330 2.505 189.610 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 2.225 173.330 2.505 173.610 ;
+      LAYER Metal5 ;
+        RECT 2.225 173.330 2.505 173.610 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 2.225 157.325 2.505 157.605 ;
+      LAYER Metal5 ;
+        RECT 2.225 157.325 2.505 157.605 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 2.225 141.325 2.505 141.605 ;
+      LAYER Metal5 ;
+        RECT 2.225 141.325 2.505 141.605 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT -0.470 121.265 72.085 121.695 ;
+    END
+  END DVDD
+  PIN DVSS
+    USE GROUND ;
+    PORT
+      LAYER Metal5 ;
+        RECT 72.085 342.000 72.515 348.390 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 72.085 326.000 72.515 333.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 72.085 302.000 72.515 309.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 72.085 286.000 72.515 293.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 72.085 230.000 72.515 245.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 72.085 198.000 72.515 205.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 72.085 126.000 72.515 133.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 72.085 102.000 72.515 117.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 72.085 86.000 72.515 101.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 72.085 70.000 72.515 85.000 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 2.225 345.065 2.505 345.345 ;
+      LAYER Metal5 ;
+        RECT 2.225 345.065 2.505 345.345 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT -0.470 329.305 72.085 329.735 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT -0.470 305.265 72.085 305.695 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT -0.470 289.265 72.085 289.695 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 2.225 237.325 2.505 237.605 ;
+      LAYER Metal5 ;
+        RECT 2.225 237.325 2.505 237.605 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT -0.470 201.265 72.085 201.695 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT -0.470 129.265 72.085 129.695 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 2.225 109.325 2.505 109.605 ;
+      LAYER Metal5 ;
+        RECT 2.225 109.325 2.505 109.605 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 2.225 93.325 2.505 93.605 ;
+      LAYER Metal5 ;
+        RECT 2.225 93.325 2.505 93.605 ;
+    END
+    PORT
+      LAYER Metal4 ;
+        RECT 2.225 77.325 2.505 77.605 ;
+      LAYER Metal5 ;
+        RECT 2.225 77.325 2.505 77.605 ;
+    END
+  END DVSS
+  PIN VDD
+    USE POWER ;
+    PORT
+      LAYER Metal5 ;
+        RECT 72.085 310.000 72.515 317.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT -0.470 313.305 72.085 313.735 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT -0.470 257.265 75.570 257.695 ;
+    END
+  END VDD
+  PIN VSS
+    USE GROUND ;
+    PORT
+      LAYER Metal5 ;
+        RECT 72.085 318.000 72.515 325.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT 72.085 246.000 72.515 253.000 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT -0.470 321.265 72.085 321.695 ;
+    END
+    PORT
+      LAYER Metal5 ;
+        RECT -0.470 249.265 72.085 249.695 ;
+    END
+  END VSS
+  OBS
+      LAYER Nwell ;
+        RECT -38.700 67.400 114.020 345.780 ;
+      LAYER Metal1 ;
+        RECT -40.160 65.540 115.160 349.785 ;
+      LAYER Metal2 ;
+        RECT -38.550 348.100 19.640 349.760 ;
+        RECT 20.740 348.100 24.640 349.760 ;
+        RECT 25.740 348.290 29.640 349.760 ;
+        RECT 30.740 348.290 34.640 349.760 ;
+        RECT 25.740 348.100 34.640 348.290 ;
+        RECT -38.550 348.020 34.640 348.100 ;
+        RECT 35.740 348.290 39.640 349.760 ;
+        RECT 40.740 349.300 44.640 349.760 ;
+        RECT 45.740 349.300 113.520 349.760 ;
+        RECT 40.740 348.290 113.520 349.300 ;
+        RECT 35.740 348.020 113.520 348.290 ;
+        RECT -38.550 259.600 113.520 348.020 ;
+        RECT -38.550 198.935 36.200 259.600 ;
+        RECT 38.800 198.935 113.520 259.600 ;
+        RECT -38.550 0.000 113.520 198.935 ;
+      LAYER Metal3 ;
+        RECT -40.000 0.000 115.000 348.390 ;
+      LAYER Metal4 ;
+        RECT -40.000 0.000 115.000 348.390 ;
+      LAYER Metal5 ;
+        RECT -40.000 345.945 71.485 348.390 ;
+        RECT -40.000 344.465 1.625 345.945 ;
+        RECT 3.105 344.465 71.485 345.945 ;
+        RECT -40.000 338.335 71.485 344.465 ;
+        RECT -40.000 336.705 -1.070 338.335 ;
+        RECT -40.000 330.335 71.485 336.705 ;
+        RECT -40.000 328.705 -1.070 330.335 ;
+        RECT -40.000 322.295 71.485 328.705 ;
+        RECT -40.000 320.665 -1.070 322.295 ;
+        RECT -40.000 314.335 71.485 320.665 ;
+        RECT -40.000 312.705 -1.070 314.335 ;
+        RECT -40.000 306.295 71.485 312.705 ;
+        RECT -40.000 304.665 -1.070 306.295 ;
+        RECT -40.000 298.335 71.485 304.665 ;
+        RECT -40.000 296.705 -1.070 298.335 ;
+        RECT -40.000 290.295 71.485 296.705 ;
+        RECT -40.000 288.665 -1.070 290.295 ;
+        RECT -40.000 282.335 71.485 288.665 ;
+        RECT -40.000 280.705 -1.070 282.335 ;
+        RECT -40.000 274.295 71.485 280.705 ;
+        RECT -40.000 272.665 -1.070 274.295 ;
+        RECT -40.000 269.400 71.485 272.665 ;
+        RECT 73.115 269.400 115.000 348.390 ;
+        RECT -40.000 266.335 115.000 269.400 ;
+        RECT -40.000 264.705 -1.070 266.335 ;
+        RECT 76.170 264.705 115.000 266.335 ;
+        RECT -40.000 258.295 115.000 264.705 ;
+        RECT -40.000 256.665 -1.070 258.295 ;
+        RECT 76.170 256.665 115.000 258.295 ;
+        RECT -40.000 253.600 115.000 256.665 ;
+        RECT -40.000 250.295 71.485 253.600 ;
+        RECT -40.000 248.665 -1.070 250.295 ;
+        RECT -40.000 238.205 71.485 248.665 ;
+        RECT -40.000 236.725 1.625 238.205 ;
+        RECT 3.105 236.725 71.485 238.205 ;
+        RECT -40.000 222.205 71.485 236.725 ;
+        RECT -40.000 220.725 1.625 222.205 ;
+        RECT 3.105 220.725 71.485 222.205 ;
+        RECT -40.000 210.295 71.485 220.725 ;
+        RECT -40.000 208.665 -1.070 210.295 ;
+        RECT -40.000 202.295 71.485 208.665 ;
+        RECT -40.000 200.665 -1.070 202.295 ;
+        RECT -40.000 190.210 71.485 200.665 ;
+        RECT -40.000 188.730 1.625 190.210 ;
+        RECT 3.105 188.730 71.485 190.210 ;
+        RECT -40.000 174.210 71.485 188.730 ;
+        RECT -40.000 172.730 1.625 174.210 ;
+        RECT 3.105 172.730 71.485 174.210 ;
+        RECT -40.000 158.205 71.485 172.730 ;
+        RECT -40.000 156.725 1.625 158.205 ;
+        RECT 3.105 156.725 71.485 158.205 ;
+        RECT -40.000 142.205 71.485 156.725 ;
+        RECT -40.000 140.725 1.625 142.205 ;
+        RECT 3.105 140.725 71.485 142.205 ;
+        RECT -40.000 130.295 71.485 140.725 ;
+        RECT -40.000 128.665 -1.070 130.295 ;
+        RECT -40.000 122.295 71.485 128.665 ;
+        RECT -40.000 120.665 -1.070 122.295 ;
+        RECT -40.000 110.205 71.485 120.665 ;
+        RECT -40.000 108.725 1.625 110.205 ;
+        RECT 3.105 108.725 71.485 110.205 ;
+        RECT -40.000 94.205 71.485 108.725 ;
+        RECT -40.000 92.725 1.625 94.205 ;
+        RECT 3.105 92.725 71.485 94.205 ;
+        RECT -40.000 78.205 71.485 92.725 ;
+        RECT -40.000 76.725 1.625 78.205 ;
+        RECT 3.105 76.725 71.485 78.205 ;
+        RECT -40.000 69.400 71.485 76.725 ;
+        RECT 73.115 69.400 115.000 253.600 ;
+        RECT -40.000 63.205 115.000 69.400 ;
+        RECT -40.000 0.910 36.680 63.205 ;
+        RECT 38.310 0.910 115.000 63.205 ;
+        RECT -40.000 0.000 115.000 0.910 ;
+  END
+END gf180mcu_IOPadDiff2Single
+END LIBRARY
+

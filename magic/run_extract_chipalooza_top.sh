@@ -9,6 +9,7 @@ export PDK_ROOT=${PDK_ROOT:-/usr/share/pdk}
 export PDK=${PDK:-gf180mcuD}
 
 magic -dnull -noconsole -rcfile $PDK_ROOT/$PDK/libs.tech/magic/${PDK}.magicrc << EOF
+locking disable
 source ../scripts/layout_setup.tcl
 
 # Pre-load the SRAM and mark it as abstract.  Ideally the SRAM should be part of

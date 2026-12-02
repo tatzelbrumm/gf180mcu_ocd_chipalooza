@@ -98,31 +98,31 @@ s12_source:	-
 s13_source:	https://github.com/GTIceLab/GF180_Chipalooza
 s14_source:	https://github.com/tdextrous/gf180mcu_tjd_ip__rofncppll
 s15_source:	https://gitea.osmocom.org/no2/gf180mcu_no2_chipalooza_3__usb_tests
-s16_source:	https://github.com/tatzelbrumm/gf180_cm_ip__single2diff2single
+s16_source:	file:///var/tmp/run7/gf180_cm_slot16
 s17_source:	https://github.com/bhagwat-rahul/gf180mcud_rahulbhagwat_ip_ldo
 s18_source:	https://github.com/Vaticori/chipalooza3-ldo-gf180
 
 #--------------------------------------------------------------------------------------
 # Project	Branch		Commit
 #--------------------------------------------------------------------------------------
-s1_version:	-		-
-s2_version:	-		-
+s1_version:	-		e00865635729e31c26c51ecd9effd0377e90706c
+s2_version:	-		363d3ecf5a1646003339e66235d9c853700443a5
 s3_version:	-		-
-s4_version:	-		-
-s5_version:	-		-
-s6_version:	-		-
-s7_version:	-		-
-s8_version:	-		-
+s4_version:	-		db216c86da2a8fb4567fa7900e8a0b4bc898c48a
+s5_version:	-		64588e7652711042fc88b9ab29d1ee622538b788
+s6_version:	-		8a6a253df8197e0c808d94cd34d3ad199f70af59
+s7_version:	-		eb172c512482dbf36be993ec55a6c090e6b414b6
+s8_version:	-		e2da58e3b8c871f1eb1c94a7ed2ea557e934e997
 s9_version:	-		-
 s10_version:	-		-
-s11_version:	-		-
+s11_version:	-		d5f09cafa6527a326f9b2ef2fdd58fd0599abff1
 s12_version:	-		-
-s13_version:	-		-
-s14_version:	-		-
-s15_version:	-		-
-s16_version:	-		-
-s17_version:	-		-
-s18_version:	-		-
+s13_version:	-		893a438b42edc32623bab5c60272a61226afaf6f
+s14_version:	-		2a1b30da41bf09c2dbba8557bb8fd3a29643275c
+s15_version:	-		bb5624542fceb6411dbb8c5f0d6311d266237c51
+s16_version:	main		e5d1069ab760979324a5d403cb2ffcde2f2b465f
+s17_version:	-		e91be03d60634468a889e87a88ba531256301c3d
+s18_version:	-		fbe56e490290053e59871ca2fb679854ebd22d73
 
 #--------------------------------------------------------------------------------------
 # Project	Author
@@ -179,8 +179,8 @@ s14_an[0]:	gf180mcu_ocd_io__asig_5p0		s14_an_0
 s14_an[1]:	gf180mcu_ocd_io__asig_5p0		s14_an_1
 s15_an[0]:	gf180mcu_ocd_io__asig_5p0		s15_an_0
 s15_an[1]:	gf180mcu_ocd_io__asig_5p0		s15_an_1
-s16_an[0]:	gf180_cm_io__asig_in		s16_an_0	absorb=4,4
-s16_an[1]:	gf180_cm_io__asig_out		s16_an_1	absorb=4,4
+s16_an[0]:	gf180mcu_IOPadSingle2Diff	s16_an_0	absorb=4,4
+s16_an[1]:	gf180mcu_IOPadDiff2Single	s16_an_1	absorb=4,4
 s17_an[0]:	gf180mcu_ocd_io__asig_5p0		s17_an_0
 s17_an[1]:	gf180mcu_ocd_io__asig_5p0		s17_an_1
 s18_an[0]:	gf180mcu_ocd_io__asig_5p0		s18_an_0

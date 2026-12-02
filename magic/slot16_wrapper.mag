@@ -1,7 +1,7 @@
 magic
 tech gf180mcuD
 magscale 1 10
-timestamp 1795833776
+timestamp 1796212938
 << checkpaint >>
 rect -2010 -2010 256860 84552
 << obsm1 >>
@@ -11,13 +11,13 @@ rect 254779 49536 254850 49786
 << obsm2 >>
 rect 0 0 400 82542
 << metal3 >>
-rect 0 62395 848 62471
-rect 0 61395 848 61471
-rect 0 60395 848 60471
-rect 0 59395 848 59471
-rect 0 58395 848 58471
-rect 0 57395 848 57471
-rect 0 56395 848 56471
+rect 0 67025 848 67101
+rect 0 51295 848 51371
+rect 0 51163 848 51239
+rect 0 51031 848 51107
+rect 0 50767 848 50843
+rect 0 50503 848 50579
+rect 0 50239 848 50315
 rect 254778 48883 254850 49786
 rect 254779 46946 254850 48883
 rect 254388 41269 254850 41329
@@ -75,12 +75,12 @@ rect 254388 30418 254850 30477
 rect 254388 30303 254850 30361
 rect 254388 30187 254850 30246
 rect 254388 30072 254850 30130
-rect 0 28395 848 28471
-rect 0 27395 848 27471
-rect 0 26395 848 26471
-rect 0 25395 848 25471
-rect 0 24395 848 24471
-rect 0 23395 848 23471
+rect 0 28383 848 28483
+rect 0 27383 848 27483
+rect 0 26383 848 26483
+rect 0 25383 848 25483
+rect 0 24383 848 24483
+rect 0 23383 848 23483
 << metal5 >>
 rect 254384 73790 254850 79790
 rect 254388 50229 254850 70597
@@ -92,31 +92,31 @@ rect 0 462 462 82081
 rect 254388 462 254850 82081
 rect 0 0 254850 462
 << labels >>
-flabel metal3 48 62395 848 62471 0 FreeSans 480 0 0 0 s16_an_0_outp
+flabel metal3 48 51031 848 51107 0 FreeSans 480 0 0 0 s16_an_0_outp
 port 179 nsew
-flabel metal3 48 61395 848 61471 0 FreeSans 480 0 0 0 s16_an_0_outn
+flabel metal3 48 51163 848 51239 0 FreeSans 480 0 0 0 s16_an_0_outn
 port 180 nsew
-flabel metal3 48 60395 848 60471 0 FreeSans 480 0 0 0 s16_an_0_vcm
+flabel metal3 48 50503 848 50579 0 FreeSans 480 0 0 0 s16_an_0_vcm
 port 181 nsew
-flabel metal3 48 59395 848 59471 0 FreeSans 480 0 0 0 s16_an_0_vref
+flabel metal3 48 67025 848 67101 0 FreeSans 480 0 0 0 s16_an_0_vref
 port 182 nsew
-flabel metal3 48 58395 848 58471 0 FreeSans 480 0 0 0 s16_an_0_iref
+flabel metal3 48 50239 848 50315 0 FreeSans 480 0 0 0 s16_an_0_iref
 port 183 nsew
-flabel metal3 48 57395 848 57471 0 FreeSans 480 0 0 0 s16_an_0_en_3v3
+flabel metal3 48 50767 848 50843 0 FreeSans 480 0 0 0 s16_an_0_en_3v3
 port 184 nsew
-flabel metal3 48 56395 848 56471 0 FreeSans 480 0 0 0 s16_an_0_en_3v3_b
+flabel metal3 48 51295 848 51371 0 FreeSans 480 0 0 0 s16_an_0_en_3v3_b
 port 185 nsew
-flabel metal3 48 28395 848 28471 0 FreeSans 480 0 0 0 s16_an_1_vinp
+flabel metal3 48 28383 848 28483 0 FreeSans 480 0 0 0 s16_an_1_vinp
 port 186 nsew
-flabel metal3 48 27395 848 27471 0 FreeSans 480 0 0 0 s16_an_1_vinn
+flabel metal3 48 27383 848 27483 0 FreeSans 480 0 0 0 s16_an_1_vinn
 port 187 nsew
-flabel metal3 48 26395 848 26471 0 FreeSans 480 0 0 0 s16_an_1_vref
+flabel metal3 48 26383 848 26483 0 FreeSans 480 0 0 0 s16_an_1_vref
 port 188 nsew
-flabel metal3 48 25395 848 25471 0 FreeSans 480 0 0 0 s16_an_1_iref
+flabel metal3 48 25383 848 25483 0 FreeSans 480 0 0 0 s16_an_1_iref
 port 189 nsew
-flabel metal3 48 24395 848 24471 0 FreeSans 480 0 0 0 s16_an_1_en_3v3
+flabel metal3 48 24383 848 24483 0 FreeSans 480 0 0 0 s16_an_1_en_3v3
 port 190 nsew
-flabel metal3 48 23395 848 23471 0 FreeSans 480 0 0 0 s16_an_1_en_3v3_b
+flabel metal3 48 23383 848 23483 0 FreeSans 480 0 0 0 s16_an_1_en_3v3_b
 port 191 nsew
 flabel metal5 254388 10119 254850 19242 0 FreeSans 2769 90 0 0 vdd_3v3
 port 192 nsew
