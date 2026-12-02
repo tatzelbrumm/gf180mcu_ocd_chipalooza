@@ -1,6 +1,6 @@
 # Run 6 steps (the exit code is NOT the verdict; see RUN6_RESULTS.md)
 
-State at publication stage 'stage2b-lvs-fix', 2026-12-02T00:29Z. Not run: pre-fill drc, sim, synth-hk, synth-ctrl, setup-custom.
+State at publication stage 'stage3-final', 2026-12-02T01:51Z. Not run: pre-fill drc, sim, synth-hk, synth-ctrl, setup-custom.
 
 | step | rc | seconds |
 |---|---|---|
@@ -26,4 +26,4 @@ State at publication stage 'stage2b-lvs-fix', 2026-12-02T00:29Z. Not run: pre-fi
 | lvs-frame | 0 | 6 |
 | extract-padframe | 0 | 762 |
 | lvs-padframe | 0 | 18 |
-| drc-final | running | |
+| drc-final | not completed (container restart; not rerun on the owner's word, RUN6_CHANGES item 6) | |
