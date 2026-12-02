@@ -1,7 +1,7 @@
 magic
 tech gf180mcuD
 magscale 1 10
-timestamp 1795836250
+timestamp 1796169112
 << checkpaint >>
 rect 46990 1002913 61850 1014983
 rect 61990 1004590 85020 1012010
@@ -182,23 +182,21 @@ rect -2010 432458 72810 445342
 rect 703190 432458 778010 445342
 rect -2010 429358 72010 432458
 rect 703990 429358 778010 432458
-rect 11087 414442 71978 429358
+rect 11087 422410 71978 429358
+rect -2010 410410 72010 422410
 rect 704022 414442 764913 429358
-rect -2010 410410 72010 414442
 rect 703990 411342 778010 414442
 rect -2010 400314 72810 410410
-rect -2010 395358 72010 400314
+rect -2010 376410 72010 400314
 rect 703190 398458 778010 411342
 rect 703990 395358 778010 398458
-rect 11087 380442 71978 395358
 rect 704022 380442 764913 395358
-rect -2010 376410 72010 380442
 rect 703990 377342 778010 380442
 rect -2010 367314 72810 376410
-rect -2010 361358 72010 367314
+rect -2010 353390 72010 367314
 rect 703190 364458 778010 377342
 rect 703990 361358 778010 364458
-rect 11087 346442 71978 361358
+rect 11087 346442 71978 353390
 rect 704022 346442 764913 361358
 rect -2010 346138 72010 346442
 rect 703990 346138 778010 346442
@@ -1275,14 +1273,14 @@ use gf180mcu_ocd_io__asig_5p0  pad_s15_an_1
 timestamp 1018536189
 transform 0 1 0 -1 0 446400
 box -32 0 15032 70000
-use gf180_cm_io__asig_in  pad_s16_an_0 ../custom_pads/gf180_cm_io/mag
-timestamp 405076323
+use gf180_cm_io__asig_in_w4_4  pad_s16_an_0 ../custom_pads/gf180_cm_io/mag
+timestamp 1404446981
 transform 0 1 0 -1 0 412400
-box -32 0 15032 70000
-use gf180_cm_io__asig_out  pad_s16_an_1 ../custom_pads/gf180_cm_io/mag
-timestamp 1984472547
+box -8000 0 23000 70000
+use gf180_cm_io__asig_out_w4_4  pad_s16_an_1 ../custom_pads/gf180_cm_io/mag
+timestamp 734030269
 transform 0 1 0 -1 0 378400
-box -32 0 15032 70000
+box -8000 0 23000 70000
 use gf180mcu_ocd_io__asig_5p0  pad_s17_an_0
 timestamp 1018536189
 transform 0 1 0 -1 0 310400
@@ -5093,83 +5091,35 @@ transform 0 1 0 -1 0 465400
 box -32 13097 1032 69968
 use gf180mcu_ocd_io__fill10  spacer_73a
 timestamp 25460497
-transform 0 1 0 -1 0 414400
+transform 0 1 0 -1 0 422400
 box -32 13097 2032 69968
 use gf180mcu_ocd_io__fill10  spacer_73b
 timestamp 25460497
-transform 0 1 0 -1 0 416400
+transform 0 1 0 -1 0 424400
 box -32 13097 2032 69968
 use gf180mcu_ocd_io__fill10  spacer_73c
 timestamp 25460497
-transform 0 1 0 -1 0 418400
+transform 0 1 0 -1 0 426400
 box -32 13097 2032 69968
 use gf180mcu_ocd_io__fill10  spacer_73d
 timestamp 25460497
-transform 0 1 0 -1 0 420400
+transform 0 1 0 -1 0 428400
 box -32 13097 2032 69968
 use gf180mcu_ocd_io__fill10  spacer_73e
 timestamp 25460497
-transform 0 1 0 -1 0 422400
-box -32 13097 2032 69968
-use gf180mcu_ocd_io__fill10  spacer_73f
-timestamp 25460497
-transform 0 1 0 -1 0 424400
-box -32 13097 2032 69968
-use gf180mcu_ocd_io__fill10  spacer_73g
-timestamp 25460497
-transform 0 1 0 -1 0 426400
-box -32 13097 2032 69968
-use gf180mcu_ocd_io__fill10  spacer_73h
-timestamp 25460497
-transform 0 1 0 -1 0 428400
-box -32 13097 2032 69968
-use gf180mcu_ocd_io__fill10  spacer_73i
-timestamp 25460497
 transform 0 1 0 -1 0 430400
 box -32 13097 2032 69968
-use gf180mcu_ocd_io__fill5  spacer_73j
+use gf180mcu_ocd_io__fill5  spacer_73f
 timestamp 437246122
 transform 0 1 0 -1 0 431400
 box -32 13097 1032 69968
 use gf180mcu_ocd_io__fill10  spacer_74a
 timestamp 25460497
-transform 0 1 0 -1 0 380400
-box -32 13097 2032 69968
-use gf180mcu_ocd_io__fill10  spacer_74b
-timestamp 25460497
-transform 0 1 0 -1 0 382400
-box -32 13097 2032 69968
-use gf180mcu_ocd_io__fill10  spacer_74c
-timestamp 25460497
-transform 0 1 0 -1 0 384400
-box -32 13097 2032 69968
-use gf180mcu_ocd_io__fill10  spacer_74d
-timestamp 25460497
-transform 0 1 0 -1 0 386400
-box -32 13097 2032 69968
-use gf180mcu_ocd_io__fill10  spacer_74e
-timestamp 25460497
 transform 0 1 0 -1 0 388400
 box -32 13097 2032 69968
-use gf180mcu_ocd_io__fill10  spacer_74f
-timestamp 25460497
-transform 0 1 0 -1 0 390400
-box -32 13097 2032 69968
-use gf180mcu_ocd_io__fill10  spacer_74g
-timestamp 25460497
-transform 0 1 0 -1 0 392400
-box -32 13097 2032 69968
-use gf180mcu_ocd_io__fill10  spacer_74h
-timestamp 25460497
-transform 0 1 0 -1 0 394400
-box -32 13097 2032 69968
-use gf180mcu_ocd_io__fill10  spacer_74i
-timestamp 25460497
-transform 0 1 0 -1 0 396400
-box -32 13097 2032 69968
-use gf180mcu_ocd_io__fill5  spacer_74j
+use gf180mcu_ocd_io__fill5  spacer_74b
 timestamp 437246122
-transform 0 1 0 -1 0 397400
+transform 0 1 0 -1 0 389400
 box -32 13097 1032 69968
 use gf180mcu_ocd_io__fill10  spacer_75a
 timestamp 25460497
@@ -5191,25 +5141,9 @@ use gf180mcu_ocd_io__fill10  spacer_75e
 timestamp 25460497
 transform 0 1 0 -1 0 354400
 box -32 13097 2032 69968
-use gf180mcu_ocd_io__fill10  spacer_75f
-timestamp 25460497
-transform 0 1 0 -1 0 356400
-box -32 13097 2032 69968
-use gf180mcu_ocd_io__fill10  spacer_75g
-timestamp 25460497
-transform 0 1 0 -1 0 358400
-box -32 13097 2032 69968
-use gf180mcu_ocd_io__fill10  spacer_75h
-timestamp 25460497
-transform 0 1 0 -1 0 360400
-box -32 13097 2032 69968
-use gf180mcu_ocd_io__fill10  spacer_75i
-timestamp 25460497
-transform 0 1 0 -1 0 362400
-box -32 13097 2032 69968
-use gf180mcu_ocd_io__fill5  spacer_75j
+use gf180mcu_ocd_io__fill5  spacer_75f
 timestamp 437246122
-transform 0 1 0 -1 0 363400
+transform 0 1 0 -1 0 355400
 box -32 13097 1032 69968
 use gf180mcu_ocd_io__fill10  spacer_76a
 timestamp 25460497
