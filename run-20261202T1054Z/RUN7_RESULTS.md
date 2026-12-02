@@ -1,4 +1,9 @@
-# Run 7 results (stage 1: everything except drc-final; the final stage adds drc-final)
+# Run 7 results: ABORTED (wide-pad flow abandoned)
+
+**Run aborted 2026-12-02 14:31 UTC** on the owner's decision (relayed by the coordinator): no more changes to the
+harness, the wide-pad flow (`absorb=`) is abandoned, the slot 16 pads go back to the standard 75 um geometry.
+`drc-final` was killed after 2 h 19 min without a report. Everything below is archived as it was; it is not a
+result for the future 75 um flow.
 
 Run of `wide-custom-pads-cm` `ba94c12` with the REAL slot 16 pads and the REAL `slot_16` (fixes/RUN7_CHANGES.md: the
 pads changed on migration while the run went; the steps that depend on them were rerun). Run 6 numbers: chipalooza_logs
@@ -16,6 +21,6 @@ run-20261201T2351Z. Times are of the last (valid) execution.
 | lvs-top | "Netlists do not match": 508 = 508 devices, 1730 vs 1829 nets (as run 6); `gf180mcu_IOPadSingle2Diff`, `gf180mcu_IOPadDiff2Single` match at cell level (7 symmetries each); 64 Mismatch lines in comp_gf180mcu_ocd_chipalooza.out | same counts, 28 Mismatch lines |
 | extract-padframe / lvs-padframe | 879 s / 14 s; both real pads match at cell level (7 symmetries; inner `_wr4_4` and `_wr4_4_gutted` match, the latter with the merged `*_dss` property errors); top level 189 = 189 devices, 264 vs 265 nets (`vdd3v3` / `vss3v3`, not slot 16) | same top level; dummy pads matched |
 | extract-frame, lvs-frame, lvs-verilog | 16 errors; "do not match"; "Subcell(s) failed matching" (slot 10, known) | identical |
-| drc-final | running since about 12:20 UTC on the final GDS | 3289 violations in 17 rules (run 5); run 6 none |
+| drc-final | ABORTED: started 12:12:20 UTC on the final GDS, killed 14:31:53 UTC at rule CO.3, no report (logs/drc_aborted_wide_pad_flow_abandoned/) | 3289 violations in 17 rules (run 5); run 6 none |
 
 Not compared in detail: the 64 vs 28 Mismatch lines of the chip LVS (the counts at top level are identical).

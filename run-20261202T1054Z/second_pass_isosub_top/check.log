@@ -1,0 +1,9 @@
+== check START 11:06:16 cmd: make check
+STALE  (a source is newer than the derived view)
+   scripts/user_projects.tcl
+        older than config.txt  by 10 min
+        rebuild with:  make projects-gds
+
+1 stale, 0 not built, 47 checked
+make: *** [Makefile:61: check] Error 1
+== check: END 11:06:16 rc=2 seconds=0

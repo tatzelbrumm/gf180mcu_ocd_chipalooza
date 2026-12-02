@@ -1,0 +1,17 @@
+== lvs-top START 11:02:25 cmd: make lvs-top
+cd validate && ./run_lvs_ocd_chipalooza.sh
+Netgen 1.5.332 compiled on Tue Dec  1 17:33:56 UTC 2026
+Warning: netgen command 'global' use fully-qualified name '::netgen::global'
+Warning: netgen command 'format' use fully-qualified name '::netgen::format'
+Error in SPICE file read: No file ../netlist/layout/gf180mcu_ocd_chipalooza.spice
+-1
+    while executing
+"readnet spice ../netlist/layout/gf180mcu_ocd_chipalooza.spice"
+    (file "netgen.tcl" line 2)
+    invoked from within
+"source netgen.tcl"
+    ("eval" body line 1)
+    invoked from within
+"eval $argv"
+Done!
+== lvs-top: END 11:02:25 rc=0 seconds=0

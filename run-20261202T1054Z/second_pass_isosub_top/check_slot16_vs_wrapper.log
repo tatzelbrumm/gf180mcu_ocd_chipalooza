@@ -1,0 +1,10 @@
+CHECK top        PASS  top cells ['slot_16'], bbox (0,0;1274.27,412.71)
+CHECK pins       PASS  63 labels in slot_16, 63 asked for by the wrapper gds/slot16_wrapper.gds; missing [], extra []; slot metal at the label inside the wrapper's pin rectangle: 63/63 (rectangle fully covered: 57/63)
+CHECK art        PASS  papst_text at 232,187.7: XOR 0, texts same; aloisius_art at 70,103.2: XOR 0, texts same
+CHECK source     FAIL  slot without the 7 block instance(s) ['s16_analog', 'capb_vref', 'capb_vcm', 'l2s_rbus', 'l2s_pd', 'l2s_do', 's16_ctrl'] vs source, top-level pin layers left out: XOR {'34/0': 1.04, '35/0': 1.0816, '36/0': 118.4112, '38/0': 15.683200000000001, '40/0': 1.1492, '41/0': 1.1492, '46/0': 421.724}
+CHECK inside     PASS  block area outside the slot outline (um2): 0
+CHECK papst_m45  FAIL  Metal5/Via4 of blocks in the papst_text box: 0; Metal4/Via3 of non-shield blocks there: {'circuit:46/0': 16730.4375, 'circuit:40/0': 3.1772}
+CHECK papst_m3   WARN  Metal3 of circuit blocks in the papst_text box (um2): {'circuit:42/0': 992.2719999999999}
+CHECK aloisius   PASS  block area in the aloisius_art box (um2): 0
+CHECK upper      WARN  Metal4/Metal5 of circuit blocks outside the papst_text box (um2): {'circuit:46/0': 634.7475}
+CHECK_SLOT16 FAIL

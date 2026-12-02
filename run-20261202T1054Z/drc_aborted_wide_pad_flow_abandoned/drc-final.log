@@ -1,0 +1,456 @@
+== drc-final START 12:12:20 cmd: make drc-final
+cd validate && ./run_klayout_drc_final.sh
+gf180mcu_ocd_chipalooza_final
+gf180mcu_ocd_chipalooza
+2026-12-02 12:12:22 +0000: Memory Usage (425236K) : Starting running GF180MCU Klayout DRC runset on ../gds/gf180mcu_ocd_chipalooza_final.gds.gz
+2026-12-02 12:12:22 +0000: Memory Usage (425236K) : Ruby Version for klayout: 3.2.3
+2026-12-02 12:12:22 +0000: Memory Usage (425908K) : Input file: /var/tmp/run7/gf180mcu_ocd_chipalooza/gds/gf180mcu_ocd_chipalooza_final.gds.gz
+2026-12-02 12:12:22 +0000: Memory Usage (425908K) : DRC Run Report: ../validate/gf180mcu_ocd_chipalooza_final.lyrdb
+2026-12-02 12:12:22 +0000: Memory Usage (425908K) : MIM Option selected: B
+2026-12-02 12:12:22 +0000: Memory Usage (425908K) : Verbose enabled: false
+2026-12-02 12:12:22 +0000: Memory Usage (425908K) : Number of parallel workers: 1
+2026-12-02 12:12:22 +0000: Memory Usage (425908K) : Number of threads for DRC functions: 4
+2026-12-02 12:12:22 +0000: Memory Usage (425908K) : Run mode: deep
+2026-12-02 12:12:22 +0000: Memory Usage (425908K) : metal_top selected: 11K
+2026-12-02 12:12:22 +0000: Memory Usage (425908K) : metal_level selected: 5LM
+2026-12-02 12:12:22 +0000: Memory Usage (425908K) : Selected decks: V1.1, V1.2a, V1.2b, V1.3a, V1.3c, V1.3d, V1.4a, V1.4b, V1.4c, V2.1, V2.2a, V2.2b, V2.3b, V2.3c, V2.3d, V2.4a, V2.4b, V2.4c, V3.1, V3.2a, V3.2b, V3.3b, V3.3c, V3.3d, V3.4a, V3.4b, V3.4c, V4.1, V4.2a, V4.2b, V4.3b, V4.3c, V4.3d, V4.4a, V4.4b, V4.4c, V5.1, V5.2a, V5.2b, V5.3b, V5.3c, V5.3d, V5.4a, V5.4b, V5.4c, antenna_contact, antenna_metal1, antenna_metal2, antenna_metal3, antenna_metal4, antenna_metal5, antenna_metaltop, antenna_poly2, antenna_via1, antenna_via2, antenna_via3, antenna_via4, antenna_via5, geom_base_1, geom_base_2, geom_dbu, geom_m1m2, geom_m3, geom_m4, geom_m5, geom_metaltop, geom_topmarkers, CO.10_no_contact_on_poly_gate, CO.11_no_contact_on_field_oxide, CO.1_min_max_contact_size, CO.2a_min_contact_spacing, CO.2b_contact_array_spacing, CO.3_poly2_overlap, CO.4_comp_overlap, CO.5a_nplus_overlap_butted, CO.5b_pplus_overlap_butted, CO.6_metal1_overlap, CO.6a_metal1_eol_overlap, CO.6b_adjacent_edge_overlap, CO.7_comp_to_poly_spacing, CO.8_poly_to_comp_spacing, CO.9_no_contact_on_butting_edge, cup, density, df_10, df_11, df_12, df_13_lv, df_13_mv, df_14_lv, df_14_mv, df_16_lv, df_16_mv, df_17_lv, df_17_mv, df_18, df_19_lv, df_19_mv, df_1a_lv, df_1a_mv, df_1c, df_2a_lv, df_2a_mv, df_2b, df_3a_lv, df_3a_mv, df_3b, df_3c_lv, df_3c_mv, df_4a_lv, df_4a_mv, df_4b_lv, df_4b_mv, df_4c_lv, df_4c_mv, df_4d_lv, df_4d_mv, df_4e_lv, df_4e_mv, df_5_lv, df_5_mv, df_6_lv, df_6_mv, df_7_lv, df_7_mv, df_8_lv, df_8_mv, df_9, dnwell, drc_bjt, dualgate, dummy_comp, dummy_exclude, dummy_metal1, dummy_metal2, dummy_metal3, dummy_metal4, dummy_metal5, dummy_metal6, dummy_poly2, efuse, esd, guard_ring, guard_ring_wedge, hres, ldnmos, ldpmos, lres, lvpwell, lvs_bjt, mcell, metal1, metal2, metal3, metal4, metal5, metaltop, metaltop_30k, mim_a, mim_b, mslot1, mslot2, mslot3, mslot4, mslot5, mslot6, nat, nplus, nwell, otp_mk, poly2, pplus, pres, sab, sram_3p3, sram_5p0, ymtp_mk
+2026-12-02 12:12:25 +0000: Memory Usage (671996K) : Total area of the design is 20139704.0 um^2.
+2026-12-02 12:12:25 +0000: Memory Usage (671996K) : Read in polygons from layers
+2026-12-02 12:12:25 +0000: Memory Usage (672252K) : comp has 306388 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (672252K) : dnwell has 6 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (672380K) : nwell has 82450 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (672508K) : lvpwell has 91546 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (673532K) : dualgate has 140408 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (674812K) : poly2_drawn has 459984 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (675836K) : nplus has 205412 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (677116K) : pplus has 181931 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (677116K) : sab has 874 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (677116K) : esd has 0 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (677116K) : resistor has 203 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (677116K) : fhres has 0 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (677116K) : fusetop has 749 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (677116K) : fusewindow_d has 0 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (677244K) : polyfuse has 0 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (677244K) : mvsd has 0 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (677244K) : mvpsd has 0 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (677372K) : nat has 0 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (678908K) : comp_dummy has 194004 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680060K) : poly2_dummy has 170086 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680060K) : schottky_diode has 0 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680060K) : zener has 0 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680060K) : res_mk has 1654 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680188K) : opc_drc has 0 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680316K) : v5_xtor has 24543 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680316K) : cap_mk has 749 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680444K) : mos_cap_mk has 34623 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680444K) : ind_mk has 0 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680956K) : diode_mk has 4714 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680956K) : drc_bjt has 53 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680956K) : lvs_bjt has 53 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680956K) : mim_l_mk has 170 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680956K) : latchup_mk has 294 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680956K) : guard_ring_mk has 4 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680956K) : otp_mk has 0 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680956K) : mtpmark has 0 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680956K) : neo_ee_mk has 0 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680956K) : sramcore has 10010 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680956K) : lvs_rf has 0 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680956K) : lvs_drain has 0 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680956K) : hvpolyrs has 0 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680956K) : lvs_io has 0 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680956K) : probe_mk has 0 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680956K) : esd_mk has 330 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680956K) : lvs_source has 0 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680956K) : well_diode_mk has 0 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680956K) : ldmos_xtor has 0 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680956K) : plfuse has 0 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680956K) : efuse_mk has 0 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680956K) : mcell_feol_mk has 0 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680956K) : ymtp_mk has 0 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680956K) : dev_wf_mk has 0 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680956K) : comp_label has 0 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680956K) : poly2_label has 0 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680956K) : mdiode has 0 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680956K) : ndmy has 4 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680956K) : pmndmy has 42 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680956K) : pad has 88 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680956K) : ubmpperi has 0 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680956K) : ubmparray has 0 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (680956K) : ubmeplate has 0 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (681340K) : pr_bndry has 73411 polygons
+2026-12-02 12:12:25 +0000: Memory Usage (681340K) : border has 0 polygons
+2026-12-02 12:12:26 +0000: Memory Usage (696188K) : contact has 7805175 polygons
+== drc-final: END 12:12:26 rc=0 seconds=283
+2026-12-02 12:12:26 +0000: Memory Usage (696188K) : metal1_drawn has 1321136 polygons
+2026-12-02 12:12:26 +0000: Memory Usage (696188K) : metal1_slot has 0 polygons
+2026-12-02 12:12:26 +0000: Memory Usage (727164K) : metal1_dummy has 1072032 polygons
+2026-12-02 12:12:27 +0000: Memory Usage (727164K) : metal1_label has 114473 polygons
+2026-12-02 12:12:27 +0000: Memory Usage (727164K) : metal1_blk has 28 polygons
+2026-12-02 12:12:27 +0000: Memory Usage (727164K) : metal1_res has 0 polygons
+2026-12-02 12:12:27 +0000: Memory Usage (728956K) : via1 has 2469565 polygons
+2026-12-02 12:12:27 +0000: Memory Usage (728956K) : metal2_drawn has 404776 polygons
+2026-12-02 12:12:27 +0000: Memory Usage (728956K) : metal2_slot has 0 polygons
+2026-12-02 12:12:27 +0000: Memory Usage (758012K) : metal2_dummy has 1012533 polygons
+2026-12-02 12:12:27 +0000: Memory Usage (758012K) : metal2_blk has 26 polygons
+2026-12-02 12:12:27 +0000: Memory Usage (758012K) : metal2_label has 4160 polygons
+2026-12-02 12:12:28 +0000: Memory Usage (758012K) : metal2_res has 13 polygons
+2026-12-02 12:12:28 +0000: Memory Usage (762108K) : via2 has 2594615 polygons
+2026-12-02 12:12:28 +0000: Memory Usage (762108K) : metal3_drawn has 273034 polygons
+2026-12-02 12:12:28 +0000: Memory Usage (762108K) : metal3_slot has 0 polygons
+2026-12-02 12:12:28 +0000: Memory Usage (781436K) : metal3_dummy has 967687 polygons
+2026-12-02 12:12:28 +0000: Memory Usage (781436K) : metal3_blk has 2 polygons
+2026-12-02 12:12:29 +0000: Memory Usage (781436K) : metal3_label has 4019 polygons
+2026-12-02 12:12:29 +0000: Memory Usage (781436K) : metal3_res has 4 polygons
+2026-12-02 12:12:29 +0000: Memory Usage (794108K) : via3 has 11325405 polygons
+2026-12-02 12:12:29 +0000: Memory Usage (794876K) : metal4_drawn has 301329 polygons
+2026-12-02 12:12:29 +0000: Memory Usage (794876K) : metal4_slot has 0 polygons
+2026-12-02 12:12:30 +0000: Memory Usage (813436K) : metal4_dummy has 881390 polygons
+2026-12-02 12:12:30 +0000: Memory Usage (813436K) : metal4_blk has 0 polygons
+2026-12-02 12:12:30 +0000: Memory Usage (813436K) : metal4_label has 649 polygons
+2026-12-02 12:12:30 +0000: Memory Usage (813436K) : metal4_res has 0 polygons
+2026-12-02 12:12:31 +0000: Memory Usage (841468K) : via4 has 10817909 polygons
+2026-12-02 12:12:31 +0000: Memory Usage (841468K) : metal5_drawn has 256197 polygons
+2026-12-02 12:12:31 +0000: Memory Usage (841468K) : metal5_slot has 0 polygons
+2026-12-02 12:12:31 +0000: Memory Usage (844412K) : metal5_dummy has 619611 polygons
+2026-12-02 12:12:31 +0000: Memory Usage (844412K) : metal5_blk has 0 polygons
+2026-12-02 12:12:31 +0000: Memory Usage (844412K) : metal5_label has 32891 polygons
+2026-12-02 12:12:32 +0000: Memory Usage (844412K) : metal5_res has 3 polygons
+2026-12-02 12:12:47 +0000: Memory Usage (990656K) : Rule requiring connectivity detected, constructing connectivity for the design.
+2026-12-02 12:12:47 +0000: Memory Usage (990836K) : Connectivity rules enabled, Netlist object will be generated.
+2026-12-02 12:13:50 +0000: Memory Usage (1224704K) : # Setup took 88.137616788 seconds
+2026-12-02 12:13:50 +0000: Memory Usage (1224704K) : Starting GF180MCU DRC rules.
+2026-12-02 12:13:50 +0000: Memory Usage (1224832K) : Starting DRC: executing 177 deck(s).
+2026-12-02 12:13:50 +0000: Memory Usage (1224832K) : Executing deck V1.1 from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 12:13:50 +0000: Memory Usage (1224832K) : Executing rule V1.1
+2026-12-02 12:14:10 +0000: Memory Usage (1921076K) : Executing deck V1.2a from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 12:14:10 +0000: Memory Usage (1921076K) : Executing rule V1.2a
+2026-12-02 12:14:11 +0000: Memory Usage (1951348K) : Executing deck V1.2b from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 12:14:11 +0000: Memory Usage (1951348K) : Executing rule V1.2b
+2026-12-02 12:14:26 +0000: Memory Usage (1950244K) : Executing deck V1.3a from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 12:14:26 +0000: Memory Usage (1950244K) : Executing rule V1.3a
+2026-12-02 12:14:29 +0000: Memory Usage (1976132K) : Executing deck V1.3c from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 12:14:29 +0000: Memory Usage (1976132K) : Executing rule V1.3c
+2026-12-02 12:17:07 +0000: Memory Usage (2012744K) : Executing deck V1.3d from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 12:17:07 +0000: Memory Usage (2012744K) : Executing rule V1.3d
+2026-12-02 12:17:18 +0000: Memory Usage (2044772K) : Executing deck V1.4a from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 12:17:18 +0000: Memory Usage (2044772K) : Executing rule V1.4a
+2026-12-02 12:17:22 +0000: Memory Usage (2067256K) : Executing deck V1.4b from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 12:17:22 +0000: Memory Usage (2067256K) : Executing rule V1.4b
+2026-12-02 12:19:49 +0000: Memory Usage (2067256K) : Executing deck V1.4c from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 12:19:49 +0000: Memory Usage (2067256K) : Executing rule V1.4c
+2026-12-02 12:19:59 +0000: Memory Usage (2074936K) : Executing deck V2.1 from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 12:19:59 +0000: Memory Usage (2074936K) : Executing rule V2.1
+2026-12-02 12:22:21 +0000: Memory Usage (2214156K) : Executing deck V2.2a from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 12:22:21 +0000: Memory Usage (2214156K) : Executing rule V2.2a
+2026-12-02 12:22:22 +0000: Memory Usage (2214156K) : Executing deck V2.2b from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 12:22:22 +0000: Memory Usage (2214156K) : Executing rule V2.2b
+2026-12-02 12:22:42 +0000: Memory Usage (2159812K) : Executing deck V2.3b from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 12:22:42 +0000: Memory Usage (2159812K) : Executing rule V2.3b
+2026-12-02 12:22:50 +0000: Memory Usage (2205380K) : Executing deck V2.3c from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 12:22:50 +0000: Memory Usage (2205380K) : Executing rule V2.3c
+2026-12-02 12:22:55 +0000: Memory Usage (2205508K) : Executing deck V2.3d from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 12:22:55 +0000: Memory Usage (2205508K) : Executing rule V2.3d
+2026-12-02 12:23:07 +0000: Memory Usage (2205508K) : Executing deck V2.4a from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 12:23:07 +0000: Memory Usage (2205508K) : Executing rule V2.4a
+2026-12-02 12:23:16 +0000: Memory Usage (2207156K) : Executing deck V2.4b from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 12:23:16 +0000: Memory Usage (2207156K) : Executing rule V2.4b
+2026-12-02 12:25:12 +0000: Memory Usage (2207156K) : Executing deck V2.4c from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 12:25:12 +0000: Memory Usage (2207156K) : Executing rule V2.4c
+2026-12-02 12:25:23 +0000: Memory Usage (2209076K) : Executing deck V3.1 from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 12:25:23 +0000: Memory Usage (2209076K) : Executing rule V3.1
+2026-12-02 12:35:20 +0000: Memory Usage (2543404K) : Executing deck V3.2a from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 12:35:20 +0000: Memory Usage (2543404K) : Executing rule V3.2a
+2026-12-02 12:35:22 +0000: Memory Usage (2573100K) : Executing deck V3.2b from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 12:35:22 +0000: Memory Usage (2573100K) : Executing rule V3.2b
+2026-12-02 12:36:24 +0000: Memory Usage (2548564K) : Executing deck V3.3b from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 12:36:24 +0000: Memory Usage (2548564K) : Executing rule V3.3b
+2026-12-02 12:36:48 +0000: Memory Usage (2592676K) : Executing deck V3.3c from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 12:36:48 +0000: Memory Usage (2592676K) : Executing rule V3.3c
+2026-12-02 12:36:52 +0000: Memory Usage (2592676K) : Executing deck V3.3d from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 12:36:52 +0000: Memory Usage (2592676K) : Executing rule V3.3d
+2026-12-02 12:37:12 +0000: Memory Usage (2593572K) : Executing deck V3.4a from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 12:37:12 +0000: Memory Usage (2593572K) : Executing rule V3.4a
+2026-12-02 12:37:25 +0000: Memory Usage (2599628K) : Executing deck V3.4b from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 12:37:25 +0000: Memory Usage (2599628K) : Executing rule V3.4b
+2026-12-02 12:39:04 +0000: Memory Usage (2599628K) : Executing deck V3.4c from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 12:39:04 +0000: Memory Usage (2599628K) : Executing rule V3.4c
+2026-12-02 12:39:15 +0000: Memory Usage (2599628K) : Executing deck V4.1 from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 12:39:15 +0000: Memory Usage (2599628K) : Executing rule V4.1
+2026-12-02 14:09:17 +0000: Memory Usage (3497116K) : Executing deck V4.2a from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 14:09:17 +0000: Memory Usage (3497116K) : Executing rule V4.2a
+2026-12-02 14:09:20 +0000: Memory Usage (3444112K) : Executing deck V4.2b from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 14:09:20 +0000: Memory Usage (3444112K) : Executing rule V4.2b
+2026-12-02 14:15:47 +0000: Memory Usage (3500816K) : Executing deck V4.3b from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 14:15:47 +0000: Memory Usage (3500816K) : Executing rule V4.3b
+2026-12-02 14:16:36 +0000: Memory Usage (3501824K) : Executing deck V4.3c from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 14:16:36 +0000: Memory Usage (3501824K) : Executing rule V4.3c
+2026-12-02 14:16:39 +0000: Memory Usage (3509248K) : Executing deck V4.3d from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 14:16:39 +0000: Memory Usage (3509248K) : Executing rule V4.3d
+2026-12-02 14:17:09 +0000: Memory Usage (3509248K) : Executing deck V4.4a from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 14:17:09 +0000: Memory Usage (3509248K) : Executing rule V4.4a
+2026-12-02 14:17:31 +0000: Memory Usage (3509492K) : Executing deck V4.4b from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 14:17:31 +0000: Memory Usage (3509492K) : Executing rule V4.4b
+2026-12-02 14:17:45 +0000: Memory Usage (3509492K) : Executing deck V4.4c from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 14:17:45 +0000: Memory Usage (3509492K) : Executing rule V4.4c
+2026-12-02 14:18:03 +0000: Memory Usage (3509484K) : Executing deck V5.1 from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 14:18:03 +0000: Memory Usage (3509484K) : Executing deck V5.2a from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 14:18:03 +0000: Memory Usage (3509484K) : Executing deck V5.2b from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 14:18:03 +0000: Memory Usage (3509484K) : Executing deck V5.3b from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 14:18:03 +0000: Memory Usage (3509484K) : Executing deck V5.3c from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 14:18:03 +0000: Memory Usage (3509484K) : Executing deck V5.3d from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 14:18:03 +0000: Memory Usage (3509484K) : Executing deck V5.4a from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 14:18:03 +0000: Memory Usage (3509484K) : Executing deck V5.4b from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 14:18:03 +0000: Memory Usage (3509484K) : Executing deck V5.4c from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-02 14:18:03 +0000: Memory Usage (3509484K) : Executing deck antenna_contact from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/antenna.rb
+2026-12-02 14:18:03 +0000: Memory Usage (3509484K) : Executing rule ANT.8
+2026-12-02 14:18:12 +0000: Memory Usage (3509484K) : Executing deck antenna_metal1 from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/antenna.rb
+2026-12-02 14:18:13 +0000: Memory Usage (3509484K) : Executing rule ANT.16_i_ANT.2
+2026-12-02 14:18:24 +0000: Memory Usage (3509484K) : Executing rule ANT.16_ii_ANT.2
+2026-12-02 14:18:25 +0000: Memory Usage (3509484K) : Executing deck antenna_metal2 from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/antenna.rb
+2026-12-02 14:18:25 +0000: Memory Usage (3509484K) : Executing rule ANT.16_i_ANT.3
+2026-12-02 14:18:43 +0000: Memory Usage (3509484K) : Executing rule ANT.16_ii_ANT.3
+2026-12-02 14:18:43 +0000: Memory Usage (3509484K) : Executing deck antenna_metal3 from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/antenna.rb
+2026-12-02 14:18:44 +0000: Memory Usage (3509484K) : Executing rule ANT.16_i_ANT.4
+2026-12-02 14:19:10 +0000: Memory Usage (3509484K) : Executing rule ANT.16_ii_ANT.4
+2026-12-02 14:19:12 +0000: Memory Usage (3509484K) : Executing deck antenna_metal4 from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/antenna.rb
+2026-12-02 14:19:12 +0000: Memory Usage (3509484K) : Executing rule ANT.16_i_ANT.5
+2026-12-02 14:19:55 +0000: Memory Usage (3515756K) : Executing rule ANT.16_ii_ANT.5
+2026-12-02 14:20:02 +0000: Memory Usage (3515756K) : Executing rule ANT.16_iii_ANT.15_M4_MIMB
+2026-12-02 14:20:02 +0000: Memory Usage (3515756K) : Executing deck antenna_metal5 from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/antenna.rb
+2026-12-02 14:20:02 +0000: Memory Usage (3515756K) : Executing rule ANT.16_i_ANT.6
+2026-12-02 14:21:15 +0000: Memory Usage (3515756K) : Executing rule ANT.16_ii_ANT.6
+2026-12-02 14:21:20 +0000: Memory Usage (3515756K) : Executing rule ANT.16_iii_ANT.15_M5_MIMB
+2026-12-02 14:21:24 +0000: Memory Usage (3515756K) : Executing deck antenna_metaltop from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/antenna.rb
+2026-12-02 14:21:24 +0000: Memory Usage (3515756K) : Executing deck antenna_poly2 from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/antenna.rb
+2026-12-02 14:21:24 +0000: Memory Usage (3515756K) : Executing rule ANT.1
+2026-12-02 14:21:25 +0000: Memory Usage (3515756K) : Executing deck antenna_via1 from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/antenna.rb
+2026-12-02 14:21:25 +0000: Memory Usage (3515756K) : Executing rule ANT.16_i_ANT.9
+2026-12-02 14:21:37 +0000: Memory Usage (3515756K) : Executing rule ANT.16_ii_ANT.9
+2026-12-02 14:21:38 +0000: Memory Usage (3515756K) : Executing deck antenna_via2 from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/antenna.rb
+2026-12-02 14:21:38 +0000: Memory Usage (3515756K) : Executing rule ANT.16_i_ANT.10
+2026-12-02 14:21:59 +0000: Memory Usage (3515756K) : Executing rule ANT.16_ii_ANT.10
+2026-12-02 14:22:00 +0000: Memory Usage (3515756K) : Executing deck antenna_via3 from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/antenna.rb
+2026-12-02 14:22:00 +0000: Memory Usage (3515756K) : Executing rule ANT.16_i_ANT.11
+2026-12-02 14:22:57 +0000: Memory Usage (3515648K) : Executing rule ANT.16_ii_ANT.11
+2026-12-02 14:23:34 +0000: Memory Usage (3540828K) : Executing rule ANT.16_iii_ANT.15_V3_MIMB
+2026-12-02 14:23:34 +0000: Memory Usage (3540828K) : Executing deck antenna_via4 from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/antenna.rb
+2026-12-02 14:23:34 +0000: Memory Usage (3540828K) : Executing rule ANT.16_i_ANT.12
+2026-12-02 14:24:48 +0000: Memory Usage (3540852K) : Executing rule ANT.16_ii_ANT.12
+2026-12-02 14:25:22 +0000: Memory Usage (3540852K) : Executing rule ANT.16_iii_ANT.15_V4_MIMB
+2026-12-02 14:25:24 +0000: Memory Usage (3540852K) : Executing deck antenna_via5 from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/antenna.rb
+2026-12-02 14:25:24 +0000: Memory Usage (3540852K) : Executing deck geom_base_1 from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/geom.rb
+2026-12-02 14:25:24 +0000: Memory Usage (3540852K) : OFFGRID-ANGLES section (geom_base_1)
+2026-12-02 14:25:24 +0000: Memory Usage (3540852K) : Executing rule comp_OFFGRID
+2026-12-02 14:25:26 +0000: Memory Usage (3540852K) : Executing rule comp_ACUTE
+2026-12-02 14:25:27 +0000: Memory Usage (3540852K) : Executing rule dnwell_OFFGRID
+2026-12-02 14:25:27 +0000: Memory Usage (3540852K) : Executing rule dnwell_ACUTE
+2026-12-02 14:25:28 +0000: Memory Usage (3540852K) : Executing rule nwell_OFFGRID
+2026-12-02 14:25:29 +0000: Memory Usage (3540852K) : Executing rule nwell_ACUTE
+2026-12-02 14:25:30 +0000: Memory Usage (3540852K) : Executing rule lvpwell_OFFGRID
+2026-12-02 14:25:30 +0000: Memory Usage (3540852K) : Executing rule lvpwell_ACUTE
+2026-12-02 14:25:31 +0000: Memory Usage (3540852K) : Executing rule dualgate_OFFGRID
+2026-12-02 14:25:32 +0000: Memory Usage (3540852K) : Executing rule dualgate_ACUTE
+2026-12-02 14:25:33 +0000: Memory Usage (3540852K) : Executing rule poly2_OFFGRID
+2026-12-02 14:25:35 +0000: Memory Usage (3540852K) : Executing rule poly2_ACUTE
+2026-12-02 14:25:36 +0000: Memory Usage (3540852K) : Executing rule nplus_OFFGRID
+2026-12-02 14:25:38 +0000: Memory Usage (3540852K) : Executing rule nplus_ACUTE
+2026-12-02 14:25:39 +0000: Memory Usage (3540852K) : Executing rule pplus_OFFGRID
+2026-12-02 14:25:42 +0000: Memory Usage (3540852K) : Executing rule pplus_ACUTE
+2026-12-02 14:25:43 +0000: Memory Usage (3540852K) : Executing rule sab_OFFGRID
+2026-12-02 14:25:44 +0000: Memory Usage (3540852K) : Executing rule sab_ACUTE
+2026-12-02 14:25:44 +0000: Memory Usage (3540852K) : Executing rule esd_OFFGRID
+2026-12-02 14:25:44 +0000: Memory Usage (3540852K) : Executing rule esd_ACUTE
+2026-12-02 14:25:45 +0000: Memory Usage (3540852K) : Executing rule resistor_OFFGRID
+2026-12-02 14:25:46 +0000: Memory Usage (3540852K) : Executing rule resistor_ACUTE
+2026-12-02 14:25:47 +0000: Memory Usage (3540852K) : Executing rule fhres_OFFGRID
+2026-12-02 14:25:47 +0000: Memory Usage (3540852K) : Executing rule fhres_ACUTE
+2026-12-02 14:25:48 +0000: Memory Usage (3540852K) : Executing rule fusetop_OFFGRID
+2026-12-02 14:25:48 +0000: Memory Usage (3540852K) : Executing rule fusetop_ACUTE
+2026-12-02 14:25:49 +0000: Memory Usage (3540852K) : Executing rule fusewindow_d_OFFGRID
+2026-12-02 14:25:49 +0000: Memory Usage (3540852K) : Executing rule fusewindow_d_ACUTE
+2026-12-02 14:25:50 +0000: Memory Usage (3540852K) : Executing rule polyfuse_OFFGRID
+2026-12-02 14:25:50 +0000: Memory Usage (3540852K) : Executing rule polyfuse_ACUTE
+2026-12-02 14:25:51 +0000: Memory Usage (3540852K) : Executing rule mvsd_OFFGRID
+2026-12-02 14:25:51 +0000: Memory Usage (3540852K) : Executing rule mvsd_ACUTE
+2026-12-02 14:25:52 +0000: Memory Usage (3540852K) : Executing rule mvpsd_OFFGRID
+2026-12-02 14:25:52 +0000: Memory Usage (3540852K) : Executing rule mvpsd_ACUTE
+2026-12-02 14:25:52 +0000: Memory Usage (3540852K) : Executing rule nat_OFFGRID
+2026-12-02 14:25:52 +0000: Memory Usage (3540852K) : Executing rule nat_ACUTE
+2026-12-02 14:25:53 +0000: Memory Usage (3540852K) : Executing rule comp_dummy_OFFGRID
+2026-12-02 14:25:54 +0000: Memory Usage (3540852K) : Executing rule comp_dummy_ACUTE
+2026-12-02 14:25:55 +0000: Memory Usage (3540852K) : Executing rule poly2_dummy_OFFGRID
+2026-12-02 14:25:56 +0000: Memory Usage (3540852K) : Executing rule poly2_dummy_ACUTE
+2026-12-02 14:25:57 +0000: Memory Usage (3540852K) : Executing rule schottky_diode_OFFGRID
+2026-12-02 14:25:57 +0000: Memory Usage (3540852K) : Executing rule schottky_diode_ACUTE
+2026-12-02 14:25:58 +0000: Memory Usage (3540852K) : Executing rule zener_OFFGRID
+2026-12-02 14:25:58 +0000: Memory Usage (3540852K) : Executing rule zener_ACUTE
+2026-12-02 14:25:58 +0000: Memory Usage (3540852K) : Executing rule res_mk_OFFGRID
+2026-12-02 14:25:59 +0000: Memory Usage (3540852K) : Executing rule res_mk_ACUTE
+2026-12-02 14:26:00 +0000: Memory Usage (3540852K) : Executing rule opc_drc_OFFGRID
+2026-12-02 14:26:00 +0000: Memory Usage (3540852K) : Executing rule opc_drc_ACUTE
+2026-12-02 14:26:01 +0000: Memory Usage (3540852K) : Executing rule ndmy_OFFGRID
+2026-12-02 14:26:02 +0000: Memory Usage (3540852K) : Executing rule ndmy_ACUTE
+2026-12-02 14:26:02 +0000: Memory Usage (3540852K) : Executing rule pmndmy_OFFGRID
+2026-12-02 14:26:03 +0000: Memory Usage (3540852K) : Executing rule pmndmy_ACUTE
+2026-12-02 14:26:04 +0000: Memory Usage (3540852K) : Executing rule v5_xtor_OFFGRID
+2026-12-02 14:26:05 +0000: Memory Usage (3540852K) : Executing rule v5_xtor_ACUTE
+2026-12-02 14:26:06 +0000: Memory Usage (3540852K) : Executing rule cap_mk_OFFGRID
+2026-12-02 14:26:06 +0000: Memory Usage (3540852K) : Executing rule cap_mk_ACUTE
+2026-12-02 14:26:07 +0000: Memory Usage (3540852K) : Executing rule mos_cap_mk_OFFGRID
+2026-12-02 14:26:08 +0000: Memory Usage (3540852K) : Executing rule mos_cap_mk_ACUTE
+2026-12-02 14:26:09 +0000: Memory Usage (3540852K) : Executing rule ind_mk_OFFGRID
+2026-12-02 14:26:09 +0000: Memory Usage (3540852K) : Executing rule ind_mk_ACUTE
+2026-12-02 14:26:10 +0000: Memory Usage (3540852K) : Executing rule diode_mk_OFFGRID
+2026-12-02 14:26:10 +0000: Memory Usage (3540852K) : Executing rule diode_mk_ACUTE
+2026-12-02 14:26:11 +0000: Memory Usage (3540852K) : Executing rule drc_bjt_OFFGRID
+2026-12-02 14:26:12 +0000: Memory Usage (3540852K) : Executing rule drc_bjt_ACUTE
+2026-12-02 14:26:13 +0000: Memory Usage (3540852K) : Executing rule lvs_bjt_OFFGRID
+2026-12-02 14:26:13 +0000: Memory Usage (3540852K) : Executing rule lvs_bjt_ACUTE
+2026-12-02 14:26:14 +0000: Memory Usage (3540852K) : Executing deck geom_base_2 from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/geom.rb
+2026-12-02 14:26:14 +0000: Memory Usage (3540852K) : OFFGRID-ANGLES section (geom_base_2)
+2026-12-02 14:26:14 +0000: Memory Usage (3540852K) : Executing rule mim_l_mk_OFFGRID
+2026-12-02 14:26:15 +0000: Memory Usage (3540852K) : Executing rule mim_l_mk_ACUTE
+2026-12-02 14:26:16 +0000: Memory Usage (3540852K) : Executing rule latchup_mk_OFFGRID
+2026-12-02 14:26:16 +0000: Memory Usage (3540852K) : Executing rule latchup_mk_ACUTE
+2026-12-02 14:26:17 +0000: Memory Usage (3540852K) : Executing rule guard_ring_mk_OFFGRID
+2026-12-02 14:26:18 +0000: Memory Usage (3540852K) : Executing rule guard_ring_mk_ACUTE
+2026-12-02 14:26:18 +0000: Memory Usage (3540852K) : Executing rule otp_mk_OFFGRID
+2026-12-02 14:26:18 +0000: Memory Usage (3540852K) : Executing rule otp_mk_ACUTE
+2026-12-02 14:26:19 +0000: Memory Usage (3540852K) : Executing rule mtpmark_OFFGRID
+2026-12-02 14:26:19 +0000: Memory Usage (3540852K) : Executing rule mtpmark_ACUTE
+2026-12-02 14:26:20 +0000: Memory Usage (3540852K) : Executing rule neo_ee_mk_OFFGRID
+2026-12-02 14:26:20 +0000: Memory Usage (3540852K) : Executing rule neo_ee_mk_ACUTE
+2026-12-02 14:26:21 +0000: Memory Usage (3540852K) : Executing rule sramcore_OFFGRID
+2026-12-02 14:26:22 +0000: Memory Usage (3540852K) : Executing rule sramcore_ACUTE
+2026-12-02 14:26:22 +0000: Memory Usage (3540852K) : Executing rule lvs_rf_OFFGRID
+2026-12-02 14:26:22 +0000: Memory Usage (3540852K) : Executing rule lvs_rf_ACUTE
+2026-12-02 14:26:23 +0000: Memory Usage (3540852K) : Executing rule lvs_drain_OFFGRID
+2026-12-02 14:26:23 +0000: Memory Usage (3540852K) : Executing rule lvs_drain_ACUTE
+2026-12-02 14:26:24 +0000: Memory Usage (3540852K) : Executing rule hvpolyrs_OFFGRID
+2026-12-02 14:26:24 +0000: Memory Usage (3540852K) : Executing rule hvpolyrs_ACUTE
+2026-12-02 14:26:25 +0000: Memory Usage (3540852K) : Executing rule lvs_io_OFFGRID
+2026-12-02 14:26:25 +0000: Memory Usage (3540852K) : Executing rule lvs_io_ACUTE
+2026-12-02 14:26:26 +0000: Memory Usage (3540852K) : Executing rule probe_mk_OFFGRID
+2026-12-02 14:26:26 +0000: Memory Usage (3540852K) : Executing rule probe_mk_ACUTE
+2026-12-02 14:26:27 +0000: Memory Usage (3540852K) : Executing rule esd_mk_OFFGRID
+2026-12-02 14:26:27 +0000: Memory Usage (3540852K) : Executing rule esd_mk_ACUTE
+2026-12-02 14:26:28 +0000: Memory Usage (3540852K) : Executing rule lvs_source_OFFGRID
+2026-12-02 14:26:28 +0000: Memory Usage (3540852K) : Executing rule lvs_source_ACUTE
+2026-12-02 14:26:29 +0000: Memory Usage (3540852K) : Executing rule well_diode_mk_OFFGRID
+2026-12-02 14:26:29 +0000: Memory Usage (3540852K) : Executing rule well_diode_mk_ACUTE
+2026-12-02 14:26:30 +0000: Memory Usage (3540852K) : Executing rule ldmos_xtor_OFFGRID
+2026-12-02 14:26:30 +0000: Memory Usage (3540852K) : Executing rule ldmos_xtor_ACUTE
+2026-12-02 14:26:31 +0000: Memory Usage (3540852K) : Executing rule plfuse_OFFGRID
+2026-12-02 14:26:31 +0000: Memory Usage (3540852K) : Executing rule plfuse_ACUTE
+2026-12-02 14:26:31 +0000: Memory Usage (3540852K) : Executing rule efuse_mk_OFFGRID
+2026-12-02 14:26:31 +0000: Memory Usage (3540852K) : Executing rule efuse_mk_ACUTE
+2026-12-02 14:26:32 +0000: Memory Usage (3540852K) : Executing rule mcell_feol_mk_OFFGRID
+2026-12-02 14:26:32 +0000: Memory Usage (3540852K) : Executing rule mcell_feol_mk_ACUTE
+2026-12-02 14:26:33 +0000: Memory Usage (3540852K) : Executing rule ymtp_mk_OFFGRID
+2026-12-02 14:26:33 +0000: Memory Usage (3540852K) : Executing rule ymtp_mk_ACUTE
+2026-12-02 14:26:34 +0000: Memory Usage (3540852K) : Executing rule dev_wf_mk_OFFGRID
+2026-12-02 14:26:34 +0000: Memory Usage (3540852K) : Executing rule dev_wf_mk_ACUTE
+2026-12-02 14:26:35 +0000: Memory Usage (3540852K) : Executing rule comp_label_OFFGRID
+2026-12-02 14:26:35 +0000: Memory Usage (3540852K) : Executing rule comp_label_ACUTE
+2026-12-02 14:26:35 +0000: Memory Usage (3540852K) : Executing rule poly2_label_OFFGRID
+2026-12-02 14:26:35 +0000: Memory Usage (3540852K) : Executing rule poly2_label_ACUTE
+2026-12-02 14:26:36 +0000: Memory Usage (3540852K) : Executing rule mdiode_OFFGRID
+2026-12-02 14:26:36 +0000: Memory Usage (3540852K) : Executing rule mdiode_ACUTE
+2026-12-02 14:26:37 +0000: Memory Usage (3540852K) : Executing deck geom_dbu from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/geom.rb
+2026-12-02 14:26:37 +0000: Memory Usage (3540852K) : Executing rule DBU
+2026-12-02 14:26:37 +0000: Memory Usage (3540852K) : Executing deck geom_m1m2 from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/geom.rb
+2026-12-02 14:26:37 +0000: Memory Usage (3540852K) : OFFGRID-ANGLES section (geom_m1m2)
+2026-12-02 14:26:37 +0000: Memory Usage (3540852K) : Executing rule contact_OFFGRID
+2026-12-02 14:26:52 +0000: Memory Usage (3541492K) : Executing rule contact_ACUTE
+2026-12-02 14:26:55 +0000: Memory Usage (3541492K) : Executing rule metal1_OFFGRID
+2026-12-02 14:27:03 +0000: Memory Usage (3541492K) : Executing rule metal1_ACUTE
+2026-12-02 14:27:04 +0000: Memory Usage (3541492K) : Executing rule metal1_slot_OFFGRID
+2026-12-02 14:27:04 +0000: Memory Usage (3541492K) : Executing rule metal1_slot_ACUTE
+2026-12-02 14:27:05 +0000: Memory Usage (3541492K) : Executing rule metal1_blk_OFFGRID
+2026-12-02 14:27:06 +0000: Memory Usage (3541492K) : Executing rule metal1_blk_ACUTE
+2026-12-02 14:27:07 +0000: Memory Usage (3541492K) : Executing rule metal1_label_OFFGRID
+2026-12-02 14:27:08 +0000: Memory Usage (3541492K) : Executing rule metal1_label_ACUTE
+2026-12-02 14:27:09 +0000: Memory Usage (3541492K) : Executing rule metal1_res_OFFGRID
+2026-12-02 14:27:09 +0000: Memory Usage (3541492K) : Executing rule metal1_res_ACUTE
+2026-12-02 14:27:10 +0000: Memory Usage (3541492K) : Executing rule via1_OFFGRID
+2026-12-02 14:27:11 +0000: Memory Usage (3541492K) : Executing rule via1_ACUTE
+2026-12-02 14:27:13 +0000: Memory Usage (3541492K) : Executing rule metal2_OFFGRID
+2026-12-02 14:27:17 +0000: Memory Usage (3541492K) : Executing rule metal2_ACUTE
+2026-12-02 14:27:19 +0000: Memory Usage (3541492K) : Executing rule metal2_label_OFFGRID
+2026-12-02 14:27:19 +0000: Memory Usage (3541492K) : Executing rule metal2_label_ACUTE
+2026-12-02 14:27:20 +0000: Memory Usage (3541492K) : Executing rule metal2_slot_OFFGRID
+2026-12-02 14:27:20 +0000: Memory Usage (3541492K) : Executing rule metal2_slot_ACUTE
+2026-12-02 14:27:21 +0000: Memory Usage (3541492K) : Executing rule metal2_blk_OFFGRID
+2026-12-02 14:27:22 +0000: Memory Usage (3541492K) : Executing rule metal2_blk_ACUTE
+2026-12-02 14:27:23 +0000: Memory Usage (3541492K) : Executing rule metal2_res_OFFGRID
+2026-12-02 14:27:24 +0000: Memory Usage (3541492K) : Executing rule metal2_res_ACUTE
+2026-12-02 14:27:24 +0000: Memory Usage (3541492K) : Executing deck geom_m3 from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/geom.rb
+2026-12-02 14:27:24 +0000: Memory Usage (3541492K) : OFFGRID-ANGLES section (geom_m3)
+2026-12-02 14:27:24 +0000: Memory Usage (3541492K) : Executing rule via2_OFFGRID
+2026-12-02 14:27:25 +0000: Memory Usage (3541492K) : Executing rule via2_ACUTE
+2026-12-02 14:27:27 +0000: Memory Usage (3541492K) : Executing rule metal3_OFFGRID
+2026-12-02 14:27:30 +0000: Memory Usage (3541492K) : Executing rule metal3_ACUTE
+2026-12-02 14:27:31 +0000: Memory Usage (3541492K) : Executing rule metal3_dummy_OFFGRID
+2026-12-02 14:29:08 +0000: Memory Usage (3541492K) : Executing rule metal3_dummy_ACUTE
+2026-12-02 14:29:10 +0000: Memory Usage (3541492K) : Executing rule metal3_label_OFFGRID
+2026-12-02 14:29:10 +0000: Memory Usage (3541492K) : Executing rule metal3_label_ACUTE
+2026-12-02 14:29:11 +0000: Memory Usage (3541492K) : Executing rule metal3_blk_OFFGRID
+2026-12-02 14:29:12 +0000: Memory Usage (3541492K) : Executing rule metal3_blk_ACUTE
+2026-12-02 14:29:13 +0000: Memory Usage (3541492K) : Executing rule metal3_res_OFFGRID
+2026-12-02 14:29:14 +0000: Memory Usage (3541492K) : Executing rule metal3_res_ACUTE
+2026-12-02 14:29:15 +0000: Memory Usage (3541492K) : Executing deck geom_m4 from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/geom.rb
+2026-12-02 14:29:15 +0000: Memory Usage (3541492K) : OFFGRID-ANGLES section (geom_m4)
+2026-12-02 14:29:15 +0000: Memory Usage (3541492K) : Executing rule via3_OFFGRID
+2026-12-02 14:29:15 +0000: Memory Usage (3541492K) : Executing rule via3_ACUTE
+2026-12-02 14:29:18 +0000: Memory Usage (3542900K) : Executing rule metal4_OFFGRID
+2026-12-02 14:29:21 +0000: Memory Usage (3542900K) : Executing rule metal4_ACUTE
+2026-12-02 14:29:22 +0000: Memory Usage (3542900K) : Executing rule metal4_dummy_OFFGRID
+2026-12-02 14:30:42 +0000: Memory Usage (3542900K) : Executing rule metal4_dummy_ACUTE
+2026-12-02 14:30:43 +0000: Memory Usage (3542900K) : Executing rule metal4_label_OFFGRID
+2026-12-02 14:30:44 +0000: Memory Usage (3542900K) : Executing rule metal4_label_ACUTE
+2026-12-02 14:30:45 +0000: Memory Usage (3542900K) : Executing rule metal4_blk_OFFGRID
+2026-12-02 14:30:45 +0000: Memory Usage (3542900K) : Executing rule metal4_blk_ACUTE
+2026-12-02 14:30:46 +0000: Memory Usage (3542900K) : Executing rule metal4_res_OFFGRID
+2026-12-02 14:30:46 +0000: Memory Usage (3542900K) : Executing rule metal4_res_ACUTE
+2026-12-02 14:30:46 +0000: Memory Usage (3542900K) : Executing deck geom_m5 from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/geom.rb
+2026-12-02 14:30:46 +0000: Memory Usage (3542900K) : OFFGRID-ANGLES section (geom_m5)
+2026-12-02 14:30:46 +0000: Memory Usage (3542900K) : Executing rule via4_OFFGRID
+2026-12-02 14:30:47 +0000: Memory Usage (3542900K) : Executing rule via4_ACUTE
+2026-12-02 14:30:51 +0000: Memory Usage (3545332K) : Executing rule metal5_OFFGRID
+2026-12-02 14:30:54 +0000: Memory Usage (3545332K) : Executing rule metal5_ACUTE
+2026-12-02 14:30:55 +0000: Memory Usage (3545332K) : Executing rule metal5_dummy_OFFGRID
+2026-12-02 14:30:59 +0000: Memory Usage (3545332K) : Executing rule metal5_dummy_ACUTE
+2026-12-02 14:30:59 +0000: Memory Usage (3545332K) : Executing rule metal5_label_OFFGRID
+2026-12-02 14:31:00 +0000: Memory Usage (3545332K) : Executing rule metal5_label_ACUTE
+2026-12-02 14:31:01 +0000: Memory Usage (3545332K) : Executing rule metal5_blk_OFFGRID
+2026-12-02 14:31:01 +0000: Memory Usage (3545332K) : Executing rule metal5_blk_ACUTE
+2026-12-02 14:31:02 +0000: Memory Usage (3545332K) : Executing rule metal5_res_OFFGRID
+2026-12-02 14:31:03 +0000: Memory Usage (3545332K) : Executing rule metal5_res_ACUTE
+2026-12-02 14:31:04 +0000: Memory Usage (3545332K) : Executing deck geom_metaltop from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/geom.rb
+2026-12-02 14:31:04 +0000: Memory Usage (3545332K) : Executing deck geom_topmarkers from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/geom.rb
+2026-12-02 14:31:04 +0000: Memory Usage (3545332K) : OFFGRID-ANGLES section (geom_topmarkers)
+2026-12-02 14:31:04 +0000: Memory Usage (3545332K) : Executing rule pad_OFFGRID
+2026-12-02 14:31:05 +0000: Memory Usage (3545332K) : Executing rule pad_ACUTE
+2026-12-02 14:31:06 +0000: Memory Usage (3545332K) : Executing rule ubmpperi_OFFGRID
+2026-12-02 14:31:06 +0000: Memory Usage (3545332K) : Executing rule ubmpperi_ACUTE
+2026-12-02 14:31:07 +0000: Memory Usage (3545332K) : Executing rule ubmparray_OFFGRID
+2026-12-02 14:31:07 +0000: Memory Usage (3545332K) : Executing rule ubmparray_ACUTE
+2026-12-02 14:31:08 +0000: Memory Usage (3545332K) : Executing rule ubmeplate_OFFGRID
+2026-12-02 14:31:08 +0000: Memory Usage (3545332K) : Executing rule ubmeplate_ACUTE
+2026-12-02 14:31:09 +0000: Memory Usage (3545332K) : Executing rule pr_bndry_OFFGRID
+2026-12-02 14:31:12 +0000: Memory Usage (3545332K) : Executing rule pr_bndry_ACUTE
+2026-12-02 14:31:13 +0000: Memory Usage (3545332K) : Executing rule border_OFFGRID
+2026-12-02 14:31:13 +0000: Memory Usage (3545332K) : Executing rule border_ACUTE
+2026-12-02 14:31:14 +0000: Memory Usage (3545332K) : Executing deck CO.10_no_contact_on_poly_gate from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/contact.rb
+2026-12-02 14:31:14 +0000: Memory Usage (3545332K) : Executing rule CO.10
+2026-12-02 14:31:14 +0000: Memory Usage (3545332K) : Executing deck CO.11_no_contact_on_field_oxide from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/contact.rb
+2026-12-02 14:31:14 +0000: Memory Usage (3545332K) : Executing rule CO.11
+2026-12-02 14:31:21 +0000: Memory Usage (3545420K) : Executing deck CO.1_min_max_contact_size from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/contact.rb
+2026-12-02 14:31:21 +0000: Memory Usage (3545420K) : Executing rule CO.1
+2026-12-02 14:31:23 +0000: Memory Usage (3545420K) : Executing deck CO.2a_min_contact_spacing from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/contact.rb
+2026-12-02 14:31:23 +0000: Memory Usage (3545420K) : Executing rule CO.2a
+2026-12-02 14:31:26 +0000: Memory Usage (3545420K) : Executing deck CO.2b_contact_array_spacing from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/contact.rb
+2026-12-02 14:31:26 +0000: Memory Usage (3545420K) : Executing rule CO.2b
+2026-12-02 14:31:44 +0000: Memory Usage (3545416K) : Executing deck CO.3_poly2_overlap from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/contact.rb
+2026-12-02 14:31:44 +0000: Memory Usage (3545416K) : Executing rule CO.3
+make: *** [Makefile:246: drc-final] Terminated

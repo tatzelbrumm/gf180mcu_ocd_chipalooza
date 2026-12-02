@@ -1,0 +1,95 @@
+== extract-sch START 11:02:25 cmd: make extract-sch
+cd xschem && ./run_extract_chipalooza_frame.sh
+Using run time directory XSCHEM_SHAREDIR = /foss/tools/xschem/share/xschem
+Sourcing /foss/tools/xschem/share/xschem/xschemrc init file
+Sourcing ./xschemrc init file
+pdk installation: using /var/tmp/run7/pdk_overlay
+180MCU_MODELS: /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/ngspice
+Adding path to Avalon semiconductor library symbols
+XSCHEM_LIBRARY_PATH is :/foss/tools/xschem/share/xschem/xschem_library/devices:/foss/tools/xschem/share/xschem/xschem_library:/var/tmp/run7/gf180mcu_ocd_chipalooza/xschem:/root/.xschem/xschem_library:/var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/xschem/tests:/var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/xschem:/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem:/foss/pdks/ciel/gf180mcu/versions/e7a6777d157a9d94c7ac757457b9e4309e9e9000/gf180mcuD/libs.ref/gf180mcu_as_sc_mcu7t3v3/xschem
+Adding path to Avalon semiconductor library symbols
+XSCHEM_LIBRARY_PATH is :/foss/tools/xschem/share/xschem/xschem_library/devices:/foss/tools/xschem/share/xschem/xschem_library:/var/tmp/run7/gf180mcu_ocd_chipalooza/xschem:/root/.xschem/xschem_library:/var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/xschem/tests:/var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/xschem:/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem:/foss/pdks/ciel/gf180mcu/versions/e7a6777d157a9d94c7ac757457b9e4309e9e9000/gf180mcuD/libs.ref/gf180mcu_as_sc_mcu7t3v3/xschem:/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem
+Adding path to Avalon semiconductor library symbols
+XSCHEM_LIBRARY_PATH is :/foss/tools/xschem/share/xschem/xschem_library/devices:/foss/tools/xschem/share/xschem/xschem_library:/var/tmp/run7/gf180mcu_ocd_chipalooza/xschem:/root/.xschem/xschem_library:/var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/xschem/tests:/var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/xschem:/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem:/foss/pdks/ciel/gf180mcu/versions/e7a6777d157a9d94c7ac757457b9e4309e9e9000/gf180mcuD/libs.ref/gf180mcu_as_sc_mcu7t3v3/xschem:/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem:/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__por/xschem
+setup_tcp_bespice: success : listening to TCP port: 2022
+Error: Symbol /var/tmp/run7/gf180mcu_ocd_chipalooza/xschem/chipalooza_frame.sym: Unmatched subcircuit schematic pin direction: s16_an_0_outp
+    iopin <--> in
+Error: Symbol /var/tmp/run7/gf180mcu_ocd_chipalooza/xschem/chipalooza_frame.sym: Unmatched subcircuit schematic pin direction: s16_an_0_outn
+    iopin <--> in
+Error: Symbol /var/tmp/run7/gf180mcu_ocd_chipalooza/xschem/chipalooza_frame.sym: Unmatched subcircuit schematic pin direction: s16_an_0_vcm
+    iopin <--> out
+Error: Symbol /var/tmp/run7/gf180mcu_ocd_chipalooza/xschem/chipalooza_frame.sym: Unmatched subcircuit schematic pin direction: s16_an_0_vref
+    iopin <--> out
+Error: Symbol /var/tmp/run7/gf180mcu_ocd_chipalooza/xschem/chipalooza_frame.sym: Unmatched subcircuit schematic pin direction: s16_an_0_en_3v3
+    iopin <--> out
+Error: Symbol /var/tmp/run7/gf180mcu_ocd_chipalooza/xschem/chipalooza_frame.sym: Unmatched subcircuit schematic pin direction: s16_an_0_en_3v3_b
+    iopin <--> out
+Error: Symbol /var/tmp/run7/gf180mcu_ocd_chipalooza/xschem/chipalooza_frame.sym: Unmatched subcircuit schematic pin direction: s16_an_1_vinp
+    iopin <--> out
+Error: Symbol /var/tmp/run7/gf180mcu_ocd_chipalooza/xschem/chipalooza_frame.sym: Unmatched subcircuit schematic pin direction: s16_an_1_vinn
+    iopin <--> out
+Error: Symbol /var/tmp/run7/gf180mcu_ocd_chipalooza/xschem/chipalooza_frame.sym: Unmatched subcircuit schematic pin direction: s16_an_1_vref
+    iopin <--> out
+Error: Symbol /var/tmp/run7/gf180mcu_ocd_chipalooza/xschem/chipalooza_frame.sym: Unmatched subcircuit schematic pin direction: s16_an_1_en_3v3
+    iopin <--> out
+Error: Symbol /var/tmp/run7/gf180mcu_ocd_chipalooza/xschem/chipalooza_frame.sym: Unmatched subcircuit schematic pin direction: s16_an_1_en_3v3_b
+    iopin <--> out
+-----------/var/tmp/run7/gf180mcu_ocd_chipalooza/xschem/chipalooza_frame.sch
+Warning: shorted output node: voltgen_vout
+Warning: shorted output node: gpio_in[0]
+Warning: shorted output node: gpio_in[1]
+Warning: shorted output node: gpio_in[2]
+Warning: shorted output node: gpio_in[3]
+Warning: shorted output node: gpio_in[4]
+Warning: shorted output node: gpio_in[5]
+Warning: shorted output node: gpio_in[6]
+Warning: shorted output node: gpio_in[7]
+Warning: shorted output node: gpio_in[8]
+Warning: shorted output node: gpio_in[9]
+Warning: open net: #net240
+Warning: shorted output node: gpio_in[10]
+Warning: shorted output node: gpio_in[11]
+-----------/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/gf180mcu_ocd_ip__biasgen.sch
+-----------/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/gf180mcu_ocd_ip__bandgap.sch
+-----------/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/analog_pswitch_small.sch
+-----------/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/analog_switch_small.sch
+-----------/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/analog_switch_med.sch
+-----------/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/power_stage3v3.sch
+-----------/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/power_stage.sch
+-----------/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__por/xschem/gf180mcu_ocd_ip__por.sch
+-----------/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/gf180mcu_ocd_ip__voltgen.sch
+-----------/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/gf180mcu_ocd_ip__classab_buffer.sch
+-----------/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_generator_fe.sch
+Warning: shorted output node: pcasc
+-----------/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_generator_be0p.sch
+-----------/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_nstack.sch
+-----------/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_pstack.sch
+-----------/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_generator_ben1um.sch
+Warning: open net: dummy_ibias
+-----------/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_generator_ben250nm.sch
+Warning: open net: dummy_bias
+-----------/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bandgap_unbuffered.sch
+Warning: shorted output node: dvss
+-----------/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/sw_lvl_shift.sch
+-----------/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/gate_drive_med.sch
+-----------/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/gate_drive_3v3.sch
+-----------/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__analog_switches/xschem/gate_drive_large.sch
+-----------/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__por/xschem/por_amp.sch
+-----------/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__por/xschem/por_3v3_schmitt_inv.sch
+-----------/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/xgate.sch
+-----------/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/hv_inv_1.sch
+-----------/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/level_shift_5v.sch
+-----------/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/n_amp_large.sch
+-----------/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/se_folded_cascode_p_5v.sch
+-----------/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/se_folded_cascode_np_ab.sch
+-----------/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_nset.sch
+-----------/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_pset.sch
+-----------/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_amp_large.sch
+-----------/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bias_pset2.sch
+-----------/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bg_res.sch
+-----------/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/bg_trim.sch
+-----------/var/tmp/run7/gf180mcu_ocd_chipalooza/dependencies/gf180mcu_ocd_ip__biasgen/xschem/se_folded_cascode_p.sch
+-----------/var/tmp/run7/gf180mcu_ocd_chipalooza/xschem/chipalooza_frame.sch
+
+Done!
+== extract-sch: END 11:02:26 rc=0 seconds=1

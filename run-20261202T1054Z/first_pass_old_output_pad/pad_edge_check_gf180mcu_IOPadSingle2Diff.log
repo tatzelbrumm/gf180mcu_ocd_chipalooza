@@ -1,0 +1,5 @@
+core-edge pins: [('vref', -2.96), ('en_3v3_b', 75.69), ('outn', 76.35000000000001), ('outp', 77.01), ('en_3v3', 78.33), ('vcm', 79.65), ('iref', 80.97)]
+cell gf180mcu_IOPadSingle2Diff bbox (-40.16,0;115.16,350) core-edge Metal2 [(-3.15, -2.77), (75.5, 75.88), (76.16, 76.54), (76.82, 77.2), (78.14, 78.52), (79.46, 79.84), (80.78, 81.16)]
+EDGE_WARN side W layer 36/0 absent at the wide edge (as in gf180mcu_padframe_fill10_rails): PDK [(246.0, 253.0), (318.0, 325.0)]
+EDGE_WARN side E layer 36/0 absent at the wide edge (as in gf180mcu_padframe_fill10_rails): PDK [(246.0, 253.0), (318.0, 325.0)]
+EDGE_SUMMARY gf180mcu_IOPadSingle2Diff ok

@@ -1,0 +1,16 @@
+== gds-final START 11:00:18 cmd: make gds-final
+cd magic && ../scripts/run_gen_filled_final_gds.sh
+Generating fill for gf180mcu_ocd_chipalooza
+Reading layout…
+Starting COMP fill…
+Starting Poly2 fill…
+Starting Metal fill…
+Done!
+md5sum:
+ba76ac8c3be14cb3c662524f370fd80c  gf180mcu_ocd_chipalooza_final.gds
+sha1sum:
+f36fced7067175529ca70e9a3a76ca930fdabc93  gf180mcu_ocd_chipalooza_final.gds
+sha256sum:
+45639aa65043810aa6acf564144607ec9a95998e4a63a0bc1d8b81512b025e18  gf180mcu_ocd_chipalooza_final.gds
+Done!
+== gds-final: END 11:02:15 rc=0 seconds=117
