@@ -11,4 +11,5 @@ No new scripts or make targets; without `absorb=` the generated files are byte-i
 | `README` | modified | section "Wide custom pads" | `git checkout tatzelfork/wide-custom-pads-cm -- README` |
 | `custom_pads/README.md` | modified | section "Wide custom pads" | `git checkout tatzelfork/wide-custom-pads-cm -- custom_pads/README.md` |
 | `custom_pads/tools/pad_edge_check.py` | modified | optional `--absorb <lo>,<hi>`: checks a wide pad cell over its abutment box (x -10*lo .. 75+10*hi); without it unchanged | `git checkout tatzelfork/wide-custom-pads-cm -- custom_pads/tools/pad_edge_check.py` |
+| `custom_pads/tools/pad_abutment_check_custom.tcl` | modified | accepts a wide pad's abutment box (-10*lo, 0, 75+10*hi, 350), whole fill10 stripes; prints `WIDE <cell> absorbs lo + hi fill10` | `git checkout tatzelfork/wide-custom-pads-cm -- custom_pads/tools/pad_abutment_check_custom.tcl` |
 | `doc/WIDE_CUSTOM_PADS.md` | new | short description, not used by make | `git checkout tatzelfork/wide-custom-pads-cm -- doc/WIDE_CUSTOM_PADS.md` |
