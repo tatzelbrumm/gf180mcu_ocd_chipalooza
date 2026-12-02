@@ -80,8 +80,8 @@ module gf180mcu_padframe (
     // (analog core pin = pad pin)
     // (analog core pin = pad pin)
     // (analog core pin = pad pin)
-    // (analog core pin = pad pin)
-    // (analog core pin = pad pin)
+    INPUT_OUTPUT_LIST
+    INPUT_OUTPUT_LIST
     // (analog core pin = pad pin)
     // (analog core pin = pad pin)
     // (analog core pin = pad pin)
@@ -1021,26 +1021,26 @@ module gf180mcu_padframe (
 	// (core signal name = pad name)
     );
 
-    gf180mcu_ocd_io__asig_5p0 pad_s16_an_0 (
+    gf180mcu_IOPadSingle2Diff pad_s16_an_0 (
 	`ifdef USE_POWER_PINS
 	    .iovdd(vdd5v0),
 	    .iovss(vss5v0),
 	    .vdd(vdd3v3),
 	    .vss(vss3v3),
 	`endif	/* USE_POWER_PINS */
-	.ASIG5V(s16_an[0])
-	// (core signal name = pad name)
+	.PAD(s15_an_1),
+	PAD_16_0_SIGNALS
     );
 
-    gf180mcu_ocd_io__asig_5p0 pad_s16_an_1 (
+    gf180mcu_IOPadDiff2Single pad_s16_an_1 (
 	`ifdef USE_POWER_PINS
 	    .iovdd(vdd5v0),
 	    .iovss(vss5v0),
 	    .vdd(vdd3v3),
 	    .vss(vss3v3),
 	`endif	/* USE_POWER_PINS */
-	.ASIG5V(s16_an[1])
-	// (core signal name = pad name)
+	.PAD(s16_an_0),
+	PAD_16_1_SIGNALS
     );
 
     gf180mcu_ocd_io__vss pad_vss3v3_5 (

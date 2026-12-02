@@ -72,8 +72,8 @@ module chipalooza_frame_wrapper (
 	// (analog core pin = pad pin)
 	// (analog core pin = pad pin)
 	// (analog core pin = pad pin)
-	// (analog core pin = pad pin)
-	// (analog core pin = pad pin)
+	INPUT_OUTPUT_LIST
+	INPUT_OUTPUT_LIST
 	// (analog core pin = pad pin)
 	// (analog core pin = pad pin)
 	// (analog core pin = pad pin)
