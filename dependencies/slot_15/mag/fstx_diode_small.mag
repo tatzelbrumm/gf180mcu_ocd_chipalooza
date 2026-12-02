@@ -1,0 +1,66 @@
+magic
+tech gf180mcuD
+magscale 1 10
+timestamp 1795211201
+<< nwell >>
+rect -60 372 352 1080
+<< psubdiff >>
+rect -36 23 328 36
+rect -36 -23 -23 23
+rect 23 -23 74 23
+rect 120 -23 172 23
+rect 218 -23 269 23
+rect 315 -23 328 23
+rect -36 -36 328 -23
+<< nsubdiff >>
+rect -36 997 328 1010
+rect -36 951 -23 997
+rect 23 951 74 997
+rect 120 951 172 997
+rect 218 951 269 997
+rect 315 951 328 997
+rect -36 938 328 951
+<< psubdiffcont >>
+rect -23 -23 23 23
+rect 74 -23 120 23
+rect 172 -23 218 23
+rect 269 -23 315 23
+<< nsubdiffcont >>
+rect -23 951 23 997
+rect 74 951 120 997
+rect 172 951 218 997
+rect 269 951 315 997
+<< ndiode >>
+rect 28 273 264 286
+rect 28 133 41 273
+rect 251 133 264 273
+rect 28 120 264 133
+<< ndiodec >>
+rect 41 133 251 273
+<< metal1 >>
+rect -36 997 328 1036
+rect -36 951 -23 997
+rect 23 951 74 997
+rect 120 951 172 997
+rect 218 951 269 997
+rect 315 951 328 997
+rect -36 916 328 951
+rect 38 273 254 284
+rect 38 133 41 273
+rect 251 133 254 273
+rect 38 122 254 133
+rect -36 23 328 62
+rect -36 -23 -23 23
+rect 23 -23 74 23
+rect 120 -23 172 23
+rect 218 -23 269 23
+rect 315 -23 328 23
+rect -36 -58 328 -23
+<< labels >>
+flabel metal1 s -36 -58 328 62 0 FreeSans 400 0 0 0 GND
+port 1 nsew
+flabel metal1 s 38 122 254 284 0 FreeSans 400 0 0 0 d
+port 2 nsew
+<< properties >>
+string FIXED_BBOX 0 0 292 974
+<< end >>

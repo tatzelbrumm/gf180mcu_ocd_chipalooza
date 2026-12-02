@@ -1,0 +1,129 @@
+{
+ "files": {
+  "final/gds/slot_16.gds": {
+   "how": "byte copy",
+   "made_from": {
+    "blocks": [],
+    "slot_src": {
+     "blob_at_commit": "a17433f89b6fdc7314229e005e98f4ad4aaf14e6",
+     "commit": "0033b252f692557745f122a4a7292470979a73c6",
+     "path": "final/gds/slot_16.gds",
+     "repo": "https://github.com/tatzelbrumm/gf180_cm_slot16",
+     "sha256": "fd2faa82e1756649dea371d83730ab52364ce8569015558f4a7af319d3bbc334",
+     "uncommitted_changes": false
+    }
+   },
+   "sha256": "fd2faa82e1756649dea371d83730ab52364ce8569015558f4a7af319d3bbc334"
+  },
+  "pads/gf180_cm_io__asig_in_w4_4/gf180_cm_io__asig_in_w4_4.gds.gz": {
+   "how": "gzip -9, mtime 0, no name",
+   "made_from": {
+    "blob_at_commit": "764f05952cb0f29c2e06027e4afa4554f3902a5b",
+    "commit": "0f02b542f821fa4fe0d71afaa7bf383c053563b4",
+    "path": "macros/gf180_cm_io/harness/gf180_cm_io/gds/gf180_cm_io__asig_in_w4_4.gds",
+    "repo": "https://github.com/tatzelbrumm/gf180_cm_ip__single2diff2single",
+    "sha256": "a7c2fed776adcb793edf50839e46843656a2d03bc108e193c774c9629338628a",
+    "uncommitted_changes": false
+   },
+   "sha256": "8a9ed0b1fd9937fee3270c2a7e1a3fb86705c1aa086a254cd3f312b5fc5b00ba"
+  },
+  "pads/gf180_cm_io__asig_in_w4_4/gf180_cm_io__asig_in_w4_4.lef": {
+   "how": "byte copy",
+   "made_from": {
+    "blob_at_commit": "e645df85559d1172f526bf653608c5b679f840e2",
+    "commit": "0f02b542f821fa4fe0d71afaa7bf383c053563b4",
+    "path": "macros/gf180_cm_io/harness/gf180_cm_io/lef/gf180_cm_io__asig_in_w4_4.lef",
+    "repo": "https://github.com/tatzelbrumm/gf180_cm_ip__single2diff2single",
+    "sha256": "937c4992d309f664484744c432bbc2291ecbf254c27e953cbea6afeb93d808cb",
+    "uncommitted_changes": false
+   },
+   "sha256": "937c4992d309f664484744c432bbc2291ecbf254c27e953cbea6afeb93d808cb"
+  },
+  "pads/gf180_cm_io__asig_in_w4_4/gf180_cm_io__asig_in_w4_4.spice": {
+   "how": "header comment lines + .subckt gf180_cm_io__asig_in_w4_4 block",
+   "made_from": {
+    "blob_at_commit": "9092b9382b34a1dcbd0046b43fb2c0b74d00b054",
+    "commit": "0f02b542f821fa4fe0d71afaa7bf383c053563b4",
+    "path": "macros/gf180_cm_io/harness/gf180_cm_io/spice/gf180_cm_io.spice",
+    "repo": "https://github.com/tatzelbrumm/gf180_cm_ip__single2diff2single",
+    "sha256": "ad32fc2ad944e3355a38cb657aca8a2dd99579feeb88da3cf258b89284fd6410",
+    "uncommitted_changes": false
+   },
+   "sha256": "5b8fd29bcc0e0b37fe91e4a155a21b37d2c066f6e91f5847407e25dadb5be598"
+  },
+  "pads/gf180_cm_io__asig_out_w4_4/gf180_cm_io__asig_out_w4_4.gds.gz": {
+   "how": "gzip -9, mtime 0, no name",
+   "made_from": {
+    "blob_at_commit": "8ff3896946740887b18c367a77f98c53b462c03b",
+    "commit": "0f02b542f821fa4fe0d71afaa7bf383c053563b4",
+    "path": "macros/gf180_cm_io/harness/gf180_cm_io/gds/gf180_cm_io__asig_out_w4_4.gds",
+    "repo": "https://github.com/tatzelbrumm/gf180_cm_ip__single2diff2single",
+    "sha256": "254464ac1758a716d8ed89ba5d248fa25e4dcaef508467c6a3d5a7851fd2c815",
+    "uncommitted_changes": false
+   },
+   "sha256": "0ca96fb423e7d679443cb82b2d80ec3ca67d83ca8b7a9639bcee553d271797b9"
+  },
+  "pads/gf180_cm_io__asig_out_w4_4/gf180_cm_io__asig_out_w4_4.lef": {
+   "how": "byte copy",
+   "made_from": {
+    "blob_at_commit": "6b406f08de4420e33c5e16aa5e7426a72fdbfaea",
+    "commit": "0f02b542f821fa4fe0d71afaa7bf383c053563b4",
+    "path": "macros/gf180_cm_io/harness/gf180_cm_io/lef/gf180_cm_io__asig_out_w4_4.lef",
+    "repo": "https://github.com/tatzelbrumm/gf180_cm_ip__single2diff2single",
+    "sha256": "cb610e88484683b37c8f5c7d9a73d3385a20712e18ee1fdc5e23777919cbb522",
+    "uncommitted_changes": false
+   },
+   "sha256": "cb610e88484683b37c8f5c7d9a73d3385a20712e18ee1fdc5e23777919cbb522"
+  },
+  "pads/gf180_cm_io__asig_out_w4_4/gf180_cm_io__asig_out_w4_4.spice": {
+   "how": "header comment lines + .subckt gf180_cm_io__asig_out_w4_4 block",
+   "made_from": {
+    "blob_at_commit": "9092b9382b34a1dcbd0046b43fb2c0b74d00b054",
+    "commit": "0f02b542f821fa4fe0d71afaa7bf383c053563b4",
+    "path": "macros/gf180_cm_io/harness/gf180_cm_io/spice/gf180_cm_io.spice",
+    "repo": "https://github.com/tatzelbrumm/gf180_cm_ip__single2diff2single",
+    "sha256": "ad32fc2ad944e3355a38cb657aca8a2dd99579feeb88da3cf258b89284fd6410",
+    "uncommitted_changes": false
+   },
+   "sha256": "e7a1e1b3c70569fa1d60fd05206f57033f5033a5a1254151352aab1488172496"
+  },
+  "pads/pads.txt": {
+   "how": "port order of the verilog modules, checked against .spice and .lef",
+   "made_from": {
+    "blob_at_commit": "696d0a34103714c2a9b3bc0e75209b37ba847a21",
+    "commit": "0f02b542f821fa4fe0d71afaa7bf383c053563b4",
+    "path": "macros/gf180_cm_io/harness/gf180_cm_io/verilog/gf180_cm_io.v",
+    "repo": "https://github.com/tatzelbrumm/gf180_cm_ip__single2diff2single",
+    "sha256": "a2f888fc67491bf6a2f8d25f04da73eeba23fecad98d5033996a4e1d82148f40",
+    "uncommitted_changes": false
+   },
+   "sha256": "10698ee1b84e51c63432e40e3f87a3630f11d247bdf709457725b7a5eee0b413"
+  }
+ },
+ "inputs": {
+  "blocks": {
+   "blob_at_commit": "624afd6645490f97cf3c08c0d23a847b406e7927",
+   "commit": "0f02b542f821fa4fe0d71afaa7bf383c053563b4",
+   "file": "handoff/slot_blocks.json",
+   "path": "handoff/slot_blocks.json",
+   "repo": "https://github.com/tatzelbrumm/gf180_cm_ip__single2diff2single",
+   "sha256": "1bb18af0dd8d5eae6d6ba9a75e46872253292e95cc363401eb7b58047d049bd2",
+   "uncommitted_changes": false
+  }
+ },
+ "pad_pin_checks": "ok: core pins of spice = verilog = lef order",
+ "slot_checks": {
+  "lines": [
+   "CHECK top        PASS  top cells ['slot_16'], bbox (0,0;1274.27,412.71)",
+   "CHECK pins       PASS  63 labels in slot_16, 63 in source, missing [], extra []",
+   "CHECK art        PASS  papst_text at 232,187.7: XOR 0, texts same; aloisius_art at 70,103.2: XOR 0, texts same",
+   "CHECK source     PASS  slot without the 0 block instance(s) [] vs source: XOR 0",
+   "CHECK inside     PASS  no blocks",
+   "CHECK papst_m45  PASS  no blocks",
+   "CHECK papst_m3   PASS  no blocks",
+   "CHECK aloisius   PASS  no blocks",
+   "CHECK upper      PASS  no blocks"
+  ],
+  "ok": true
+ }
+}
