@@ -1,6 +1,6 @@
 # Run 7 steps (the exit code is NOT the verdict; see RUN7_RESULTS.md)
 
-State at publication stage 'stage1-gds-lvs', 2026-12-02T12:13Z. Not run: pre-fill drc, sim, synth-hk, synth-ctrl, setup-custom.
+RUN ABORTED (wide-pad flow abandoned by the owner, 2026-12-02). State at publication stage 'stage2-aborted', 2026-12-02T14:32Z. Not run: pre-fill drc, sim, synth-hk, synth-ctrl, setup-custom.
 
 | step | rc | seconds |
 |---|---|---|
@@ -26,4 +26,4 @@ State at publication stage 'stage1-gds-lvs', 2026-12-02T12:13Z. Not run: pre-fil
 | lvs-frame | 0 | 7 |
 | extract-padframe | 0 | 879 |
 | lvs-padframe | 0 | 14 |
-| drc-final | 0 | 283 |
+| drc-final | ABORTED 14:31 UTC after 2 h 19 min (wide-pad flow abandoned by the owner; logs/drc_aborted_wide_pad_flow_abandoned/) | |
