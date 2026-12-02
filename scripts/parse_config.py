@@ -29,6 +29,161 @@ import os
 import sys
 import re
 
+#-----------------------------------------------------------------
+# Optional last field of an s<N>_an[k] line:  "absorb=<lo>,<hi>" (or
+# "absorb=<n>").  The pad takes <lo> and <hi> whole fill10 cells from the
+# spacer runs on its low-x and high-x side.  A 75 um pad gets rails-only
+# fill10 there (gf180mcu_padframe_fill10_rails, made from the PDK fill10);
+# a 75+10*(lo+hi) um pad brings its own rails and the fill10 are left out.
+# Refused:  overlap between pads, runs holding brk5, other pad widths.
+# Without absorb= the generated files are unchanged.
+#-----------------------------------------------------------------
+
+absorbrex = re.compile(r'^absorb=([0-9]+)(?:,([0-9]+))?$')
+placerex = re.compile(r'^place_pad_(bottom|right|top|left)[ \t]+pad_s([0-9]+)_an_([0-9]+)[ \t]')
+spacerex = re.compile(r'^place_spacers_(bottom|right|top|left)[ \t]+([0-9]+)(?:[ \t]+([0-9s]+))?[ \t]*$')
+
+# fill10 cells per spacer run (gen_padframe_template.tcl, place_spacers_*)
+fill10_per_run = {'bottom': 12, 'top': 12, 'right': 9, 'left': 9}
+
+def parse_absorb(field):
+    if field is None or field == '':
+        return (0, 0)
+    amatch = re.match(absorbrex, field)
+    if not amatch:
+        raise ValueError('bad field "' + field + '" (expected absorb=<lo>,<hi> or absorb=<n>)')
+    lo = int(amatch.group(1))
+    return (lo, int(amatch.group(2)) if amatch.group(2) is not None else lo)
+
+def custom_pad_box(cellname):
+    # Abutment box (um) of a custom pad from FIXED_BBOX of its .mag, or None
+    magfile = os.path.join(project_path, 'magic', 'custom_io', cellname + '.mag')
+    if not os.path.isfile(magfile):
+        return None
+    with open(magfile, 'r') as ifile:
+        text = ifile.read()
+    bmatch = re.search(r'^string FIXED_BBOX (-?[0-9]+) (-?[0-9]+) (-?[0-9]+) (-?[0-9]+)', text, re.M)
+    smatch = re.search(r'^magscale ([0-9]+) ([0-9]+)', text, re.M)
+    if not bmatch:
+        return None
+    a, b = (int(smatch.group(1)), int(smatch.group(2))) if smatch else (1, 1)
+    return tuple(round(int(v) * 0.05 * a / b, 3) for v in bmatch.groups())
+
+def spacer_lines(side, idx, extra, take_before, take_after, own_before=0, own_after=0):
+    # The place_pad_<side> lines that place_spacers_<side> would run, with
+    # the first take_before and the last take_after fill10 widths of the run
+    # given to the wide pads beside it as rails-only stripes.
+    lines = []
+    def put(name, cell):
+        lines.append('place_pad_' + side + ' spacer_' + idx + name + '\t' + cell)
+    # own_before / own_after:  fill10 widths taken by a wide pad cell that
+    # brings its own rails (nothing is placed there)
+    for k in range(take_before):
+        put('_wa' + str(k), 'gf180mcu_padframe_fill10_rails')
+    for i in range(fill10_per_run[side] - take_before - take_after - own_before - own_after):
+        put(chr(i + 97), 'gf180mcu_ocd_io__fill10')
+    i = fill10_per_run[side] - take_before - take_after - own_before - own_after
+    if side in ('bottom', 'top'):
+        put(chr(i + 97), 'gf180mcu_ocd_io__fill5')
+        put(chr(i + 98), 'gf180mcu_ocd_io__fill1')
+        put(chr(i + 99), 'gf180mcu_ocd_io__fill1')
+        for j in range(15, 15 + int(extra or 0)):
+            put(chr(j + 97), 'gf180mcu_ocd_io__fill1')
+    else:
+        if extra == 's':
+            put(chr(i + 97), 'gf180mcu_ocd_io__brk5')
+            extra = 0
+        else:
+            put(chr(i + 97), 'gf180mcu_ocd_io__fill5')
+        for j in range(11, 11 + int(extra or 0)):
+            put(chr(j + 97), 'gf180mcu_ocd_io__fill1')
+    for k in range(take_after):
+        put('_wb' + str(k), 'gf180mcu_padframe_fill10_rails')
+    return lines
+
+# Tcl for gen_padframe.tcl:  make gf180mcu_padframe_fill10_rails.mag in magic/
+# from the PDK's fill10, keeping only Metal3, Via3, Metal4, Via4, Metal5.
+rails_tcl = r'''# Rails-only fill10 for wide custom pads (absorb= in config.txt)
+load gf180mcu_ocd_io__fill10 -silent
+select top cell
+expand
+flatten gf180mcu_padframe_fill10_rails
+load gf180mcu_padframe_fill10_rails -silent
+select top cell
+box values -1 -1 11 351
+erase *,-m3,-via3,-m4,-via4,-m5
+foreach t {m1 m2 via1 via2} {catch {erase $t}}
+erase labels
+property FIXED_BBOX "0 0 10 350"
+save gf180mcu_padframe_fill10_rails
+set fh [open gf180mcu_padframe_fill10_rails.mag r]; set text [read $fh]; close $fh
+set out {}; set keep 1
+foreach line [split $text "\n"] {
+    if {[regexp {^<< (.*) >>$} $line -> layer]} {
+	set keep [expr {[lsearch -exact {checkpaint metal3 via3 metal4 via4 metal5 properties end} $layer] >= 0}]
+    }
+    if {$keep || [regexp {^(magic|tech|magscale|timestamp)} $line]} {lappend out $line}
+}
+set fh [open gf180mcu_padframe_fill10_rails.mag w]; puts -nonewline $fh [join $out "\n"]; close $fh
+load gf180mcu_padframe_fill10_rails -silent
+'''
+
+def absorb_fillers(tcl_lines, padlist):
+    # Returns (new lines of gen_padframe.tcl, number of errors);  unchanged
+    # if no pad absorbs anything.
+    takers = {}         # spacer line index -> {'before': [(pad, n)], 'after': [(pad, n)]}
+    for k, line in enumerate(tcl_lines):
+        pmatch = re.match(placerex, line)
+        if not pmatch or (pmatch.group(2), pmatch.group(3)) not in padlist:
+            continue
+        side = pmatch.group(1)
+        lo, hi = padlist[pmatch.group(2), pmatch.group(3)][2]
+        # Pad-local low x faces the previous run on the bottom and right
+        # sides (rotation 0 resp. 270) and the next run on the top and left
+        # sides (rotation 180 resp. 90).
+        prev_n, next_n = (lo, hi) if side in ('bottom', 'right') else (hi, lo)
+        name = 's' + pmatch.group(2) + '_an[' + pmatch.group(3) + ']'
+        own = padlist[pmatch.group(2), pmatch.group(3)][3]   # wide cell with its own rails
+        for n, rng, where in ((prev_n, range(k - 1, -1, -1), 'after'), (next_n, range(k + 1, len(tcl_lines)), 'before')):
+            if n == 0:
+                continue
+            j = next(j for j in rng if re.match(spacerex, tcl_lines[j]))
+            takers.setdefault(j, {'before': [], 'after': []})[where].append((name, n, own))
+    if not takers:
+        return tcl_lines, 0
+    need_rails = any(not t[2] for v in takers.values() for t in v['before'] + v['after'])
+    errors = 0
+    out = []
+    for k, line in enumerate(tcl_lines):
+        if line.startswith('load gf180mcu_padframe') and need_rails:
+            out += rails_tcl.splitlines() + ['']
+        if k not in takers:
+            out.append(line)
+            continue
+        smatch = re.match(spacerex, line)
+        side, idx, extra = smatch.group(1), smatch.group(2), smatch.group(3)
+        tb = sum(n for _, n, o in takers[k]['before'] if not o)
+        ta = sum(n for _, n, o in takers[k]['after'] if not o)
+        ob = sum(n for _, n, o in takers[k]['before'] if o)
+        oa = sum(n for _, n, o in takers[k]['after'] if o)
+        who = ' and '.join(p + ' (' + str(n) + ')' for p, n, o in takers[k]['before'] + takers[k]['after'])
+        if extra == 's':
+            print('Error:  spacer run ' + idx + ' (' + side + ') holds the ring break brk5;  it separates supply '
+                  + 'domains and must not be absorbed:  ' + who)
+            errors += 1
+            out.append(line)
+        elif tb + ta + ob + oa > fill10_per_run[side]:
+            print('Error:  spacer run ' + idx + ' (' + side + ') has ' + str(fill10_per_run[side])
+                  + ' fill10, but ' + who + ' take ' + str(tb + ta + ob + oa) + ' (the pads would overlap)')
+            errors += 1
+            out.append(line)
+        else:
+            out.append('# ' + line.strip() + '\t(' + str(tb + ta + ob + oa) + ' fill10 widths taken by ' + who + ')')
+            out += spacer_lines(side, idx, extra, tb, ta, ob, oa)
+    return out, errors
+
+wide_pad_errors = 0
+
 # All files can be found relative to the location of this script.
 
 script_file = os.path.realpath(__file__)
@@ -71,7 +226,7 @@ if os.path.exists(wrapper_out_file):
     print('        Remove it or rename it before running this script.')
     sys.exit(1)
 
-idxrex = re.compile(r'^s([0-9]+)_an\[([0-9]+)\]:[ \t]+([^ \t]+)[ \t]+([^ \t]+)$')
+idxrex = re.compile(r'^s([0-9]+)_an\[([0-9]+)\]:[ \t]+([^ \t]+)[ \t]+([^ \t]+)(?:[ \t]+([^ \t]+))?[ \t]*$')
 
 # Create a dictionary of pad types and signal names, indexed by tuple of slot
 # and pin number
@@ -86,7 +241,29 @@ with open(config_file, 'r') as ifile:
             pin_index = imatch.group(2)
             pad_type = imatch.group(3)
             signal_name = imatch.group(4)
-            padlist[slot_index, pin_index] = [pad_type, signal_name]
+            try:
+                absorb = parse_absorb(imatch.group(5))
+            except ValueError as err:
+                print('Error:  s' + slot_index + '_an[' + pin_index + ']: ' + str(err))
+                wide_pad_errors += 1
+                absorb = (0, 0)
+            padlist[slot_index, pin_index] = [pad_type, signal_name, absorb, False]
+
+for (slot, pin), rec in sorted(padlist.items()):
+    if rec[2] == (0, 0):
+        continue
+    lo, hi = rec[2]
+    box = custom_pad_box(rec[0])
+    name = 's' + slot + '_an[' + pin + '] absorb=' + str(lo) + ',' + str(hi)
+    if box is None:
+        print('Warning:  ' + name + ':  no .mag of ' + rec[0] + ' found, its width is not checked;  taken as a 75 um '
+              + 'cell (rails-only fill10 in the absorbed room)')
+    elif box[1] != 0.0 or box[3] != 350.0 or round(box[2] - box[0], 3) not in (75.0, 75.0 + 10 * (lo + hi)):
+        print('Error:  ' + name + ':  ' + rec[0] + ' has the abutment box ' + str(box) + ';  its width must be 75 um '
+              + '(circuits extend into the absorbed room) or ' + str(75 + 10 * (lo + hi)) + ' um (own rails)')
+        wide_pad_errors += 1
+    elif round(box[2] - box[0], 3) != 75.0:
+        rec[3] = True
 
 #-----------------------------------------------------------------
 # Prepare the chipalooza_frame_wrapper.v netlist
@@ -453,11 +630,18 @@ with open(tcl_in_file, 'r') as ifile:
         else:
             tcl_lines.append(line)
 
+tcl_lines, errors = absorb_fillers(tcl_lines, padlist)
+wide_pad_errors += errors
+
 with open(tcl_out_file, 'w') as ofile:
     for line in tcl_lines:
         print(line, file=ofile)
 
 print('Done with generating layout Tcl script')
+
+if wide_pad_errors > 0:
+    print('Error:  ' + str(wide_pad_errors) + ' wide pad error(s) (absorb=);  the generated files are not usable.')
+    sys.exit(1)
 
 print('Done with generating all files')
 
