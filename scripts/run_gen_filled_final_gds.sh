@@ -37,7 +37,7 @@ sha1sum gf180mcu_ocd_chipalooza_final.gds
 echo "sha256sum:"
 sha256sum gf180mcu_ocd_chipalooza_final.gds
 
-gzip -n --best gf180mcu_ocd_chipalooza_final.gds
+gzip -f -n --best gf180mcu_ocd_chipalooza_final.gds
 
 echo "Done!"
 exit 0
