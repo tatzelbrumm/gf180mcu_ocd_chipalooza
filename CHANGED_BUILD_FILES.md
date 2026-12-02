@@ -3,7 +3,7 @@
 Fork `tatzelbrumm/gf180mcu_ocd_chipalooza`. One line per file; `.mag` / `.gds` / `.lef` / `.spice` / custom pad cells are not listed.
 Inspect a file: `git diff <before-commit> <branch> -- <file>`. Take a file: `git checkout <branch> -- <file>`.
 
-## A. Branch `wide-custom-pads` against Tim's `main` `fd1c3ba` (generic, for Tim)
+## Branch `wide-custom-pads` against Tim's `main` `fd1c3ba` (generic, for Tim)
 
 | file | status | before (blob at `fd1c3ba`) | after (blob at `wide-custom-pads`) | changed by |
 |---|---|---|---|---|
