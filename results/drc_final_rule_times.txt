@@ -1,0 +1,1 @@
+seconds  rule (time until the next rule started; from drc-final.log of run 7)
