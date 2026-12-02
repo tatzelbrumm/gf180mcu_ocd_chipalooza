@@ -1,0 +1,7 @@
+== config START 12:02:09 cmd: make config
+./scripts/parse_config.py
+Done with generating project wrapper verilog netlist
+Done with generating padframe verilog netlist
+Done with generating layout Tcl script
+Done with generating all files
+== config: END 12:02:09 rc=0 seconds=0
