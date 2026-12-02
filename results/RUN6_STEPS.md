@@ -1,6 +1,6 @@
 # Run 6 steps (the exit code is NOT the verdict; see RUN6_RESULTS.md)
 
-State at publication stage 'stage1-gds', 2026-12-02T00:06Z. Not run: pre-fill drc, sim, synth-hk, synth-ctrl, setup-custom.
+State at publication stage 'stage2-lvs', 2026-12-02T00:29Z. Not run: pre-fill drc, sim, synth-hk, synth-ctrl, setup-custom.
 
 | step | rc | seconds |
 |---|---|---|
@@ -18,12 +18,12 @@ State at publication stage 'stage1-gds', 2026-12-02T00:06Z. Not run: pre-fill dr
 | gds-prefill | 0 | 244 |
 | gds-final | 0 | 95 |
 | extract-sch-top | 0 | 0 |
-| extract-top | running | |
-| lvs-top | not started | |
+| extract-top | 0 | 1497 |
+| lvs-top | 0 | 32 |
 | extract-sch | 0 | 0 |
 | lvs-verilog | 2 | 3 |
 | extract-frame | 0 | 80 |
 | lvs-frame | 0 | 6 |
-| extract-padframe | running | |
-| lvs-padframe | not started | |
+| extract-padframe | 0 | 762 |
+| lvs-padframe | 0 | 18 |
 | drc-final | running | |
