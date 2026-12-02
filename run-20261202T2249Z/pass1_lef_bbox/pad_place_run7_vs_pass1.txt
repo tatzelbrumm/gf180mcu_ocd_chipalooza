@@ -1,0 +1,6 @@
+== run7/gf180mcu_ocd_chipalooza/gds/gf180mcu_ocd_chipalooza_final.gds.gz
+gf180mcu_IOPadSingle2Diff: placed bbox (26,1972.84;376,2128.16) in gf180mcu_padframe; overlapping instances: []
+gf180mcu_IOPadDiff2Single: placed bbox (26,1802.84;376,1958.16) in gf180mcu_padframe; overlapping instances: []
+== run8/pass1_lef_bbox_clone/gds/gf180mcu_ocd_chipalooza_final.gds.gz
+gf180mcu_IOPadSingle2Diff: placed bbox (26,2012.84;376,2168.16) in gf180mcu_padframe; overlapping instances: ['gf180mcu_ocd_io__fill10']
+gf180mcu_IOPadDiff2Single: placed bbox (26,1842.84;376,1998.16) in gf180mcu_padframe; overlapping instances: ['gf180mcu_ocd_io__fill10', 'gf180mcu_ocd_io__fill5']

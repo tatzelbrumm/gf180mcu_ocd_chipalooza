@@ -1,0 +1,7 @@
+final top gf180mcu_ocd_chipalooza cells 1577
+final slot_16 cell slot_16 XOR vs package: 0
+final slot_16 placements ['r0 *1 375.76,1755.65']
+final gf180mcu_IOPadDiff2Single cell gf180mcu_IOPadDiff2Single XOR vs package: {}
+final gf180mcu_IOPadSingle2Diff cell gf180mcu_IOPadSingle2Diff XOR vs package: {}
+final fill (datatype 4) inside papst_text box: 0
+final fill (datatype 4) inside aloisius_art box: 0

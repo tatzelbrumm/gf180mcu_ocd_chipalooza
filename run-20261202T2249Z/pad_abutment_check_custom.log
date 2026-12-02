@@ -1,0 +1,177 @@
+
+Magic 8.3 revision 706 - Compiled on Tue Dec  1 17:33:43 UTC 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology gf180mcuD ...
+10 Magic internal units = 1 Lambda
+Input style import: scaleFactor=10, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    obsactive mvobsactive filldiff fillpoly m1hole obsm1 fillm1 obsv1 m2hole obsm2 fillm2 obsv2 m3hole obsm3 fillm3 m4hole obsm4 fillm4 m5hole obsm5 fillm5 glass fillblock lvstext obscomment 
+Scaled tech values by 10 / 1 to match internal grid scaling
+Loading gf180mcuD Device Generator Menu ...
+Loading "/var/tmp/run8/checks/pad_abutment_check_custom.tcl" from command line.
+Cell gf180mcu_ocd_io__asig_5p0 read from path /var/tmp/run7/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+ABUT gf180mcu_ocd_io__asig_5p0: 0 0 75 350
+Cell gf180mcu_ocd_io__bi_24t read from path /var/tmp/run7/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+ABUT gf180mcu_ocd_io__bi_24t: 0 0 75 350
+Cell gf180mcu_ocd_io__bi_a read from path /var/tmp/run7/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+ABUT gf180mcu_ocd_io__bi_a: 0 0 75 350
+Cell gf180mcu_ocd_io__bi_t read from path /var/tmp/run7/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+ABUT gf180mcu_ocd_io__bi_t: 0 0 75 350
+Cell gf180mcu_ocd_io__brk2 read from path /var/tmp/run7/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+ABUT gf180mcu_ocd_io__brk2: 0 0 2 350
+Cell gf180mcu_ocd_io__brk5 read from path /var/tmp/run7/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+ABUT gf180mcu_ocd_io__brk5: 0 0 5 350
+Cell gf180mcu_ocd_io__cor read from path /var/tmp/run7/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+ABUT gf180mcu_ocd_io__cor: 0 0 355 355
+Cell gf180mcu_ocd_io__dvdd read from path /var/tmp/run7/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+ABUT gf180mcu_ocd_io__dvdd: 0 0 75 350
+Cell gf180mcu_ocd_io__dvss read from path /var/tmp/run7/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+ABUT gf180mcu_ocd_io__dvss: 0 0 75 350
+Cell gf180mcu_ocd_io__fill1 read from path /var/tmp/run7/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+ABUT gf180mcu_ocd_io__fill1: 0 0 1 350
+Cell gf180mcu_ocd_io__fill10 read from path /var/tmp/run7/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+gf180mcu_ocd_io__fill10: 10000 rects
+ABUT gf180mcu_ocd_io__fill10: 0 0 10 350
+Cell gf180mcu_ocd_io__fill5 read from path /var/tmp/run7/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+gf180mcu_ocd_io__fill5: 10000 rects
+ABUT gf180mcu_ocd_io__fill5: 0 0 5 350
+Cell gf180mcu_ocd_io__fillnc read from path /var/tmp/run7/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+ABUT gf180mcu_ocd_io__fillnc: 0 0 0.1 350
+Cell gf180mcu_ocd_io__in_c read from path /var/tmp/run7/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+ABUT gf180mcu_ocd_io__in_c: 0 0 75 350
+Cell gf180mcu_ocd_io__in_s read from path /var/tmp/run7/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+ABUT gf180mcu_ocd_io__in_s: 0 0 75 350
+Cell gf180mcu_ocd_io__vdd read from path /var/tmp/run7/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+ABUT gf180mcu_ocd_io__vdd: 0 0 75 350
+Cell gf180mcu_ocd_io__vss read from path /var/tmp/run7/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+ABUT gf180mcu_ocd_io__vss: 0 0 75 350
+Cell gf180mcu_IOPadDiff2Single read from path magic/custom_io
+gf180mcu_IOPadDiff2Single: 10000 rects
+gf180mcu_IOPadDiff2Single: 20000 rects
+gf180mcu_IOPadDiff2Single: 30000 rects
+gf180mcu_IOPadDiff2Single: 40000 rects
+gf180mcu_IOPadDiff2Single: 50000 rects
+gf180mcu_IOPadDiff2Single: 60000 rects
+gf180mcu_IOPadDiff2Single: 70000 rects
+gf180mcu_IOPadDiff2Single: 80000 rects
+gf180mcu_IOPadDiff2Single: 90000 rects
+gf180mcu_IOPadDiff2Single: 100000 rects
+gf180mcu_IOPadDiff2Single: 110000 rects
+gf180mcu_IOPadDiff2Single: 120000 rects
+gf180mcu_IOPadDiff2Single: 130000 rects
+gf180mcu_IOPadDiff2Single: 140000 rects
+gf180mcu_IOPadDiff2Single: 150000 rects
+gf180mcu_IOPadDiff2Single: 160000 rects
+gf180mcu_IOPadDiff2Single: 170000 rects
+gf180mcu_IOPadDiff2Single: 180000 rects
+gf180mcu_IOPadDiff2Single: 190000 rects
+gf180mcu_IOPadDiff2Single: 200000 rects
+gf180mcu_IOPadDiff2Single: 210000 rects
+gf180mcu_IOPadDiff2Single: 220000 rects
+gf180mcu_IOPadDiff2Single: 230000 rects
+gf180mcu_IOPadDiff2Single: 240000 rects
+gf180mcu_IOPadDiff2Single: 250000 rects
+gf180mcu_IOPadDiff2Single: 260000 rects
+gf180mcu_IOPadDiff2Single: 270000 rects
+gf180mcu_IOPadDiff2Single: 280000 rects
+gf180mcu_IOPadDiff2Single: 290000 rects
+gf180mcu_IOPadDiff2Single: 300000 rects
+gf180mcu_IOPadDiff2Single: 310000 rects
+gf180mcu_IOPadDiff2Single: 320000 rects
+gf180mcu_IOPadDiff2Single: 330000 rects
+gf180mcu_IOPadDiff2Single: 340000 rects
+gf180mcu_IOPadDiff2Single: 350000 rects
+gf180mcu_IOPadDiff2Single: 360000 rects
+gf180mcu_IOPadDiff2Single: 370000 rects
+gf180mcu_IOPadDiff2Single: 380000 rects
+gf180mcu_IOPadDiff2Single: 390000 rects
+gf180mcu_IOPadDiff2Single: 400000 rects
+gf180mcu_IOPadDiff2Single: 410000 rects
+gf180mcu_IOPadDiff2Single: 420000 rects
+gf180mcu_IOPadDiff2Single: 430000 rects
+gf180mcu_IOPadDiff2Single: 440000 rects
+gf180mcu_IOPadDiff2Single: 450000 rects
+gf180mcu_IOPadDiff2Single: 460000 rects
+gf180mcu_IOPadDiff2Single: 470000 rects
+gf180mcu_IOPadDiff2Single: 480000 rects
+gf180mcu_IOPadDiff2Single: 490000 rects
+gf180mcu_IOPadDiff2Single: 500000 rects
+gf180mcu_IOPadDiff2Single: 510000 rects
+gf180mcu_IOPadDiff2Single: 520000 rects
+gf180mcu_IOPadDiff2Single: 530000 rects
+gf180mcu_IOPadDiff2Single: 540000 rects
+"gf180mcu_IOPadDiff2Single" has a zero timestamp; it should be written out
+    to establish a correct timestamp.
+ABUT gf180mcu_IOPadDiff2Single: 0 0 155 350
+Cell gf180mcu_IOPadSingle2Diff read from path magic/custom_io
+gf180mcu_IOPadSingle2Diff: 10000 rects
+gf180mcu_IOPadSingle2Diff: 20000 rects
+gf180mcu_IOPadSingle2Diff: 30000 rects
+gf180mcu_IOPadSingle2Diff: 40000 rects
+gf180mcu_IOPadSingle2Diff: 50000 rects
+gf180mcu_IOPadSingle2Diff: 60000 rects
+gf180mcu_IOPadSingle2Diff: 70000 rects
+gf180mcu_IOPadSingle2Diff: 80000 rects
+gf180mcu_IOPadSingle2Diff: 90000 rects
+gf180mcu_IOPadSingle2Diff: 100000 rects
+gf180mcu_IOPadSingle2Diff: 110000 rects
+gf180mcu_IOPadSingle2Diff: 120000 rects
+gf180mcu_IOPadSingle2Diff: 130000 rects
+gf180mcu_IOPadSingle2Diff: 140000 rects
+gf180mcu_IOPadSingle2Diff: 150000 rects
+gf180mcu_IOPadSingle2Diff: 160000 rects
+gf180mcu_IOPadSingle2Diff: 170000 rects
+gf180mcu_IOPadSingle2Diff: 180000 rects
+gf180mcu_IOPadSingle2Diff: 190000 rects
+gf180mcu_IOPadSingle2Diff: 200000 rects
+gf180mcu_IOPadSingle2Diff: 210000 rects
+gf180mcu_IOPadSingle2Diff: 220000 rects
+gf180mcu_IOPadSingle2Diff: 230000 rects
+gf180mcu_IOPadSingle2Diff: 240000 rects
+gf180mcu_IOPadSingle2Diff: 250000 rects
+gf180mcu_IOPadSingle2Diff: 260000 rects
+gf180mcu_IOPadSingle2Diff: 270000 rects
+gf180mcu_IOPadSingle2Diff: 280000 rects
+gf180mcu_IOPadSingle2Diff: 290000 rects
+gf180mcu_IOPadSingle2Diff: 300000 rects
+gf180mcu_IOPadSingle2Diff: 310000 rects
+gf180mcu_IOPadSingle2Diff: 320000 rects
+gf180mcu_IOPadSingle2Diff: 330000 rects
+gf180mcu_IOPadSingle2Diff: 340000 rects
+gf180mcu_IOPadSingle2Diff: 350000 rects
+gf180mcu_IOPadSingle2Diff: 360000 rects
+gf180mcu_IOPadSingle2Diff: 370000 rects
+gf180mcu_IOPadSingle2Diff: 380000 rects
+gf180mcu_IOPadSingle2Diff: 390000 rects
+gf180mcu_IOPadSingle2Diff: 400000 rects
+gf180mcu_IOPadSingle2Diff: 410000 rects
+gf180mcu_IOPadSingle2Diff: 420000 rects
+gf180mcu_IOPadSingle2Diff: 430000 rects
+gf180mcu_IOPadSingle2Diff: 440000 rects
+gf180mcu_IOPadSingle2Diff: 450000 rects
+gf180mcu_IOPadSingle2Diff: 460000 rects
+gf180mcu_IOPadSingle2Diff: 470000 rects
+gf180mcu_IOPadSingle2Diff: 480000 rects
+gf180mcu_IOPadSingle2Diff: 490000 rects
+gf180mcu_IOPadSingle2Diff: 500000 rects
+gf180mcu_IOPadSingle2Diff: 510000 rects
+gf180mcu_IOPadSingle2Diff: 520000 rects
+gf180mcu_IOPadSingle2Diff: 530000 rects
+"gf180mcu_IOPadSingle2Diff" has a zero timestamp; it should be written out
+    to establish a correct timestamp.
+ABUT gf180mcu_IOPadSingle2Diff: 0 0 155 350
+PORTS gf180mcu_ocd_io__asig_5p0: {ASIG5V 1 signal bidirectional} {DVDD 2 power bidirectional} {DVSS 3 ground bidirectional} {VDD 4 power bidirectional} {VSS 5 ground bidirectional}
+PORTS gf180mcu_IOPadDiff2Single: 
+WIDE gf180mcu_IOPadDiff2Single absorbs 4 + 4 fill10
+CUSTOM_BAD gf180mcu_IOPadDiff2Single no port DVDD; no port DVSS; no port VDD; no port VSS; no port pad
+PORTS gf180mcu_IOPadSingle2Diff: 
+WIDE gf180mcu_IOPadSingle2Diff absorbs 4 + 4 fill10
+CUSTOM_BAD gf180mcu_IOPadSingle2Diff no port DVDD; no port DVSS; no port VDD; no port VSS; no port pad
+ABUT_SUMMARY pads 19 empty 0  custom 2 custom_bad 2

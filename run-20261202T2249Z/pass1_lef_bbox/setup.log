@@ -1,0 +1,5 @@
+== setup START 22:49:31 cmd: make setup
+./scripts/setup.sh
+make: ./scripts/setup.sh: No such file or directory
+make: *** [Makefile:68: setup] Error 127
+== setup: END 22:49:31 rc=2 seconds=0
