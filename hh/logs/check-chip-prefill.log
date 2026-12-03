@@ -1,0 +1,7 @@
+prefill top gf180mcu_ocd_chipalooza cells 1025
+prefill slot_16 cell slot_16 XOR vs package: 0
+prefill slot_16 placements ['r0 *1 375.76,1755.65']
+prefill gf180_cm_io__asig_in cell gf180_cm_io__asig_in XOR vs package: {}
+prefill gf180_cm_io__asig_out cell gf180_cm_io__asig_out XOR vs package: {}
+prefill fill (datatype 4) inside papst_text box: 0
+prefill fill (datatype 4) inside aloisius_art box: 0

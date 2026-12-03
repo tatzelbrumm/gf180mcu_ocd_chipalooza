@@ -1,0 +1,4 @@
+== clean-config START 17:39:11 cmd: make clean-config
+./scripts/run_clean.sh
+Done!
+== clean-config END 17:39:11 rc=0 seconds=0

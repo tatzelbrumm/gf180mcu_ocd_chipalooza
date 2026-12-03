@@ -1,0 +1,10 @@
+== projects START 17:42:24 cmd: make projects SLOTS=16
+./scripts/get_projects.sh 16
+slot_16: cloning file:///var/tmp/hh/pkgrepo
+Cloning into '/var/tmp/hh/harness/dependencies/slot_16'...
+fatal: transport 'file' not allowed
+fatal: clone of 'file:///var/tmp/hh/pkgrepo' into submodule path '/var/tmp/hh/harness/dependencies/slot_16' failed
+
+1 slot(s) had problems (see above).
+make: *** [Makefile:119: projects] Error 1
+== projects END 17:42:24 rc=2 seconds=0

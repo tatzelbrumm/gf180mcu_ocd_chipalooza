@@ -1,0 +1,24 @@
+diff --git a/config.txt b/config.txt
+index cfe29e8..50d5979 100644
+--- a/config.txt
++++ b/config.txt
+@@ -98,7 +98,7 @@ s12_source:	-
+ s13_source:	https://github.com/GTIceLab/GF180_Chipalooza
+ s14_source:	https://github.com/tdextrous/gf180mcu_tjd_ip__rofncppll
+ s15_source:	https://gitea.osmocom.org/no2/gf180mcu_no2_chipalooza_3__usb_tests
+-s16_source:	https://github.com/tatzelbrumm/gf180_cm_ip__single2diff2single
++s16_source:	file:///var/tmp/hh_s2d2/pkgrepo
+ s17_source:	https://github.com/bhagwat-rahul/gf180mcud_rahulbhagwat_ip_ldo
+ s18_source:	https://github.com/Vaticori/chipalooza3-ldo-gf180
+ 
+@@ -179,8 +179,8 @@ s14_an[0]:	gf180mcu_ocd_io__asig_5p0		s14_an_0
+ s14_an[1]:	gf180mcu_ocd_io__asig_5p0		s14_an_1
+ s15_an[0]:	gf180mcu_ocd_io__asig_5p0		s15_an_0
+ s15_an[1]:	gf180mcu_ocd_io__asig_5p0		s15_an_1
+-s16_an[0]:	gf180_cm_io__asig_in		s16_an_0	absorb=4,4
+-s16_an[1]:	gf180_cm_io__asig_out		s16_an_1	absorb=4,4
++s16_an[0]:	gf180mcu_IOPadSingle2Diff	s16_an_0	absorb=4,4
++s16_an[1]:	gf180_cm_io__asig_out_w4_4	s16_an_1	absorb=4,4
+ s17_an[0]:	gf180mcu_ocd_io__asig_5p0		s17_an_0
+ s17_an[1]:	gf180mcu_ocd_io__asig_5p0		s17_an_1
+ s18_an[0]:	gf180mcu_ocd_io__asig_5p0		s18_an_0

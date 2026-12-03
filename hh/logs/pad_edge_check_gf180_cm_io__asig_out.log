@@ -1,0 +1,5 @@
+core-edge pins: [('vinp', 20.19), ('vinn', 25.19), ('vref', 30.19), ('iref', 35.19), ('en_3v3', 40.19), ('en_3v3_b', 45.19)]
+cell gf180_cm_io__asig_out bbox (-0.16,0;75.16,350) core-edge Metal2 [(20.0, 20.38), (25.0, 25.38), (30.0, 30.38), (35.0, 35.38), (40.0, 40.38), (45.0, 45.38)]
+EDGE_WARN side W layer 36/0 shifted but overlapping: [(245.76, 252.76), (317.76, 324.76)] vs PDK [(246.0, 253.0), (318.0, 325.0)]
+EDGE_WARN side E layer 36/0 shifted but overlapping: [(245.76, 252.76), (317.76, 324.76)] vs PDK [(246.0, 253.0), (318.0, 325.0)]
+EDGE_SUMMARY gf180_cm_io__asig_out ok

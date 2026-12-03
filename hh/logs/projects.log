@@ -1,0 +1,10 @@
+== projects START 17:42:58 cmd: make projects SLOTS=16
+./scripts/get_projects.sh 16
+slot_16: cloning file:///var/tmp/hh/pkgrepo
+Cloning into '/var/tmp/hh/harness/dependencies/slot_16'...
+    at ec58da08f7f3, recorded in config.txt
+
+1 slot(s) changed.  Review and commit:
+    git status
+    git commit config.txt .gitmodules dependencies
+== projects END 17:42:58 rc=0 seconds=0

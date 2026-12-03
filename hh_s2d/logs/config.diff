@@ -1,0 +1,8 @@
+101c101
+< s16_source:	https://github.com/tatzelbrumm/gf180_cm_ip__single2diff2single
+---
+> s16_source:	file:///var/tmp/hh_s2d/pkgrepo
+182c182
+< s16_an[0]:	gf180_cm_io__asig_in_w4_4	s16_an_0	absorb=4,4
+---
+> s16_an[0]:	gf180mcu_IOPadSingle2Diff	s16_an_0	absorb=4,4

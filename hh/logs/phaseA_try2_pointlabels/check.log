@@ -1,0 +1,30 @@
+== check START 17:39:11 cmd: make check
+NOT BUILT
+   validate/lvs/comp.out
+        build with:  make lvs   (in validate/lvs)
+
+STALE  (a source is newer than the derived view)
+   netlist/schematic/chipalooza_frame.spice
+        older than xschem/slot18_wrapper.sym  by 0 min
+        older than xschem/slot17_wrapper.sym  by 0 min
+        older than xschem/slot16_wrapper.sym  by 0 min
+        older than xschem/slot15_wrapper.sym  by 0 min
+        older than xschem/slot14_wrapper.sym  by 0 min
+        older than xschem/slot13_wrapper.sym  by 0 min
+        older than xschem/slot12_wrapper.sym  by 0 min
+        older than xschem/slot11_wrapper.sym  by 0 min
+        older than xschem/slot10_wrapper.sym  by 0 min
+        older than xschem/slot9_wrapper.sym  by 0 min
+        older than xschem/slot8_wrapper.sym  by 0 min
+        older than xschem/slot7_wrapper.sym  by 0 min
+        older than xschem/slot6_wrapper.sym  by 0 min
+        older than xschem/slot5_wrapper.sym  by 0 min
+        older than xschem/slot4_wrapper.sym  by 0 min
+        older than xschem/slot3_wrapper.sym  by 0 min
+        older than xschem/slot2_wrapper.sym  by 0 min
+        older than xschem/slot1_wrapper.sym  by 0 min
+        rebuild with:  xschem/run_extract_chipalooza_frame.sh
+
+1 stale, 1 not built, 46 checked
+make: *** [Makefile:61: check] Error 1
+== check END 17:39:11 rc=2 seconds=0
