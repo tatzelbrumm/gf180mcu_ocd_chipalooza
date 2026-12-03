@@ -1,0 +1,159 @@
+== setup-custom START 12:08:20 cmd: make setup-custom
+./scripts/setup_custom.sh
+Custom pads named in config.txt:
+    gf180mcu_IOPadSingle2Diff  (slot 16)
+    gf180mcu_IOPadDiff2Single  (slot 16)
+
+gf180mcu_IOPadSingle2Diff:
+    GDS:    dependencies/slot_16/pads/gf180mcu_IOPadSingle2Diff/gf180mcu_IOPadSingle2Diff.gds.gz
+    LEF:    dependencies/slot_16/pads/gf180mcu_IOPadSingle2Diff/gf180mcu_IOPadSingle2Diff.lef
+    SPICE:  dependencies/slot_16/pads/gf180mcu_IOPadSingle2Diff/gf180mcu_IOPadSingle2Diff.spice
+gf180mcu_IOPadDiff2Single:
+    GDS:    dependencies/slot_16/pads/gf180mcu_IOPadDiff2Single/gf180mcu_IOPadDiff2Single.gds.gz
+    LEF:    (none)
+    SPICE:  dependencies/slot_16/pads/gf180mcu_IOPadDiff2Single/gf180mcu_IOPadDiff2Single.spice
+
+
+Magic 8.3 revision 706 - Compiled on Tue Dec  1 17:33:43 UTC 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology gf180mcuD ...
+10 Magic internal units = 1 Lambda
+Input style import: scaleFactor=10, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    obsactive mvobsactive filldiff fillpoly m1hole obsm1 fillm1 obsv1 m2hole obsm2 fillm2 obsv2 m3hole obsm3 fillm3 m4hole obsm4 fillm4 m5hole obsm5 fillm5 glass fillblock lvstext obscomment 
+Scaled tech values by 10 / 1 to match internal grid scaling
+Loading gf180mcuD Device Generator Menu ...
+Using technology "gf180mcuD", version 1.0.588-128-ge7a6777
+Warning: Calma reading is not undoable!  I hope that's OK.
+Library written using GDS-II Release 6.0
+Library name: LIB
+Reading "pmos_6p0_esd_40".
+Reading "3LM_METAL_RAIL".
+Reading "GR_NMOS_4T".
+Reading "nmos_4T_metal_stack".
+Reading "comp018green_out_drv_nleg_4T".
+Reading "PMOS_4T_metal_stack".
+Reading "comp018green_out_drv_pleg_4T_X".
+Reading "comp018green_out_drv_pleg_4T_Y".
+Reading "4LM_METAL_RAIL".
+Reading "comp018green_out_paddrv_4T_NMOS_GROUP".
+Reading "comp018green_out_paddrv_4T_PMOS_GROUP".
+Reading "5LM_METAL_RAIL".
+Reading "Bondpad_5LM".
+Reading "comp018green_esd_cdm".
+Reading "comp018green_out_paddrv_16T".
+Reading "5LM_METAL_RAIL_PAD_60".
+Reading "gf180_cm_io__asig_in_base_cdmr".
+Reading "gf180_cm_io__asig_in_cdmr".
+Reading "gf180mcu_IOPadSingle2Diff".
+Reading LEF data from file /var/tmp/run10/gf180mcu_ocd_chipalooza/dependencies/slot_16/pads/gf180mcu_IOPadSingle2Diff/gf180mcu_IOPadSingle2Diff.lef.
+This action cannot be undone.
+LEF read: Processed 404 lines.
+Annotating port orders from /var/tmp/run10/gf180mcu_ocd_chipalooza/dependencies/slot_16/pads/gf180mcu_IOPadSingle2Diff/gf180mcu_IOPadSingle2Diff.spice
+Annotating cell gf180_cm_io__asig_in_cdmr
+Couldn't find label PAD
+Couldn't find label ana
+Couldn't find label ng0
+Couldn't find label ng1
+Couldn't find label ng2
+Couldn't find label ng3
+Couldn't find label ng4
+Couldn't find label ng5
+Couldn't find label ng6
+Couldn't find label ng7
+Couldn't find label pg0
+Couldn't find label pg1
+Couldn't find label pg2
+Couldn't find label pg3
+Couldn't find label pg4
+Couldn't find label pg5
+Couldn't find label pg6
+Couldn't find label pg7
+Couldn't find label DVDD
+Couldn't find label DVSS
+Couldn't find label VDD
+Couldn't find label VSS
+Cell rtie_pair in netlist has not been loaded.
+Cell pmos_unit_array4_g53 in netlist has not been loaded.
+Cell deg_r4_ab in netlist has not been loaded.
+Annotating cell gf180mcu_IOPadSingle2Diff
+Cell gf180mcu_IOPadSingle2Diff port order was modified.
+
+Magic 8.3 revision 706 - Compiled on Tue Dec  1 17:33:43 UTC 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology gf180mcuD ...
+10 Magic internal units = 1 Lambda
+Input style import: scaleFactor=10, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    obsactive mvobsactive filldiff fillpoly m1hole obsm1 fillm1 obsv1 m2hole obsm2 fillm2 obsv2 m3hole obsm3 fillm3 m4hole obsm4 fillm4 m5hole obsm5 fillm5 glass fillblock lvstext obscomment 
+Scaled tech values by 10 / 1 to match internal grid scaling
+Loading gf180mcuD Device Generator Menu ...
+Using technology "gf180mcuD", version 1.0.588-128-ge7a6777
+Warning: Calma reading is not undoable!  I hope that's OK.
+Library written using GDS-II Release 6.0
+Library name: LIB
+Reading "3LM_METAL_RAIL_wro4_4".
+Reading "4LM_METAL_RAIL_wro4_4".
+Reading "5LM_METAL_RAIL_wro4_4".
+Reading "comp018green_esd_cdm".
+Reading "Bondpad_5LM".
+Reading "gf180_cm_io__asig_out_outdrv_24T_n1_p2_diode".
+Reading "5LM_METAL_RAIL_PAD_60_wro4_4".
+Reading "gf180_cm_io__asig_out_base".
+Reading "gf180_cm_io__fill10_rails".
+Reading "gf180_cm_io__asig_out_wr4_4_gutted".
+Reading "gf180mcu_IOPadDiff2Single_isosub".
+Reading "gf180mcu_IOPadDiff2Single".
+Moving label "pb" from metal1 to mvndiodec in cell gf180mcu_IOPadDiff2Single.
+Making label "pad" on type metal2 in cell gf180mcu_IOPadDiff2Single sticky.
+Making label "b" on type metal2 in cell gf180mcu_IOPadDiff2Single sticky.
+Moving label "a" from metal2 to via1 in cell gf180mcu_IOPadDiff2Single.
+Making label "vfb" on type metal2 in cell gf180mcu_IOPadDiff2Single sticky.
+Moving label "en_bd" from metal2 to via1 in cell gf180mcu_IOPadDiff2Single.
+Moving label "ni" from metal2 to via1 in cell gf180mcu_IOPadDiff2Single.
+Moving label "ed_x" from metal2 to via1 in cell gf180mcu_IOPadDiff2Single.
+Annotating port orders from /var/tmp/run10/gf180mcu_ocd_chipalooza/dependencies/slot_16/pads/gf180mcu_IOPadDiff2Single/gf180mcu_IOPadDiff2Single.spice
+Cell std_inv_2 in netlist has not been loaded.
+Cell bias_tree_pd in netlist has not been loaded.
+Cell en_delay in netlist has not been loaded.
+Cell d2s_unit_r2 in netlist has not been loaded.
+Cell d2s_mpdda_pd in netlist has not been loaded.
+Annotating cell gf180_cm_io__asig_out_wr4_4_gutted
+Port index 56 is already used by port "VSS".
+Use "port index 56 -force" to move ports at index 56 and above up by one.
+Couldn't find label ana
+Couldn't find label ng0
+Couldn't find label ng1
+Couldn't find label nrep
+Couldn't find label ng4
+Couldn't find label ng5
+Couldn't find label ng6
+Couldn't find label ng7
+Couldn't find label pg0
+Couldn't find label pg1
+Couldn't find label pg2
+Couldn't find label prep
+Couldn't find label pg4
+Couldn't find label pg5
+Couldn't find label pg6
+Couldn't find label pg7
+Cell gf180_cm_io__asig_out_wr4_4_gutted port order was modified.
+Cell d2s_sp2k in netlist has not been loaded.
+Annotating cell gf180mcu_IOPadDiff2Single
+Cell gf180mcu_IOPadDiff2Single port order was modified.
+Done!
+== setup-custom: END 12:08:24 rc=0 seconds=4

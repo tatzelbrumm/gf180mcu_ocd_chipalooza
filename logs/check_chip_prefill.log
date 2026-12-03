@@ -1,0 +1,6 @@
+prefill slot_16 cell slot_16 XOR vs package: 0
+prefill slot_16 placements ['r0 *1 375.76,1755.65']
+prefill gf180mcu_IOPadDiff2Single cell gf180mcu_IOPadDiff2Single XOR vs package: {}
+prefill gf180mcu_IOPadSingle2Diff cell gf180mcu_IOPadSingle2Diff XOR vs package: {}
+prefill papst_text absent from the package's slot_16: fill in its box not checked
+prefill aloisius_art absent from the package's slot_16: fill in its box not checked

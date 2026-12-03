@@ -1,0 +1,11 @@
+CHECK top        PASS  top cells ['slot_16'], bbox (0,0;1274.27,412.71)
+CHECK pins       PASS  63 labels in slot_16, 63 in source, missing [], extra []
+CHECK art        SKIP  papst_text: absent, not checked; aloisius_art: absent, not checked
+CHECK shield     SKIP  papst_text absent: shield not checked
+CHECK source     PASS  slot without the 0 block instance(s) [] vs source: XOR 0
+CHECK inside     PASS  no blocks
+CHECK papst_m45  SKIP  no blocks; art absent, not checked
+CHECK papst_m3   SKIP  no blocks; art absent, not checked
+CHECK aloisius   SKIP  no blocks; art absent, not checked
+CHECK upper      PASS  no blocks
+CHECK_SLOT16 ok
