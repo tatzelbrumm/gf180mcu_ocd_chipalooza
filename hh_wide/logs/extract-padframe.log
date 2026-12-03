@@ -1,0 +1,756 @@
+== extract-padframe START 22:39:11 cmd: make extract-padframe
+cd magic && ./run_extract_padframe.sh
+
+Magic 8.3 revision 706 - Compiled on Tue Dec  1 17:33:43 UTC 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=20000]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology gf180mcuD ...
+10 Magic internal units = 1 Lambda
+Input style import: scaleFactor=10, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    obsactive mvobsactive filldiff fillpoly m1hole obsm1 fillm1 obsv1 m2hole obsm2 fillm2 obsv2 m3hole obsm3 fillm3 m4hole obsm4 fillm4 m5hole obsm5 fillm5 glass fillblock lvstext obscomment 
+Scaled tech values by 10 / 1 to match internal grid scaling
+Loading gf180mcuD Device Generator Menu ...
+Using technology "gf180mcuD", version 1.0.588-128-ge7a6777
+Cell gf180mcu_padframe read from current working directory
+Cell gf180mcu_ocd_io__cor read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell POWER_RAIL_COR read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+POWER_RAIL_COR: 10000 rects
+POWER_RAIL_COR: 20000 rects
+POWER_RAIL_COR: 30000 rects
+POWER_RAIL_COR: 40000 rects
+POWER_RAIL_COR: 50000 rects
+POWER_RAIL_COR: 60000 rects
+POWER_RAIL_COR: 70000 rects
+POWER_RAIL_COR: 80000 rects
+POWER_RAIL_COR: 90000 rects
+POWER_RAIL_COR: 100000 rects
+POWER_RAIL_COR: 110000 rects
+POWER_RAIL_COR: 120000 rects
+POWER_RAIL_COR: 130000 rects
+POWER_RAIL_COR: 140000 rects
+POWER_RAIL_COR: 150000 rects
+POWER_RAIL_COR: 160000 rects
+POWER_RAIL_COR: 170000 rects
+POWER_RAIL_COR: 180000 rects
+POWER_RAIL_COR: 190000 rects
+POWER_RAIL_COR: 200000 rects
+POWER_RAIL_COR: 210000 rects
+POWER_RAIL_COR: 220000 rects
+POWER_RAIL_COR: 230000 rects
+POWER_RAIL_COR: 240000 rects
+POWER_RAIL_COR: 250000 rects
+POWER_RAIL_COR: 260000 rects
+POWER_RAIL_COR: 270000 rects
+POWER_RAIL_COR: 280000 rects
+POWER_RAIL_COR: 290000 rects
+POWER_RAIL_COR: 300000 rects
+POWER_RAIL_COR: 310000 rects
+POWER_RAIL_COR: 320000 rects
+POWER_RAIL_COR: 330000 rects
+POWER_RAIL_COR: 340000 rects
+POWER_RAIL_COR: 350000 rects
+POWER_RAIL_COR: 360000 rects
+POWER_RAIL_COR: 370000 rects
+POWER_RAIL_COR: 380000 rects
+POWER_RAIL_COR: 390000 rects
+POWER_RAIL_COR: 400000 rects
+POWER_RAIL_COR: 410000 rects
+POWER_RAIL_COR: 420000 rects
+POWER_RAIL_COR: 430000 rects
+POWER_RAIL_COR: 440000 rects
+POWER_RAIL_COR: 450000 rects
+Cell POWER_RAIL_COR_0 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+POWER_RAIL_COR_0: 10000 rects
+POWER_RAIL_COR_0: 20000 rects
+POWER_RAIL_COR_0: 30000 rects
+POWER_RAIL_COR_0: 40000 rects
+POWER_RAIL_COR_0: 50000 rects
+POWER_RAIL_COR_0: 60000 rects
+POWER_RAIL_COR_0: 70000 rects
+POWER_RAIL_COR_0: 80000 rects
+POWER_RAIL_COR_0: 90000 rects
+POWER_RAIL_COR_0: 100000 rects
+POWER_RAIL_COR_0: 110000 rects
+POWER_RAIL_COR_0: 120000 rects
+POWER_RAIL_COR_0: 130000 rects
+POWER_RAIL_COR_0: 140000 rects
+POWER_RAIL_COR_0: 150000 rects
+POWER_RAIL_COR_0: 160000 rects
+POWER_RAIL_COR_0: 170000 rects
+POWER_RAIL_COR_0: 180000 rects
+POWER_RAIL_COR_0: 190000 rects
+POWER_RAIL_COR_0: 200000 rects
+POWER_RAIL_COR_0: 210000 rects
+POWER_RAIL_COR_0: 220000 rects
+POWER_RAIL_COR_0: 230000 rects
+POWER_RAIL_COR_0: 240000 rects
+POWER_RAIL_COR_0: 250000 rects
+POWER_RAIL_COR_0: 260000 rects
+POWER_RAIL_COR_0: 270000 rects
+POWER_RAIL_COR_0: 280000 rects
+POWER_RAIL_COR_0: 290000 rects
+POWER_RAIL_COR_0: 300000 rects
+POWER_RAIL_COR_0: 310000 rects
+POWER_RAIL_COR_0: 320000 rects
+POWER_RAIL_COR_0: 330000 rects
+POWER_RAIL_COR_0: 340000 rects
+POWER_RAIL_COR_0: 350000 rects
+POWER_RAIL_COR_0: 360000 rects
+POWER_RAIL_COR_0: 370000 rects
+POWER_RAIL_COR_0: 380000 rects
+POWER_RAIL_COR_0: 390000 rects
+POWER_RAIL_COR_0: 400000 rects
+POWER_RAIL_COR_0: 410000 rects
+POWER_RAIL_COR_0: 420000 rects
+POWER_RAIL_COR_0: 430000 rects
+POWER_RAIL_COR_0: 440000 rects
+POWER_RAIL_COR_0: 450000 rects
+Cell POWER_RAIL_COR_1 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+POWER_RAIL_COR_1: 10000 rects
+POWER_RAIL_COR_1: 20000 rects
+POWER_RAIL_COR_1: 30000 rects
+Cell GF_NI_COR_BASE read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell power_via_cor_5 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+power_via_cor_5: 10000 rects
+power_via_cor_5: 20000 rects
+power_via_cor_5: 30000 rects
+power_via_cor_5: 40000 rects
+power_via_cor_5: 50000 rects
+Cell power_via_cor_3 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell moscap_routing read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+moscap_routing: 10000 rects
+moscap_routing: 20000 rects
+moscap_routing: 30000 rects
+moscap_routing: 40000 rects
+moscap_routing: 50000 rects
+moscap_routing: 60000 rects
+moscap_routing: 70000 rects
+moscap_routing: 80000 rects
+moscap_routing: 90000 rects
+moscap_routing: 100000 rects
+moscap_routing: 110000 rects
+moscap_routing: 120000 rects
+moscap_routing: 130000 rects
+moscap_routing: 140000 rects
+moscap_routing: 150000 rects
+Cell moscap_corner read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell moscap_corner_3 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell moscap_corner_2 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell moscap_corner_1 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_esd_clamp_v5p0_2 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell top_route_1 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell nmos_clamp_20_50_4 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+nmos_clamp_20_50_4: 10000 rects
+nmos_clamp_20_50_4: 20000 rects
+nmos_clamp_20_50_4: 30000 rects
+Cell comp018green_esd_rc_v5p0 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_esd_clamp_v5p0_1 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell top_route read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_esd_rc_v5p0_1 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell gf180mcu_ocd_io__fill10 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+gf180mcu_ocd_io__fill10: 10000 rects
+Cell GF_NI_FILL10_0 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+GF_NI_FILL10_0: 10000 rects
+Cell GF_NI_FILL10_1 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell POLY_SUB_FILL_1 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell gf180mcu_ocd_io__fill1 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell GF_NI_FILL1_0 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell GF_NI_FILL1_1 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell gf180mcu_ocd_io__fill5 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+gf180mcu_ocd_io__fill5: 10000 rects
+Cell GF_NI_FILL5_0 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell GF_NI_FILL5_1 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell POLY_SUB_FILL read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell gf180mcu_ocd_io__bi_24t read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell GF_NI_BI_24T_BASE read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+GF_NI_BI_24T_BASE: 10000 rects
+GF_NI_BI_24T_BASE: 20000 rects
+Cell tie_poly_res2 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell lv_nand read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell lv_inv read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_sigbuf_1 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell lvlshift_up read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_out_sigbuf_oe read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_out_sigbuf_a read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_out_predrv read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_out_paddrv_24T read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_out_paddrv_6T_PMOS_GROUP read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell PMOS_metal_stack read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_out_drv_pleg_6T_Y read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Scaled magic input cell comp018green_out_drv_pleg_6T_Y geometry by factor of 2
+Cell pmos_6p0_esd read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_out_drv_pleg_6T_X read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Scaled magic input cell comp018green_out_drv_pleg_6T_X geometry by factor of 2
+Cell comp018green_out_paddrv_6T_NMOS_GROUP read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell nmos_metal_stack read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell GR_NMOS read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_out_drv_nleg_6T read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_inpath_cms_smt read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_sigbuf read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_in_pupd read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_in_logic_pupd read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell lv_passgate read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_in_drv read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_in_cms_smt read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_esd_cdm read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell 5LM_METAL_RAIL_PAD_60 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell Bondpad_5LM read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Bondpad_5LM: 10000 rects
+Bondpad_5LM: 20000 rects
+Bondpad_5LM: 30000 rects
+Bondpad_5LM: 40000 rects
+Cell 5LM_METAL_RAIL read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+5LM_METAL_RAIL: 10000 rects
+5LM_METAL_RAIL: 20000 rects
+5LM_METAL_RAIL: 30000 rects
+5LM_METAL_RAIL: 40000 rects
+5LM_METAL_RAIL: 50000 rects
+5LM_METAL_RAIL: 60000 rects
+5LM_METAL_RAIL: 70000 rects
+5LM_METAL_RAIL: 80000 rects
+5LM_METAL_RAIL: 90000 rects
+5LM_METAL_RAIL: 100000 rects
+5LM_METAL_RAIL: 110000 rects
+5LM_METAL_RAIL: 120000 rects
+5LM_METAL_RAIL: 130000 rects
+5LM_METAL_RAIL: 140000 rects
+Cell 4LM_METAL_RAIL read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+4LM_METAL_RAIL: 10000 rects
+4LM_METAL_RAIL: 20000 rects
+4LM_METAL_RAIL: 30000 rects
+4LM_METAL_RAIL: 40000 rects
+4LM_METAL_RAIL: 50000 rects
+4LM_METAL_RAIL: 60000 rects
+4LM_METAL_RAIL: 70000 rects
+4LM_METAL_RAIL: 80000 rects
+4LM_METAL_RAIL: 90000 rects
+4LM_METAL_RAIL: 100000 rects
+4LM_METAL_RAIL: 110000 rects
+Cell 3LM_METAL_RAIL read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell gf180mcu_ocd_io__fill10x read from current working directory
+gf180mcu_ocd_io__fill10x: 10000 rects
+Cell GF_NI_FILL10_0short read from current working directory
+GF_NI_FILL10_0short: 10000 rects
+Cell GF_NI_FILL10_1short read from current working directory
+Cell constant_block read from current working directory
+Cell gf180mcu_as_sc_mcu7t3v3__tiel_4 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_as_sc_mcu7t3v3/mag
+Cell gf180mcu_as_sc_mcu7t3v3__tieh_4 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_as_sc_mcu7t3v3/mag
+Cell gf180mcu_as_sc_mcu7t3v3__tap_2 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_as_sc_mcu7t3v3/mag
+Cell gf180mcu_as_sc_mcu7t3v3__fillcap_4 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_as_sc_mcu7t3v3/mag
+Cell gf180mcu_as_sc_mcu7t3v3__buff_12 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_as_sc_mcu7t3v3/mag
+Cell gf180mcu_ocd_io__in_c read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell GF_NI_IN_C_BASE read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+GF_NI_IN_C_BASE: 10000 rects
+GF_NI_IN_C_BASE: 20000 rects
+Cell tie_poly_res read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_out_paddrv_16T read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_out_paddrv_4T_PMOS_GROUP read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell PMOS_4T_metal_stack read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_out_drv_pleg_4T_Y read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Scaled magic input cell comp018green_out_drv_pleg_4T_Y geometry by factor of 2
+Cell pmos_6p0_esd_40 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_out_drv_pleg_4T_X read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Scaled magic input cell comp018green_out_drv_pleg_4T_X geometry by factor of 2
+Cell comp018green_out_paddrv_4T_NMOS_GROUP read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell nmos_4T_metal_stack read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell GR_NMOS_4T read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_out_drv_nleg_4T read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell gf180mcu_ocd_io__vdd read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell GF_NI_VDD_BASE read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+GF_NI_VDD_BASE: 10000 rects
+Cell comp018green_esd_clamp_v5p0_DVDD read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell nmos_clamp_20_50_4_DVDD read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+nmos_clamp_20_50_4_DVDD: 10000 rects
+nmos_clamp_20_50_4_DVDD: 20000 rects
+nmos_clamp_20_50_4_DVDD: 30000 rects
+Cell horz_power_connect read from current working directory
+Scaled magic input cell horz_power_connect geometry by factor of 2
+Cell copyright_block read from current working directory
+Cell font_76 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_small/mag
+Scaled magic input cell font_76 geometry by factor of 2
+Cell font_75 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_small/mag
+Scaled magic input cell font_75 geometry by factor of 2
+Cell font_74 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_small/mag
+Scaled magic input cell font_74 geometry by factor of 2
+Cell font_73 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_small/mag
+Scaled magic input cell font_73 geometry by factor of 2
+Cell font_72 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_small/mag
+Scaled magic input cell font_72 geometry by factor of 2
+Cell font_70 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_small/mag
+Scaled magic input cell font_70 geometry by factor of 2
+Cell font_69 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_small/mag
+Scaled magic input cell font_69 geometry by factor of 2
+Cell font_67 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_small/mag
+Scaled magic input cell font_67 geometry by factor of 2
+Cell font_66 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_small/mag
+Scaled magic input cell font_66 geometry by factor of 2
+Cell font_65 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_small/mag
+Scaled magic input cell font_65 geometry by factor of 2
+Cell font_63 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_small/mag
+Scaled magic input cell font_63 geometry by factor of 2
+Cell font_61 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_small/mag
+Scaled magic input cell font_61 geometry by factor of 2
+Cell font_55 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_small/mag
+Scaled magic input cell font_55 geometry by factor of 2
+Cell font_50 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_small/mag
+Scaled magic input cell font_50 geometry by factor of 2
+Cell font_47 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_small/mag
+Scaled magic input cell font_47 geometry by factor of 2
+Cell font_46 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_small/mag
+Scaled magic input cell font_46 geometry by factor of 2
+Cell font_44 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_small/mag
+Scaled magic input cell font_44 geometry by factor of 2
+Cell font_43 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_small/mag
+Scaled magic input cell font_43 geometry by factor of 2
+Cell font_38 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_small/mag
+Scaled magic input cell font_38 geometry by factor of 2
+Cell font_35 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_small/mag
+Scaled magic input cell font_35 geometry by factor of 2
+Cell font_32 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_small/mag
+Scaled magic input cell font_32 geometry by factor of 2
+Cell font_31 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_small/mag
+Scaled magic input cell font_31 geometry by factor of 2
+Cell font_30 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_small/mag
+Scaled magic input cell font_30 geometry by factor of 2
+Cell font_29 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_small/mag
+Scaled magic input cell font_29 geometry by factor of 2
+Cell font_28 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_small/mag
+Scaled magic input cell font_28 geometry by factor of 2
+Cell font_6F read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_small/mag
+Scaled magic input cell font_6F geometry by factor of 2
+Cell font_6E read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_small/mag
+Scaled magic input cell font_6E geometry by factor of 2
+Cell font_6D read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_small/mag
+Scaled magic input cell font_6D geometry by factor of 2
+Cell font_6C read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_small/mag
+Scaled magic input cell font_6C geometry by factor of 2
+Cell font_4F read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_small/mag
+Scaled magic input cell font_4F geometry by factor of 2
+Cell font_4E read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_small/mag
+Scaled magic input cell font_4E geometry by factor of 2
+Cell font_4D read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_small/mag
+Scaled magic input cell font_4D geometry by factor of 2
+Cell font_4B read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_small/mag
+Scaled magic input cell font_4B geometry by factor of 2
+Cell user_id_textblock read from current working directory
+Cell alpha_2 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_large/mag
+Scaled magic input cell alpha_2 geometry by factor of 12
+Cell alpha_0 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_large/mag
+Scaled magic input cell alpha_0 geometry by factor of 12
+Cell alpha_6 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_large/mag
+Scaled magic input cell alpha_6 geometry by factor of 12
+Cell alpha_1 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_large/mag
+Scaled magic input cell alpha_1 geometry by factor of 12
+Cell alpha_3 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_large/mag
+Scaled magic input cell alpha_3 geometry by factor of 12
+Cell gf180mcu_ocd_io__vss read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell GF_NI_VSS_BASE read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+GF_NI_VSS_BASE: 10000 rects
+Cell comp018green_esd_clamp_v5p0_DVSS read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell nmos_clamp_20_50_4_DVSS read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+nmos_clamp_20_50_4_DVSS: 10000 rects
+nmos_clamp_20_50_4_DVSS: 20000 rects
+nmos_clamp_20_50_4_DVSS: 30000 rects
+Cell vert_power_connect read from current working directory
+Cell gf180mcu_ocd_io__brk5 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell GF_NI_BRK5_0 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell GF_NI_BRK5_1 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell POLY_SUB_FILL_3 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell gf180mcu_ocd_io__dvdd read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell GF_NI_DVDD_BASE read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+GF_NI_DVDD_BASE: 10000 rects
+GF_NI_DVDD_BASE: 20000 rects
+GF_NI_DVDD_BASE: 30000 rects
+GF_NI_DVDD_BASE: 40000 rects
+GF_NI_DVDD_BASE: 50000 rects
+GF_NI_DVDD_BASE: 60000 rects
+GF_NI_DVDD_BASE: 70000 rects
+GF_NI_DVDD_BASE: 80000 rects
+Cell gf180mcu_ocd_io__asig_5p0 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell GF_NI_ASIG_5P0_BASE read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+GF_NI_ASIG_5P0_BASE: 10000 rects
+GF_NI_ASIG_5P0_BASE: 20000 rects
+GF_NI_ASIG_5P0_BASE: 30000 rects
+GF_NI_ASIG_5P0_BASE: 40000 rects
+GF_NI_ASIG_5P0_BASE: 50000 rects
+GF_NI_ASIG_5P0_BASE: 60000 rects
+GF_NI_ASIG_5P0_BASE: 70000 rects
+GF_NI_ASIG_5P0_BASE: 80000 rects
+Cell comp018green_esd_hbm read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+comp018green_esd_hbm: 10000 rects
+Cell gf180mcu_ocd_io__dvss read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell GF_NI_DVSS_BASE read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+GF_NI_DVSS_BASE: 10000 rects
+GF_NI_DVSS_BASE: 20000 rects
+GF_NI_DVSS_BASE: 30000 rects
+GF_NI_DVSS_BASE: 40000 rects
+GF_NI_DVSS_BASE: 50000 rects
+GF_NI_DVSS_BASE: 60000 rects
+GF_NI_DVSS_BASE: 70000 rects
+Cell gf180_cm_io__asig_in_w4_4 read from path ../custom_pads/gf180_cm_io/mag
+Cell gf180_cm_io__fill10_rails read from path ../custom_pads/gf180_cm_io/mag
+gf180_cm_io__fill10_rails: 10000 rects
+gf180_cm_io__fill10_rails: 20000 rects
+Cell gf180_cm_io__asig_in_base read from path ../custom_pads/gf180_cm_io/mag
+Cell gf180_cm_io__asig_out_w4_4 read from path ../custom_pads/gf180_cm_io/mag
+Cell gf180_cm_io__asig_out_base read from path ../custom_pads/gf180_cm_io/mag
+Cell gf180_cm_io__asig_out_outdrv_24T_n1_p2_diode read from path ../custom_pads/gf180_cm_io/mag
+gf180_cm_io__asig_out_outdrv_24T_n1_p2_diode: 10000 rects
+gf180_cm_io__asig_out_outdrv_24T_n1_p2_diode: 20000 rects
+gf180_cm_io__asig_out_outdrv_24T_n1_p2_diode: 30000 rects
+gf180_cm_io__asig_out_outdrv_24T_n1_p2_diode: 40000 rects
+gf180_cm_io__asig_out_outdrv_24T_n1_p2_diode: 50000 rects
+Cell caravel_logo read from current working directory
+Cell caravel_motto read from current working directory
+Scaled magic input cell caravel_motto geometry by factor of 2
+Cell font_68 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_small/mag
+Scaled magic input cell font_68 geometry by factor of 2
+Cell font_54 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_small/mag
+Scaled magic input cell font_54 geometry by factor of 2
+Cell font_53 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_small/mag
+Scaled magic input cell font_53 geometry by factor of 2
+Cell font_49 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_small/mag
+Scaled magic input cell font_49 geometry by factor of 2
+Cell font_22 read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_small/mag
+Scaled magic input cell font_22 geometry by factor of 2
+Cell open_source read from path /var/tmp/hh_wide/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_misc/mag
+Scaled magic input cell open_source geometry by factor of 10
+Processing timestamp mismatches.
+Timestamp mismatches found in these cells: comp018green_out_paddrv_16T, 5LM_METAL_RAIL_PAD_60, comp018green_esd_cdm.
+Path "extfiles" does not exist;  attempting to create it.
+Extracting POWER_RAIL_COR_1 into extfiles/POWER_RAIL_COR_1.ext:
+Processing POWER_RAIL_COR_1
+Extracting POWER_RAIL_COR_0 into extfiles/POWER_RAIL_COR_0.ext:
+Processing POWER_RAIL_COR_0
+Extracting POWER_RAIL_COR into extfiles/POWER_RAIL_COR.ext:
+Processing POWER_RAIL_COR
+Extracting power_via_cor_5 into extfiles/power_via_cor_5.ext:
+Processing power_via_cor_5
+Extracting power_via_cor_3 into extfiles/power_via_cor_3.ext:
+Processing power_via_cor_3
+Extracting moscap_routing into extfiles/moscap_routing.ext:
+Processing moscap_routing
+Extracting moscap_corner into extfiles/moscap_corner.ext:
+Processing moscap_corner
+Extracting moscap_corner_3 into extfiles/moscap_corner_3.ext:
+Processing moscap_corner_3
+Extracting moscap_corner_2 into extfiles/moscap_corner_2.ext:
+Processing moscap_corner_2
+Extracting moscap_corner_1 into extfiles/moscap_corner_1.ext:
+Processing moscap_corner_1
+Extracting top_route_1 into extfiles/top_route_1.ext:
+Processing top_route_1
+Extracting nmos_clamp_20_50_4 into extfiles/nmos_clamp_20_50_4.ext:
+Processing nmos_clamp_20_50_4
+Extracting comp018green_esd_rc_v5p0 into extfiles/comp018green_esd_rc_v5p0.ext:
+Processing comp018green_esd_rc_v5p0
+Extracting comp018green_esd_clamp_v5p0_2 into extfiles/comp018green_esd_clamp_v5p0_2.ext:
+Processing comp018green_esd_clamp_v5p0_2
+Extracting top_route into extfiles/top_route.ext:
+Processing top_route
+Extracting comp018green_esd_rc_v5p0_1 into extfiles/comp018green_esd_rc_v5p0_1.ext:
+Processing comp018green_esd_rc_v5p0_1
+Extracting comp018green_esd_clamp_v5p0_1 into extfiles/comp018green_esd_clamp_v5p0_1.ext:
+Processing comp018green_esd_clamp_v5p0_1
+Extracting GF_NI_COR_BASE into extfiles/GF_NI_COR_BASE.ext:
+Processing GF_NI_COR_BASE
+Extracting gf180mcu_ocd_io__cor into extfiles/gf180mcu_ocd_io__cor.ext:
+Processing gf180mcu_ocd_io__cor
+Extracting POLY_SUB_FILL_1 into extfiles/POLY_SUB_FILL_1.ext:
+Processing POLY_SUB_FILL_1
+Extracting GF_NI_FILL10_1 into extfiles/GF_NI_FILL10_1.ext:
+Processing GF_NI_FILL10_1
+Extracting GF_NI_FILL10_0 into extfiles/GF_NI_FILL10_0.ext:
+Processing GF_NI_FILL10_0
+Extracting gf180mcu_ocd_io__fill10 into extfiles/gf180mcu_ocd_io__fill10.ext:
+Processing gf180mcu_ocd_io__fill10
+Extracting GF_NI_FILL1_1 into extfiles/GF_NI_FILL1_1.ext:
+Processing GF_NI_FILL1_1
+Extracting GF_NI_FILL1_0 into extfiles/GF_NI_FILL1_0.ext:
+Processing GF_NI_FILL1_0
+Extracting gf180mcu_ocd_io__fill1 into extfiles/gf180mcu_ocd_io__fill1.ext:
+Processing gf180mcu_ocd_io__fill1
+Extracting POLY_SUB_FILL into extfiles/POLY_SUB_FILL.ext:
+Processing POLY_SUB_FILL
+Extracting GF_NI_FILL5_1 into extfiles/GF_NI_FILL5_1.ext:
+Processing GF_NI_FILL5_1
+Extracting GF_NI_FILL5_0 into extfiles/GF_NI_FILL5_0.ext:
+Processing GF_NI_FILL5_0
+Extracting gf180mcu_ocd_io__fill5 into extfiles/gf180mcu_ocd_io__fill5.ext:
+Processing gf180mcu_ocd_io__fill5
+Extracting Bondpad_5LM into extfiles/Bondpad_5LM.ext:
+Processing Bondpad_5LM
+Extracting 3LM_METAL_RAIL into extfiles/3LM_METAL_RAIL.ext:
+Processing 3LM_METAL_RAIL
+Extracting 4LM_METAL_RAIL into extfiles/4LM_METAL_RAIL.ext:
+Processing 4LM_METAL_RAIL
+Extracting 5LM_METAL_RAIL into extfiles/5LM_METAL_RAIL.ext:
+Processing 5LM_METAL_RAIL
+Extracting 5LM_METAL_RAIL_PAD_60 into extfiles/5LM_METAL_RAIL_PAD_60.ext:
+Processing 5LM_METAL_RAIL_PAD_60
+Extracting comp018green_esd_cdm into extfiles/comp018green_esd_cdm.ext:
+Processing comp018green_esd_cdm
+Extracting tie_poly_res2 into extfiles/tie_poly_res2.ext:
+Processing tie_poly_res2
+Extracting lv_nand into extfiles/lv_nand.ext:
+Processing lv_nand
+Extracting lv_inv into extfiles/lv_inv.ext:
+Processing lv_inv
+Extracting lvlshift_up into extfiles/lvlshift_up.ext:
+Processing lvlshift_up
+Extracting comp018green_sigbuf_1 into extfiles/comp018green_sigbuf_1.ext:
+Processing comp018green_sigbuf_1
+Extracting comp018green_out_sigbuf_oe into extfiles/comp018green_out_sigbuf_oe.ext:
+Processing comp018green_out_sigbuf_oe
+Extracting comp018green_out_sigbuf_a into extfiles/comp018green_out_sigbuf_a.ext:
+Processing comp018green_out_sigbuf_a
+Extracting comp018green_out_predrv into extfiles/comp018green_out_predrv.ext:
+Processing comp018green_out_predrv
+Extracting PMOS_metal_stack into extfiles/PMOS_metal_stack.ext:
+Processing PMOS_metal_stack
+Extracting pmos_6p0_esd into extfiles/pmos_6p0_esd.ext:
+Processing pmos_6p0_esd
+Extracting comp018green_out_drv_pleg_6T_Y into extfiles/comp018green_out_drv_pleg_6T_Y.ext:
+Processing comp018green_out_drv_pleg_6T_Y
+Extracting comp018green_out_drv_pleg_6T_X into extfiles/comp018green_out_drv_pleg_6T_X.ext:
+Processing comp018green_out_drv_pleg_6T_X
+Extracting comp018green_out_paddrv_6T_PMOS_GROUP into extfiles/comp018green_out_paddrv_6T_PMOS_GROUP.ext:
+Processing comp018green_out_paddrv_6T_PMOS_GROUP
+Extracting nmos_metal_stack into extfiles/nmos_metal_stack.ext:
+Processing nmos_metal_stack
+Extracting GR_NMOS into extfiles/GR_NMOS.ext:
+Processing GR_NMOS
+Extracting comp018green_out_drv_nleg_6T into extfiles/comp018green_out_drv_nleg_6T.ext:
+Processing comp018green_out_drv_nleg_6T
+Extracting comp018green_out_paddrv_6T_NMOS_GROUP into extfiles/comp018green_out_paddrv_6T_NMOS_GROUP.ext:
+Processing comp018green_out_paddrv_6T_NMOS_GROUP
+Extracting comp018green_out_paddrv_24T into extfiles/comp018green_out_paddrv_24T.ext:
+Processing comp018green_out_paddrv_24T
+Extracting comp018green_sigbuf into extfiles/comp018green_sigbuf.ext:
+Processing comp018green_sigbuf
+Extracting comp018green_in_pupd into extfiles/comp018green_in_pupd.ext:
+Processing comp018green_in_pupd
+Extracting lv_passgate into extfiles/lv_passgate.ext:
+Processing lv_passgate
+Extracting comp018green_in_logic_pupd into extfiles/comp018green_in_logic_pupd.ext:
+Processing comp018green_in_logic_pupd
+Extracting comp018green_in_drv into extfiles/comp018green_in_drv.ext:
+Processing comp018green_in_drv
+Extracting comp018green_in_cms_smt into extfiles/comp018green_in_cms_smt.ext:
+Processing comp018green_in_cms_smt
+Extracting comp018green_inpath_cms_smt into extfiles/comp018green_inpath_cms_smt.ext:
+Processing comp018green_inpath_cms_smt
+comp018green_inpath_cms_smt: 3 errors
+Extracting GF_NI_BI_24T_BASE into extfiles/GF_NI_BI_24T_BASE.ext:
+Processing GF_NI_BI_24T_BASE
+GF_NI_BI_24T_BASE: 7 errors
+Extracting gf180mcu_ocd_io__bi_24t into extfiles/gf180mcu_ocd_io__bi_24t.ext:
+Processing gf180mcu_ocd_io__bi_24t
+Extracting GF_NI_FILL10_1short into extfiles/GF_NI_FILL10_1short.ext:
+Processing GF_NI_FILL10_1short
+Extracting GF_NI_FILL10_0short into extfiles/GF_NI_FILL10_0short.ext:
+Processing GF_NI_FILL10_0short
+Extracting gf180mcu_as_sc_mcu7t3v3__tiel_4 into extfiles/gf180mcu_as_sc_mcu7t3v3__tiel_4.ext:
+Processing gf180mcu_as_sc_mcu7t3v3__tiel_4
+Extracting gf180mcu_as_sc_mcu7t3v3__tieh_4 into extfiles/gf180mcu_as_sc_mcu7t3v3__tieh_4.ext:
+Processing gf180mcu_as_sc_mcu7t3v3__tieh_4
+Extracting gf180mcu_as_sc_mcu7t3v3__tap_2 into extfiles/gf180mcu_as_sc_mcu7t3v3__tap_2.ext:
+Processing gf180mcu_as_sc_mcu7t3v3__tap_2
+Extracting gf180mcu_as_sc_mcu7t3v3__fillcap_4 into extfiles/gf180mcu_as_sc_mcu7t3v3__fillcap_4.ext:
+Processing gf180mcu_as_sc_mcu7t3v3__fillcap_4
+Extracting gf180mcu_as_sc_mcu7t3v3__buff_12 into extfiles/gf180mcu_as_sc_mcu7t3v3__buff_12.ext:
+Processing gf180mcu_as_sc_mcu7t3v3__buff_12
+Extracting constant_block into extfiles/constant_block.ext:
+Processing constant_block
+Extracting gf180mcu_ocd_io__fill10x into extfiles/gf180mcu_ocd_io__fill10x.ext:
+Processing gf180mcu_ocd_io__fill10x
+Extracting PMOS_4T_metal_stack into extfiles/PMOS_4T_metal_stack.ext:
+Processing PMOS_4T_metal_stack
+Extracting pmos_6p0_esd_40 into extfiles/pmos_6p0_esd_40.ext:
+Processing pmos_6p0_esd_40
+Extracting comp018green_out_drv_pleg_4T_Y into extfiles/comp018green_out_drv_pleg_4T_Y.ext:
+Processing comp018green_out_drv_pleg_4T_Y
+Extracting comp018green_out_drv_pleg_4T_X into extfiles/comp018green_out_drv_pleg_4T_X.ext:
+Processing comp018green_out_drv_pleg_4T_X
+Extracting comp018green_out_paddrv_4T_PMOS_GROUP into extfiles/comp018green_out_paddrv_4T_PMOS_GROUP.ext:
+Processing comp018green_out_paddrv_4T_PMOS_GROUP
+Extracting nmos_4T_metal_stack into extfiles/nmos_4T_metal_stack.ext:
+Processing nmos_4T_metal_stack
+Extracting GR_NMOS_4T into extfiles/GR_NMOS_4T.ext:
+Processing GR_NMOS_4T
+Extracting comp018green_out_drv_nleg_4T into extfiles/comp018green_out_drv_nleg_4T.ext:
+Processing comp018green_out_drv_nleg_4T
+Extracting comp018green_out_paddrv_4T_NMOS_GROUP into extfiles/comp018green_out_paddrv_4T_NMOS_GROUP.ext:
+Processing comp018green_out_paddrv_4T_NMOS_GROUP
+Extracting comp018green_out_paddrv_16T into extfiles/comp018green_out_paddrv_16T.ext:
+Processing comp018green_out_paddrv_16T
+Extracting tie_poly_res into extfiles/tie_poly_res.ext:
+Processing tie_poly_res
+Extracting GF_NI_IN_C_BASE into extfiles/GF_NI_IN_C_BASE.ext:
+Processing GF_NI_IN_C_BASE
+GF_NI_IN_C_BASE: 6 errors
+Extracting gf180mcu_ocd_io__in_c into extfiles/gf180mcu_ocd_io__in_c.ext:
+Processing gf180mcu_ocd_io__in_c
+Extracting nmos_clamp_20_50_4_DVDD into extfiles/nmos_clamp_20_50_4_DVDD.ext:
+Processing nmos_clamp_20_50_4_DVDD
+Extracting comp018green_esd_clamp_v5p0_DVDD into extfiles/comp018green_esd_clamp_v5p0_DVDD.ext:
+Processing comp018green_esd_clamp_v5p0_DVDD
+Extracting GF_NI_VDD_BASE into extfiles/GF_NI_VDD_BASE.ext:
+Processing GF_NI_VDD_BASE
+Extracting gf180mcu_ocd_io__vdd into extfiles/gf180mcu_ocd_io__vdd.ext:
+Processing gf180mcu_ocd_io__vdd
+Extracting horz_power_connect into extfiles/horz_power_connect.ext:
+Processing horz_power_connect
+Extracting font_76 into extfiles/font_76.ext:
+Processing font_76
+Extracting font_75 into extfiles/font_75.ext:
+Processing font_75
+Extracting font_74 into extfiles/font_74.ext:
+Processing font_74
+Extracting font_73 into extfiles/font_73.ext:
+Processing font_73
+Extracting font_72 into extfiles/font_72.ext:
+Processing font_72
+Extracting font_70 into extfiles/font_70.ext:
+Processing font_70
+Extracting font_69 into extfiles/font_69.ext:
+Processing font_69
+Extracting font_67 into extfiles/font_67.ext:
+Processing font_67
+Extracting font_66 into extfiles/font_66.ext:
+Processing font_66
+Extracting font_65 into extfiles/font_65.ext:
+Processing font_65
+Extracting font_63 into extfiles/font_63.ext:
+Processing font_63
+Extracting font_61 into extfiles/font_61.ext:
+Processing font_61
+Extracting font_55 into extfiles/font_55.ext:
+Processing font_55
+Extracting font_50 into extfiles/font_50.ext:
+Processing font_50
+Extracting font_47 into extfiles/font_47.ext:
+Processing font_47
+Extracting font_46 into extfiles/font_46.ext:
+Processing font_46
+Extracting font_44 into extfiles/font_44.ext:
+Processing font_44
+Extracting font_43 into extfiles/font_43.ext:
+Processing font_43
+Extracting font_38 into extfiles/font_38.ext:
+Processing font_38
+Extracting font_35 into extfiles/font_35.ext:
+Processing font_35
+Extracting font_32 into extfiles/font_32.ext:
+Processing font_32
+Extracting font_31 into extfiles/font_31.ext:
+Processing font_31
+Extracting font_30 into extfiles/font_30.ext:
+Processing font_30
+Extracting font_29 into extfiles/font_29.ext:
+Processing font_29
+Extracting font_28 into extfiles/font_28.ext:
+Processing font_28
+Extracting font_6F into extfiles/font_6F.ext:
+Processing font_6F
+Extracting font_6E into extfiles/font_6E.ext:
+Processing font_6E
+Extracting font_6D into extfiles/font_6D.ext:
+Processing font_6D
+Extracting font_6C into extfiles/font_6C.ext:
+Processing font_6C
+Extracting font_4F into extfiles/font_4F.ext:
+Processing font_4F
+Extracting font_4E into extfiles/font_4E.ext:
+Processing font_4E
+Extracting font_4D into extfiles/font_4D.ext:
+Processing font_4D
+Extracting font_4B into extfiles/font_4B.ext:
+Processing font_4B
+Extracting copyright_block into extfiles/copyright_block.ext:
+Processing copyright_block
+Extracting alpha_2 into extfiles/alpha_2.ext:
+Processing alpha_2
+Extracting alpha_0 into extfiles/alpha_0.ext:
+Processing alpha_0
+Extracting alpha_6 into extfiles/alpha_6.ext:
+Processing alpha_6
+Extracting alpha_1 into extfiles/alpha_1.ext:
+Processing alpha_1
+Extracting alpha_3 into extfiles/alpha_3.ext:
+Processing alpha_3
+Extracting user_id_textblock into extfiles/user_id_textblock.ext:
+Processing user_id_textblock
+Extracting nmos_clamp_20_50_4_DVSS into extfiles/nmos_clamp_20_50_4_DVSS.ext:
+Processing nmos_clamp_20_50_4_DVSS
+Extracting comp018green_esd_clamp_v5p0_DVSS into extfiles/comp018green_esd_clamp_v5p0_DVSS.ext:
+Processing comp018green_esd_clamp_v5p0_DVSS
+Extracting GF_NI_VSS_BASE into extfiles/GF_NI_VSS_BASE.ext:
+Processing GF_NI_VSS_BASE
+Extracting gf180mcu_ocd_io__vss into extfiles/gf180mcu_ocd_io__vss.ext:
+Processing gf180mcu_ocd_io__vss
+Extracting vert_power_connect into extfiles/vert_power_connect.ext:
+Processing vert_power_connect
+Extracting POLY_SUB_FILL_3 into extfiles/POLY_SUB_FILL_3.ext:
+Processing POLY_SUB_FILL_3
+Extracting GF_NI_BRK5_1 into extfiles/GF_NI_BRK5_1.ext:
+Processing GF_NI_BRK5_1
+Extracting GF_NI_BRK5_0 into extfiles/GF_NI_BRK5_0.ext:
+Processing GF_NI_BRK5_0
+Extracting gf180mcu_ocd_io__brk5 into extfiles/gf180mcu_ocd_io__brk5.ext:
+Processing gf180mcu_ocd_io__brk5
+Extracting GF_NI_DVDD_BASE into extfiles/GF_NI_DVDD_BASE.ext:
+Processing GF_NI_DVDD_BASE
+Extracting gf180mcu_ocd_io__dvdd into extfiles/gf180mcu_ocd_io__dvdd.ext:
+Processing gf180mcu_ocd_io__dvdd
+Extracting comp018green_esd_hbm into extfiles/comp018green_esd_hbm.ext:
+Processing comp018green_esd_hbm
+Extracting GF_NI_ASIG_5P0_BASE into extfiles/GF_NI_ASIG_5P0_BASE.ext:
+Processing GF_NI_ASIG_5P0_BASE
+Extracting gf180mcu_ocd_io__asig_5p0 into extfiles/gf180mcu_ocd_io__asig_5p0.ext:
+Processing gf180mcu_ocd_io__asig_5p0
+Extracting GF_NI_DVSS_BASE into extfiles/GF_NI_DVSS_BASE.ext:
+Processing GF_NI_DVSS_BASE
+Extracting gf180mcu_ocd_io__dvss into extfiles/gf180mcu_ocd_io__dvss.ext:
+Processing gf180mcu_ocd_io__dvss
+Extracting gf180_cm_io__fill10_rails into extfiles/gf180_cm_io__fill10_rails.ext:
+Processing gf180_cm_io__fill10_rails
+Extracting gf180_cm_io__asig_in_base into extfiles/gf180_cm_io__asig_in_base.ext:
+Processing gf180_cm_io__asig_in_base
+Extracting gf180_cm_io__asig_in_w4_4 into extfiles/gf180_cm_io__asig_in_w4_4.ext:
+Processing gf180_cm_io__asig_in_w4_4
+Extracting gf180_cm_io__asig_out_outdrv_24T_n1_p2_diode into extfiles/gf180_cm_io__asig_out_outdrv_24T_n1_p2_diode.ext:
+Processing gf180_cm_io__asig_out_outdrv_24T_n1_p2_diode
+Extracting gf180_cm_io__asig_out_base into extfiles/gf180_cm_io__asig_out_base.ext:
+Processing gf180_cm_io__asig_out_base
+Extracting gf180_cm_io__asig_out_w4_4 into extfiles/gf180_cm_io__asig_out_w4_4.ext:
+Processing gf180_cm_io__asig_out_w4_4
+Extracting caravel_logo into extfiles/caravel_logo.ext:
+Processing caravel_logo
+Extracting font_68 into extfiles/font_68.ext:
+Processing font_68
+Extracting font_54 into extfiles/font_54.ext:
+Processing font_54
+Extracting font_53 into extfiles/font_53.ext:
+Processing font_53
+Extracting font_49 into extfiles/font_49.ext:
+Processing font_49
+Extracting font_22 into extfiles/font_22.ext:
+Processing font_22
+Extracting caravel_motto into extfiles/caravel_motto.ext:
+Processing caravel_motto
+Extracting open_source into extfiles/open_source.ext:
+Processing open_source
+Extracting gf180mcu_padframe into extfiles/gf180mcu_padframe.ext:
+Processing gf180mcu_padframe
+Total of 16 errors (check feedback entries).
+exttospice finished.
+== rc=0

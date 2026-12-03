@@ -1,0 +1,9 @@
+== check-chip-final START 22:39:05 cmd: python3 -I /home/user/gf180_cm_ip__single2diff2single/scripts/harness/check_chip.py gds/gf180mcu_ocd_chipalooza_final.gds.gz dependencies/slot_16 final
+final top gf180mcu_ocd_chipalooza cells 1040
+final slot_16 cell slot_16 XOR vs package: 0
+final slot_16 placements ['r0 *1 375.76,1755.65']
+final gf180_cm_io__asig_in_w4_4 cell gf180_cm_io__asig_in_w4_4 XOR vs package: {}
+final gf180_cm_io__asig_out_w4_4 cell gf180_cm_io__asig_out_w4_4 XOR vs package: {}
+final fill (datatype 4) inside papst_text box: {'22/4': (5, 94.75)}
+final fill (datatype 4) inside aloisius_art box: 0
+== rc=0

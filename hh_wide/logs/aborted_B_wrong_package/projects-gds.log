@@ -1,0 +1,4 @@
+== projects-gds START 22:35:00 cmd: make projects-gds SLOTS=16
+./scripts/get_project_gds.sh 16
+Reading slot wrapper placements from magic ...
+make: *** [Makefile:136: projects-gds] Terminated

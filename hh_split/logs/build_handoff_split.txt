@@ -1,0 +1,10 @@
+CHECK top        PASS  top cells ['slot_16'], bbox (0,0;1274.27,412.71)
+CHECK pins       PASS  61 labels in slot_16, 61 asked for by the wrapper /var/tmp/hh_split/harness/gds/slot16_wrapper.gds; missing [], extra []; pin shapes as the wrapper rule: 61/61
+CHECK art        PASS  papst_text at 232,187.7: XOR 0, texts same; aloisius_art at 70,103.2: XOR 0, texts same
+CHECK source     PASS  slot without the 0 block instance(s) [] vs source, top-level pin layers left out: XOR 0
+CHECK inside     PASS  no blocks
+CHECK papst_m45  PASS  no blocks
+CHECK papst_m3   PASS  no blocks
+CHECK aloisius   PASS  no blocks
+CHECK upper      PASS  no blocks
+BUILD_HANDOFF ok

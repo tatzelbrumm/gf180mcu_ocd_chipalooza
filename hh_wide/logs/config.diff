@@ -1,0 +1,10 @@
+103c103
+< s16_source:	https://github.com/tatzelbrumm/gf180_cm_ip__single2diff2single
+---
+> s16_source:	file:///var/tmp/hh_wide/pkgrepo
+184,185c184,185
+< s16_an[0]:	gf180_cm_io__asig_in_w3	s16_an_0	absorb=3
+< s16_an[1]:	gf180_cm_io__asig_out_w3	s16_an_1	absorb=3
+---
+> s16_an[0]:	gf180_cm_io__asig_in_w4_4	s16_an_0	absorb=4
+> s16_an[1]:	gf180_cm_io__asig_out_w4_4	s16_an_1	absorb=4

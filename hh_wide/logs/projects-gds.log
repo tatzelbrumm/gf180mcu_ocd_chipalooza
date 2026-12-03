@@ -1,0 +1,10 @@
+== projects-gds START 22:35:22 cmd: make projects-gds SLOTS=16
+./scripts/get_project_gds.sh 16
+Reading slot wrapper placements from magic ...
+  frame offset in the top level:  26 26 microns
+
+slot_16: dependencies/slot_16/final/gds/slot_16.gds
+    place at 375.76 1755.65
+
+Wrote scripts/user_projects.tcl (1 project(s) placed).
+== rc=0

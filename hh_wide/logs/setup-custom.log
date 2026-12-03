@@ -1,0 +1,110 @@
+== setup-custom START 22:35:18 cmd: make setup-custom
+./scripts/setup_custom.sh
+Custom pads named in config.txt:
+    gf180mcu_ocd_io__asig_5p0  (slot 1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 9, 9, 9, 10, 10, 10, 11, 12, 12, 13, 13, 14, 14, 15, 15, 17, 17, 18, 18)
+    gf180_cm_io__asig_in_w4_4  (slot 16)
+    gf180_cm_io__asig_out_w4_4  (slot 16)
+
+gf180mcu_ocd_io__asig_5p0: ERROR no gf180mcu_ocd_io__asig_5p0.gds or gf180mcu_ocd_io__asig_5p0.gds.gz found in dependencies/
+gf180_cm_io__asig_in_w4_4:
+    GDS:    dependencies/slot_16/pads/gf180_cm_io__asig_in_w4_4/gf180_cm_io__asig_in_w4_4.gds.gz
+    LEF:    dependencies/slot_16/pads/gf180_cm_io__asig_in_w4_4/gf180_cm_io__asig_in_w4_4.lef
+    SPICE:  dependencies/slot_16/pads/gf180_cm_io__asig_in_w4_4/gf180_cm_io__asig_in_w4_4.spice
+gf180_cm_io__asig_out_w4_4:
+    GDS:    dependencies/slot_16/pads/gf180_cm_io__asig_out_w4_4/gf180_cm_io__asig_out_w4_4.gds.gz
+    LEF:    dependencies/slot_16/pads/gf180_cm_io__asig_out_w4_4/gf180_cm_io__asig_out_w4_4.lef
+    SPICE:  dependencies/slot_16/pads/gf180_cm_io__asig_out_w4_4/gf180_cm_io__asig_out_w4_4.spice
+
+
+Magic 8.3 revision 706 - Compiled on Tue Dec  1 17:33:43 UTC 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=20000]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology gf180mcuD ...
+10 Magic internal units = 1 Lambda
+Input style import: scaleFactor=10, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    obsactive mvobsactive filldiff fillpoly m1hole obsm1 fillm1 obsv1 m2hole obsm2 fillm2 obsv2 m3hole obsm3 fillm3 m4hole obsm4 fillm4 m5hole obsm5 fillm5 glass fillblock lvstext obscomment 
+Scaled tech values by 10 / 1 to match internal grid scaling
+Loading gf180mcuD Device Generator Menu ...
+Using technology "gf180mcuD", version 1.0.588-128-ge7a6777
+Warning: Calma reading is not undoable!  I hope that's OK.
+Library written using GDS-II Release 6.0
+Library name: LIB
+Reading "pmos_6p0_esd_40".
+Reading "comp018green_out_drv_pleg_4T_Y".
+Reading "comp018green_out_drv_pleg_4T_X".
+Reading "PMOS_4T_metal_stack".
+Reading "comp018green_out_drv_nleg_4T".
+Reading "nmos_4T_metal_stack".
+Reading "GR_NMOS_4T".
+Reading "3LM_METAL_RAIL".
+Reading "comp018green_out_paddrv_4T_PMOS_GROUP".
+Reading "comp018green_out_paddrv_4T_NMOS_GROUP".
+Reading "4LM_METAL_RAIL".
+Reading "comp018green_out_paddrv_16T".
+Reading "comp018green_esd_cdm".
+Reading "Bondpad_5LM".
+Reading "5LM_METAL_RAIL".
+Reading "gf180_cm_io__asig_in_base".
+Reading "5LM_METAL_RAIL_PAD_60".
+Reading "gf180_cm_io__fill10_rails".
+Reading "gf180_cm_io__asig_in_w4_4".
+Reading LEF data from file /var/tmp/hh_wide/harness/dependencies/slot_16/pads/gf180_cm_io__asig_in_w4_4/gf180_cm_io__asig_in_w4_4.lef.
+This action cannot be undone.
+LEF read: Processed 1113 lines.
+Annotating port orders from /var/tmp/hh_wide/harness/dependencies/slot_16/pads/gf180_cm_io__asig_in_w4_4/gf180_cm_io__asig_in_w4_4.spice
+Annotating cell gf180_cm_io__asig_in_w4_4
+Port index 68 is already used by port "en_3v3_b".
+Use "port index 68 -force" to move ports at index 68 and above up by one.
+Cell gf180_cm_io__asig_in_w4_4 port order was modified.
+
+Magic 8.3 revision 706 - Compiled on Tue Dec  1 17:33:43 UTC 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=20000]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology gf180mcuD ...
+10 Magic internal units = 1 Lambda
+Input style import: scaleFactor=10, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    obsactive mvobsactive filldiff fillpoly m1hole obsm1 fillm1 obsv1 m2hole obsm2 fillm2 obsv2 m3hole obsm3 fillm3 m4hole obsm4 fillm4 m5hole obsm5 fillm5 glass fillblock lvstext obscomment 
+Scaled tech values by 10 / 1 to match internal grid scaling
+Loading gf180mcuD Device Generator Menu ...
+Using technology "gf180mcuD", version 1.0.588-128-ge7a6777
+Warning: Calma reading is not undoable!  I hope that's OK.
+Library written using GDS-II Release 6.0
+Library name: LIB
+Reading "3LM_METAL_RAIL".
+Reading "4LM_METAL_RAIL".
+Reading "comp018green_esd_cdm".
+Reading "Bondpad_5LM".
+Reading "5LM_METAL_RAIL".
+Reading "gf180_cm_io__asig_out_outdrv_24T_n1_p2_diode".
+Reading "gf180_cm_io__asig_out_base".
+Reading "5LM_METAL_RAIL_PAD_60".
+Reading "gf180_cm_io__fill10_rails".
+Reading "gf180_cm_io__asig_out_w4_4".
+Reading LEF data from file /var/tmp/hh_wide/harness/dependencies/slot_16/pads/gf180_cm_io__asig_out_w4_4/gf180_cm_io__asig_out_w4_4.lef.
+This action cannot be undone.
+LEF read: Processed 1099 lines.
+Annotating port orders from /var/tmp/hh_wide/harness/dependencies/slot_16/pads/gf180_cm_io__asig_out_w4_4/gf180_cm_io__asig_out_w4_4.spice
+Annotating cell gf180_cm_io__asig_out_w4_4
+Port index 70 is already used by port "en_3v3_b".
+Use "port index 70 -force" to move ports at index 70 and above up by one.
+Cell gf180_cm_io__asig_out_w4_4 port order was modified.
+
+1 custom pad(s) had problems (see above).
+make: *** [Makefile:72: setup-custom] Error 1
+== rc=2

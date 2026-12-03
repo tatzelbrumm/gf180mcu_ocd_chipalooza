@@ -1,0 +1,13 @@
+# split variant: slot16_wrapper labels at the west edge (x < 10 um), sorted by y
+s16_an_1_en_3v3_b      42/10  x   2.240 y   97.165
+s16_an_1_en_3v3        42/10  x   2.240 y  102.165
+s16_an_1_vcn2          42/10  x   2.240 y  107.165
+s16_an_1_vbpc          42/10  x   2.240 y  112.165
+s16_an_1_vbnc          42/10  x   2.240 y  117.165
+s16_an_1_vabn          42/10  x   2.240 y  122.165
+s16_an_1_vabp          42/10  x   2.240 y  127.165
+s16_an_1_vfb           42/10  x   2.240 y  132.165
+s16_an_1_y             42/10  x   2.240 y  137.165
+s16_an_1_x             42/10  x   2.240 y  142.165
+s16_an_0_ana           42/10  x   2.240 y  312.165
+min spacing between west-edge pins (um): 5.0

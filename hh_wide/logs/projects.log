@@ -1,0 +1,12 @@
+== projects START 22:35:18 cmd: make projects SLOTS=16
+./scripts/get_projects.sh 16
+slot_16: cloning file:///var/tmp/hh_wide/pkgrepo
+Cloning into '/var/tmp/hh_wide/harness/dependencies/slot_16'...
+slot_16: ERROR commit 112cd4ef9d980f2df41d323028340750a09fd8fe not found in file:///var/tmp/hh_wide/pkgrepo
+    (the clone is kept, sitting on its default branch;  most
+    often this means the URL was changed but the old repo's
+    hash was left behind.  Fix config.txt, then --update.)
+
+1 slot(s) had problems (see above).
+make: *** [Makefile:119: projects] Error 1
+== rc=2

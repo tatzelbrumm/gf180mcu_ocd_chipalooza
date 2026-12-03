@@ -1,0 +1,15 @@
+== setup-custom START 22:34:59 cmd: make setup-custom
+./scripts/setup_custom.sh
+Custom pads named in config.txt:
+    gf180mcu_ocd_io__asig_5p0  (slot 1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 9, 9, 9, 10, 10, 10, 11, 12, 12, 13, 13, 14, 14, 15, 15, 17, 17, 18, 18)
+    gf180_cm_io__asig_in_w4_4  (slot 16)
+    gf180_cm_io__asig_out_w4_4  (slot 16)
+
+gf180mcu_ocd_io__asig_5p0: ERROR no gf180mcu_ocd_io__asig_5p0.gds or gf180mcu_ocd_io__asig_5p0.gds.gz found in dependencies/
+gf180_cm_io__asig_in_w4_4: ERROR no gf180_cm_io__asig_in_w4_4.gds or gf180_cm_io__asig_in_w4_4.gds.gz found in dependencies/
+gf180_cm_io__asig_out_w4_4: ERROR no gf180_cm_io__asig_out_w4_4.gds or gf180_cm_io__asig_out_w4_4.gds.gz found in dependencies/
+
+
+3 custom pad(s) had problems (see above).
+make: *** [Makefile:72: setup-custom] Error 1
+== rc=2
