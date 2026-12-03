@@ -1,0 +1,61 @@
+diff --git a/config.txt b/config.txt
+index abfd724..9efdb25 100644
+--- a/config.txt
++++ b/config.txt
+@@ -85,31 +85,31 @@ s12_source:	-
+ s13_source:	https://github.com/GTIceLab/GF180_Chipalooza
+ s14_source:	https://github.com/tdextrous/gf180mcu_tjd_ip__rofncppll
+ s15_source:	https://gitea.osmocom.org/no2/gf180mcu_no2_chipalooza_3__usb_tests
+-s16_source:	https://github.com/tatzelbrumm/gf180_cm_slot16
++s16_source:	file:///var/tmp/run8/gf180_cm_slot16
+ s17_source:	https://github.com/bhagwat-rahul/gf180mcud_rahulbhagwat_ip_ldo
+ s18_source:	https://github.com/Vaticori/chipalooza3-ldo-gf180
+ 
+ #--------------------------------------------------------------------------------------
+ # Project	Branch		Commit
+ #--------------------------------------------------------------------------------------
+-s1_version:	-		-
+-s2_version:	-		-
++s1_version:	-		693ea17c5037632a579dd752780a2ac3e3e0b1fc
++s2_version:	-		6b1746425d536228ca416ccb23f3655e1f8da827
+ s3_version:	-		-
+-s4_version:	-		-
+-s5_version:	-		-
+-s6_version:	-		-
+-s7_version:	-		-
++s4_version:	-		db216c86da2a8fb4567fa7900e8a0b4bc898c48a
++s5_version:	-		64588e7652711042fc88b9ab29d1ee622538b788
++s6_version:	-		8a6a253df8197e0c808d94cd34d3ad199f70af59
++s7_version:	-		eb172c512482dbf36be993ec55a6c090e6b414b6
+ s8_version:	-		-
+ s9_version:	-		-
+ s10_version:	-		-
+-s11_version:	-		-
++s11_version:	-		a49b5e3add36b3fb5bc99968c16c8a6ee71c23c4
+ s12_version:	-		-
+-s13_version:	-		-
+-s14_version:	-		-
+-s15_version:	-		-
+-s16_version:	-		-
+-s17_version:	-		-
+-s18_version:	-		-
++s13_version:	-		fc739c1cf81cce7cf035f4e7eb8f25206334583b
++s14_version:	-		2a1b30da41bf09c2dbba8557bb8fd3a29643275c
++s15_version:	-		cb339071112d14c33fdf9fd8a592e45412b70adb
++s16_version:	-		bd2d90e515ced80acb04e1de334c34d0db0caa95
++s17_version:	-		e91be03d60634468a889e87a88ba531256301c3d
++s18_version:	-		fbe56e490290053e59871ca2fb679854ebd22d73
+ 
+ #--------------------------------------------------------------------------------------
+ # Project	Author
+@@ -166,8 +166,8 @@ s14_an[0]:	gf180mcu_ocd_io__asig_5p0		s14_an_0
+ s14_an[1]:	gf180mcu_ocd_io__asig_5p0		s14_an_1
+ s15_an[0]:	gf180mcu_ocd_io__asig_5p0		s15_an_0
+ s15_an[1]:	gf180mcu_ocd_io__asig_5p0		s15_an_1
+-s16_an[0]:	gf180_cm_io__asig_in			s16_an_0	absorb=4,4
+-s16_an[1]:	gf180_cm_io__asig_out			s16_an_1	absorb=4,4
++s16_an[0]:	gf180mcu_IOPadSingle2Diff	s16_an_0	absorb=4,4
++s16_an[1]:	gf180mcu_IOPadDiff2Single	s16_an_1	absorb=4,4
+ s17_an[0]:	gf180mcu_ocd_io__asig_5p0		s17_an_0
+ s17_an[1]:	gf180mcu_ocd_io__asig_5p0		s17_an_1
+ s18_an[0]:	gf180mcu_ocd_io__asig_5p0		s18_an_0
