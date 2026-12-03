@@ -1,0 +1,5 @@
+25a26,29
+> # A+ (h-harness run 11, scratch only): the slot 16 custom pads' spice from the package (claude/h-harness 3a78851c)
+> readnet spice /var/tmp/run11/fixes/padspice_3a78851c/gf180mcu_IOPadSingle2Diff.spice \$circuit2
+> readnet spice /var/tmp/run11/fixes/padspice_3a78851c/gf180mcu_IOPadDiff2Single.spice \$circuit2
+> 

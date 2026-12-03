@@ -1,0 +1,10 @@
+88c88
+< s16_source:	https://github.com/tatzelbrumm/gf180_cm_slot16
+---
+> s16_source:	file:///var/tmp/run11/gf180_cm_slot16
+169,170c169,170
+< s16_an[0]:	gf180_cm_io__asig_in			s16_an_0
+< s16_an[1]:	gf180_cm_io__asig_out			s16_an_1
+---
+> s16_an[0]:	gf180mcu_IOPadSingle2Diff	s16_an_0
+> s16_an[1]:	gf180mcu_IOPadDiff2Single	s16_an_1

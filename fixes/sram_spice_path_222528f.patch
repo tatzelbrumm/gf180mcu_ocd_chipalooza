@@ -1,0 +1,29 @@
+commit 222528f85393f589bfa7b118e3df47b660b17163
+Author: Claude Code (cloud session) <noreply@anthropic.com>
+Date:   Sun Nov 29 05:37:56 2026 +0000
+
+    Run 3 hand fixes: slot 8 URL typo, drc-final top cell, LVS SRAM spice path
+    
+    - config.txt: s8_source https://github.cm/... -> https://github.com/harrydshill/CMOS_INA_GF180MCU
+    - validate/run_klayout_drc_final.sh: ask the DRC for TOPCELL (default gf180mcu_ocd_chipalooza); the fill step does not rename the top cell
+    - validate/run_lvs_ocd_chipalooza.sh: SRAM netlist libs.ref/gf180mcu_ocd_ip_sram/cdl/*.cdl -> spice/*.spice
+    
+    Only these three files; build output of the run is not part of this commit.
+    Details: chipalooza_logs run 3 RUN3_CHANGES.md.
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_01XU3KH9uWGxoKnnseoNHaqr
+
+diff --git a/validate/run_lvs_ocd_chipalooza.sh b/validate/run_lvs_ocd_chipalooza.sh
+index 57bf240..5c11621 100755
+--- a/validate/run_lvs_ocd_chipalooza.sh
++++ b/validate/run_lvs_ocd_chipalooza.sh
+@@ -49,7 +49,7 @@ for {set i 1} {\$i <= 18} {incr i} {
+ # SRAM has been replaced with an abstract view and so the contents
+ # will not be compared.
+ 
+-readnet spice ${PDK_ROOT}/${PDK}/libs.ref/gf180mcu_ocd_ip_sram/cdl/gf180mcu_ocd_ip_sram__sram1024x8m8wm1.cdl \$circuit2
++readnet spice ${PDK_ROOT}/${PDK}/libs.ref/gf180mcu_ocd_ip_sram/spice/gf180mcu_ocd_ip_sram__sram1024x8m8wm1.spice \$circuit2
+ 
+ # Read the project padframe
+ readnet verilog ../verilog/gl/gf180mcu_padframe.v \$circuit2

@@ -1,0 +1,13 @@
+== config START 16:31:14 cmd: make config
+./scripts/parse_config.py
+Error:  Bad pad type gf180mcu_IOPadSingle2Diff
+Error:  Bad pad type gf180mcu_IOPadDiff2Single
+Done with generating project wrapper verilog netlist
+Bad pad type gf180mcu_IOPadSingle2Diff
+Bad pad type gf180mcu_IOPadDiff2Single
+Bad pad type gf180mcu_IOPadSingle2Diff
+Bad pad type gf180mcu_IOPadDiff2Single
+Done with generating padframe verilog netlist
+Done with generating layout Tcl script
+Done with generating all files
+== config: END 16:31:14 rc=0 seconds=0

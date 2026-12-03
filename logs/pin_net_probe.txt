@@ -1,0 +1,16 @@
+gf180mcu_IOPadSingle2Diff outn      m2   2 polys    34.91 um2; m3   2 polys     1.06 um2
+gf180mcu_IOPadSingle2Diff outp      m2   2 polys    21.49 um2; m3   1 polys     0.44 um2
+gf180mcu_IOPadSingle2Diff vref      m2   1 polys     6.51 um2; m3   0 polys     0.00 um2
+gf180mcu_IOPadSingle2Diff vbp       m2   2 polys    39.92 um2; m3   1 polys     0.44 um2
+gf180mcu_IOPadSingle2Diff vcm       m2   1 polys    12.38 um2; m3   1 polys     0.56 um2
+gf180mcu_IOPadSingle2Diff x         m2   2 polys    56.10 um2; m3   1 polys     0.62 um2
+gf180mcu_IOPadSingle2Diff y         m2   1 polys     6.61 um2; m3   1 polys     0.44 um2
+gf180mcu_IOPadSingle2Diff: pins whose nets share metal: none
+gf180mcu_IOPadDiff2Single en_hvd    m2   1 polys     4.98 um2; m3   1 polys     1.26 um2
+gf180mcu_IOPadDiff2Single vfb       m2   2 polys     7.03 um2; m3   1 polys     1.11 um2
+gf180mcu_IOPadDiff2Single vabp      m2   1 polys     7.59 um2; m3   0 polys     0.00 um2
+gf180mcu_IOPadDiff2Single a         m2   1 polys     4.96 um2; m3   0 polys     0.00 um2
+gf180mcu_IOPadDiff2Single vcn2      m2   1 polys    13.81 um2; m3   0 polys     0.00 um2
+gf180mcu_IOPadDiff2Single b         m2   1 polys    47.66 um2; m3   0 polys     0.00 um2
+gf180mcu_IOPadDiff2Single vabn      m2   1 polys    17.61 um2; m3   0 polys     0.00 um2
+gf180mcu_IOPadDiff2Single: pins whose nets share metal: none

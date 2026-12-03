@@ -1,0 +1,14 @@
+run11-final gf180mcu_IOPadSingle2Diff outn: reaches slot_16 metal: YES; net metal outside the pad 33.03 um2
+run11-final gf180mcu_IOPadSingle2Diff outp: reaches slot_16 metal: YES; net metal outside the pad 19.06 um2
+run11-final gf180mcu_IOPadSingle2Diff vref: reaches slot_16 metal: YES; net metal outside the pad 3.17 um2
+run11-final gf180mcu_IOPadSingle2Diff vbp: reaches slot_16 metal: YES; net metal outside the pad 26.30 um2
+run11-final gf180mcu_IOPadSingle2Diff vcm: reaches slot_16 metal: YES; net metal outside the pad 6.85 um2
+run11-final gf180mcu_IOPadSingle2Diff x: reaches slot_16 metal: YES; net metal outside the pad 53.35 um2
+run11-final gf180mcu_IOPadSingle2Diff y: reaches slot_16 metal: YES; net metal outside the pad 3.93 um2
+run11-final gf180mcu_IOPadDiff2Single en_hvd: reaches slot_16 metal: YES; net metal outside the pad 5.00 um2
+run11-final gf180mcu_IOPadDiff2Single vfb: reaches slot_16 metal: YES; net metal outside the pad 6.82 um2
+run11-final gf180mcu_IOPadDiff2Single vabp: reaches slot_16 metal: YES; net metal outside the pad 6.51 um2
+run11-final gf180mcu_IOPadDiff2Single a: reaches slot_16 metal: YES; net metal outside the pad 3.89 um2
+run11-final gf180mcu_IOPadDiff2Single vcn2: reaches slot_16 metal: YES; net metal outside the pad 12.83 um2
+run11-final gf180mcu_IOPadDiff2Single b: reaches slot_16 metal: YES; net metal outside the pad 26.57 um2
+run11-final gf180mcu_IOPadDiff2Single vabn: reaches slot_16 metal: YES; net metal outside the pad 7.18 um2
