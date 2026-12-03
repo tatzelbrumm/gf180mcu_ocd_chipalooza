@@ -1,0 +1,1 @@
+c34a90e9f4bac8ab8029d28360a53477274e002b test build input: package of claude/h-harness 59ab5b4 (migration 912d235b views), without the output pad LEF (setup_custom.sh drops LEF ORIGIN 40 0)

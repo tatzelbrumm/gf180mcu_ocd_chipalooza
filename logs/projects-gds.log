@@ -1,0 +1,39 @@
+== projects-gds START 11:22:24 cmd: make projects-gds
+./scripts/get_project_gds.sh 
+Reading slot wrapper placements from magic ...
+  frame offset in the top level:  26 26 microns
+
+slot_1: note --- found outside final/gds/ and gds/:  dependencies/slot_1/Layout/LNA/slot_1.gds
+slot_5: ERROR no slot_5.gds or slot_5.gds.gz anywhere in dependencies/slot_5/
+slot_8: ERROR dependencies/slot_8 is not populated --- run "make projects"
+slot_11: ERROR no slot_11.gds or slot_11.gds.gz anywhere in dependencies/slot_11/
+slot_13: ERROR no slot_13.gds or slot_13.gds.gz anywhere in dependencies/slot_13/
+slot_1: dependencies/slot_1/Layout/LNA/slot_1.gds
+    place at 2281.97 929.65
+slot_2: dependencies/slot_2/gds/slot_2.gds.gz
+    place at 2281.97 1342.65
+slot_4: dependencies/slot_4/gds/slot_4.gds.gz
+    place at 2281.97 2168.65
+slot_6: dependencies/slot_6/gds/slot_6.gds
+    place at 2281.97 2994.65
+slot_7: dependencies/slot_7/final/gds/slot_7.gds
+    place at 2281.97 3407.65
+slot_14: dependencies/slot_14/gds/slot_14.gds
+    place at 375.76 2581.65
+slot_15: dependencies/slot_15/final/gds/slot_15.gds
+    place at 375.76 2168.65
+slot_16: dependencies/slot_16/final/gds/slot_16.gds
+    place at 375.76 1755.65
+slot_17: dependencies/slot_17/gds/slot_17.gds
+    place at 375.76 1342.65
+slot_18: dependencies/slot_18/gds/slot_18.gds
+    place at 375.76 929.65
+
+No project assigned:  3 9 10 12
+
+Wrote scripts/user_projects.tcl (10 project(s) placed).
+
+4 slot(s) had problems (see above).  scripts/user_projects.tcl was written for
+the slots that succeeded, but the chip is not complete.
+make: *** [Makefile:136: projects-gds] Error 1
+== projects-gds: END 11:22:32 rc=2 seconds=8
