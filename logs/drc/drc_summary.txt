@@ -1,27 +1,54 @@
-total violations: 2486 items (as KLayout counts them, per cell) in 10 rules; 2486 placements in the chip
+total violations: 7599 items (as KLayout counts them, per cell) in 28 rules; 7599 placements in the chip
 
-## design rules: 2486 items in 10 rules
+## design rules: 7184 items in 25 rules
+   2186 (  2186 placed)  CO.2a                none in slot 16 / our pads   (CO.2a : min. contact spacing : 0.25µm)
    1190 (  1190 placed)  V1.2a                none in slot 16 / our pads   (V1.2a : min. via1 spacing : 0.26µm)
+   1050 (  1050 placed)  PL.2_MV              none in slot 16 / our pads   (PL.2_MV : Gate Width (Channel Length).)
     940 (   940 placed)  V3.2b                none in slot 16 / our pads   (V3.2b : Space in 4x4 or larger via3 array : 0.36µm)
+    818 (   818 placed)  MIMTM.1              none in slot 16 / our pads   (MIMTM.1 : Minimum MiM bottom plate spacing to the bottom plate metal
+ )
+    206 (   206 placed)  DV.8                 none in slot 16 / our pads   (DV.8 : Min Dualgate enclose Poly2. : 0.4µm)
+    206 (   206 placed)  PL.9                 none in slot 16 / our pads   (PL.9 : Poly2 inter connect connecting 3.3V and 5V areas (area inside a)
     174 (   174 placed)  V2.2a                none in slot 16 / our pads   (V2.2a : min. via2 spacing : 0.26µm)
+    120 (   120 placed)  V4.2b                none in slot 16 / our pads   (V4.2b : Space in 4x4 or larger via4 array : 0.36µm)
      80 (    80 placed)  V2.1                 none in slot 16 / our pads   (V2.1 : Min/max via2 size . : 0.26µm)
+     39 (    39 placed)  NP.5di               none in slot 16 / our pads   (NP.5di : Extension beyond COMP: For Outside DNWELL, inside Nwell:
+    )
      33 (    33 placed)  M3.2a                none in slot 16 / our pads   (M3.2a : min. metal3 spacing : 0.28µm)
      31 (    31 placed)  ANT.16_i_ANT.2       none in slot 16 / our pads   (ANT.16_i_ANT.2: Maximum ratio of Metal1 perimeter area to related thin)
      18 (    18 placed)  ANT.16_i_ANT.4       none in slot 16 / our pads   (ANT.16_i_ANT.4: Maximum ratio of Metal3 perimeter area to related thin)
+     16 (    16 placed)  CO.11                none in slot 16 / our pads   (CO.11 : Contact on field oxide is forbidden)
+     14 (    14 placed)  metal5_OFFGRID       none in slot 16 / our pads   (OFFGRID : OFFGRID vertex on metal5)
+     13 (    13 placed)  HRES.1               none in slot 16 / our pads   (HRES.1 : Minimum space: 0.4µm. Note: Merge if the spacing is less than)
+     13 (    13 placed)  PP.5di               none in slot 16 / our pads   (PP.5di : Extension beyond COMP: For Outside DNWELL
+                   )
+     12 (    12 placed)  DF.18                none in slot 16 / our pads   (DF.18 : Min. DNWELL space to (PCOMP outside Nwell and DNWELL). : 2.5µm)
      10 (    10 placed)  V1.3c                none in slot 16 / our pads   (V1.3c : metal1 (< 0.34um) end-of-line overlap of via1: 0.06µm)
       9 (     9 placed)  V2.4a                none in slot 16 / our pads   (V2.4a : metal3 overlap of via2 >= 0.01 upper_metal)
+      2 (     2 placed)  NP.5dii              none in slot 16 / our pads   (NP.5dii : Extension beyond COMP: For Outside DNWELL, inside Nwell:
+   )
+      2 (     2 placed)  PL.4_LV              none in slot 16 / our pads   (PL.4_LV : Extension beyond COMP to form Poly2 end cap. : 0.22µm)
       1 (     1 placed)  MSLOT5.1             none in slot 16 / our pads   (MSLOT5.1 : Maximum metal width without slotting: 30µm)
+      1 (     1 placed)  MIMTM.11             none in slot 16 / our pads   (MIMTM.11 : Bottom plate of multiple MIM caps can be shared (for common)
 
-## fill / density rules: 0 items in 0 rules
+## fill / density rules: 415 items in 3 rules
+    358 (   358 placed)  DPF.1                none in slot 16 / our pads   (DPF.1 : Dummy Poly2 is generated on top of dummy COMP.)
+     41 (    41 placed)  DCF.4                none in slot 16 / our pads   (DCF.4 : Space from dummy COMP to COMP (circuit COMP): 3.5)
+     16 (    16 placed)  DPF.4                none in slot 16 / our pads   (DPF.4 : Space of dummy poly2 to COMP: 3.2)
 
 items by cell (top 15):
    1068  UW_ring_osc
     940  ZD_lpopamp
+    723  UW_loop_filter
+    722  ZD_lpopamp_slice:m90
+    722  ZD_lpopamp_slice:m0
+    358  POLY2_FILL
+    332  UW_ring_osc_rep_bias_p
     228  gf180mcu_padframe
-    105  UW_gf180mcu_tjd_ip__rofncppll
-     64  slot_14
-     49  UW_integrator16
-     19  gf180mcu_ocd_chipalooza
-     10  DU_pll_cp_pmirror
-      2  UW_ring_osc_dly_p
-      1  UW_mash_1_1_dsm
+    208  UW_pfd_cmos
+    153  UW_gf180mcu_tjd_ip__rofncppll
+    148  UW_ring_osc_dly_p:m90
+    148  UW_ring_osc_dly_p:r0
+    148  UW_ring_osc_dly_p:m0
+    148  UW_ring_osc_dly_p:r180
+    120  slot_6

@@ -116,3 +116,24 @@
 2026-12-04 16:33:38 +0000: Memory Usage (1137868K) : Starting DRC: executing 9 deck(s).
 2026-12-04 16:33:38 +0000: Memory Usage (1137868K) : Executing deck V4.1 from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
 2026-12-04 16:33:38 +0000: Memory Usage (1137868K) : Executing rule V4.1
+2026-12-04 18:17:14 +0000: Memory Usage (3103256K) : Executing deck V4.2a from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-04 18:17:14 +0000: Memory Usage (3103256K) : Executing rule V4.2a
+2026-12-04 18:17:17 +0000: Memory Usage (3157396K) : Executing deck V4.2b from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-04 18:17:17 +0000: Memory Usage (3157396K) : Executing rule V4.2b
+2026-12-04 18:23:56 +0000: Memory Usage (3292636K) : Executing deck V4.3b from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-04 18:23:56 +0000: Memory Usage (3292636K) : Executing rule V4.3b
+2026-12-04 18:24:34 +0000: Memory Usage (3328296K) : Executing deck V4.3c from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-04 18:24:34 +0000: Memory Usage (3328296K) : Executing rule V4.3c
+2026-12-04 18:25:52 +0000: Memory Usage (3330544K) : Executing deck V4.3d from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-04 18:25:52 +0000: Memory Usage (3330544K) : Executing rule V4.3d
+2026-12-04 18:26:18 +0000: Memory Usage (3340972K) : Executing deck V4.4a from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-04 18:26:18 +0000: Memory Usage (3340972K) : Executing rule V4.4a
+2026-12-04 18:26:42 +0000: Memory Usage (3349132K) : Executing deck V4.4b from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-04 18:26:42 +0000: Memory Usage (3349132K) : Executing rule V4.4b
+2026-12-04 18:26:54 +0000: Memory Usage (3349132K) : Executing deck V4.4c from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-04 18:26:54 +0000: Memory Usage (3349132K) : Executing rule V4.4c
+2026-12-04 18:27:13 +0000: Memory Usage (3353624K) : 
+2026-12-04 18:27:13 +0000: Memory Usage (3353624K) : DRC RESULT: FAILURE (120 violation(s))
+2026-12-04 18:27:13 +0000: Memory Usage (3353624K) : Violated Rules:
+2026-12-04 18:27:13 +0000: Memory Usage (3353624K) :   'V4.2b'              :   120 violation(s)
+2026-12-04 18:27:13 +0000: Memory Usage (3353624K) : # DRC Total Run time 6847.675201748 seconds

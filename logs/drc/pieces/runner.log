@@ -35,3 +35,6 @@
 17:19:50 start antenna (antenna)
 17:34:02 end antenna rc=0 seconds=852
 17:34:02 start rest (all,-via,-antenna,-dummy,-metal,-mslot,dummy_comp,dummy_poly2)
+18:27:14 end via4 rc=0 seconds=6850
+19:08:31 end rest rc=0 seconds=5669
+== drc_chunks END 2026-12-04T19:08:31 done=19/19

@@ -89,6 +89,83 @@ Also seen, as in run 11:
 `docs/migration/h-harness/region_lvs/`: **PASS** on the delivered files, and the negative test (input pad `x` / `y`
 swapped) **FAILS** as it should. This is the check the chip flow cannot make (items 1 to 4).
 
-## drc-final (19 deck groups)
+## drc-final (19 deck groups): complete, 4 Dec 19:08 UTC
 
-(see the section added when the pieces finish)
+Every one of the 19 groups ran with rc 0 (`drc/drc_pieces.md`). The longest were `via4` (6850 s, against 3182 s in run 11)
+and `rest` (5669 s). Files:
+
+- `drc/gf180mcu_ocd_chipalooza_final.lyrdb.xz`: the merge of the 19 groups (`scripts/harness/lyrdb_merge.py`);
+- `drc/drc_summary.txt`: per rule, with every item mapped to chip coordinates through its cell placements
+  (`scripts/harness/drc_summary.py`).
+
+**Nothing inside slot 16's box or either custom pad's box.** Boxes, in chip coordinates (µm):
+
+- slot 16: x 375.76..1650.03, y 1755.65..2168.36;
+- pad `s16_an[1]`: x 26..376, y 1842.84..1918.16;
+- pad `s16_an[0]`: x 26..376, y 2012.84..2088.16.
+
+**Total: 7599 items in 28 rules** (run 11: 7690 in 29 rules). All lie in other slots, the frame or the fill.
+
+### Design rules: 7184 items in 25 rules
+
+| Rule | Items |
+| --- | ---: |
+| CO.2a | 2186 |
+| V1.2a | 1190 |
+| PL.2_MV | 1050 |
+| V3.2b | 940 |
+| MIMTM.1 | 818 |
+| DV.8 | 206 |
+| PL.9 | 206 |
+| V2.2a | 174 |
+| V4.2b | 120 |
+| V2.1 | 80 |
+| NP.5di | 39 |
+| M3.2a | 33 |
+| ANT.16_i_ANT.2 | 31 |
+| ANT.16_i_ANT.4 | 18 |
+| CO.11 | 16 |
+| metal5_OFFGRID | 14 |
+| HRES.1 | 13 |
+| PP.5di | 13 |
+| DF.18 | 12 |
+| V1.3c | 10 |
+| V2.4a | 9 |
+| NP.5dii | 2 |
+| PL.4_LV | 2 |
+| MSLOT5.1 | 1 |
+| MIMTM.11 | 1 |
+
+### Fill / density rules: 415 items in 3 rules
+
+| Rule | Items |
+| --- | ---: |
+| DPF.1 | 358 |
+| DCF.4 | 41 |
+| DPF.4 | 16 |
+
+The density checks (DCF.1a/1b/1d, PL.8, M1.4 to M5.4, MT.3) find nothing. Densities the deck logged
+(`drc/pieces/rest.log` in the artifacts):
+
+| Layer | Density |
+| --- | ---: |
+| COMP | 45.3 % |
+| Poly2 | 38.3 % |
+| Metal1 | 47.6 % |
+| Metal2 | 44.8 % |
+| Metal3 | 51.5 % |
+| Metal4 | 52.5 % |
+| Metal5 / MetalTop | 54.5 % |
+
+### Against run 11
+
+| Rule | Run 12 | Run 11 | Note |
+| --- | ---: | ---: | --- |
+| M1.2a | 0 | 6 | the slot 16 / input-pad edge, fixed in `05e0f3ab` |
+| M3.2a | 33 | 138 | |
+| MT.2a | 0 | 3 | |
+| MSLOT5.1 | 1 | 0 | new |
+| DPF.1 | 358 | 336 | |
+
+Every other rule has the same count. The changes come from other slots' updates in Tim's `76eea2f` config and from
+the slot 16 fix. `via4` has more polygons in this chip: 11.4 M against 10.2 M.
