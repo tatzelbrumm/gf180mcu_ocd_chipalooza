@@ -1,0 +1,177 @@
+2026-12-04 17:10:02 +0000: Memory Usage (424896K) : Starting running GF180MCU Klayout DRC runset on ../gds/gf180mcu_ocd_chipalooza_final.gds.gz
+2026-12-04 17:10:02 +0000: Memory Usage (425064K) : Ruby Version for klayout: 3.2.3
+2026-12-04 17:10:02 +0000: Memory Usage (425448K) : Input file: /var/tmp/run12/gf180mcu_ocd_chipalooza/gds/gf180mcu_ocd_chipalooza_final.gds.gz
+2026-12-04 17:10:02 +0000: Memory Usage (425448K) : DRC Run Report: /var/tmp/run12/validate/chunks/mslot.part.lyrdb
+2026-12-04 17:10:02 +0000: Memory Usage (425448K) : MIM Option selected: B
+2026-12-04 17:10:02 +0000: Memory Usage (425448K) : Verbose enabled: false
+2026-12-04 17:10:02 +0000: Memory Usage (425448K) : Number of parallel workers: 1
+2026-12-04 17:10:02 +0000: Memory Usage (425448K) : Number of threads for DRC functions: 4
+2026-12-04 17:10:02 +0000: Memory Usage (425448K) : Run mode: deep
+2026-12-04 17:10:02 +0000: Memory Usage (425448K) : metal_top selected: 11K
+2026-12-04 17:10:02 +0000: Memory Usage (425448K) : metal_level selected: 5LM
+2026-12-04 17:10:02 +0000: Memory Usage (425448K) : Selected decks: mslot1, mslot2, mslot3, mslot4, mslot5, mslot6
+2026-12-04 17:10:04 +0000: Memory Usage (731916K) : Total area of the design is 20139704.0 um^2.
+2026-12-04 17:10:04 +0000: Memory Usage (731916K) : Read in polygons from layers
+2026-12-04 17:10:04 +0000: Memory Usage (733984K) : comp has 305552 polygons
+2026-12-04 17:10:04 +0000: Memory Usage (733984K) : dnwell has 6 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (734496K) : nwell has 82573 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (734752K) : lvpwell has 91856 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (735904K) : dualgate has 141791 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (736928K) : poly2_drawn has 462488 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (738080K) : nplus has 206926 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (740256K) : pplus has 185122 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (740256K) : sab has 1323 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (740256K) : esd has 0 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (740256K) : resistor has 429 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (740256K) : fhres has 0 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (740384K) : fusetop has 757 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (740384K) : fusewindow_d has 0 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (740384K) : polyfuse has 0 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (740384K) : mvsd has 0 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (740384K) : mvpsd has 0 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (740384K) : nat has 0 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (741920K) : comp_dummy has 176202 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (743200K) : poly2_dummy has 147831 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (743200K) : schottky_diode has 0 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (743200K) : zener has 0 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (743200K) : res_mk has 2235 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (743200K) : opc_drc has 0 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (743200K) : v5_xtor has 24682 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (743200K) : cap_mk has 757 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (743200K) : mos_cap_mk has 35178 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (743200K) : ind_mk has 5 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (743712K) : diode_mk has 4713 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (743712K) : drc_bjt has 53 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (743712K) : lvs_bjt has 53 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (743712K) : mim_l_mk has 182 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (743712K) : latchup_mk has 294 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (743712K) : guard_ring_mk has 4 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (743712K) : otp_mk has 0 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (743712K) : mtpmark has 0 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (743712K) : neo_ee_mk has 0 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (743712K) : sramcore has 10010 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (743712K) : lvs_rf has 0 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (743712K) : lvs_drain has 0 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (743712K) : hvpolyrs has 0 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (743712K) : lvs_io has 0 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (743712K) : probe_mk has 0 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (743712K) : esd_mk has 330 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (743712K) : lvs_source has 0 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (743712K) : well_diode_mk has 0 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (743712K) : ldmos_xtor has 0 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (743712K) : plfuse has 0 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (743712K) : efuse_mk has 0 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (743712K) : mcell_feol_mk has 0 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (743712K) : ymtp_mk has 0 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (743840K) : dev_wf_mk has 0 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (743840K) : comp_label has 0 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (743840K) : poly2_label has 0 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (743968K) : mdiode has 0 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (744096K) : ndmy has 2 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (744224K) : pmndmy has 41 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (744224K) : pad has 88 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (744224K) : ubmpperi has 0 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (744224K) : ubmparray has 0 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (744224K) : ubmeplate has 0 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (744736K) : pr_bndry has 73620 polygons
+2026-12-04 17:10:05 +0000: Memory Usage (744736K) : border has 0 polygons
+2026-12-04 17:10:06 +0000: Memory Usage (764064K) : contact has 8100494 polygons
+2026-12-04 17:10:06 +0000: Memory Usage (764064K) : metal1_drawn has 1341577 polygons
+2026-12-04 17:10:06 +0000: Memory Usage (764064K) : metal1_slot has 0 polygons
+2026-12-04 17:10:06 +0000: Memory Usage (795552K) : metal1_dummy has 982564 polygons
+2026-12-04 17:10:06 +0000: Memory Usage (795552K) : metal1_label has 114811 polygons
+2026-12-04 17:10:06 +0000: Memory Usage (795552K) : metal1_blk has 28 polygons
+2026-12-04 17:10:06 +0000: Memory Usage (795552K) : metal1_res has 0 polygons
+2026-12-04 17:10:07 +0000: Memory Usage (802848K) : via1 has 3187738 polygons
+2026-12-04 17:10:07 +0000: Memory Usage (806304K) : metal2_drawn has 423287 polygons
+2026-12-04 17:10:07 +0000: Memory Usage (806304K) : metal2_slot has 0 polygons
+2026-12-04 17:10:07 +0000: Memory Usage (835744K) : metal2_dummy has 920904 polygons
+2026-12-04 17:10:07 +0000: Memory Usage (835744K) : metal2_blk has 26 polygons
+2026-12-04 17:10:07 +0000: Memory Usage (835744K) : metal2_label has 4225 polygons
+2026-12-04 17:10:07 +0000: Memory Usage (835744K) : metal2_res has 14 polygons
+2026-12-04 17:10:08 +0000: Memory Usage (846112K) : via2 has 3258172 polygons
+2026-12-04 17:10:08 +0000: Memory Usage (846880K) : metal3_drawn has 289604 polygons
+2026-12-04 17:10:08 +0000: Memory Usage (846880K) : metal3_slot has 0 polygons
+2026-12-04 17:10:08 +0000: Memory Usage (867744K) : metal3_dummy has 855160 polygons
+2026-12-04 17:10:08 +0000: Memory Usage (867744K) : metal3_blk has 2 polygons
+2026-12-04 17:10:08 +0000: Memory Usage (867744K) : metal3_label has 4102 polygons
+2026-12-04 17:10:08 +0000: Memory Usage (867744K) : metal3_res has 5 polygons
+2026-12-04 17:10:09 +0000: Memory Usage (888096K) : via3 has 12038720 polygons
+2026-12-04 17:10:09 +0000: Memory Usage (889760K) : metal4_drawn has 325801 polygons
+2026-12-04 17:10:09 +0000: Memory Usage (889760K) : metal4_slot has 0 polygons
+2026-12-04 17:10:09 +0000: Memory Usage (909472K) : metal4_dummy has 756299 polygons
+2026-12-04 17:10:09 +0000: Memory Usage (909472K) : metal4_blk has 0 polygons
+2026-12-04 17:10:09 +0000: Memory Usage (909472K) : metal4_label has 655 polygons
+2026-12-04 17:10:09 +0000: Memory Usage (909472K) : metal4_res has 2 polygons
+2026-12-04 17:10:10 +0000: Memory Usage (941216K) : via4 has 11370968 polygons
+2026-12-04 17:10:11 +0000: Memory Usage (941216K) : metal5_drawn has 269102 polygons
+2026-12-04 17:10:11 +0000: Memory Usage (941216K) : metal5_slot has 0 polygons
+2026-12-04 17:10:11 +0000: Memory Usage (945824K) : metal5_dummy has 543203 polygons
+2026-12-04 17:10:11 +0000: Memory Usage (945824K) : metal5_blk has 0 polygons
+2026-12-04 17:10:11 +0000: Memory Usage (945824K) : metal5_label has 33325 polygons
+2026-12-04 17:10:11 +0000: Memory Usage (945824K) : metal5_res has 6 polygons
+2026-12-04 17:10:36 +0000: Memory Usage (1140580K) : No rules requiring connectivity, skipping connectivity generation.
+2026-12-04 17:10:36 +0000: Memory Usage (1140580K) : # Setup took 33.617181103 seconds
+2026-12-04 17:10:36 +0000: Memory Usage (1140580K) : Starting GF180MCU DRC rules.
+2026-12-04 17:10:36 +0000: Memory Usage (1140580K) : Starting DRC: executing 6 deck(s).
+2026-12-04 17:10:36 +0000: Memory Usage (1140580K) : Executing deck mslot1 from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/mslot.rb
+2026-12-04 17:10:36 +0000: Memory Usage (1140580K) : Starting Metal Slotting rules derivations
+2026-12-04 17:10:40 +0000: Memory Usage (1209940K) : Checking slots for Metal1
+2026-12-04 17:11:10 +0000: Memory Usage (1637260K) : Executing rule MSLOT1.1
+2026-12-04 17:11:10 +0000: Memory Usage (1637260K) : Executing rule MSLOT1.2
+2026-12-04 17:11:11 +0000: Memory Usage (1638168K) : Executing rule MSLOT1.3
+2026-12-04 17:11:11 +0000: Memory Usage (1638168K) : Executing rule MSLOT1.4
+2026-12-04 17:11:11 +0000: Memory Usage (1638424K) : Executing rule MSLOT1.5
+2026-12-04 17:11:11 +0000: Memory Usage (1638552K) : Executing rule MSLOT1.7
+2026-12-04 17:11:11 +0000: Memory Usage (1638552K) : Executing rule MSLOT1.8
+2026-12-04 17:11:11 +0000: Memory Usage (1638552K) : Executing rule MSLOT1.9
+2026-12-04 17:11:12 +0000: Memory Usage (1638552K) : Executing deck mslot2 from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/mslot.rb
+2026-12-04 17:11:12 +0000: Memory Usage (1638552K) : Starting Metal Slotting rules derivations
+2026-12-04 17:11:17 +0000: Memory Usage (1693684K) : Checking slots for Metal2
+2026-12-04 17:11:45 +0000: Memory Usage (1716824K) : Executing rule MSLOT2.1
+2026-12-04 17:11:45 +0000: Memory Usage (1716824K) : Executing rule MSLOT2.2
+2026-12-04 17:11:45 +0000: Memory Usage (1716824K) : Executing rule MSLOT2.3
+2026-12-04 17:11:46 +0000: Memory Usage (1716824K) : Executing rule MSLOT2.4
+2026-12-04 17:11:46 +0000: Memory Usage (1716824K) : Executing rule MSLOT2.5
+2026-12-04 17:11:46 +0000: Memory Usage (1716824K) : Executing rule MSLOT2.7
+2026-12-04 17:11:46 +0000: Memory Usage (1716824K) : Executing rule MSLOT2.8
+2026-12-04 17:11:46 +0000: Memory Usage (1716824K) : Executing rule MSLOT2.9
+2026-12-04 17:11:46 +0000: Memory Usage (1716824K) : Executing deck mslot3 from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/mslot.rb
+2026-12-04 17:11:46 +0000: Memory Usage (1716824K) : Starting Metal Slotting rules derivations
+2026-12-04 17:11:52 +0000: Memory Usage (1761664K) : Checking slots for Metal3
+2026-12-04 17:12:54 +0000: Memory Usage (1883356K) : Executing rule MSLOT3.1
+2026-12-04 17:12:54 +0000: Memory Usage (1883356K) : Executing rule MSLOT3.2
+2026-12-04 17:12:55 +0000: Memory Usage (1883356K) : Executing rule MSLOT3.3
+2026-12-04 17:12:55 +0000: Memory Usage (1883356K) : Executing rule MSLOT3.4
+2026-12-04 17:12:55 +0000: Memory Usage (1883356K) : Executing rule MSLOT3.5
+2026-12-04 17:12:55 +0000: Memory Usage (1883356K) : Executing rule MSLOT3.7
+2026-12-04 17:12:55 +0000: Memory Usage (1883356K) : Executing rule MSLOT3.8
+2026-12-04 17:12:55 +0000: Memory Usage (1883356K) : Executing rule MSLOT3.9
+2026-12-04 17:12:55 +0000: Memory Usage (1883356K) : Executing deck mslot4 from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/mslot.rb
+2026-12-04 17:12:55 +0000: Memory Usage (1883356K) : Starting Metal Slotting rules derivations
+2026-12-04 17:13:01 +0000: Memory Usage (1883444K) : Checking slots for Metal4
+2026-12-04 17:19:25 +0000: Memory Usage (2024248K) : Executing rule MSLOT4.1
+2026-12-04 17:19:27 +0000: Memory Usage (2024248K) : Executing rule MSLOT4.2
+2026-12-04 17:19:27 +0000: Memory Usage (2024248K) : Executing rule MSLOT4.3
+2026-12-04 17:19:27 +0000: Memory Usage (2024248K) : Executing rule MSLOT4.4
+2026-12-04 17:19:28 +0000: Memory Usage (2024248K) : Executing rule MSLOT4.5
+2026-12-04 17:19:28 +0000: Memory Usage (2024248K) : Executing rule MSLOT4.7
+2026-12-04 17:19:28 +0000: Memory Usage (2024248K) : Executing rule MSLOT4.8
+2026-12-04 17:19:28 +0000: Memory Usage (2024248K) : Executing rule MSLOT4.9
+2026-12-04 17:19:28 +0000: Memory Usage (2024376K) : Executing deck mslot5 from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/mslot.rb
+2026-12-04 17:19:28 +0000: Memory Usage (2024376K) : Starting Metal Slotting rules derivations
+2026-12-04 17:19:34 +0000: Memory Usage (2068476K) : Checking slots for Metal5
+2026-12-04 17:19:45 +0000: Memory Usage (2068476K) : Executing rule MSLOT5.1
+2026-12-04 17:19:48 +0000: Memory Usage (2068476K) : Executing rule MSLOT5.2
+2026-12-04 17:19:49 +0000: Memory Usage (2068476K) : Executing rule MSLOT5.3
+2026-12-04 17:19:49 +0000: Memory Usage (2068476K) : Executing rule MSLOT5.4
+2026-12-04 17:19:49 +0000: Memory Usage (2068476K) : Executing rule MSLOT5.5
+2026-12-04 17:19:49 +0000: Memory Usage (2068476K) : Executing rule MSLOT5.7
+2026-12-04 17:19:49 +0000: Memory Usage (2068476K) : Executing rule MSLOT5.8
+2026-12-04 17:19:49 +0000: Memory Usage (2068476K) : Executing rule MSLOT5.9
+2026-12-04 17:19:49 +0000: Memory Usage (2068476K) : Executing deck mslot6 from /var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/mslot.rb
+2026-12-04 17:19:49 +0000: Memory Usage (2069096K) : 
+2026-12-04 17:19:49 +0000: Memory Usage (2069096K) : DRC RESULT: FAILURE (1 violation(s))
+2026-12-04 17:19:49 +0000: Memory Usage (2069096K) : Violated Rules:
+2026-12-04 17:19:49 +0000: Memory Usage (2069096K) :   'MSLOT5.1'           :     1 violation(s)
+2026-12-04 17:19:49 +0000: Memory Usage (2069096K) : # DRC Total Run time 587.517200088 seconds

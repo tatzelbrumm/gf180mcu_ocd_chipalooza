@@ -1,0 +1,5 @@
+25a26,29
+> # A+ (h-harness run 12, scratch only): the slot 16 pads' spice of gf180_cm_slot16 914eea3
+> readnet spice /var/tmp/run12/gf180mcu_ocd_chipalooza/dependencies/slot_16/pads/gf180mcu_IOPadSingle2Diff/gf180mcu_IOPadSingle2Diff.spice \$circuit2
+> readnet spice /var/tmp/run12/gf180mcu_ocd_chipalooza/dependencies/slot_16/pads/gf180mcu_IOPadDiff2Single/gf180mcu_IOPadDiff2Single.spice \$circuit2
+> 

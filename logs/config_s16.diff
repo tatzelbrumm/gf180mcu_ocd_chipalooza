@@ -1,0 +1,10 @@
+114c114
+< s16_version:	-		-
+---
+> s16_version:	main		914eea3eb44d99a6e4e25f6fe1c8496bb35579e6
+173,174c173,174
+< s16_an[0]:	gf180mcu_ocd_io__asig_5p0		s16_an_0
+< s16_an[1]:	gf180mcu_ocd_io__asig_5p0		s16_an_1
+---
+> s16_an[0]:	gf180mcu_IOPadSingle2Diff	s16_an_0
+> s16_an[1]:	gf180mcu_IOPadDiff2Single	s16_an_1

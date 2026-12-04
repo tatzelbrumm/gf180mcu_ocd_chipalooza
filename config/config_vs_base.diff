@@ -1,0 +1,53 @@
+diff --git a/config.txt b/config.txt
+index 34999b3..5e3468c 100644
+--- a/config.txt
++++ b/config.txt
+@@ -96,24 +96,24 @@ s18_source:	https://github.com/victovats/chipalooza3-ldo-gf180
+ #--------------------------------------------------------------------------------------
+ # Project	Branch		Commit
+ #--------------------------------------------------------------------------------------
+-s1_version:	-		-
+-s2_version:	-		-
++s1_version:	-		693ea17c5037632a579dd752780a2ac3e3e0b1fc
++s2_version:	-		3c85ec8e97ef2a64190273d9fed6e05d2d2b47d8
+ s3_version:	-		-
+-s4_version:	-		-
+-s5_version:	-		-
+-s6_version:	-		-
+-s7_version:	-		-
++s4_version:	-		db216c86da2a8fb4567fa7900e8a0b4bc898c48a
++s5_version:	-		5e7cae024f137ca2c89d76720ebc4030ba94ff08
++s6_version:	-		750aedd13d6d101f956e9921463eee07e1fff622
++s7_version:	-		b79535bc639e4f311384032e4581106f2d252533
+ s8_version:	-		-
+ s9_version:	-		-
+ s10_version:	-		-
+-s11_version:	-		-
++s11_version:	-		4a0ef64d19619b51c70e7380cba8324c4b618414
+ s12_version:	-		-
+-s13_version:	-		-
+-s14_version:	-		-
+-s15_version:	-		-
+-s16_version:	-		-
+-s17_version:	-		-
+-s18_version:	-		-
++s13_version:	-		2c469cf10153063b5128bb20b373b116364d9d4c
++s14_version:	-		2a1b30da41bf09c2dbba8557bb8fd3a29643275c
++s15_version:	-		fdfbea114376c8d2d9e708b8bdcfea316757e1b0
++s16_version:	main		914eea3eb44d99a6e4e25f6fe1c8496bb35579e6
++s17_version:	-		be4ae725874609e43718d3e696c132ff8ecc3c09
++s18_version:	-		e048d7a78612ba7760226f95ebac4a2f330bcaa2
+ 
+ #--------------------------------------------------------------------------------------
+ # Project	Author
+@@ -170,8 +170,8 @@ s14_an[0]:	gf180mcu_ocd_io__asig_5p0		s14_an_0
+ s14_an[1]:	gf180mcu_ocd_io__asig_5p0		s14_an_1
+ s15_an[0]:	gf180mcu_ocd_io__asig_5p0		s15_an_0
+ s15_an[1]:	gf180mcu_ocd_io__asig_5p0		s15_an_1
+-s16_an[0]:	gf180mcu_ocd_io__asig_5p0		s16_an_0
+-s16_an[1]:	gf180mcu_ocd_io__asig_5p0		s16_an_1
++s16_an[0]:	gf180mcu_IOPadSingle2Diff	s16_an_0
++s16_an[1]:	gf180mcu_IOPadDiff2Single	s16_an_1
+ s17_an[0]:	gf180mcu_ocd_io__asig_5p0		s17_an_0
+ s17_an[1]:	gf180mcu_ocd_io__asig_5p0		s17_an_1
+ s18_an[0]:	gf180mcu_ocd_io__asig_5p0		s18_an_0

@@ -1,0 +1,52 @@
+== projects START 2026-12-04T15:46:29 cmd: make projects
+./scripts/get_projects.sh 
+slot_1: cloning https://github.com/sckzor/CMOS_LNA
+Cloning into '/var/tmp/run12/gf180mcu_ocd_chipalooza/dependencies/slot_1'...
+    at 693ea17c5037, recorded in config.txt
+slot_2: cloning https://github.com/christoph-weiser/gf180mcu_cw_ip_vref
+Cloning into '/var/tmp/run12/gf180mcu_ocd_chipalooza/dependencies/slot_2'...
+    at 3c85ec8e97ef, recorded in config.txt
+slot_4: cloning https://github.com/jonahsaunders/gf180mcu_jonah_saunders_ip__bandgap
+Cloning into '/var/tmp/run12/gf180mcu_ocd_chipalooza/dependencies/slot_4'...
+    at db216c86da2a, recorded in config.txt
+slot_5: cloning https://github.com/juansebastian-moya/Chipalooza_2026_INL
+Cloning into '/var/tmp/run12/gf180mcu_ocd_chipalooza/dependencies/slot_5'...
+    at 5e7cae024f13, recorded in config.txt
+slot_6: cloning https://github.com/lhrodovalho/gf180mcu_rodovalho_ip__lpopamp
+Cloning into '/var/tmp/run12/gf180mcu_ocd_chipalooza/dependencies/slot_6'...
+    at 750aedd13d6d, recorded in config.txt
+slot_7: cloning https://github.com/arjun2000ananth/sar_adc_gf180
+Cloning into '/var/tmp/run12/gf180mcu_ocd_chipalooza/dependencies/slot_7'...
+    at b79535bc639e, recorded in config.txt
+slot_8: cloning https://github.cm/harrydshill/CMOS_INA_GF180MCU
+Cloning into '/var/tmp/run12/gf180mcu_ocd_chipalooza/dependencies/slot_8'...
+fatal: unable to access 'https://github.cm/harrydshill/CMOS_INA_GF180MCU/': CONNECT tunnel failed, response 403
+fatal: clone of 'https://github.cm/harrydshill/CMOS_INA_GF180MCU' into submodule path '/var/tmp/run12/gf180mcu_ocd_chipalooza/dependencies/slot_8' failed
+slot_11: cloning https://github.com/EngGhaith/The-Silent-Owl-GF180MCU-WB-LNA-Chipalooza
+Cloning into '/var/tmp/run12/gf180mcu_ocd_chipalooza/dependencies/slot_11'...
+    at 4a0ef64d1961, recorded in config.txt
+slot_13: cloning https://github.com/GTIceLab/GF180_Chipalooza
+Cloning into '/var/tmp/run12/gf180mcu_ocd_chipalooza/dependencies/slot_13'...
+    at 2c469cf10153, recorded in config.txt
+slot_14: cloning https://github.com/tdextrous/gf180mcu_tjd_ip__rofncppll
+Cloning into '/var/tmp/run12/gf180mcu_ocd_chipalooza/dependencies/slot_14'...
+    at 2a1b30da41bf, recorded in config.txt
+slot_15: cloning https://gitea.osmocom.org/no2/gf180mcu_no2_chipalooza_3__usb_tests
+Cloning into '/var/tmp/run12/gf180mcu_ocd_chipalooza/dependencies/slot_15'...
+    at fdfbea114376, recorded in config.txt
+slot_16: cloning https://github.com/tatzelbrumm/gf180_cm_slot16
+Cloning into '/var/tmp/run12/gf180mcu_ocd_chipalooza/dependencies/slot_16'...
+    at 914eea3eb44d99a6e4e25f6fe1c8496bb35579e6 (frozen)
+slot_17: cloning https://github.com/bhagwat-rahul/gf180mcud_rahulbhagwat_ip_ldo
+Cloning into '/var/tmp/run12/gf180mcu_ocd_chipalooza/dependencies/slot_17'...
+    at be4ae7258746, recorded in config.txt
+slot_18: cloning https://github.com/victovats/chipalooza3-ldo-gf180
+Cloning into '/var/tmp/run12/gf180mcu_ocd_chipalooza/dependencies/slot_18'...
+    at e048d7a78612, recorded in config.txt
+
+13 slot(s) changed.  Review and commit:
+    git status
+    git commit config.txt .gitmodules dependencies
+1 slot(s) had problems (see above).
+make: *** [Makefile:119: projects] Error 1
+== projects: END 2026-12-04T15:47:31 rc=2 seconds=62

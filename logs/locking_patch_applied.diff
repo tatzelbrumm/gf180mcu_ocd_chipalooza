@@ -1,0 +1,12 @@
+diff --git a/magic/run_extract_chipalooza_top.sh b/magic/run_extract_chipalooza_top.sh
+index 0e61729..2fc7915 100755
+--- a/magic/run_extract_chipalooza_top.sh
++++ b/magic/run_extract_chipalooza_top.sh
+@@ -9,6 +9,7 @@ export PDK_ROOT=${PDK_ROOT:-/usr/share/pdk}
+ export PDK=${PDK:-gf180mcuD}
+ 
+ magic -dnull -noconsole -rcfile $PDK_ROOT/$PDK/libs.tech/magic/${PDK}.magicrc << EOF
++locking disable
+ source ../scripts/layout_setup.tcl
+ 
+ # Pre-load the SRAM and mark it as abstract.  Ideally the SRAM should be part of

@@ -1,0 +1,37 @@
+== drc_chunks START 2026-12-04T15:54:06
+15:54:06 start via1 (via1)
+15:54:06 start dummy_metal1 (dummy_metal1)
+16:01:05 end via1 rc=0 seconds=419
+16:01:05 start via2 (via2)
+16:12:33 end via2 rc=0 seconds=688
+16:12:33 start dummy_metal2 (dummy_metal2)
+16:15:00 end dummy_metal1 rc=0 seconds=1254
+16:15:00 start via3 (via3)
+16:31:25 end dummy_metal2 rc=0 seconds=1132
+16:31:25 start dummy_metal3 (dummy_metal3)
+16:33:04 end via3 rc=0 seconds=1084
+16:33:04 start via4 (via4)
+16:48:57 end dummy_metal3 rc=0 seconds=1052
+16:48:57 start dummy_metal4 (dummy_metal4)
+17:03:21 end dummy_metal4 rc=0 seconds=864
+17:03:21 start via5 (via5)
+17:03:55 end via5 rc=0 seconds=34
+17:03:55 start dummy_metal5 (dummy_metal5)
+17:04:57 end dummy_metal5 rc=0 seconds=62
+17:04:57 start dummy_metal6 (dummy_metal6)
+17:05:32 end dummy_metal6 rc=0 seconds=35
+17:05:32 start metal1 (metal1)
+17:06:41 end metal1 rc=0 seconds=69
+17:06:41 start metal2 (metal2)
+17:07:27 end metal2 rc=0 seconds=46
+17:07:27 start metal3 (metal3)
+17:08:18 end metal3 rc=0 seconds=51
+17:08:18 start metal4 (metal4)
+17:09:24 end metal4 rc=0 seconds=66
+17:09:24 start metal5 (metal5)
+17:10:01 end metal5 rc=0 seconds=37
+17:10:01 start mslot (mslot)
+17:19:50 end mslot rc=0 seconds=589
+17:19:50 start antenna (antenna)
+17:34:02 end antenna rc=0 seconds=852
+17:34:02 start rest (all,-via,-antenna,-dummy,-metal,-mslot,dummy_comp,dummy_poly2)

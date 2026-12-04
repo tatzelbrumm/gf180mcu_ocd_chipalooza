@@ -1,0 +1,9 @@
+== check START 2026-12-04T15:47:36 cmd: make check
+NOT BUILT
+   validate/lvs/comp.out
+        build with:  make lvs   (in validate/lvs)
+   scripts/user_projects.tcl
+        build with:  make projects-gds
+
+0 stale, 2 not built, 47 checked
+== check: END 2026-12-04T15:47:36 rc=0 seconds=0
