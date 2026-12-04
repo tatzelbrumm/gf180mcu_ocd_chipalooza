@@ -1,0 +1,49 @@
+== drc_chunks START 2026-12-04T00:12:54
+00:12:54 start dummy_metal1 (dummy_metal1)
+00:12:54 start via1 (via1)
+00:20:32 end via1 rc=0 seconds=458
+00:20:32 start via2 (via2)
+00:30:49 end via2 rc=0 seconds=617
+00:30:49 start dummy_metal2 (dummy_metal2)
+00:37:13 end dummy_metal1 rc=0 seconds=1459
+00:37:13 start via3 (via3)
+00:50:36 end dummy_metal2 rc=0 seconds=1187
+00:50:36 start dummy_metal3 (dummy_metal3)
+00:53:26 end via3 rc=0 seconds=973
+00:53:26 start via4 (via4)
+== container restart ~01:00 UTC (uptime 0 at 01:03:38); relaunch
+== drc_chunks START 2026-12-04T01:03:44
+01:03:44 skip via1
+01:03:44 skip dummy_metal1
+01:03:44 skip via2
+01:03:44 skip dummy_metal2
+01:03:44 skip via3
+01:03:44 start via4 (via4)
+01:03:44 start dummy_metal3 (dummy_metal3)
+01:21:00 end dummy_metal3 rc=0 seconds=1036
+01:21:00 start dummy_metal4 (dummy_metal4)
+01:37:02 end dummy_metal4 rc=0 seconds=962
+01:37:02 start via5 (via5)
+01:37:24 end via5 rc=0 seconds=22
+01:37:24 start dummy_metal5 (dummy_metal5)
+01:38:14 end dummy_metal5 rc=0 seconds=50
+01:38:14 start dummy_metal6 (dummy_metal6)
+01:38:35 end dummy_metal6 rc=0 seconds=21
+01:38:36 start metal1 (metal1)
+01:39:24 end metal1 rc=0 seconds=48
+01:39:24 start metal2 (metal2)
+01:39:51 end metal2 rc=0 seconds=27
+01:39:51 start metal3 (metal3)
+01:40:24 end metal3 rc=0 seconds=33
+01:40:24 start metal4 (metal4)
+01:41:14 end metal4 rc=0 seconds=50
+01:41:14 start metal5 (metal5)
+01:41:36 end metal5 rc=0 seconds=22
+01:41:36 start mslot (mslot)
+01:47:06 end mslot rc=0 seconds=330
+01:47:06 start antenna (antenna)
+01:52:51 end antenna rc=0 seconds=345
+01:52:51 start rest (all,-via,-antenna,-dummy,-metal,-mslot,dummy_comp,dummy_poly2)
+01:56:46 end via4 rc=0 seconds=3182
+02:56:37 end rest rc=0 seconds=3826
+== drc_chunks END 2026-12-04T02:56:37 done=19/19

@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<report-database>
+ <description/>
+ <original-file/>
+ <generator>drc: script='/var/tmp/run7/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/gf180mcu.drc'</generator>
+ <top-cell>gf180mcu_ocd_chipalooza</top-cell>
+ <tags>
+ </tags>
+ <categories>
+  <category>
+   <name>M1.1</name>
+   <description>M1.1 : min. metal1 width : 0.23µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>M1.2a</name>
+   <description>M1.2a : min. metal1 spacing : 0.23µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>M1.2b</name>
+   <description>M1.2b : Space to wide Metal1 (length &amp; width &gt; 10um) : 0.3µm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>M1.3</name>
+   <description>M1.3 : Minimum metal1 area : 0.1444µm²</description>
+   <categories>
+   </categories>
+  </category>
+ </categories>
+ <cells>
+  <cell>
+   <name>gf180mcu_ocd_chipalooza</name>
+   <variant/>
+   <layout-name/>
+   <references>
+   </references>
+  </cell>
+  <cell>
+   <name>slot_16</name>
+   <variant/>
+   <layout-name>slot_16</layout-name>
+   <references>
+    <ref>
+     <parent>gf180mcu_ocd_chipalooza</parent>
+     <trans>r0 *1 375.76,1755.65</trans>
+    </ref>
+   </references>
+  </cell>
+  <cell>
+   <name>gf180mcu_padframe</name>
+   <variant/>
+   <layout-name>gf180mcu_padframe</layout-name>
+   <references>
+    <ref>
+     <parent>gf180mcu_ocd_chipalooza</parent>
+     <trans>r0 *1 26,26</trans>
+    </ref>
+   </references>
+  </cell>
+  <cell>
+   <name>gf180mcu_IOPadSingle2Diff</name>
+   <variant/>
+   <layout-name>gf180mcu_IOPadSingle2Diff</layout-name>
+   <references>
+    <ref>
+     <parent>gf180mcu_ocd_chipalooza</parent>
+     <trans>r270 *1 26,2088</trans>
+    </ref>
+   </references>
+  </cell>
+  <cell>
+   <name>U3_gf180_cm_io__asig_in_cdmr</name>
+   <variant/>
+   <layout-name>U3_gf180_cm_io__asig_in_cdmr</layout-name>
+   <references>
+    <ref>
+     <parent>gf180mcu_ocd_chipalooza</parent>
+     <trans>r270 *1 26,2088</trans>
+    </ref>
+   </references>
+  </cell>
+  <cell>
+   <name>U3_5LM_METAL_RAIL_PAD_60</name>
+   <variant/>
+   <layout-name>U3_5LM_METAL_RAIL_PAD_60</layout-name>
+   <references>
+    <ref>
+     <parent>gf180mcu_ocd_chipalooza</parent>
+     <trans>r270 *1 26,2088</trans>
+    </ref>
+   </references>
+  </cell>
+  <cell>
+   <name>U3_5LM_METAL_RAIL</name>
+   <variant/>
+   <layout-name>U3_5LM_METAL_RAIL</layout-name>
+   <references>
+    <ref>
+     <parent>gf180mcu_ocd_chipalooza</parent>
+     <trans>r270 *1 26,2088</trans>
+    </ref>
+   </references>
+  </cell>
+  <cell>
+   <name>U3_4LM_METAL_RAIL</name>
+   <variant/>
+   <layout-name>U3_4LM_METAL_RAIL</layout-name>
+   <references>
+    <ref>
+     <parent>gf180mcu_ocd_chipalooza</parent>
+     <trans>r270 *1 26,2088</trans>
+    </ref>
+   </references>
+  </cell>
+  <cell>
+   <name>U3_3LM_METAL_RAIL</name>
+   <variant/>
+   <layout-name>U3_3LM_METAL_RAIL</layout-name>
+   <references>
+    <ref>
+     <parent>gf180mcu_ocd_chipalooza</parent>
+     <trans>r270 *1 26,2088</trans>
+    </ref>
+   </references>
+  </cell>
+ </cells>
+ <items>
+  <item>
+   <tags/>
+   <category>'M1.2a'</category>
+   <cell>slot_16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (0.15,280.85;0.15,281.25)|(0.025,281.443;0.025,280.657)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M1.2a'</category>
+   <cell>slot_16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (0.2,281.25;0.2,287.85)|(0.025,287.999;0.025,281.101)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M1.2a'</category>
+   <cell>slot_16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (0.15,287.85;0.15,288.25)|(0.025,288.443;0.025,287.657)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M1.2a'</category>
+   <cell>U3_3LM_METAL_RAIL</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (43.907,349.785;44.693,349.785)|(44.5,349.91;44.1,349.91)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M1.2a'</category>
+   <cell>U3_3LM_METAL_RAIL</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (50.907,349.785;51.693,349.785)|(51.5,349.91;51.1,349.91)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M1.2a'</category>
+   <cell>U3_3LM_METAL_RAIL</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (44.351,349.785;51.249,349.785)|(51.1,349.96;44.5,349.96)</value>
+   </values>
+  </item>
+ </items>
+</report-database>
