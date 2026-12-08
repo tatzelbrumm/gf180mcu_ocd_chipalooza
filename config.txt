@@ -47,13 +47,17 @@
 #    
 #    The "s[x]_an[[y]]" entry has two fields:
 #
-#    A. The "pad type" is one of 6 valid pad types:
+#    A. The "pad type" is one of 10 valid pad types:
 #		gf180mcu_ocd_io__bi_24t
 #		gf180mcu_ocd_io__bi_t
 #		gf180mcu_ocd_io__bi_a
 #		gf180mcu_ocd_io__in_c
 #		gf180mcu_ocd_io__in_s
 #		gf180mcu_ocd_io__asig_5p0
+#		gf180mcu_ocd_io__asig_3p3
+#		gf180mcu_ocd_io__asig_noesd
+#		gf180mcu_ocd_io__asig_5p0_minesd
+#		gf180mcu_ocd_io__asig_3p3_minesd
 #
 #	The default value of each user project pad type is an analog
 #	pad gf180mcu_ocd_io__asig_5p0.
@@ -72,22 +76,27 @@ project_id: 20261213
 #--------------------------------------------------------------------------------------
 s1_source:	https://github.com/sckzor/CMOS_LNA
 s2_source:	https://github.com/christoph-weiser/gf180mcu_cw_ip_vref
-s3_source:	-
+s3_source:	https://github.com/htfab/hsxo-cpz3
 s4_source:	https://github.com/jonahsaunders/gf180mcu_jonah_saunders_ip__bandgap
 s5_source:	https://github.com/juansebastian-moya/Chipalooza_2026_INL
 s6_source:	https://github.com/lhrodovalho/gf180mcu_rodovalho_ip__lpopamp
 s7_source:	https://github.com/arjun2000ananth/sar_adc_gf180
-s8_source:	https://github.cm/harrydshill/CMOS_INA_GF180MCU
+s8_source:	https://github.com/harrydshill/CMOS_INA_GF180MCU
 s9_source:	-
 s10_source:	-
 s11_source:	https://github.com/EngGhaith/The-Silent-Owl-GF180MCU-WB-LNA-Chipalooza
-s12_source:	-
+s12_source:	https://github.com/sckzor/CMOS_LNA
 s13_source:	https://github.com/GTIceLab/GF180_Chipalooza
 s14_source:	https://github.com/tdextrous/gf180mcu_tjd_ip__rofncppll
 s15_source:	https://gitea.osmocom.org/no2/gf180mcu_no2_chipalooza_3__usb_tests
 s16_source:	https://github.com/tatzelbrumm/gf180_cm_slot16
 s17_source:	https://github.com/bhagwat-rahul/gf180mcud_rahulbhagwat_ip_ldo
-s18_source:	https://github.com/Vaticori/chipalooza3-ldo-gf180
+s18_source:	https://github.com/victovats/chipalooza3-ldo-gf180
+
+# NOTE: Slot 1 and slot 12 have the same URL, which is intentional.  Slot 12 area
+# is shared by projects above and below it, and there is a slot 12 GDS in the same
+# project as slot 1 that adds a simple test structure.  All three projects sharing
+# slot 12 need to be carefully managed so they do not collide with each other.
 
 #--------------------------------------------------------------------------------------
 # Project	Branch		Commit
@@ -125,7 +134,7 @@ slot_8:		Hill and Hoshino
 slot_9:		Hill and Hoshino
 slot_10:	Al Sabagh
 slot_11:	Al Sabagh
-slot_12:	(reserved)
+slot_12:	(shared)
 slot_13:	Hasler
 slot_14:	Dexter
 slot_15:	Munaut
@@ -166,8 +175,8 @@ s14_an[0]:	gf180mcu_ocd_io__asig_5p0		s14_an_0
 s14_an[1]:	gf180mcu_ocd_io__asig_5p0		s14_an_1
 s15_an[0]:	gf180mcu_ocd_io__asig_5p0		s15_an_0
 s15_an[1]:	gf180mcu_ocd_io__asig_5p0		s15_an_1
-s16_an[0]:	gf180_cm_io__asig_in			s16_an_0
-s16_an[1]:	gf180_cm_io__asig_out			s16_an_1
+s16_an[0]:	gf180mcu_ocd_io__asig_5p0		s16_an_0
+s16_an[1]:	gf180mcu_ocd_io__asig_5p0		s16_an_1
 s17_an[0]:	gf180mcu_ocd_io__asig_5p0		s17_an_0
 s17_an[1]:	gf180mcu_ocd_io__asig_5p0		s17_an_1
 s18_an[0]:	gf180mcu_ocd_io__asig_5p0		s18_an_0
