@@ -1,2 +1,6 @@
 == check: END 11:19:31 rc=0 seconds=1
 == clean-config: END 11:19:34 rc=0 seconds=0
+== config: END 11:19:37 rc=0 seconds=0
+2:Error:  Bad pad type gf180mcu_IOPadSingle2Diff
+3:Error:  Bad pad type gf180mcu_IOPadDiff2Single
+5:Bad pad type gf180mcu_IOPadSingle2Diff
