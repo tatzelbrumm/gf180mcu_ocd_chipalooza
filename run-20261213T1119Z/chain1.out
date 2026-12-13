@@ -4,3 +4,7 @@
 2:Error:  Bad pad type gf180mcu_IOPadSingle2Diff
 3:Error:  Bad pad type gf180mcu_IOPadDiff2Single
 5:Bad pad type gf180mcu_IOPadSingle2Diff
+== padframe: END 11:19:51 rc=0 seconds=11
+183:Cell gf180mcu_ocd_io__asig_3p3 couldn't be read
+184:File gf180mcu_ocd_io__asig_3p3.mag couldn't be read
+201:File gf180mcu_ocd_io__asig_3p3.mag couldn't be read
