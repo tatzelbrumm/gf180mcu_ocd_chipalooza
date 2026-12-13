@@ -1,0 +1,40 @@
+slot_5: cloning https://github.com/juansebastian-moya/Chipalooza_2026_INL
+Cloning into '/home/user/run13/gf180mcu_ocd_chipalooza/dependencies/slot_5'...
+    at 5e7cae024f13, recorded in config.txt
+slot_6: cloning https://github.com/lhrodovalho/gf180mcu_rodovalho_ip__lpopamp
+Cloning into '/home/user/run13/gf180mcu_ocd_chipalooza/dependencies/slot_6'...
+    at 39f39282c7f1, recorded in config.txt
+slot_7: cloning https://github.com/arjun2000ananth/sar_adc_gf180
+Cloning into '/home/user/run13/gf180mcu_ocd_chipalooza/dependencies/slot_7'...
+    at 8664c73ac618, recorded in config.txt
+slot_8: cloning https://github.com/harrydshill/CMOS_INA_GF180MCU
+Cloning into '/home/user/run13/gf180mcu_ocd_chipalooza/dependencies/slot_8'...
+    at 6e7c3695d27e, recorded in config.txt
+slot_11: cloning https://github.com/EngGhaith/The-Silent-Owl-GF180MCU-WB-LNA-Chipalooza
+Cloning into '/home/user/run13/gf180mcu_ocd_chipalooza/dependencies/slot_11'...
+    at 464747fa507a, recorded in config.txt
+slot_12: cloning https://github.com/sckzor/CMOS_LNA
+Cloning into '/home/user/run13/gf180mcu_ocd_chipalooza/dependencies/slot_12'...
+    at dbff389ec78c, recorded in config.txt
+slot_13: cloning https://github.com/GTIceLab/GF180_Chipalooza
+Cloning into '/home/user/run13/gf180mcu_ocd_chipalooza/dependencies/slot_13'...
+    at 37c53ad17863, recorded in config.txt
+slot_14: cloning https://github.com/tdextrous/gf180mcu_tjd_ip__rofncppll
+Cloning into '/home/user/run13/gf180mcu_ocd_chipalooza/dependencies/slot_14'...
+    at de7017910bec, recorded in config.txt
+slot_15: cloning https://gitea.osmocom.org/no2/gf180mcu_no2_chipalooza_3__usb_tests
+Cloning into '/home/user/run13/gf180mcu_ocd_chipalooza/dependencies/slot_15'...
+    at 467b57207117, recorded in config.txt
+slot_16: cloning https://github.com/tatzelbrumm/gf180_cm_slot16
+Cloning into '/home/user/run13/gf180mcu_ocd_chipalooza/dependencies/slot_16'...
+    at d5da80011c455b9f32a1eb98b2c14fc85a1ab24c (frozen)
+slot_17: cloning https://github.com/bhagwat-rahul/gf180mcud_rahulbhagwat_ip_ldo
+Cloning into '/home/user/run13/gf180mcu_ocd_chipalooza/dependencies/slot_17'...
+    at b18d95ec9e25, recorded in config.txt
+slot_18: cloning https://github.com/victovats/chipalooza3-ldo-gf180
+Cloning into '/home/user/run13/gf180mcu_ocd_chipalooza/dependencies/slot_18'...
+    at ace0eacdbc9f, recorded in config.txt
+
+16 slot(s) changed.  Review and commit:
+    git status
+    git commit config.txt .gitmodules dependencies
