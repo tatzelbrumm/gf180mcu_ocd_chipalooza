@@ -8,3 +8,7 @@
 183:Cell gf180mcu_ocd_io__asig_3p3 couldn't be read
 184:File gf180mcu_ocd_io__asig_3p3.mag couldn't be read
 201:File gf180mcu_ocd_io__asig_3p3.mag couldn't be read
+== wrappers: END 11:19:58 rc=0 seconds=4
+793:Cell slot18_wrapper couldn't be read
+887:Cell slot1_wrapper couldn't be read
+889:Cell slot17_wrapper couldn't be read
