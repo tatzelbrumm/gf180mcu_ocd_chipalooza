@@ -3,3 +3,7 @@
 77:Error: Symbol chipalooza_frame.sym: Unmatched subcircuit schematic pin direction: s16_an_0_outn
 79:Error: Symbol chipalooza_frame.sym: Unmatched subcircuit schematic pin direction: s16_an_0_vcm
 == extract-top: END 23:33:58 rc=0 seconds=6
+== extract-sch: END 23:34:02 rc=0 seconds=1
+14:Error: Symbol /home/user/run13/gf180mcu_ocd_chipalooza/xschem/chipalooza_frame.sym: Unmatched subcircuit schematic pin direction: s16_an_0_outp
+16:Error: Symbol /home/user/run13/gf180mcu_ocd_chipalooza/xschem/chipalooza_frame.sym: Unmatched subcircuit schematic pin direction: s16_an_0_outn
+18:Error: Symbol /home/user/run13/gf180mcu_ocd_chipalooza/xschem/chipalooza_frame.sym: Unmatched subcircuit schematic pin direction: s16_an_0_vcm
