@@ -20,10 +20,6 @@ Scaled tech values by 10 / 1 to match internal grid scaling
 Loading gf180mcuD Device Generator Menu ...
 Using technology "gf180mcuD", version 1.0.588-128-ge7a6777
 Cell chipalooza_frame read from current working directory
-Cell chipalooza_frame:  Port "vss5v0" has more than one index (21, 15).
-Cell chipalooza_frame:  Port "vss3v3" has more than one index (25, 15).
-Cell chipalooza_frame:  Port index 15 is used by more than one port ("vdd5v0", "vss5v0", "vss3v3").
-Cell chipalooza_frame:  Port index 45 is used by more than one port ("s10_an[1]", "s10_an[0]").
 Cell user_id_programming read from current working directory
 Cell user_id_vias read from current working directory
 Scaled magic input cell user_id_vias geometry by factor of 2
@@ -890,7 +886,6 @@ Cell slot17_wrapper couldn't be read
 Cell slot17_wrapper is unavailable.  It could not be expanded.
 Cell slot2_wrapper couldn't be read
 Cell slot2_wrapper is unavailable.  It could not be expanded.
-Cell project_divider read from current working directory
 Cell slot16_wrapper couldn't be read
 Cell slot16_wrapper is unavailable.  It could not be expanded.
 Cell slot3_wrapper couldn't be read
@@ -909,12 +904,12 @@ Cell slot5_wrapper couldn't be read
 Cell slot5_wrapper is unavailable.  It could not be expanded.
 Cell slot12_wrapper couldn't be read
 Cell slot12_wrapper is unavailable.  It could not be expanded.
-Cell slot7_wrapper couldn't be read
-Cell slot7_wrapper is unavailable.  It could not be expanded.
 Cell slot11_wrapper couldn't be read
 Cell slot11_wrapper is unavailable.  It could not be expanded.
 Cell slot8_wrapper couldn't be read
 Cell slot8_wrapper is unavailable.  It could not be expanded.
+Cell slot7_wrapper couldn't be read
+Cell slot7_wrapper is unavailable.  It could not be expanded.
 Cell slot10_wrapper couldn't be read
 Cell slot10_wrapper is unavailable.  It could not be expanded.
 Cell slot9_wrapper couldn't be read
@@ -959,27 +954,22 @@ Cell via_4K6DRW read from path ../dependencies/gf180mcu_ocd_ip__analog_switches/
 Cell pfet_03v3_GVZKMY read from path ../dependencies/gf180mcu_ocd_ip__analog_switches/magic/paramcells
 Cell gate_drive_3v3 read from path ../dependencies/gf180mcu_ocd_ip__analog_switches/magic
 Processing timestamp mismatches.
-Timestamp mismatches found in these cells: chipalooza_frame_wrapper.
+Timestamp mismatches found in these cells: user_id_programming, user_id_vias, chipalooza_frame_wrapper.
 Cell slot1_wrapper read from current working directory
 Cell slot2_wrapper read from current working directory
 Cell slot3_wrapper read from current working directory
 Cell slot4_wrapper read from current working directory
-Cell slot4_wrapper:  Port "s4_an[1]" has more than one index (179, 25).
 Cell slot5_wrapper read from current working directory
-Cell slot5_wrapper:  Port "s5_an[1]" has more than one index (27, 28).
 Cell slot6_wrapper read from current working directory
 Cell slot7_wrapper read from current working directory
 Cell slot8_wrapper read from current working directory
 Cell slot9_wrapper read from current working directory
 Cell slot10_wrapper read from current working directory
 Cell slot11_wrapper read from current working directory
-Cell slot11_wrapper:  Port "vss3v3" has more than one index (25, 26).
 Cell slot12_wrapper read from current working directory
 Cell slot13_wrapper read from current working directory
 Cell slot14_wrapper read from current working directory
 Cell slot15_wrapper read from current working directory
-Cell slot15_wrapper:  Port index 180 is used by more than one port ("s15_an[1]", "s14_an_1_pullup").
 Cell slot16_wrapper read from current working directory
 Cell slot17_wrapper read from current working directory
-Cell slot17_wrapper:  Port "vss3v3" has more than one index (25, 26).
 Cell slot18_wrapper read from current working directory
