@@ -1,0 +1,4 @@
+== projects-gds: END 23:25:27 rc=2 seconds=12
+5:slot_1: ERROR no slot_1.gds or slot_1.gds.gz anywhere in dependencies/slot_1/
+6:slot_5: ERROR no slot_5.gds or slot_5.gds.gz anywhere in dependencies/slot_5/
+7:slot_11: ERROR no slot_11.gds or slot_11.gds.gz anywhere in dependencies/slot_11/
