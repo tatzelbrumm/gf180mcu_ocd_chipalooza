@@ -2,3 +2,4 @@
 75:Error: Symbol chipalooza_frame.sym: Unmatched subcircuit schematic pin direction: s16_an_0_outp
 77:Error: Symbol chipalooza_frame.sym: Unmatched subcircuit schematic pin direction: s16_an_0_outn
 79:Error: Symbol chipalooza_frame.sym: Unmatched subcircuit schematic pin direction: s16_an_0_vcm
+== extract-top: END 23:33:58 rc=0 seconds=6
