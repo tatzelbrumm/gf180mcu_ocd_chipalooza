@@ -1,14 +1,14 @@
 cd magic && ../scripts/run_gen_filled_final_gds.sh
 Generating fill for gf180mcu_ocd_chipalooza
 Reading layout…
-ERROR: RuntimeError: The layout has multiple top cells in Layout::top_cell
-  /home/user/run13/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/scripts/fill_all.rb:13:in `top_cell'
-  /home/user/run13/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/scripts/fill_all.rb:13:in `<main>'
+Starting COMP fill…
+Starting Poly2 fill…
+Starting Metal fill…
+Done!
 md5sum:
-md5sum: gf180mcu_ocd_chipalooza_final.gds: No such file or directory
+efba910ac4269a30817258ddf9f29e5c  gf180mcu_ocd_chipalooza_final.gds
 sha1sum:
-sha1sum: gf180mcu_ocd_chipalooza_final.gds: No such file or directory
+72270d5a75b0f8cace70e9e0ac10f2f91639a1a2  gf180mcu_ocd_chipalooza_final.gds
 sha256sum:
-sha256sum: gf180mcu_ocd_chipalooza_final.gds: No such file or directory
-gzip: gf180mcu_ocd_chipalooza_final.gds: No such file or directory
+a32edcdbc884a0be02a9c796848ed720a750361a726815fa29183fa4095c73a2  gf180mcu_ocd_chipalooza_final.gds
 Done!
