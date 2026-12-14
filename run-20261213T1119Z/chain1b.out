@@ -6,3 +6,6 @@
 4626:Error while reading cell "Bandgap_Core_Res" (byte position 15764112): Warning:  Cell Bandgap_Core_Res boundary was redefined.
 4627:Error while reading cell "Bandgap_Core_Res" (byte position 15764112): Warning:  Cell Bandgap_Core_Res boundary was redefined.
 4628:Error while reading cell "Bandgap_Core_Res" (byte position 15764112): Warning:  Cell Bandgap_Core_Res boundary was redefined.
+== gds-final: END 23:31:35 rc=0 seconds=112
+-rw-r--r-- 1 root root 68020212 Dec 14 23:30 /home/user/run13/gf180mcu_ocd_chipalooza/gds/gf180mcu_ocd_chipalooza_final.gds.gz
+CHAIN1_DONE 23:31:38
