@@ -4,3 +4,6 @@ Fork main 092d981 cloned; submodules and projects imported (submodules.log, proj
 
 ## 21:08:46  switched to custom_padframe
 User decision: custom_padframe (main's parse_config.py rejects the custom pad names). New clone, config.txt, custom_pads updated, see RUN13_CHANGES.md. Chain 1 restarts from check.
+
+## 21:15:25  chain 1 ended: gds-final failed (rc 0, but no final GDS)
+projects-gds rc 2: no slot_N.gds in the newest commits of slots 1, 5, 11 (left empty, as the user said); slot 13's GDS found in Top_Design/slot_13.gds (used). gds-prefill rc 0 (255 s) but its GDS has two top cells (OW_$$$CONTEXT_INFO$$$, gf180mcu_ocd_chipalooza); gds-final: fill_all.rb "The layout has multiple top cells" (no final GDS). Cause found: dependencies/slot_14/gds/slot_14.gds at de70179 (2026-12-13) contains a $$$CONTEXT_INFO$$$ cell, which Magic reads as a normal cell (run 5 had slot 14 at ba04b53). No export yet; waiting for the user.

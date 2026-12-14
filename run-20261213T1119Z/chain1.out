@@ -22,3 +22,8 @@ md5 of final/gds/slot_16.gds: 7ca0de4ab8ed755a7909422f9c0f8d12  -
 4626:Error while reading cell "Bandgap_Core_Res" (byte position 15764112): Warning:  Cell Bandgap_Core_Res boundary was redefined.
 4627:Error while reading cell "Bandgap_Core_Res" (byte position 15764112): Warning:  Cell Bandgap_Core_Res boundary was redefined.
 4628:Error while reading cell "Bandgap_Core_Res" (byte position 15764112): Warning:  Cell Bandgap_Core_Res boundary was redefined.
+== gds-final: END 21:14:04 rc=0 seconds=14
+4:ERROR: RuntimeError: The layout has multiple top cells in Layout::top_cell
+8:md5sum: gf180mcu_ocd_chipalooza_final.gds: No such file or directory
+10:sha1sum: gf180mcu_ocd_chipalooza_final.gds: No such file or directory
+CHAIN1_DONE 21:14:07
