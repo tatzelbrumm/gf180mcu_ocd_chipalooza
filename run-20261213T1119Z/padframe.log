@@ -21,6 +21,7 @@ Scaled tech values by 10 / 1 to match internal grid scaling
 Loading gf180mcuD Device Generator Menu ...
 Using technology "gf180mcuD", version 1.0.588-128-ge7a6777
 Adding path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Adding path ../custom_pads/gf180_cm_io/mag
 Cell gf180mcu_ocd_io__cor read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
 Cell gf180mcu_ocd_io__fill10 read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
 gf180mcu_ocd_io__fill10: 10000 rects
@@ -176,17 +177,10 @@ GF_NI_DVDD_BASE: 50000 rects
 GF_NI_DVDD_BASE: 60000 rects
 GF_NI_DVDD_BASE: 70000 rects
 GF_NI_DVDD_BASE: 80000 rects
-Cell gf180mcu_ocd_io__v3brk5 read from current working directory
-gf180mcu_ocd_io__v3brk5: 10000 rects
+Cell gf180mcu_ocd_io__brk5 read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
 Cell GF_NI_VDD_BASE read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
 GF_NI_VDD_BASE: 10000 rects
-Cell gf180mcu_ocd_io__asig_3p3 couldn't be read
-File gf180mcu_ocd_io__asig_3p3.mag couldn't be read
-Cell GF_NI_FILL5_0 read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Cell GF_NI_FILL5_1 read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
 Cell gf180mcu_ocd_io__asig_5p0 read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Cell gf180mcu_ocd_io__dvss read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Cell gf180mcu_ocd_io__vss read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
 Cell GF_NI_ASIG_5P0_BASE read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
 GF_NI_ASIG_5P0_BASE: 10000 rects
 GF_NI_ASIG_5P0_BASE: 20000 rects
@@ -196,19 +190,19 @@ GF_NI_ASIG_5P0_BASE: 50000 rects
 GF_NI_ASIG_5P0_BASE: 60000 rects
 GF_NI_ASIG_5P0_BASE: 70000 rects
 GF_NI_ASIG_5P0_BASE: 80000 rects
+Cell gf180mcu_ocd_io__dvss read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell gf180mcu_ocd_io__vss read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
 Cell GF_NI_VSS_BASE read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
 GF_NI_VSS_BASE: 10000 rects
-File gf180mcu_ocd_io__asig_3p3.mag couldn't be read
-File gf180mcu_ocd_io__asig_3p3.mag couldn't be read
-File gf180mcu_ocd_io__asig_3p3.mag couldn't be read
-File gf180mcu_ocd_io__asig_3p3.mag couldn't be read
-File gf180mcu_ocd_io__asig_3p3.mag couldn't be read
-File gf180mcu_ocd_io__asig_3p3.mag couldn't be read
-Cell gf180mcu_IOPadDiff2Single couldn't be read
-Cell gf180mcu_IOPadSingle2Diff couldn't be read
-Cell gf180mcu_ocd_io__asig_noesd couldn't be read
-File gf180mcu_ocd_io__asig_noesd.mag couldn't be read
-File gf180mcu_ocd_io__asig_3p3.mag couldn't be read
+Cell gf180mcu_IOPadDiff2Single read from path ../custom_pads/gf180_cm_io/mag
+Cell gf180mcu_IOPadSingle2Diff read from path ../custom_pads/gf180_cm_io/mag
+Cell s2p_pad read from path ../custom_pads/gf180_cm_io/mag
+Cell gf180_cm_io__asig_in_cdmr read from path ../custom_pads/gf180_cm_io/mag
+Cell gf180_cm_io__asig_in_base_cdmr read from path ../custom_pads/gf180_cm_io/mag
+Processing timestamp mismatches.
+Cell comp018green_out_paddrv_16T read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_esd_cdm read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Timestamp mismatches found in these cells: 5LM_METAL_RAIL_PAD_60, comp018green_esd_cdm, comp018green_out_paddrv_16T.
 Cell GF_NI_DVSS_BASE read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
 GF_NI_DVSS_BASE: 10000 rects
 GF_NI_DVSS_BASE: 20000 rects
@@ -217,61 +211,6 @@ GF_NI_DVSS_BASE: 40000 rects
 GF_NI_DVSS_BASE: 50000 rects
 GF_NI_DVSS_BASE: 60000 rects
 GF_NI_DVSS_BASE: 70000 rects
-Cell gf180mcu_ocd_io__asig_5p0_minesd couldn't be read
-File gf180mcu_ocd_io__asig_5p0_minesd.mag couldn't be read
-Cell comp018green_esd_cdm read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Cell comp018green_out_predrv read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Cell comp018green_out_sigbuf_oe read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Cell lvlshift_up read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Cell comp018green_out_sigbuf_a read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Cell comp018green_sigbuf_1 read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Cell lv_nand read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Cell lv_inv read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Cell tie_poly_res2 read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Cell comp018green_inpath_cms_smt read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Cell comp018green_sigbuf read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Cell comp018green_in_pupd read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Cell comp018green_in_logic_pupd read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Cell lv_passgate read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Cell comp018green_in_drv read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Cell comp018green_in_cms_smt read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Cell comp018green_out_paddrv_24T read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Cell comp018green_out_paddrv_6T_PMOS_GROUP read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Cell PMOS_metal_stack read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Cell comp018green_out_drv_pleg_6T_Y read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Scaled magic input cell comp018green_out_drv_pleg_6T_Y geometry by factor of 2
-Cell pmos_6p0_esd read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Cell comp018green_out_drv_pleg_6T_X read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Scaled magic input cell comp018green_out_drv_pleg_6T_X geometry by factor of 2
-Cell comp018green_out_paddrv_6T_NMOS_GROUP read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Cell nmos_metal_stack read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Cell GR_NMOS read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Cell comp018green_out_drv_nleg_6T read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Cell Bondpad_5LM read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Bondpad_5LM: 10000 rects
-Bondpad_5LM: 20000 rects
-Bondpad_5LM: 30000 rects
-Bondpad_5LM: 40000 rects
-Cell tie_poly_res read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Cell comp018green_out_paddrv_16T read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Cell comp018green_out_paddrv_4T_PMOS_GROUP read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Cell PMOS_4T_metal_stack read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Cell comp018green_out_drv_pleg_4T_Y read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Scaled magic input cell comp018green_out_drv_pleg_4T_Y geometry by factor of 2
-Cell pmos_6p0_esd_40 read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Cell comp018green_out_drv_pleg_4T_X read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Scaled magic input cell comp018green_out_drv_pleg_4T_X geometry by factor of 2
-Cell comp018green_out_paddrv_4T_NMOS_GROUP read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Cell nmos_4T_metal_stack read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Cell GR_NMOS_4T read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Cell comp018green_out_drv_nleg_4T read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Cell comp018green_esd_clamp_v5p0_DVDD read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Cell nmos_clamp_20_50_4_DVDD read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-nmos_clamp_20_50_4_DVDD: 10000 rects
-nmos_clamp_20_50_4_DVDD: 20000 rects
-nmos_clamp_20_50_4_DVDD: 30000 rects
-Cell comp018green_esd_rc_v5p0 read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
-Cell POLY_SUB_FILL_1 read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
 Cell GF_NI_COR_BASE read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
 Cell power_via_cor_5 read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
 power_via_cor_5: 10000 rects
@@ -306,19 +245,95 @@ Cell nmos_clamp_20_50_4 read from path /home/user/run13/pdk_overlay/gf180mcuD/li
 nmos_clamp_20_50_4: 10000 rects
 nmos_clamp_20_50_4: 20000 rects
 nmos_clamp_20_50_4: 30000 rects
+Cell comp018green_esd_rc_v5p0 read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
 Cell comp018green_esd_clamp_v5p0_1 read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
 Cell top_route read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
 Cell comp018green_esd_rc_v5p0_1 read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell POLY_SUB_FILL_1 read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell GF_NI_FILL5_0 read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell GF_NI_FILL5_1 read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
 Cell POLY_SUB_FILL read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell Bondpad_5LM read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Bondpad_5LM: 10000 rects
+Bondpad_5LM: 20000 rects
+Bondpad_5LM: 30000 rects
+Bondpad_5LM: 40000 rects
+Cell comp018green_out_predrv read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_out_sigbuf_oe read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell lvlshift_up read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_out_sigbuf_a read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_sigbuf_1 read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell lv_nand read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell lv_inv read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell tie_poly_res2 read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_inpath_cms_smt read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_sigbuf read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_in_pupd read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_in_logic_pupd read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell lv_passgate read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_in_drv read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_in_cms_smt read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_out_paddrv_24T read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_out_paddrv_6T_PMOS_GROUP read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell PMOS_metal_stack read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_out_drv_pleg_6T_Y read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Scaled magic input cell comp018green_out_drv_pleg_6T_Y geometry by factor of 2
+Cell pmos_6p0_esd read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_out_drv_pleg_6T_X read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Scaled magic input cell comp018green_out_drv_pleg_6T_X geometry by factor of 2
+Cell comp018green_out_paddrv_6T_NMOS_GROUP read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell nmos_metal_stack read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell GR_NMOS read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_out_drv_nleg_6T read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell tie_poly_res read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_out_paddrv_4T_PMOS_GROUP read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell PMOS_4T_metal_stack read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_out_drv_pleg_4T_Y read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Scaled magic input cell comp018green_out_drv_pleg_4T_Y geometry by factor of 2
+Cell pmos_6p0_esd_40 read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_out_drv_pleg_4T_X read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Scaled magic input cell comp018green_out_drv_pleg_4T_X geometry by factor of 2
+Cell comp018green_out_paddrv_4T_NMOS_GROUP read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell nmos_4T_metal_stack read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell GR_NMOS_4T read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_out_drv_nleg_4T read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell comp018green_esd_clamp_v5p0_DVDD read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell nmos_clamp_20_50_4_DVDD read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+nmos_clamp_20_50_4_DVDD: 10000 rects
+nmos_clamp_20_50_4_DVDD: 20000 rects
+nmos_clamp_20_50_4_DVDD: 30000 rects
 Cell comp018green_esd_clamp_v5p0_DVSS read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
 Cell nmos_clamp_20_50_4_DVSS read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
 nmos_clamp_20_50_4_DVSS: 10000 rects
 nmos_clamp_20_50_4_DVSS: 20000 rects
 nmos_clamp_20_50_4_DVSS: 30000 rects
-Cell GF_NI_V3BRK5_0 read from current working directory
-Cell GF_NI_V3BRK5_1 read from current working directory
+Cell GF_NI_BRK5_0 read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell GF_NI_BRK5_1 read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
+Cell POLY_SUB_FILL_3 read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
 Cell comp018green_esd_hbm read from path /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/mag
 comp018green_esd_hbm: 10000 rects
+Cell gf180mcu_IOPadDiff2Single_isosub read from path ../custom_pads/gf180_cm_io/mag
+Scaled magic input cell gf180mcu_IOPadDiff2Single_isosub geometry by factor of 2
+Cell gf180_cm_io__asig_out_gutted read from path ../custom_pads/gf180_cm_io/mag
+Cell gf180_cm_io__asig_out_base read from path ../custom_pads/gf180_cm_io/mag
+Cell gf180_cm_io__asig_out_outdrv_24T_n1_p2_diode read from path ../custom_pads/gf180_cm_io/mag
+gf180_cm_io__asig_out_outdrv_24T_n1_p2_diode: 10000 rects
+gf180_cm_io__asig_out_outdrv_24T_n1_p2_diode: 20000 rects
+gf180_cm_io__asig_out_outdrv_24T_n1_p2_diode: 30000 rects
+gf180_cm_io__asig_out_outdrv_24T_n1_p2_diode: 40000 rects
+gf180_cm_io__asig_out_outdrv_24T_n1_p2_diode: 50000 rects
+Cell s2p_deg read from path ../custom_pads/gf180_cm_io/mag
+Cell s2p_pairs read from path ../custom_pads/gf180_cm_io/mag
+Cell s2p_rtie read from path ../custom_pads/gf180_cm_io/mag
+Cell s2p_tails read from path ../custom_pads/gf180_cm_io/mag
+Cell s2p_tap_DVDD read from path ../custom_pads/gf180_cm_io/mag
+Scaled magic input cell s2p_tap_DVDD geometry by factor of 2
+Cell s2p_tap_DVSS read from path ../custom_pads/gf180_cm_io/mag
+Scaled magic input cell s2p_tap_DVSS geometry by factor of 2
+Cell s2p_tap_VSS read from path ../custom_pads/gf180_cm_io/mag
+Scaled magic input cell s2p_tap_VSS geometry by factor of 2
+Processing timestamp mismatches.
+Timestamp mismatches found in these cells: 5LM_METAL_RAIL_PAD_60, comp018green_esd_cdm.
 Cell user_id_textblock read from current working directory
 Cell copyright_block read from current working directory
 Cell caravel_logo read from current working directory
