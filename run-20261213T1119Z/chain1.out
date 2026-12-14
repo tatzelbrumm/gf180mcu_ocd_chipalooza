@@ -8,3 +8,9 @@
 885:Cell slot17_wrapper couldn't be read
 == symbols: END 21:09:13 rc=0 seconds=0
 == gds-slots: END 21:09:16 rc=0 seconds=0
+== user-id: END 21:09:19 rc=0 seconds=0
+dependencies/slot_16 HEAD: d5da80011c455b9f32a1eb98b2c14fc85a1ab24c
+origin: https://github.com/tatzelbrumm/gf180_cm_slot16
+slot_16.gds candidates:
+dependencies/slot_16/final/gds/slot_16.gds
+md5 of final/gds/slot_16.gds: 7ca0de4ab8ed755a7909422f9c0f8d12  -
