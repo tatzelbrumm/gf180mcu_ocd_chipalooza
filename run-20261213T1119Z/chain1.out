@@ -14,3 +14,7 @@ origin: https://github.com/tatzelbrumm/gf180_cm_slot16
 slot_16.gds candidates:
 dependencies/slot_16/final/gds/slot_16.gds
 md5 of final/gds/slot_16.gds: 7ca0de4ab8ed755a7909422f9c0f8d12  -
+== projects-gds: END 21:09:28 rc=2 seconds=6
+5:slot_1: ERROR no slot_1.gds or slot_1.gds.gz anywhere in dependencies/slot_1/
+6:slot_5: ERROR no slot_5.gds or slot_5.gds.gz anywhere in dependencies/slot_5/
+7:slot_11: ERROR no slot_11.gds or slot_11.gds.gz anywhere in dependencies/slot_11/
