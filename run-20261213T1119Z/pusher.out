@@ -1,8 +1,0 @@
-To https://github.com/tatzelbrumm/gf180mcu_ocd_chipalooza
- ! [remote rejected] HEAD -> chipalooza_logs (cannot lock ref 'refs/heads/chipalooza_logs': is at ac1a06180b69ecc253eacc05e0c6c2bc43ac4dcc but expected cadc70d64b630a0d002de34226835210a819f0ef)
-error: failed to push some refs to 'https://github.com/tatzelbrumm/gf180mcu_ocd_chipalooza'
-hint: use --reapply-cherry-picks to include skipped commits
-hint: Disable this message with "git config advice.skippedCherryPicks false"
-pushed logs (periodic 11:19) to chipalooza_logs run-20261213T1119Z
-pushed logs (periodic 11:21) to chipalooza_logs run-20261213T1119Z
-pushed logs (periodic 11:23) to chipalooza_logs run-20261213T1119Z
