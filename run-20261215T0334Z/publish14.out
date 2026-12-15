@@ -1,3 +1,4 @@
 START 04:09:41 make gds-final
 END 04:11:42 rc=0 seconds=121
 packed gf180mcu_ocd_chipalooza_final.gds.gz: 86206086 -> 56160324 bytes in 1 chunk(s)
+packed gf180mcu_ocd_chipalooza.gds.gz: 72493625 -> 42840036 bytes in 1 chunk(s)

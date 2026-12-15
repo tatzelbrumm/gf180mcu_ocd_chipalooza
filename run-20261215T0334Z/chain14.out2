@@ -26,3 +26,6 @@ CHAIN14_GDS_DONE 04:11:47
 == extract-top: END 04:11:59 rc=0 seconds=8
 == extract-sch: END 04:12:03 rc=0 seconds=0
 15:Error: undriven node: #net63
+== lvs-verilog: END 04:12:09 rc=2 seconds=3
+678:make[1]: *** [Makefile:93: lvs] Error 1
+679:make: *** [Makefile:230: lvs-verilog] Error 2
