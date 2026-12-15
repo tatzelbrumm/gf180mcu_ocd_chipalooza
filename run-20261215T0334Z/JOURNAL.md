@@ -6,3 +6,5 @@
 ## 04:10:37 container restart at 04:08:51 (before resume14.sh started at 04:09:18) had killed the log pusher; pusher started again.
 
 ## 12:52:38 container was down from about 04:19 to 12:51:08 (cause unknown; no error in the logs); user: resume from extract-padframe. chain14.sh (skips finished steps) and the log pusher started again.
+
+## 13:19:48 container restarted again at 13:19:23 (extract-padframe killed after ~27 min); user standing order: just continue. Resumed.
