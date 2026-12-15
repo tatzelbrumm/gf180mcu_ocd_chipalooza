@@ -451,3 +451,13 @@ cd validate && ./run_klayout_drc_final.sh
 2026-12-15 22:49:18 +0000: Memory Usage (5799608K) : Executing rule CO.3
 2026-12-15 22:49:43 +0000: Memory Usage (5799608K) : Executing deck CO.4_comp_overlap from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/contact.rb
 2026-12-15 22:49:43 +0000: Memory Usage (5799608K) : Executing rule CO.4
+2026-12-15 22:50:16 +0000: Memory Usage (5803536K) : Executing deck CO.5a_nplus_overlap_butted from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/contact.rb
+2026-12-15 22:50:16 +0000: Memory Usage (5803536K) : Executing rule CO.5a
+2026-12-15 22:50:22 +0000: Memory Usage (5803536K) : Executing deck CO.5b_pplus_overlap_butted from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/contact.rb
+2026-12-15 22:50:22 +0000: Memory Usage (5803536K) : Executing rule CO.5b
+2026-12-15 22:50:29 +0000: Memory Usage (5803656K) : Executing deck CO.6_metal1_overlap from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/contact.rb
+2026-12-15 22:50:29 +0000: Memory Usage (5803656K) : Executing rule CO.6
+2026-12-15 22:50:41 +0000: Memory Usage (5803628K) : Executing deck CO.6a_metal1_eol_overlap from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/contact.rb
+2026-12-15 22:50:41 +0000: Memory Usage (5803628K) : Executing rule CO.6a
+2026-12-15 22:51:01 +0000: Memory Usage (5803628K) : Executing deck CO.6b_adjacent_edge_overlap from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/contact.rb
+2026-12-15 22:51:01 +0000: Memory Usage (5803628K) : Executing rule CO.6b
