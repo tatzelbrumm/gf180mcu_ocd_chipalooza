@@ -1,0 +1,10 @@
+Chipalooza Challenge #3 GF180MCU
+================================
+
+https://opencircuitdesign.com/chipalooza/challenge-3.html
+
+This is an entry to the Chipalooza challenge.
+It consists in a collection of tests related to the development of a USB PHY.
+
+This is by no mean a complete / usable IP but just some of the building blocks
+for a future one.

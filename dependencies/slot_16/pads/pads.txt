@@ -1,0 +1,3 @@
+# cell  config.txt-pad  absorb=<n> (config.txt field; pad width 75 + 20 n um)  core-side pins in the port order of the .spice file (the order along the core edge, where different, in brackets)
+gf180mcu_IOPadSingle2Diff  s16_an[0]  absorb=0  outn outp vref vbp vcm x y xc yc  [edge: vbp outn outp y x vref yc xc vcm]
+gf180mcu_IOPadDiff2Single  s16_an[1]  absorb=0  en_hvd vfb vabp a vcn2 b vabn

@@ -1,0 +1,117 @@
+magic
+tech gf180mcuD
+magscale 1 10
+timestamp 1795211340
+<< nwell >>
+rect -60 372 352 1080
+<< nmos >>
+rect 116 120 176 286
+<< pmos >>
+rect 116 458 176 858
+<< ndiff >>
+rect 28 273 116 286
+rect 28 133 41 273
+rect 87 133 116 273
+rect 28 120 116 133
+rect 176 273 264 286
+rect 176 133 205 273
+rect 251 133 264 273
+rect 176 120 264 133
+<< pdiff >>
+rect 28 845 116 858
+rect 28 471 41 845
+rect 87 471 116 845
+rect 28 458 116 471
+rect 176 845 264 858
+rect 176 471 205 845
+rect 251 471 264 845
+rect 176 458 264 471
+<< ndiffc >>
+rect 41 133 87 273
+rect 205 133 251 273
+<< pdiffc >>
+rect 41 471 87 845
+rect 205 471 251 845
+<< psubdiff >>
+rect -36 23 328 36
+rect -36 -23 -23 23
+rect 23 -23 74 23
+rect 120 -23 172 23
+rect 218 -23 269 23
+rect 315 -23 328 23
+rect -36 -36 328 -23
+<< nsubdiff >>
+rect -36 997 328 1010
+rect -36 951 -23 997
+rect 23 951 74 997
+rect 120 951 172 997
+rect 218 951 269 997
+rect 315 951 328 997
+rect -36 938 328 951
+<< psubdiffcont >>
+rect -23 -23 23 23
+rect 74 -23 120 23
+rect 172 -23 218 23
+rect 269 -23 315 23
+<< nsubdiffcont >>
+rect -23 951 23 997
+rect 74 951 120 997
+rect 172 951 218 997
+rect 269 951 315 997
+<< polysilicon >>
+rect 116 858 176 902
+rect 116 408 176 458
+rect -1 395 176 408
+rect -1 349 12 395
+rect 152 349 176 395
+rect -1 336 176 349
+rect 116 286 176 336
+rect 116 76 176 120
+<< polycontact >>
+rect 12 349 152 395
+<< metal1 >>
+rect -36 997 328 1036
+rect -36 951 -23 997
+rect 23 951 74 997
+rect 120 951 172 997
+rect 218 951 269 997
+rect 315 951 328 997
+rect -36 916 328 951
+rect 38 845 90 916
+rect 38 471 41 845
+rect 87 471 90 845
+rect 38 460 90 471
+rect 202 845 254 856
+rect 202 471 205 845
+rect 251 471 254 845
+rect 12 395 152 406
+rect 12 338 152 349
+rect 38 273 90 284
+rect 38 133 41 273
+rect 87 133 90 273
+rect 38 62 90 133
+rect 202 273 254 471
+rect 202 133 205 273
+rect 251 133 254 273
+rect 202 122 254 133
+rect -36 23 328 62
+rect -36 -23 -23 23
+rect 23 -23 74 23
+rect 120 -23 172 23
+rect 218 -23 269 23
+rect 315 -23 328 23
+rect -36 -58 328 -23
+<< labels >>
+flabel metal1 s -36 -58 328 62 0 FreeSans 400 0 0 0 GND
+port 1 nsew
+flabel metal1 s -36 916 328 1036 0 FreeSans 400 0 0 0 VDD
+port 2 nsew
+flabel metal1 s 12 338 152 406 0 FreeSans 400 0 0 0 in
+port 3 nsew
+flabel metal1 s 202 122 254 856 0 FreeSans 400 0 0 0 out
+port 4 nsew
+<< properties >>
+string FIXED_BBOX 0 0 292 974
+string MASKHINTS_NPLUS -68 906 360 1042 -4 74 296 332
+string MASKHINTS_PPLUS -4 412 296 904
+<< end >>

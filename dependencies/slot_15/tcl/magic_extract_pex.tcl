@@ -1,0 +1,28 @@
+#
+# Extract a given mag to a .spice file for PEX
+#
+
+# Load cell
+set project [lindex $argv $argc-1]
+load $project
+
+# Flatten
+flatten ${project}_pex
+load ${project}_pex
+select top cell
+
+# Run extraction
+extract path ext
+extract no unique
+extract unique notopports
+extract do resistance
+extract all
+
+# Convert to SPICE with parasitics
+ext2spice lvs
+ext2spice cthresh 0.01
+ext2spice extresist on
+ext2spice -p ext -o $project.pex.spice
+
+# Done
+quit -noprompt
