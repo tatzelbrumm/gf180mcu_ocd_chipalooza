@@ -21,3 +21,6 @@ custom_padframe_run13_tree = f8080a9 (part 1 slots 15 and 16 with nested .git ar
 
 ## 01:45:46  second container restart
 The machine restarted again at 01:29:41 UTC (uptime -s); chain 2b had been killed inside extract-padframe (started 01:09:41, log last written 01:11:42). Chain 2b started again from extract-padframe; pusher restarted. Cause of the restarts unknown.
+
+## 01:53:53  branch custom_pads_on_main pushed (9bfe610, base main eb7cb7c)
+Custom pad class ported from custom_padframe onto main as sources only (parse_config.py, template tcl/v, layout_setup.tcl, gen_xschem_sym.py, two LVS scripts, chipalooza_frame.mag, custom_pads/). Tested in a scratch worktree: make clean-config config padframe wrappers rc 0, no Bad pad type, 32 s16_an_*_ ports and 4 IOPad instances in verilog/gl/gf180mcu_padframe.v (same counts as run 13). padframe.log: gf180mcu_ocd_io__asig_3p3.mag couldn't be read (main's slot 1/2 pads, PDK overlay).
