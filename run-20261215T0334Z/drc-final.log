@@ -461,3 +461,22 @@ cd validate && ./run_klayout_drc_final.sh
 2026-12-15 22:50:41 +0000: Memory Usage (5803628K) : Executing rule CO.6a
 2026-12-15 22:51:01 +0000: Memory Usage (5803628K) : Executing deck CO.6b_adjacent_edge_overlap from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/contact.rb
 2026-12-15 22:51:01 +0000: Memory Usage (5803628K) : Executing rule CO.6b
+2026-12-15 22:52:37 +0000: Memory Usage (7151452K) : Executing deck CO.7_comp_to_poly_spacing from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/contact.rb
+2026-12-15 22:52:37 +0000: Memory Usage (7151452K) : Executing rule CO.7
+2026-12-15 22:52:53 +0000: Memory Usage (7117792K) : Executing deck CO.8_poly_to_comp_spacing from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/contact.rb
+2026-12-15 22:52:53 +0000: Memory Usage (7117792K) : Executing rule CO.8
+2026-12-15 22:52:56 +0000: Memory Usage (7117792K) : Executing deck CO.9_no_contact_on_butting_edge from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/contact.rb
+2026-12-15 22:52:56 +0000: Memory Usage (7117792K) : Executing rule CO.9
+2026-12-15 22:53:00 +0000: Memory Usage (7118104K) : Executing deck cup from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/cup.rb
+2026-12-15 22:53:00 +0000: Memory Usage (7118104K) : Executing rule CUP.2
+2026-12-15 22:53:01 +0000: Memory Usage (7118104K) : Executing rule CUP.3
+2026-12-15 22:53:03 +0000: Memory Usage (7118104K) : Executing rule CUP.2
+2026-12-15 22:53:07 +0000: Memory Usage (7118244K) : Executing rule CUP.3
+2026-12-15 22:53:10 +0000: Memory Usage (7118244K) : Executing rule CUP.2
+2026-12-15 22:53:13 +0000: Memory Usage (7118244K) : Executing rule CUP.3
+2026-12-15 22:53:17 +0000: Memory Usage (7118244K) : Executing rule CUP.2
+2026-12-15 22:53:20 +0000: Memory Usage (7118244K) : Executing rule CUP.3
+2026-12-15 22:53:23 +0000: Memory Usage (7118244K) : Executing rule CUP.2
+2026-12-15 22:53:26 +0000: Memory Usage (7118244K) : Executing rule CUP.3
+2026-12-15 22:53:29 +0000: Memory Usage (7118244K) : Executing deck density from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/density.rb
+2026-12-15 22:53:32 +0000: Memory Usage (7121572K) : Executing rule DCF.1a
