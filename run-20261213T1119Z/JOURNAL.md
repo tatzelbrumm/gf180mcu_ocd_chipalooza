@@ -24,3 +24,5 @@ The machine restarted again at 01:29:41 UTC (uptime -s); chain 2b had been kille
 
 ## 01:53:53  branch custom_pads_on_main pushed (9bfe610, base main eb7cb7c)
 Custom pad class ported from custom_padframe onto main as sources only (parse_config.py, template tcl/v, layout_setup.tcl, gen_xschem_sym.py, two LVS scripts, chipalooza_frame.mag, custom_pads/). Tested in a scratch worktree: make clean-config config padframe wrappers rc 0, no Bad pad type, 32 s16_an_*_ ports and 4 IOPad instances in verilog/gl/gf180mcu_padframe.v (same counts as run 13). padframe.log: gf180mcu_ocd_io__asig_3p3.mag couldn't be read (main's slot 1/2 pads, PDK overlay).
+
+## 01:58:07 container restarted again at 01:51:41, chain 2b killed in extract-padframe (3rd restart). Started chain2c.sh (same steps) and the log pusher.
