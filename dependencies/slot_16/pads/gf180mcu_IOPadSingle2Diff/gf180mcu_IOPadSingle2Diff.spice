@@ -1,0 +1,63 @@
+* harness view of gf180mcu_IOPadSingle2Diff (made by scripts/harness/make_pad_views.py from macros/gf180mcu_IOPadSingle2Diff/pad75/netlist/lvs/gf180mcu_IOPadSingle2Diff.spice)
+* gf180mcu_IOPadSingle2Diff: block reference from its sheet (['5e599e47:macros/gf180mcu_IOPadSingle2Diff/netlist/source/gf180mcu_IOPadSingle2Diff.spice', '5e599e47:macros/gf180mcu_IOPadSingle2Diff/netlist/source/s2d_pad_in.spice', '5e599e47:macros/gf180mcu_IOPadSingle2Diff/netlist/source/s2d_units.spice', 'macros/gf180_cm_io/netlist/schematic/gf180_cm_io__asig_in_cdmr.spice'] at db20c46f), written by scripts/l2_slot/p3block.py
+* not drawn, left out (BACKANNOTATION.md): Rsub
+
+.subckt gf180_cm_io__asig_in_cdmr PAD ana ng0 ng1 ng2 ng3 ng4 ng5 ng6 ng7 pg0 pg1 pg2 pg3 pg4 pg5 pg6 pg7 DVDD DVSS VDD VSS
+XMN0 PAD ng0 DVSS DVSS nfet_06v0_dss W=38u L=1.15u nf=1 d_sab=3.78u s_sab=0.28u
+XMN1 PAD ng1 DVSS DVSS nfet_06v0_dss W=38u L=1.15u nf=1 d_sab=3.78u s_sab=0.28u
+XMN2 PAD ng2 DVSS DVSS nfet_06v0_dss W=38u L=1.15u nf=1 d_sab=3.78u s_sab=0.28u
+XMN3 PAD ng3 DVSS DVSS nfet_06v0_dss W=38u L=1.15u nf=1 d_sab=3.78u s_sab=0.28u
+XMN4 PAD ng4 DVSS DVSS nfet_06v0_dss W=38u L=1.15u nf=1 d_sab=3.78u s_sab=0.28u
+XMN5 PAD ng5 DVSS DVSS nfet_06v0_dss W=38u L=1.15u nf=1 d_sab=3.78u s_sab=0.28u
+XMN6 PAD ng6 DVSS DVSS nfet_06v0_dss W=38u L=1.15u nf=1 d_sab=3.78u s_sab=0.28u
+XMN7 PAD ng7 DVSS DVSS nfet_06v0_dss W=38u L=1.15u nf=1 d_sab=3.78u s_sab=0.28u
+XMP0 PAD pg0 DVDD DVDD pfet_06v0_dss W=40u L=0.7u nf=1 d_sab=2.78u s_sab=0.28u
+XMP1 PAD pg0 DVDD DVDD pfet_06v0_dss W=40u L=0.7u nf=1 d_sab=2.78u s_sab=0.28u
+XMP2 PAD pg1 DVDD DVDD pfet_06v0_dss W=40u L=0.7u nf=1 d_sab=2.78u s_sab=0.28u
+XMP3 PAD pg2 DVDD DVDD pfet_06v0_dss W=40u L=0.7u nf=1 d_sab=2.78u s_sab=0.28u
+XMP4 PAD pg3 DVDD DVDD pfet_06v0_dss W=40u L=0.7u nf=1 d_sab=2.78u s_sab=0.28u
+XMP5 PAD pg3 DVDD DVDD pfet_06v0_dss W=40u L=0.7u nf=1 d_sab=2.78u s_sab=0.28u
+XMP6 PAD pg4 DVDD DVDD pfet_06v0_dss W=40u L=0.7u nf=1 d_sab=2.78u s_sab=0.28u
+XMP7 PAD pg4 DVDD DVDD pfet_06v0_dss W=40u L=0.7u nf=1 d_sab=2.78u s_sab=0.28u
+XMP8 PAD pg5 DVDD DVDD pfet_06v0_dss W=40u L=0.7u nf=1 d_sab=2.78u s_sab=0.28u
+XMP9 PAD pg6 DVDD DVDD pfet_06v0_dss W=40u L=0.7u nf=1 d_sab=2.78u s_sab=0.28u
+XMP10 PAD pg7 DVDD DVDD pfet_06v0_dss W=40u L=0.7u nf=1 d_sab=2.78u s_sab=0.28u
+XMP11 PAD pg7 DVDD DVDD pfet_06v0_dss W=40u L=0.7u nf=1 d_sab=2.78u s_sab=0.28u
+XR1 ana PAD DVDD ppolyf_u r_width=2.5u r_length=2.8u
+XR2 ana PAD DVDD ppolyf_u r_width=2.5u r_length=2.8u
+XR3 ana PAD DVDD ppolyf_u r_width=2.5u r_length=2.8u
+XR4 ana PAD DVDD ppolyf_u r_width=2.5u r_length=2.8u
+DN1 DVSS ana diode_nd2ps_06v0 area=20p pj=42u
+DP1 ana DVDD diode_pd2nw_06v0 area=20p pj=42u
+DN2 DVSS ana diode_nd2ps_06v0 area=20p pj=42u
+DP2 ana DVDD diode_pd2nw_06v0 area=20p pj=42u
+.ends gf180_cm_io__asig_in_cdmr
+
+.subckt s2d_pad_in DVDD DVSS VDD VSS PAD ana
+Xpad PAD ana ng ng ng ng ng ng ng ng pg pg pg pg pg pg pg pg DVDD DVSS VDD VSS gf180_cm_io__asig_in_cdmr
+XRN ng DVSS VSS ppolyf_u_1k_6p0 r_width=1u r_length=5u
+XRP pg DVDD VSS ppolyf_u_1k_6p0 r_width=1u r_length=5u
+.ends s2d_pad_in
+
+.subckt unit_r2 x y gp gn vdd vss vbp
+XTa sa vbp vdd vdd pfet_06v0 W=20u L=4u nf=4
+XTb sb vbp vdd vdd pfet_06v0 W=20u L=4u nf=4
+XR3 sa n1 vss ppolyf_u_1k_6p0 r_width=1u r_length=36.3u
+XR2 n1 n2 vss ppolyf_u_1k_6p0 r_width=1u r_length=36.3u
+XR1 n2 n3 vss ppolyf_u_1k_6p0 r_width=1u r_length=36.3u
+XR0 n3 sb vss ppolyf_u_1k_6p0 r_width=1u r_length=36.3u
+XMa y gp sa sa pfet_06v0 W=20u L=1u nf=2
+XMb x gn sb sb pfet_06v0 W=20u L=1u nf=2
+.ends unit_r2
+
+.subckt gf180mcu_IOPadSingle2Diff DVDD DVSS VDD VSS pad outn outp vref vbp vcm x y xc yc
+Xp DVDD DVSS VDD VSS pad ana s2d_pad_in
+XA1 x y ana vref DVDD DVSS vbp unit_r2
+XA2 x y ana vref DVDD DVSS vbp unit_r2
+XF1 x y vcm outp DVDD DVSS vbp unit_r2
+XF2 x y outn vcm DVDD DVSS vbp unit_r2
+XM1 xc yc outp vcm DVDD DVSS vbp unit_r2
+XM2 xc yc outn vcm DVDD DVSS vbp unit_r2
+XMDTV DVDD vbp DVDD DVDD pfet_06v0 W=16u L=4u nf=1
+.ends gf180mcu_IOPadSingle2Diff
+
