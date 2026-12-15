@@ -1,0 +1,176 @@
+Auto-merging archive/chipalooza_frame_wrapper.mag
+CONFLICT (content): Merge conflict in archive/chipalooza_frame_wrapper.mag
+Auto-merging archive/gen_padframe.tcl
+CONFLICT (content): Merge conflict in archive/gen_padframe.tcl
+Auto-merging archive/gf180mcu_padframe.mag
+CONFLICT (content): Merge conflict in archive/gf180mcu_padframe.mag
+Auto-merging archive/gf180mcu_padframe.v
+CONFLICT (content): Merge conflict in archive/gf180mcu_padframe.v
+Auto-merging archive/slot10_wrapper.mag
+CONFLICT (content): Merge conflict in archive/slot10_wrapper.mag
+Auto-merging archive/slot11_wrapper.mag
+CONFLICT (content): Merge conflict in archive/slot11_wrapper.mag
+Auto-merging archive/slot12_wrapper.mag
+CONFLICT (content): Merge conflict in archive/slot12_wrapper.mag
+Auto-merging archive/slot13_wrapper.mag
+CONFLICT (content): Merge conflict in archive/slot13_wrapper.mag
+Auto-merging archive/slot14_wrapper.mag
+CONFLICT (content): Merge conflict in archive/slot14_wrapper.mag
+Auto-merging archive/slot15_wrapper.mag
+CONFLICT (content): Merge conflict in archive/slot15_wrapper.mag
+Auto-merging archive/slot16_wrapper.mag
+CONFLICT (content): Merge conflict in archive/slot16_wrapper.mag
+Auto-merging archive/slot17_wrapper.mag
+CONFLICT (content): Merge conflict in archive/slot17_wrapper.mag
+Auto-merging archive/slot18_wrapper.mag
+CONFLICT (content): Merge conflict in archive/slot18_wrapper.mag
+Auto-merging archive/slot1_wrapper.mag
+CONFLICT (content): Merge conflict in archive/slot1_wrapper.mag
+Auto-merging archive/slot2_wrapper.mag
+CONFLICT (content): Merge conflict in archive/slot2_wrapper.mag
+Auto-merging archive/slot3_wrapper.mag
+CONFLICT (content): Merge conflict in archive/slot3_wrapper.mag
+Auto-merging archive/slot4_wrapper.mag
+CONFLICT (content): Merge conflict in archive/slot4_wrapper.mag
+Auto-merging archive/slot5_wrapper.mag
+CONFLICT (content): Merge conflict in archive/slot5_wrapper.mag
+Auto-merging archive/slot6_wrapper.mag
+CONFLICT (content): Merge conflict in archive/slot6_wrapper.mag
+Auto-merging archive/slot7_wrapper.mag
+CONFLICT (content): Merge conflict in archive/slot7_wrapper.mag
+Auto-merging archive/slot8_wrapper.mag
+CONFLICT (content): Merge conflict in archive/slot8_wrapper.mag
+Auto-merging archive/slot9_wrapper.mag
+CONFLICT (content): Merge conflict in archive/slot9_wrapper.mag
+Auto-merging config.txt
+CONFLICT (content): Merge conflict in config.txt
+warning: Cannot merge binary files: gds/slot10_wrapper.gds (HEAD vs. origin/main)
+Auto-merging gds/slot10_wrapper.gds
+CONFLICT (content): Merge conflict in gds/slot10_wrapper.gds
+warning: Cannot merge binary files: gds/slot11_wrapper.gds (HEAD vs. origin/main)
+Auto-merging gds/slot11_wrapper.gds
+CONFLICT (content): Merge conflict in gds/slot11_wrapper.gds
+warning: Cannot merge binary files: gds/slot12_wrapper.gds (HEAD vs. origin/main)
+Auto-merging gds/slot12_wrapper.gds
+CONFLICT (content): Merge conflict in gds/slot12_wrapper.gds
+warning: Cannot merge binary files: gds/slot13_wrapper.gds (HEAD vs. origin/main)
+Auto-merging gds/slot13_wrapper.gds
+CONFLICT (content): Merge conflict in gds/slot13_wrapper.gds
+warning: Cannot merge binary files: gds/slot14_wrapper.gds (HEAD vs. origin/main)
+Auto-merging gds/slot14_wrapper.gds
+CONFLICT (content): Merge conflict in gds/slot14_wrapper.gds
+warning: Cannot merge binary files: gds/slot15_wrapper.gds (HEAD vs. origin/main)
+Auto-merging gds/slot15_wrapper.gds
+CONFLICT (content): Merge conflict in gds/slot15_wrapper.gds
+warning: Cannot merge binary files: gds/slot16_wrapper.gds (HEAD vs. origin/main)
+Auto-merging gds/slot16_wrapper.gds
+CONFLICT (content): Merge conflict in gds/slot16_wrapper.gds
+warning: Cannot merge binary files: gds/slot17_wrapper.gds (HEAD vs. origin/main)
+Auto-merging gds/slot17_wrapper.gds
+CONFLICT (content): Merge conflict in gds/slot17_wrapper.gds
+warning: Cannot merge binary files: gds/slot18_wrapper.gds (HEAD vs. origin/main)
+Auto-merging gds/slot18_wrapper.gds
+CONFLICT (content): Merge conflict in gds/slot18_wrapper.gds
+warning: Cannot merge binary files: gds/slot1_wrapper.gds (HEAD vs. origin/main)
+Auto-merging gds/slot1_wrapper.gds
+CONFLICT (content): Merge conflict in gds/slot1_wrapper.gds
+warning: Cannot merge binary files: gds/slot2_wrapper.gds (HEAD vs. origin/main)
+Auto-merging gds/slot2_wrapper.gds
+CONFLICT (content): Merge conflict in gds/slot2_wrapper.gds
+warning: Cannot merge binary files: gds/slot3_wrapper.gds (HEAD vs. origin/main)
+Auto-merging gds/slot3_wrapper.gds
+CONFLICT (content): Merge conflict in gds/slot3_wrapper.gds
+warning: Cannot merge binary files: gds/slot4_wrapper.gds (HEAD vs. origin/main)
+Auto-merging gds/slot4_wrapper.gds
+CONFLICT (content): Merge conflict in gds/slot4_wrapper.gds
+warning: Cannot merge binary files: gds/slot5_wrapper.gds (HEAD vs. origin/main)
+Auto-merging gds/slot5_wrapper.gds
+CONFLICT (content): Merge conflict in gds/slot5_wrapper.gds
+warning: Cannot merge binary files: gds/slot6_wrapper.gds (HEAD vs. origin/main)
+Auto-merging gds/slot6_wrapper.gds
+CONFLICT (content): Merge conflict in gds/slot6_wrapper.gds
+warning: Cannot merge binary files: gds/slot7_wrapper.gds (HEAD vs. origin/main)
+Auto-merging gds/slot7_wrapper.gds
+CONFLICT (content): Merge conflict in gds/slot7_wrapper.gds
+warning: Cannot merge binary files: gds/slot8_wrapper.gds (HEAD vs. origin/main)
+Auto-merging gds/slot8_wrapper.gds
+CONFLICT (content): Merge conflict in gds/slot8_wrapper.gds
+warning: Cannot merge binary files: gds/slot9_wrapper.gds (HEAD vs. origin/main)
+Auto-merging gds/slot9_wrapper.gds
+CONFLICT (content): Merge conflict in gds/slot9_wrapper.gds
+Auto-merging magic/chipalooza_frame.mag
+Auto-merging magic/chipalooza_frame_wrapper.mag
+CONFLICT (content): Merge conflict in magic/chipalooza_frame_wrapper.mag
+Auto-merging magic/gf180mcu_padframe.mag
+CONFLICT (content): Merge conflict in magic/gf180mcu_padframe.mag
+Auto-merging magic/padframe_pins.mag
+CONFLICT (content): Merge conflict in magic/padframe_pins.mag
+Auto-merging magic/slot10_wrapper.mag
+CONFLICT (content): Merge conflict in magic/slot10_wrapper.mag
+Auto-merging magic/slot11_wrapper.mag
+CONFLICT (content): Merge conflict in magic/slot11_wrapper.mag
+Auto-merging magic/slot12_wrapper.mag
+CONFLICT (content): Merge conflict in magic/slot12_wrapper.mag
+Auto-merging magic/slot13_wrapper.mag
+CONFLICT (content): Merge conflict in magic/slot13_wrapper.mag
+Auto-merging magic/slot14_wrapper.mag
+CONFLICT (content): Merge conflict in magic/slot14_wrapper.mag
+Auto-merging magic/slot15_wrapper.mag
+CONFLICT (content): Merge conflict in magic/slot15_wrapper.mag
+Auto-merging magic/slot16_wrapper.mag
+CONFLICT (content): Merge conflict in magic/slot16_wrapper.mag
+Auto-merging magic/slot17_wrapper.mag
+CONFLICT (content): Merge conflict in magic/slot17_wrapper.mag
+Auto-merging magic/slot18_wrapper.mag
+CONFLICT (content): Merge conflict in magic/slot18_wrapper.mag
+Auto-merging magic/slot1_wrapper.mag
+CONFLICT (content): Merge conflict in magic/slot1_wrapper.mag
+Auto-merging magic/slot2_wrapper.mag
+CONFLICT (content): Merge conflict in magic/slot2_wrapper.mag
+Auto-merging magic/slot3_wrapper.mag
+CONFLICT (content): Merge conflict in magic/slot3_wrapper.mag
+Auto-merging magic/slot4_wrapper.mag
+CONFLICT (content): Merge conflict in magic/slot4_wrapper.mag
+Auto-merging magic/slot5_wrapper.mag
+CONFLICT (content): Merge conflict in magic/slot5_wrapper.mag
+Auto-merging magic/slot6_wrapper.mag
+CONFLICT (content): Merge conflict in magic/slot6_wrapper.mag
+Auto-merging magic/slot7_wrapper.mag
+CONFLICT (content): Merge conflict in magic/slot7_wrapper.mag
+Auto-merging magic/slot8_wrapper.mag
+CONFLICT (content): Merge conflict in magic/slot8_wrapper.mag
+Auto-merging magic/slot9_wrapper.mag
+CONFLICT (content): Merge conflict in magic/slot9_wrapper.mag
+Auto-merging netlist/layout/chipalooza_frame.spice
+CONFLICT (content): Merge conflict in netlist/layout/chipalooza_frame.spice
+Auto-merging netlist/schematic/chipalooza_frame.spice
+CONFLICT (content): Merge conflict in netlist/schematic/chipalooza_frame.spice
+Auto-merging netlist/schematic/gf180mcu_ocd_chipalooza.spice
+CONFLICT (content): Merge conflict in netlist/schematic/gf180mcu_ocd_chipalooza.spice
+Auto-merging scripts/gen_padframe.tcl
+CONFLICT (content): Merge conflict in scripts/gen_padframe.tcl
+Auto-merging scripts/gen_padframe_template.tcl
+CONFLICT (content): Merge conflict in scripts/gen_padframe_template.tcl
+Auto-merging scripts/gf180mcu_padframe_template.v
+CONFLICT (content): Merge conflict in scripts/gf180mcu_padframe_template.v
+Auto-merging scripts/parse_config.py
+CONFLICT (content): Merge conflict in scripts/parse_config.py
+Auto-merging validate/comp_chipalooza_frame.out
+CONFLICT (content): Merge conflict in validate/comp_chipalooza_frame.out
+Auto-merging validate/run_klayout_drc_final.sh
+CONFLICT (content): Merge conflict in validate/run_klayout_drc_final.sh
+Auto-merging validate/run_lvs_ocd_chipalooza.sh
+CONFLICT (content): Merge conflict in validate/run_lvs_ocd_chipalooza.sh
+Auto-merging validate/run_lvs_padframe.sh
+CONFLICT (content): Merge conflict in validate/run_lvs_padframe.sh
+Auto-merging verilog/gl/gf180mcu_padframe.v
+CONFLICT (content): Merge conflict in verilog/gl/gf180mcu_padframe.v
+Auto-merging verilog/gl/slot10_wrapper_lvs.v
+CONFLICT (content): Merge conflict in verilog/gl/slot10_wrapper_lvs.v
+Auto-merging xschem/chipalooza_frame.sch
+CONFLICT (content): Merge conflict in xschem/chipalooza_frame.sch
+Auto-merging xschem/gf180mcu_ocd_chipalooza.sch
+CONFLICT (content): Merge conflict in xschem/gf180mcu_ocd_chipalooza.sch
+Auto-merging xschem/slot10_wrapper.sym
+CONFLICT (content): Merge conflict in xschem/slot10_wrapper.sym
+Automatic merge failed; fix conflicts and then commit the result.
