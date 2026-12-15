@@ -72,7 +72,22 @@ module slot16_wrapper (
      * The names match the layout and the documented chip pinout,
      * which is also what LVS compares against.
      */
-    inout wire [1:0] s16_an,	// dedicated analog pad(s)
+    inout wire s16_an_0_outn,	// core side of the two custom pads (pins as in custom_pads/gf180_cm_io), not a bus
+    inout wire s16_an_0_outp,
+    inout wire s16_an_0_vref,
+    inout wire s16_an_0_vbp,
+    inout wire s16_an_0_vcm,
+    inout wire s16_an_0_x,
+    inout wire s16_an_0_y,
+    inout wire s16_an_0_xc,
+    inout wire s16_an_0_yc,
+    inout wire s16_an_1_en_hvd,
+    inout wire s16_an_1_vfb,
+    inout wire s16_an_1_vabp,
+    inout wire s16_an_1_a,
+    inout wire s16_an_1_vcn2,
+    inout wire s16_an_1_b,
+    inout wire s16_an_1_vabn,
     input real ibias0,		// shared current bias 0
     input real ibias1,		// shared current bias 1
     input real vbias,		// shared voltage bias
