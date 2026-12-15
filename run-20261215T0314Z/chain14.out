@@ -2,3 +2,7 @@
 == clean-config: END 03:20:13 rc=0 seconds=0
 == config: END 03:20:16 rc=0 seconds=0
 == padframe: END 03:20:24 rc=0 seconds=5
+== wrappers: END 03:20:29 rc=0 seconds=2
+793:Cell slot18_wrapper couldn't be read
+887:Cell slot1_wrapper couldn't be read
+889:Cell slot17_wrapper couldn't be read
