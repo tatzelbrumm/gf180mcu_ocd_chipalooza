@@ -705,3 +705,19 @@ cd validate && ./run_klayout_drc_final.sh
 2026-12-15 18:57:37 +0000: Memory Usage (7447284K) : Executing deck guard_ring from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/guard_ring.rb
 2026-12-15 18:57:38 +0000: Memory Usage (7447284K) : Executing rule GR.1
 2026-12-15 18:57:39 +0000: Memory Usage (7447284K) : Executing rule GR.2
+2026-12-15 19:17:52 +0000: Memory Usage (7453796K) : Executing rule GR.3
+2026-12-15 19:17:52 +0000: Memory Usage (7453924K) : Executing rule GR.4
+2026-12-15 19:18:08 +0000: Memory Usage (7453940K) : Executing rule GR.6
+2026-12-15 19:18:11 +0000: Memory Usage (7453940K) : Executing deck guard_ring_wedge from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/guard_ring.rb
+2026-12-15 19:18:11 +0000: Memory Usage (7453940K) : Executing rule GR.11
+2026-12-15 19:18:12 +0000: Memory Usage (7453940K) : Executing deck hres from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/hres.rb
+2026-12-15 19:18:12 +0000: Memory Usage (7453940K) : Starting HRES derivations
+2026-12-15 19:18:21 +0000: Memory Usage (7453940K) : Executing rule HRES.1
+2026-12-15 19:18:24 +0000: Memory Usage (7453940K) : Executing rule HRES.2
+2026-12-15 19:18:24 +0000: Memory Usage (7453940K) : Executing rule HRES.3
+2026-12-15 19:18:24 +0000: Memory Usage (7453940K) : Executing rule HRES.4
+2026-12-15 19:18:28 +0000: Memory Usage (7453940K) : Executing rule HRES.5
+2026-12-15 19:18:31 +0000: Memory Usage (7453940K) : Executing rule HRES.6
+2026-12-15 19:18:31 +0000: Memory Usage (7453940K) : Executing rule HRES.7
+2026-12-15 19:18:36 +0000: Memory Usage (7453940K) : Executing rule HRES.8
+2026-12-15 19:18:37 +0000: Memory Usage (7453940K) : Executing rule HRES.9
