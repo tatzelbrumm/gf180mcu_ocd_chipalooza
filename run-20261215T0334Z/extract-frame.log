@@ -2569,3 +2569,88 @@ Extracting slot10_wrapper into extfiles/slot10_wrapper.ext:
 Extracting slot9_wrapper into extfiles/slot9_wrapper.ext:
 Extracting chipalooza_frame_wrapper into extfiles/chipalooza_frame_wrapper.ext:
 Processing chipalooza_frame_wrapper
+Extracting central_column into extfiles/central_column.ext:
+Processing central_column
+Extracting via_Z29SAL into extfiles/via_Z29SAL.ext:
+Processing via_Z29SAL
+Extracting via_Z9R6XL into extfiles/via_Z9R6XL.ext:
+Processing via_Z9R6XL
+Extracting via_Y6ZQ5N into extfiles/via_Y6ZQ5N.ext:
+Processing via_Y6ZQ5N
+Extracting via_QZBZRE into extfiles/via_QZBZRE.ext:
+Processing via_QZBZRE
+Extracting via_AWBR46 into extfiles/via_AWBR46.ext:
+Processing via_AWBR46
+Extracting pfet_05v0_6SLWPD into extfiles/pfet_05v0_6SLWPD.ext:
+Processing pfet_05v0_6SLWPD
+Extracting nfet_05v0_VPM4SY into extfiles/nfet_05v0_VPM4SY.ext:
+Processing nfet_05v0_VPM4SY
+Extracting via_Y6Z2DQ_x2 into extfiles/via_Y6Z2DQ_x2.ext:
+Processing via_Y6Z2DQ_x2
+Extracting via_Y6H96N into extfiles/via_Y6H96N.ext:
+Processing via_Y6H96N
+Extracting via_Y2RFX7 into extfiles/via_Y2RFX7.ext:
+Processing via_Y2RFX7
+Extracting via_Y2RFW7 into extfiles/via_Y2RFW7.ext:
+Processing via_Y2RFW7
+Extracting pfet_06v0_2T3SUY into extfiles/pfet_06v0_2T3SUY.ext:
+Processing pfet_06v0_2T3SUY
+Extracting nfet_05v0_5HT2VB into extfiles/nfet_05v0_5HT2VB.ext:
+Processing nfet_05v0_5HT2VB
+Extracting asw_via1_16cut into extfiles/asw_via1_16cut.ext:
+Processing asw_via1_16cut
+Extracting asw_via1_9cut into extfiles/asw_via1_9cut.ext:
+Processing asw_via1_9cut
+Extracting gate_drive_med into extfiles/gate_drive_med.ext:
+Processing gate_drive_med
+Extracting analog_switch_med into extfiles/analog_switch_med.ext:
+Processing analog_switch_med
+Extracting analog_switch_array into extfiles/analog_switch_array.ext:
+Processing analog_switch_array
+Extracting gf180mcu_as_sc_mcu7t3v3__dlxtp_2 into extfiles/gf180mcu_as_sc_mcu7t3v3__dlxtp_2.ext:
+Processing gf180mcu_as_sc_mcu7t3v3__dlxtp_2
+Extracting gf180mcu_as_sc_mcu7t3v3__dlxtn_2 into extfiles/gf180mcu_as_sc_mcu7t3v3__dlxtn_2.ext:
+Processing gf180mcu_as_sc_mcu7t3v3__dlxtn_2
+Extracting user_project_control into extfiles/user_project_control.ext:
+Processing user_project_control
+Extracting via_NZW5ZC into extfiles/via_NZW5ZC.ext:
+Processing via_NZW5ZC
+Extracting via_B4YQGJ into extfiles/via_B4YQGJ.ext:
+Processing via_B4YQGJ
+Extracting pfet_05v0_WX3F8K into extfiles/pfet_05v0_WX3F8K.ext:
+Processing pfet_05v0_WX3F8K
+Extracting pfet_06v0_27GLKX into extfiles/pfet_06v0_27GLKX.ext:
+Processing pfet_06v0_27GLKX
+Extracting pfet_05v0_X3LYAZ into extfiles/pfet_05v0_X3LYAZ.ext:
+Processing pfet_05v0_X3LYAZ
+Extracting nfet_05v0_BJME2D into extfiles/nfet_05v0_BJME2D.ext:
+Processing nfet_05v0_BJME2D
+Extracting nfet_05v0_AGRLGL into extfiles/nfet_05v0_AGRLGL.ext:
+Processing nfet_05v0_AGRLGL
+Extracting gate_drive_large into extfiles/gate_drive_large.ext:
+Processing gate_drive_large
+Extracting power_stage into extfiles/power_stage.ext:
+Processing power_stage
+Extracting via_Z3LBH9 into extfiles/via_Z3LBH9.ext:
+Processing via_Z3LBH9
+Extracting via_QLR8H8 into extfiles/via_QLR8H8.ext:
+Processing via_QLR8H8
+Extracting via_4K6DRW into extfiles/via_4K6DRW.ext:
+Processing via_4K6DRW
+Extracting pfet_03v3_GVZKMY into extfiles/pfet_03v3_GVZKMY.ext:
+Processing pfet_03v3_GVZKMY
+Extracting gate_drive_3v3 into extfiles/gate_drive_3v3.ext:
+Processing gate_drive_3v3
+Extracting power_stage3v3 into extfiles/power_stage3v3.ext:
+Processing power_stage3v3
+Extracting project_control_area into extfiles/project_control_area.ext:
+Processing project_control_area
+Extracting chipalooza_frame into extfiles/chipalooza_frame.ext:
+Cell chipalooza_frame:  Port "vss5v0" has more than one index (21, 15).
+Cell chipalooza_frame:  Port "vss3v3" has more than one index (25, 15).
+Cell chipalooza_frame:  Port index 15 is used by more than one port ("vdd5v0", "vss5v0", "vss3v3").
+Cell chipalooza_frame:  Port index 45 is used by more than one port ("s10_an[1]", "s10_an[0]").
+Processing chipalooza_frame
+Total of 16 errors (check feedback entries).
+Total of 3 warnings.
+exttospice finished.
