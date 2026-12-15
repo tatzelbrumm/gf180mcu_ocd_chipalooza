@@ -1,0 +1,6 @@
+file: gf180mcu_ocd_chipalooza.gds.gz
+original bytes: 72493625
+compressed bytes: 42840036 (xz -6 -T0, chunks of 90M)
+chunks: 1
+packed: 2026-12-15T04:12Z
+unpack: ./gds_unpack.sh <dir with the chunks> [output dir]   (cat chunks | xz -d, then sha256sum -c)
