@@ -515,3 +515,23 @@ cd validate && ./run_klayout_drc_final.sh
 2026-12-15 22:59:59 +0000: Memory Usage (7399928K) : Executing rule DF.14_MV
 2026-12-15 23:00:03 +0000: Memory Usage (7399928K) : Executing deck df_16_lv from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
 2026-12-15 23:00:18 +0000: Memory Usage (7428100K) : Executing rule DF.16_LV
+2026-12-15 23:00:27 +0000: Memory Usage (7428100K) : Executing deck df_16_mv from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-12-15 23:00:39 +0000: Memory Usage (7431916K) : Executing rule DF.16_MV
+2026-12-15 23:00:47 +0000: Memory Usage (7431916K) : Executing deck df_17_lv from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-12-15 23:01:04 +0000: Memory Usage (7431872K) : Executing rule DF.17_LV
+2026-12-15 23:01:07 +0000: Memory Usage (7431872K) : Executing deck df_17_mv from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-12-15 23:01:20 +0000: Memory Usage (7439920K) : Executing rule DF.17_MV
+2026-12-15 23:01:23 +0000: Memory Usage (7439920K) : Executing deck df_18 from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-12-15 23:01:29 +0000: Memory Usage (7439920K) : Executing rule DF.18
+2026-12-15 23:01:30 +0000: Memory Usage (7439920K) : Executing deck df_19_lv from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-12-15 23:01:42 +0000: Memory Usage (7440508K) : Executing rule DF.19_LV
+2026-12-15 23:01:48 +0000: Memory Usage (7440508K) : Executing deck df_19_mv from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-12-15 23:01:58 +0000: Memory Usage (7440512K) : Executing rule DF.19_MV
+2026-12-15 23:02:03 +0000: Memory Usage (7440512K) : Executing deck df_1a_lv from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-12-15 23:02:08 +0000: Memory Usage (7440416K) : Executing rule DF.1a_LV
+2026-12-15 23:02:09 +0000: Memory Usage (7440416K) : Executing deck df_1a_mv from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-12-15 23:02:12 +0000: Memory Usage (7440464K) : Executing rule DF.1a_MV
+2026-12-15 23:02:14 +0000: Memory Usage (7440464K) : Executing deck df_1c from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-12-15 23:02:14 +0000: Memory Usage (7440464K) : Executing rule DF.1c
+2026-12-15 23:02:18 +0000: Memory Usage (7440464K) : Executing deck df_2a_lv from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-12-15 23:02:22 +0000: Memory Usage (7440416K) : Executing rule DF.2a_LV
