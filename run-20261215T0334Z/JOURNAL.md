@@ -8,3 +8,5 @@
 ## 12:52:38 container was down from about 04:19 to 12:51:08 (cause unknown; no error in the logs); user: resume from extract-padframe. chain14.sh (skips finished steps) and the log pusher started again.
 
 ## 13:19:48 container restarted again at 13:19:23 (extract-padframe killed after ~27 min); user standing order: just continue. Resumed.
+
+## 19:30:00 container restarted at 19:29:50 (drc-final killed at ~19:29:46 in Metal Slotting after 5h56; standing order: just continue). drc-final rerun from scratch.
