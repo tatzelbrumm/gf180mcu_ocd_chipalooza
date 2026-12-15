@@ -623,3 +623,4 @@ cd validate && ./run_klayout_drc_final.sh
 2026-12-15 23:09:24 +0000: Memory Usage (7467836K) : Executing deck dummy_metal1 from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/dummy_metal.rb
 2026-12-15 23:09:24 +0000: Memory Usage (7467836K) : Executing rule DM1.2b
 2026-12-15 23:13:00 +0000: Memory Usage (7440120K) : Executing rule DM1.3
+2026-12-15 23:16:54 +0000: Memory Usage (7450980K) : Executing rule DM1.8
