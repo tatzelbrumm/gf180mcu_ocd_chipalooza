@@ -1,0 +1,45 @@
+./scripts/get_project_gds.sh 
+Reading slot wrapper placements from magic ...
+  frame offset in the top level:  26 26 microns
+
+slot_1: note --- found outside final/gds/ and gds/:  dependencies/slot_1/Layout/LNA/slot_1.gds
+slot_12: note --- found outside final/gds/ and gds/:  dependencies/slot_12/Layout/LNA/slot_12.gds
+slot_13: note --- found outside final/gds/ and gds/:  dependencies/slot_13/Top_Design/slot_13.gds
+slot_1: dependencies/slot_1/Layout/LNA/slot_1.gds
+    place at 2281.97 929.65
+slot_2: dependencies/slot_2/gds/slot_2.gds.gz
+    place at 2281.97 1342.65
+slot_3: dependencies/slot_3/gds/slot_3.gds
+    place at 2281.97 1755.65
+slot_4: dependencies/slot_4/gds/slot_4.gds.gz
+    place at 2281.97 2168.65
+slot_5: dependencies/slot_5/final/gds/slot_5.gds
+    place at 2281.97 2581.65
+slot_6: dependencies/slot_6/final/gds/slot_6.gds
+    place at 2281.97 2994.65
+slot_7: dependencies/slot_7/final/gds/slot_7.gds
+    place at 2281.97 3407.65
+slot_8: dependencies/slot_8/gds/slot_8.gds
+    place at 2281.97 3820.65
+slot_9: dependencies/slot_9/gds/slot_9.gds
+    place at 2281.97 4233.65
+slot_11: dependencies/slot_11/gds/slot_11.gds.gz
+    place at 375.76 3820.65
+slot_12: dependencies/slot_12/Layout/LNA/slot_12.gds
+    place at 375.76 3407.65
+slot_13: dependencies/slot_13/Top_Design/slot_13.gds
+    place at 375.76 2994.65
+slot_14: dependencies/slot_14/gds/slot_14.gds
+    place at 375.76 2581.65
+slot_15: dependencies/slot_15/final/gds/slot_15.gds
+    place at 375.76 2168.65
+slot_16: dependencies/slot_16/final/gds/slot_16.gds
+    place at 375.76 1755.65
+slot_17: dependencies/slot_17/gds/slot_17.gds
+    place at 375.76 1342.65
+slot_18: dependencies/slot_18/gds/slot_18.gds
+    place at 375.76 929.65
+
+No project assigned:  10
+
+Wrote scripts/user_projects.tcl (17 project(s) placed).
