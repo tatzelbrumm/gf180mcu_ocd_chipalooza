@@ -1,0 +1,41 @@
+# Tcl script for project gf180mcu_padframe LVS
+
+set circuit1 [readnet spice ../netlist/layout/gf180mcu_padframe.spice]
+# Read in libraries first, followed by all the verilog modules.
+
+set circuit2 [readnet spice /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_as_sc_mcu7t3v3/spice/gf180mcu_as_sc_mcu7t3v3.spice]
+
+# NOTE:  Replaced foundry I/O netlist with a corrected version (too many issues related to
+# the use of global "sub!")
+if {[file exists ../netlist/schematic/gf180mcu_ocd_io.spice]} {
+    readnet spice ../netlist/schematic/gf180mcu_ocd_io.spice $circuit2
+} else {
+    # Custom netlist not committed to the repository; use the PDK one.
+    readnet spice /home/user/run13/pdk_overlay/gf180mcuD/libs.ref/gf180mcu_ocd_io/spice/gf180mcu_ocd_io.spice $circuit2
+}
+
+# Custom analog pads (same pins as gf180mcu_ocd_io__asig_5p0), see custom_pads/.
+readnet spice ../custom_pads/gf180_cm_io/spice/gf180_cm_io.spice $circuit2
+
+# Read verilog submodules
+readnet verilog ../verilog/gl/netlists_lvs.v $circuit2
+
+# Read the project padframe from structural verilog
+readnet verilog ../verilog/gl/gf180mcu_padframe.v $circuit2
+
+# Flatten the splitter cell (NOTE:  This has been removed from the netlist)
+# flatten class "$circuit2 gf180mcu_ocd_io__brk2"
+
+# The secondary protection circuit has issues with
+# mismatched pins but will try to match anyway and
+# screw up the LVS.
+# (IHP leftover removed: gf180mcu_SecondaryProtection does not exist in the GF
+# I/O library, and "flatten class" of a missing cell aborts netgen.)
+
+# Same for these I/O top level cells
+flatten class "$circuit1 gf180mcu_ocd_io__vdd"
+flatten class "$circuit2 gf180mcu_ocd_io__vdd"
+flatten class "$circuit1 gf180mcu_ocd_io__dvdd"
+flatten class "$circuit2 gf180mcu_ocd_io__dvdd"
+
+lvs "$circuit1 gf180mcu_padframe" "$circuit2 gf180mcu_padframe" /home/user/run13/pdk_overlay/gf180mcuD/libs.tech/netgen/gf180mcuD_setup.tcl comp_gf180mcu_padframe.out
