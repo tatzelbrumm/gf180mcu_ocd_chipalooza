@@ -565,3 +565,27 @@ cd validate && ./run_klayout_drc_final.sh
 2026-12-15 17:33:26 +0000: Memory Usage (7409808K) : Executing rule DF.4d_LV
 2026-12-15 17:33:31 +0000: Memory Usage (7409808K) : Executing deck df_4d_mv from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
 2026-12-15 17:33:37 +0000: Memory Usage (7409832K) : Executing rule DF.4d_MV
+2026-12-15 17:33:41 +0000: Memory Usage (7409832K) : Executing deck df_4e_lv from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-12-15 17:33:42 +0000: Memory Usage (7409832K) : Executing rule DF.4e_LV
+2026-12-15 17:33:43 +0000: Memory Usage (7409960K) : Executing deck df_4e_mv from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-12-15 17:33:44 +0000: Memory Usage (7409960K) : Executing rule DF.4e_MV
+2026-12-15 17:33:45 +0000: Memory Usage (7409960K) : Executing deck df_5_lv from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-12-15 17:33:45 +0000: Memory Usage (7409960K) : Executing rule DF.5_LV
+2026-12-15 17:33:49 +0000: Memory Usage (7409960K) : Executing deck df_5_mv from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-12-15 17:33:49 +0000: Memory Usage (7409960K) : Executing rule DF.5_MV
+2026-12-15 17:33:51 +0000: Memory Usage (7409960K) : Executing deck df_6_lv from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-12-15 17:33:56 +0000: Memory Usage (7409932K) : Executing rule DF.6_LV
+2026-12-15 17:34:19 +0000: Memory Usage (7450444K) : Executing deck df_6_mv from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-12-15 17:34:23 +0000: Memory Usage (7409868K) : Executing rule DF.6_MV
+2026-12-15 17:34:40 +0000: Memory Usage (7418024K) : Executing deck df_7_lv from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-12-15 17:34:42 +0000: Memory Usage (7418024K) : Executing rule DF.7_LV
+2026-12-15 17:34:43 +0000: Memory Usage (7418024K) : Executing deck df_7_mv from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-12-15 17:34:44 +0000: Memory Usage (7418024K) : Executing rule DF.7_MV
+2026-12-15 17:34:47 +0000: Memory Usage (7418024K) : Executing deck df_8_lv from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-12-15 17:34:47 +0000: Memory Usage (7418024K) : Executing rule DF.8_LV
+2026-12-15 17:34:52 +0000: Memory Usage (7418024K) : Executing deck df_8_mv from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-12-15 17:34:52 +0000: Memory Usage (7418024K) : Executing rule DF.8_MV
+2026-12-15 17:34:59 +0000: Memory Usage (7418024K) : Executing deck df_9 from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-12-15 17:34:59 +0000: Memory Usage (7418024K) : Executing rule DF.9
+2026-12-15 17:35:06 +0000: Memory Usage (7418024K) : Executing deck dnwell from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/dnwell.rb
+2026-12-15 17:35:06 +0000: Memory Usage (7418024K) : Executing rule DN.1
