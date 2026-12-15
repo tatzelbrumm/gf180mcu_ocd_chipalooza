@@ -132,3 +132,7 @@ cd validate && ./run_klayout_drc_final.sh
 2026-12-15 19:38:54 +0000: Memory Usage (4492228K) : Executing rule V1.4a
 2026-12-15 19:39:08 +0000: Memory Usage (4507612K) : Executing deck V1.4b from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
 2026-12-15 19:39:08 +0000: Memory Usage (4507612K) : Executing rule V1.4b
+2026-12-15 19:40:57 +0000: Memory Usage (4507612K) : Executing deck V1.4c from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-15 19:40:57 +0000: Memory Usage (4507612K) : Executing rule V1.4c
+2026-12-15 19:41:16 +0000: Memory Usage (4510684K) : Executing deck V2.1 from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-15 19:41:16 +0000: Memory Usage (4510684K) : Executing rule V2.1
