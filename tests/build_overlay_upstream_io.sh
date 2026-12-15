@@ -1,9 +1,9 @@
 #!/bin/bash
 # SPDX-License-Identifier: Apache-2.0
-# Build a PDK overlay whose gf180mcu_ocd_io/mag is the TOP-LEVEL magic/*.mag of upstream
+# Build a PDK overlay whose gf180mcu_ocd_io/mag is the TOP-LEVEL magic/*.mag of the repository RTimothyEdwards/gf180mcu_ocd_io
 # https://github.com/RTimothyEdwards/gf180mcu_ocd_io (a checkout you give), everything else of the library
 # (gds, lef, spice, lib, verilog, xschem) stays as in the base overlay. Does not touch the base overlay.
-# usage: build_overlay_upstream_io.sh <base PDK_ROOT> <upstream checkout> <new PDK_ROOT>
+# usage: build_overlay_upstream_io.sh <base PDK_ROOT> <gf180mcu_ocd_io checkout> <new PDK_ROOT>
 set -euo pipefail
 base=$1; up=$2; new=$3
 [ -d "$base/gf180mcuD/libs.ref" ] && [ -d "$up/magic" ] && [ ! -e "$new" ] || { echo "bad arguments or $new exists"; exit 2; }
