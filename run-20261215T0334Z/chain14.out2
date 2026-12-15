@@ -24,3 +24,5 @@ CHAIN14_GDS_DONE 04:11:47
 19:Error: undriven node: #net9
 21:Error: undriven node: #net63
 == extract-top: END 04:11:59 rc=0 seconds=8
+== extract-sch: END 04:12:03 rc=0 seconds=0
+15:Error: undriven node: #net63
