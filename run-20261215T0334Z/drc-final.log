@@ -508,3 +508,10 @@ cd validate && ./run_klayout_drc_final.sh
 2026-12-15 22:57:53 +0000: Memory Usage (7399672K) : Executing rule DF.13_LV
 2026-12-15 22:57:56 +0000: Memory Usage (7399672K) : Executing deck df_13_mv from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
 2026-12-15 22:57:56 +0000: Memory Usage (7399672K) : Preparations for rule DF.13_MV
+2026-12-15 22:59:45 +0000: Memory Usage (7399928K) : Executing rule DF.13_MV
+2026-12-15 22:59:47 +0000: Memory Usage (7399928K) : Executing deck df_14_lv from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-12-15 22:59:47 +0000: Memory Usage (7399928K) : Executing rule DF.14_LV
+2026-12-15 22:59:59 +0000: Memory Usage (7399928K) : Executing deck df_14_mv from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-12-15 22:59:59 +0000: Memory Usage (7399928K) : Executing rule DF.14_MV
+2026-12-15 23:00:03 +0000: Memory Usage (7399928K) : Executing deck df_16_lv from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-12-15 23:00:18 +0000: Memory Usage (7428100K) : Executing rule DF.16_LV
