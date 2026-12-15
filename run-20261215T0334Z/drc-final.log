@@ -589,3 +589,9 @@ cd validate && ./run_klayout_drc_final.sh
 2026-12-15 17:34:59 +0000: Memory Usage (7418024K) : Executing rule DF.9
 2026-12-15 17:35:06 +0000: Memory Usage (7418024K) : Executing deck dnwell from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/dnwell.rb
 2026-12-15 17:35:06 +0000: Memory Usage (7418024K) : Executing rule DN.1
+2026-12-15 17:36:43 +0000: Memory Usage (7418408K) : Executing rule DN.2a
+2026-12-15 17:36:43 +0000: Memory Usage (7418408K) : Executing rule DN.2b
+2026-12-15 17:36:43 +0000: Memory Usage (7418408K) : Executing rule DN.3
+2026-12-15 17:37:21 +0000: Memory Usage (7418800K) : Executing deck drc_bjt from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/drc_bjt.rb
+2026-12-15 17:37:21 +0000: Memory Usage (7418800K) : Executing rule BJT.1
+2026-12-15 17:37:41 +0000: Memory Usage (7418800K) : Executing rule BJT.2
