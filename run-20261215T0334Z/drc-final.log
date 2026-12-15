@@ -461,3 +461,20 @@ cd validate && ./run_klayout_drc_final.sh
 2026-12-15 17:18:01 +0000: Memory Usage (5844520K) : Executing rule CO.6a
 2026-12-15 17:18:25 +0000: Memory Usage (5844520K) : Executing deck CO.6b_adjacent_edge_overlap from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/contact.rb
 2026-12-15 17:18:25 +0000: Memory Usage (5844520K) : Executing rule CO.6b
+2026-12-15 17:20:16 +0000: Memory Usage (7163572K) : Executing deck CO.7_comp_to_poly_spacing from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/contact.rb
+2026-12-15 17:20:16 +0000: Memory Usage (7163572K) : Executing rule CO.7
+2026-12-15 17:20:34 +0000: Memory Usage (7164704K) : Executing deck CO.8_poly_to_comp_spacing from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/contact.rb
+2026-12-15 17:20:34 +0000: Memory Usage (7164704K) : Executing rule CO.8
+2026-12-15 17:20:37 +0000: Memory Usage (7164704K) : Executing deck CO.9_no_contact_on_butting_edge from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/contact.rb
+2026-12-15 17:20:37 +0000: Memory Usage (7164704K) : Executing rule CO.9
+2026-12-15 17:20:43 +0000: Memory Usage (7164832K) : Executing deck cup from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/cup.rb
+2026-12-15 17:20:43 +0000: Memory Usage (7164832K) : Executing rule CUP.2
+2026-12-15 17:20:46 +0000: Memory Usage (7165016K) : Executing rule CUP.3
+2026-12-15 17:20:49 +0000: Memory Usage (7165016K) : Executing rule CUP.2
+2026-12-15 17:20:52 +0000: Memory Usage (7165016K) : Executing rule CUP.3
+2026-12-15 17:20:56 +0000: Memory Usage (7165016K) : Executing rule CUP.2
+2026-12-15 17:21:00 +0000: Memory Usage (7165144K) : Executing rule CUP.3
+2026-12-15 17:21:04 +0000: Memory Usage (7165144K) : Executing rule CUP.2
+2026-12-15 17:21:07 +0000: Memory Usage (7165144K) : Executing rule CUP.3
+2026-12-15 17:21:11 +0000: Memory Usage (7165144K) : Executing rule CUP.2
+2026-12-15 17:21:14 +0000: Memory Usage (7165144K) : Executing rule CUP.3
