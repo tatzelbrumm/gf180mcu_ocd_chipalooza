@@ -1,0 +1,3 @@
+./scripts/get_projects.sh 
+slot_15: cloning https://gitea.osmocom.org/no2/gf180mcu_no2_chipalooza_3__usb_tests
+Cloning into '/home/user/run14/gf180mcu_ocd_chipalooza/dependencies/slot_15'...
