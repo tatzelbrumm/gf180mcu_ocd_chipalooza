@@ -24,3 +24,7 @@ CHAIN14_GDS_DONE 13:19:48
 576:comp018green_inpath_cms_smt: 3 errors
 579:GF_NI_BI_24T_BASE: 7 errors
 634:GF_NI_IN_C_BASE: 6 errors
+== lvs-padframe: END 13:31:28 rc=0 seconds=16
+80:Improper assignment;  right-hand side cannot be parsed.
+83:Module 'user_id_programming' cannot be read by netgen (expression in 'assign');  it will be elaborated by yosys.
+1308:The following cells had property errors:
