@@ -28,3 +28,7 @@ CHAIN14_GDS_DONE 13:19:48
 80:Improper assignment;  right-hand side cannot be parsed.
 83:Module 'user_id_programming' cannot be read by netgen (expression in 'assign');  it will be elaborated by yosys.
 1308:The following cells had property errors:
+== lvs-top: END 13:33:40 rc=0 seconds=129
+117:Improper assignment;  right-hand side cannot be parsed.
+120:Module 'user_id_programming' cannot be read by netgen (expression in 'assign');  it will be elaborated by yosys.
+CHAIN14_LVS_DONE 13:33:43
