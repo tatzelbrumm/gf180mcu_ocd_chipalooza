@@ -547,9 +547,9 @@ place_pad_left	 pad_s17_an_0	gf180mcu_ocd_io__asig_5p0	 	 pad_73
 place_spacers_left 76
 place_pad_left	 pad_vss3v3_5	gf180mcu_ocd_io__vss	 pad_72
 place_spacers_left 75
-place_pad_left	 pad_s16_an_1	gf180_cm_io__asig_out		 pad_71
+place_pad_left	 pad_s16_an_1	gf180mcu_IOPadDiff2Single		 pad_71
 place_spacers_left 74
-place_pad_left	 pad_s16_an_0	gf180_cm_io__asig_in	 	 pad_70
+place_pad_left	 pad_s16_an_0	gf180mcu_IOPadSingle2Diff	 	 pad_70
 place_spacers_left 73
 place_pad_left	 pad_s15_an_1	gf180mcu_ocd_io__asig_5p0	 	 pad_69
 place_spacers_left 72
@@ -887,19 +887,22 @@ label_left_analog pad_s14_an_0  pad s14_an\[0\]
 label_left_analog pad_s14_an_1  pad s14_an\[1\]
 label_left_analog pad_s15_an_0  pad s15_an\[0\]
 label_left_analog pad_s15_an_1  pad s15_an\[1\]
-label_left_signal pad_s16_an_0  outp  s16_an_0_outp
 label_left_signal pad_s16_an_0  outn  s16_an_0_outn
-label_left_signal pad_s16_an_0  vcm  s16_an_0_vcm
+label_left_signal pad_s16_an_0  outp  s16_an_0_outp
 label_left_signal pad_s16_an_0  vref  s16_an_0_vref
-label_left_signal pad_s16_an_0  iref  s16_an_0_iref
-label_left_signal pad_s16_an_0  en_3v3  s16_an_0_en_3v3
-label_left_signal pad_s16_an_0  en_3v3_b  s16_an_0_en_3v3_b
-label_left_signal pad_s16_an_1  vinp  s16_an_1_vinp
-label_left_signal pad_s16_an_1  vinn  s16_an_1_vinn
-label_left_signal pad_s16_an_1  vref  s16_an_1_vref
-label_left_signal pad_s16_an_1  iref  s16_an_1_iref
-label_left_signal pad_s16_an_1  en_3v3  s16_an_1_en_3v3
-label_left_signal pad_s16_an_1  en_3v3_b  s16_an_1_en_3v3_b
+label_left_signal pad_s16_an_0  vbp  s16_an_0_vbp
+label_left_signal pad_s16_an_0  vcm  s16_an_0_vcm
+label_left_signal pad_s16_an_0  x  s16_an_0_x
+label_left_signal pad_s16_an_0  y  s16_an_0_y
+label_left_signal pad_s16_an_0  xc  s16_an_0_xc
+label_left_signal pad_s16_an_0  yc  s16_an_0_yc
+label_left_signal pad_s16_an_1  en_hvd  s16_an_1_en_hvd
+label_left_signal pad_s16_an_1  vfb  s16_an_1_vfb
+label_left_signal pad_s16_an_1  vabp  s16_an_1_vabp
+label_left_signal pad_s16_an_1  a  s16_an_1_a
+label_left_signal pad_s16_an_1  vcn2  s16_an_1_vcn2
+label_left_signal pad_s16_an_1  b  s16_an_1_b
+label_left_signal pad_s16_an_1  vabn  s16_an_1_vabn
 label_left_analog pad_s17_an_0  pad s17_an\[0\]
 label_left_analog pad_s17_an_1  pad s17_an\[1\]
 label_left_analog pad_s18_an_0  pad s18_an\[0\]

@@ -2900,19 +2900,22 @@ A                                                                            |A
 Cell pin lists are equivalent.
 Device classes gf180mcu_as_sc_mcu7t3v3__nand3b_2 and gf180mcu_as_sc_mcu7t3v3__nand3b_2 are equivalent.
 
-Cell slot16_wrapper (0) disconnected node: s16_an_0_outp
 Cell slot16_wrapper (0) disconnected node: s16_an_0_outn
-Cell slot16_wrapper (0) disconnected node: s16_an_0_vcm
+Cell slot16_wrapper (0) disconnected node: s16_an_0_outp
 Cell slot16_wrapper (0) disconnected node: s16_an_0_vref
-Cell slot16_wrapper (0) disconnected node: s16_an_0_iref
-Cell slot16_wrapper (0) disconnected node: s16_an_0_en_3v3
-Cell slot16_wrapper (0) disconnected node: s16_an_0_en_3v3_b
-Cell slot16_wrapper (0) disconnected node: s16_an_1_vinp
-Cell slot16_wrapper (0) disconnected node: s16_an_1_vinn
-Cell slot16_wrapper (0) disconnected node: s16_an_1_vref
-Cell slot16_wrapper (0) disconnected node: s16_an_1_iref
-Cell slot16_wrapper (0) disconnected node: s16_an_1_en_3v3
-Cell slot16_wrapper (0) disconnected node: s16_an_1_en_3v3_b
+Cell slot16_wrapper (0) disconnected node: s16_an_0_vbp
+Cell slot16_wrapper (0) disconnected node: s16_an_0_vcm
+Cell slot16_wrapper (0) disconnected node: s16_an_0_x
+Cell slot16_wrapper (0) disconnected node: s16_an_0_y
+Cell slot16_wrapper (0) disconnected node: s16_an_0_xc
+Cell slot16_wrapper (0) disconnected node: s16_an_0_yc
+Cell slot16_wrapper (0) disconnected node: s16_an_1_en_hvd
+Cell slot16_wrapper (0) disconnected node: s16_an_1_vfb
+Cell slot16_wrapper (0) disconnected node: s16_an_1_vabp
+Cell slot16_wrapper (0) disconnected node: s16_an_1_a
+Cell slot16_wrapper (0) disconnected node: s16_an_1_vcn2
+Cell slot16_wrapper (0) disconnected node: s16_an_1_b
+Cell slot16_wrapper (0) disconnected node: s16_an_1_vabn
 Cell slot16_wrapper (0) disconnected node: vdd_3v3
 Cell slot16_wrapper (0) disconnected node: vss_5v0
 Cell slot16_wrapper (0) disconnected node: vdd_5v0
@@ -2967,19 +2970,22 @@ Cell slot16_wrapper (0) disconnected node: clk
 Subcircuit pins:
 Circuit 1: slot16_wrapper                                                    |Circuit 2: slot16_wrapper                                                    
 -----------------------------------------------------------------------------|-----------------------------------------------------------------------------
-s16_an_0_outp                                                                |s16_an_0_outp                                                                
 s16_an_0_outn                                                                |s16_an_0_outn                                                                
-s16_an_0_vcm                                                                 |s16_an_0_vcm                                                                 
+s16_an_0_outp                                                                |s16_an_0_outp                                                                
 s16_an_0_vref                                                                |s16_an_0_vref                                                                
-s16_an_0_iref                                                                |s16_an_0_iref                                                                
-s16_an_0_en_3v3                                                              |s16_an_0_en_3v3                                                              
-s16_an_0_en_3v3_b                                                            |s16_an_0_en_3v3_b                                                            
-s16_an_1_vinp                                                                |s16_an_1_vinp                                                                
-s16_an_1_vinn                                                                |s16_an_1_vinn                                                                
-s16_an_1_vref                                                                |s16_an_1_vref                                                                
-s16_an_1_iref                                                                |s16_an_1_iref                                                                
-s16_an_1_en_3v3                                                              |s16_an_1_en_3v3                                                              
-s16_an_1_en_3v3_b                                                            |s16_an_1_en_3v3_b                                                            
+s16_an_0_vbp                                                                 |s16_an_0_vbp                                                                 
+s16_an_0_vcm                                                                 |s16_an_0_vcm                                                                 
+s16_an_0_x                                                                   |s16_an_0_x                                                                   
+s16_an_0_y                                                                   |s16_an_0_y                                                                   
+s16_an_0_xc                                                                  |s16_an_0_xc                                                                  
+s16_an_0_yc                                                                  |s16_an_0_yc                                                                  
+s16_an_1_en_hvd                                                              |s16_an_1_en_hvd                                                              
+s16_an_1_vfb                                                                 |s16_an_1_vfb                                                                 
+s16_an_1_vabp                                                                |s16_an_1_vabp                                                                
+s16_an_1_a                                                                   |s16_an_1_a                                                                   
+s16_an_1_vcn2                                                                |s16_an_1_vcn2                                                                
+s16_an_1_b                                                                   |s16_an_1_b                                                                   
+s16_an_1_vabn                                                                |s16_an_1_vabn                                                                
 vdd_3v3                                                                      |vdd_3v3                                                                      
 vss_5v0                                                                      |vss_5v0                                                                      
 vdd_5v0                                                                      |vdd_5v0                                                                      
@@ -5724,18 +5730,38 @@ slot12_wrapper (1)                                                           |sl
 housekeeping_top (1)                                                         |housekeeping_top (1)                                                         
 rm2 (13)                                                                     |rm2 (13)                                                                     
 Number of devices: 319                                                       |Number of devices: 319                                                       
-Number of nets: 1648 **Mismatch**                                            |Number of nets: 1649 **Mismatch**                                            
+Number of nets: 1651 **Mismatch**                                            |Number of nets: 1648 **Mismatch**                                            
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
 NET mismatches: Class fragments follow (with fanout counts):
 Circuit 1: chipalooza_frame                                                  |Circuit 2: chipalooza_frame                                                  
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
+Net: slot16_wrapper_0/s16_an_1_vabp                                          |Net: s10_an[0]                                                               
+  slot16_wrapper/s16_an_1_vabp = 1                                           |  slot10_wrapper/s10_an[0] = 1                                               
+                                                                             |                                                                             
 Net: s10_an[1]                                                               |Net: s10_an[1]                                                               
   slot10_wrapper/s10_an[1] = 1                                               |  slot10_wrapper/s10_an[1] = 1                                               
   slot10_wrapper/s10_an[0] = 1                                               |                                                                             
                                                                              |                                                                             
-(no matching net)                                                            |Net: s10_an[0]                                                               
-                                                                             |  slot10_wrapper/s10_an[0] = 1                                               
+Net: analog_switch_array_7[1]/analog_switch_med_1/enable                     |Net: net61                                                                   
+  analog_switch_med/enable = 1                                               |  analog_switch_med/enable = 4                                               
+  user_project_control/proj_analog_ena[3] = 1                                |  user_project_control/proj_analog_ena[0] = 1                                
+                                                                             |  user_project_control/proj_analog_ena[1] = 1                                
+                                                                             |  user_project_control/proj_analog_ena[2] = 1                                
+                                                                             |  user_project_control/proj_analog_ena[3] = 1                                
+                                                                             |  slot16_wrapper/s16_an_1_vabp = 1                                           
+                                                                             |                                                                             
+Net: analog_switch_array_7[1]/analog_switch_med_0/enable                     |(no matching net)                                                            
+  analog_switch_med/enable = 1                                               |                                                                             
+  user_project_control/proj_analog_ena[2] = 1                                |                                                                             
+                                                                             |                                                                             
+Net: analog_switch_array_7[1]/analog_switch_med_2/enable                     |(no matching net)                                                            
+  analog_switch_med/enable = 1                                               |                                                                             
+  user_project_control/proj_analog_ena[1] = 1                                |                                                                             
+                                                                             |                                                                             
+Net: analog_switch_array_7[1]/analog_switch_med_3/enable                     |(no matching net)                                                            
+  analog_switch_med/enable = 1                                               |                                                                             
+  user_project_control/proj_analog_ena[0] = 1                                |                                                                             
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
 Netlists do not match.
 Port matching may fail to disambiguate symmetries.
@@ -5743,7 +5769,7 @@ Port matching may fail to disambiguate symmetries.
 Subcircuit pins:
 Circuit 1: chipalooza_frame                                                  |Circuit 2: chipalooza_frame                                                  
 -----------------------------------------------------------------------------|-----------------------------------------------------------------------------
-s10_an[1]                                                                    |s10_an[0] **Mismatch**                                                       
+s10_an[1]                                                                    |(no matching pin)                                                            
 SDI_zero                                                                     |clk_zero **Mismatch**                                                        
 clk_zero                                                                     |SDI_zero **Mismatch**                                                        
 SCK_zero                                                                     |SCK_zero                                                                     
@@ -5910,24 +5936,25 @@ vdd5v0                                                                       |vd
 vdd3v3                                                                       |vdd3v3                                                                       
 vss3v3_uq3                                                                   |vss5v0 **Mismatch**                                                          
 (no pin, node is vss3v3_uq3)                                                 |vss3v3                                                                       
+(no pin, node is s10_an[1])                                                  |s10_an[0]                                                                    
 (no pin, node is s10_an[1])                                                  |s10_an[1]                                                                    
 (no matching pin)                                                            |vss5v0_slot12_13                                                             
 (no matching pin)                                                            |vss5v0_slot14_15                                                             
 (no matching pin)                                                            |vss3v3_slot4_5                                                               
 (no matching pin)                                                            |vss3v3_slot6_7                                                               
-(no pin, node is slot16_wrapper_0/s16_an_0_outp)                             |s16_an_0_outp                                                                
-(no pin, node is slot16_wrapper_0/s16_an_0_outn)                             |s16_an_0_outn                                                                
-(no pin, node is slot16_wrapper_0/s16_an_0_vcm)                              |s16_an_0_vcm                                                                 
-(no pin, node is slot16_wrapper_0/s16_an_0_vref)                             |s16_an_0_vref                                                                
-(no pin, node is slot16_wrapper_0/s16_an_0_iref)                             |s16_an_0_iref                                                                
-(no pin, node is slot16_wrapper_0/s16_an_0_en_3v3)                           |s16_an_0_en_3v3                                                              
-(no pin, node is slot16_wrapper_0/s16_an_0_en_3v3_b)                         |s16_an_0_en_3v3_b                                                            
-(no pin, node is slot16_wrapper_0/s16_an_1_vinp)                             |s16_an_1_vinp                                                                
-(no pin, node is slot16_wrapper_0/s16_an_1_vinn)                             |s16_an_1_vinn                                                                
-(no pin, node is slot16_wrapper_0/s16_an_1_vref)                             |s16_an_1_vref                                                                
-(no pin, node is slot16_wrapper_0/s16_an_1_iref)                             |s16_an_1_iref                                                                
-(no pin, node is slot16_wrapper_0/s16_an_1_en_3v3)                           |s16_an_1_en_3v3                                                              
-(no pin, node is slot16_wrapper_0/s16_an_1_en_3v3_b)                         |s16_an_1_en_3v3_b                                                            
+(no pin, node is slot16_wrapper_0/s16_an_0_vref)                             |s16_an_0_outp                                                                
+(no pin, node is slot16_wrapper_0/s16_an_0_vcm)                              |s16_an_0_outn                                                                
+(no pin, node is slot16_wrapper_0/s16_an_0_x)                                |s16_an_0_vcm                                                                 
+(no pin, node is slot16_wrapper_0/s16_an_0_xc)                               |s16_an_0_vref                                                                
+(no pin, node is slot16_wrapper_0/s16_an_0_vbp)                              |s16_an_0_iref                                                                
+(no pin, node is slot16_wrapper_0/s16_an_0_outn)                             |s16_an_0_en_3v3                                                              
+(no pin, node is slot16_wrapper_0/s16_an_0_outp)                             |s16_an_0_en_3v3_b                                                            
+(no pin, node is slot16_wrapper_0/s16_an_1_en_hvd)                           |s16_an_1_vinp                                                                
+(no pin, node is slot16_wrapper_0/s16_an_1_b)                                |s16_an_1_vinn                                                                
+(no pin, node is slot16_wrapper_0/s16_an_1_vabn)                             |s16_an_1_vref                                                                
+(no pin, node is slot16_wrapper_0/s16_an_1_a)                                |s16_an_1_iref                                                                
+(no pin, node is slot16_wrapper_0/s16_an_0_y)                                |s16_an_1_en_3v3                                                              
+(no pin, node is slot16_wrapper_0/s16_an_0_yc)                               |s16_an_1_en_3v3_b                                                            
 vss5v0                                                                       |(no matching pin)                                                            
 vss3v3                                                                       |(no matching pin)                                                            
 vss3v3_uq1                                                                   |(no matching pin)                                                            

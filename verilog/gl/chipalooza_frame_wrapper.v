@@ -72,21 +72,24 @@ module chipalooza_frame_wrapper (
 	// (analog core pin = pad pin)
 	// (analog core pin = pad pin)
 	// (analog core pin = pad pin)
-	input s16_an_0_outp,
-	input s16_an_0_outn,
-	output s16_an_0_vcm,
+	output s16_an_0_outn,
+	output s16_an_0_outp,
 	output s16_an_0_vref,
-	inout s16_an_0_iref,
-	output s16_an_0_en_3v3,
-	output s16_an_0_en_3v3_b,
-	// (custom pad gf180_cm_io__asig_in)
-	output s16_an_1_vinp,
-	output s16_an_1_vinn,
-	output s16_an_1_vref,
-	inout s16_an_1_iref,
-	output s16_an_1_en_3v3,
-	output s16_an_1_en_3v3_b,
-	// (custom pad gf180_cm_io__asig_out)
+	output s16_an_0_vbp,
+	output s16_an_0_vcm,
+	input s16_an_0_x,
+	input s16_an_0_y,
+	input s16_an_0_xc,
+	input s16_an_0_yc,
+	// (custom pad gf180mcu_IOPadSingle2Diff)
+	output s16_an_1_en_hvd,
+	input s16_an_1_vfb,
+	output s16_an_1_vabp,
+	output s16_an_1_a,
+	output s16_an_1_vcn2,
+	output s16_an_1_b,
+	output s16_an_1_vabn,
+	// (custom pad gf180mcu_IOPadDiff2Single)
 	// (analog core pin = pad pin)
 	// (analog core pin = pad pin)
 	// (analog core pin = pad pin)

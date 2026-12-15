@@ -1,15 +1,15 @@
 * NGSPICE file created from chipalooza_frame.ext - technology: gf180mcuD
 
 * Black-box entry subcircuit for slot16_wrapper abstract view
-.subckt slot16_wrapper s16_an_0_outp s16_an_0_outn s16_an_0_vcm s16_an_0_vref s16_an_0_iref
-+ s16_an_0_en_3v3 s16_an_0_en_3v3_b s16_an_1_vinp s16_an_1_vinn s16_an_1_vref s16_an_1_iref
-+ s16_an_1_en_3v3 s16_an_1_en_3v3_b vdd_3v3 vss_5v0 vdd_5v0 vss_3v3 analog_bus3 analog_bus2
-+ analog_bus1 analog_bus0 vbias ibias0 ibias1 dig_out[0] dig_out[1] dig_out[2] dig_out[3]
-+ dig_out[4] dig_out[5] dig_out[6] dig_out[7] dig_out[8] dig_out[9] dig_out[10] dig_out[11]
-+ dig_in[0] dig_in[1] dig_in[2] dig_in[3] dig_in[4] dig_in[5] dig_in[6] dig_in[7]
-+ dig_in[8] dig_in[9] dig_in[10] dig_in[11] dig_in[12] dig_in[13] dig_in[14] dig_in[15]
-+ dig_in[16] dig_in[17] dig_in[18] dig_in[19] dig_in[20] dig_in[21] dig_in[22] dig_in[23]
-+ reset enable clk
+.subckt slot16_wrapper s16_an_0_outn s16_an_0_outp s16_an_0_vref s16_an_0_vbp s16_an_0_vcm
++ s16_an_0_x s16_an_0_y s16_an_0_xc s16_an_0_yc s16_an_1_en_hvd s16_an_1_vfb s16_an_1_vabp
++ s16_an_1_a s16_an_1_vcn2 s16_an_1_b s16_an_1_vabn vdd_3v3 vss_5v0 vdd_5v0 vss_3v3
++ analog_bus3 analog_bus2 analog_bus1 analog_bus0 vbias ibias0 ibias1 dig_out[0] dig_out[1]
++ dig_out[2] dig_out[3] dig_out[4] dig_out[5] dig_out[6] dig_out[7] dig_out[8] dig_out[9]
++ dig_out[10] dig_out[11] dig_in[0] dig_in[1] dig_in[2] dig_in[3] dig_in[4] dig_in[5]
++ dig_in[6] dig_in[7] dig_in[8] dig_in[9] dig_in[10] dig_in[11] dig_in[12] dig_in[13]
++ dig_in[14] dig_in[15] dig_in[16] dig_in[17] dig_in[18] dig_in[19] dig_in[20] dig_in[21]
++ dig_in[22] dig_in[23] reset enable clk
 .ends
 
 .subckt pfet_05v0_MGHZK5 D S G w_n224_n354#
@@ -56029,11 +56029,12 @@ X_6012_ vddd vddd vssd vssd _6013_/S _6196_/A _6680_/Q _6680_/D gf180mcu_as_sc_m
 + gpio_11_ie gpio_11_pullup gpio_11_pulldown gpio_11_schmitt gpio_11_slew s4_an[1]
 + s15_an[1] SDO_zero SDI_zero CSB_zero CSB_one SCK_zero clk_zero vss3v3_uq0 vss3v3_uq1
 + vss3v3_uq2 vss3v3_uq3 vss5v0_uq0 vss5v0_uq1 vss5v0_uq2
-Xslot16_wrapper_0 slot16_wrapper_0/s16_an_0_outp slot16_wrapper_0/s16_an_0_outn slot16_wrapper_0/s16_an_0_vcm
-+ slot16_wrapper_0/s16_an_0_vref slot16_wrapper_0/s16_an_0_iref slot16_wrapper_0/s16_an_0_en_3v3
-+ slot16_wrapper_0/s16_an_0_en_3v3_b slot16_wrapper_0/s16_an_1_vinp slot16_wrapper_0/s16_an_1_vinn
-+ slot16_wrapper_0/s16_an_1_vref slot16_wrapper_0/s16_an_1_iref slot16_wrapper_0/s16_an_1_en_3v3
-+ slot16_wrapper_0/s16_an_1_en_3v3_b slot16_wrapper_0/vdd_3v3 vss3v3_uq3 slot16_wrapper_0/vdd_5v0
+Xslot16_wrapper_0 slot16_wrapper_0/s16_an_0_outn slot16_wrapper_0/s16_an_0_outp slot16_wrapper_0/s16_an_0_vref
++ slot16_wrapper_0/s16_an_0_vbp slot16_wrapper_0/s16_an_0_vcm slot16_wrapper_0/s16_an_0_x
++ slot16_wrapper_0/s16_an_0_y slot16_wrapper_0/s16_an_0_xc slot16_wrapper_0/s16_an_0_yc
++ slot16_wrapper_0/s16_an_1_en_hvd slot16_wrapper_0/s16_an_1_vfb slot16_wrapper_0/s16_an_1_vabp
++ slot16_wrapper_0/s16_an_1_a slot16_wrapper_0/s16_an_1_vcn2 slot16_wrapper_0/s16_an_1_b
++ slot16_wrapper_0/s16_an_1_vabn slot16_wrapper_0/vdd_3v3 vss3v3_uq3 slot16_wrapper_0/vdd_5v0
 + vss3v3_uq3 slot16_wrapper_0/analog_bus3 slot16_wrapper_0/analog_bus2 slot16_wrapper_0/analog_bus1
 + slot16_wrapper_0/analog_bus0 slot16_wrapper_0/vbias slot16_wrapper_0/ibias0 slot16_wrapper_0/ibias1
 + slot16_wrapper_0/dig_out[0] slot16_wrapper_0/dig_out[1] slot16_wrapper_0/dig_out[2]

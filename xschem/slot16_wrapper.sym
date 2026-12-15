@@ -7,47 +7,56 @@ template="name=x1"
 V {}
 S {}
 E {}
-P 4 5 0 0 0 -640 200 -640 200 0 0 0 {}
-T {slot16_wrapper} 100.0 -658.0 0 0 0.3 0.3 {hcenter=true}
-L 4 -20 -460 0 -460 {}
-T {s16_an_0_outp} 5 -460.0 0 0 0.25 0.25 {vcenter=true}
-B 5 -22.5 -462.5 -17.5 -457.5 {name=s16_an_0_outp dir=inout}
-L 4 -20 -440 0 -440 {}
-T {s16_an_0_outn} 5 -440.0 0 0 0.25 0.25 {vcenter=true}
-B 5 -22.5 -442.5 -17.5 -437.5 {name=s16_an_0_outn dir=inout}
-L 4 -20 -480 0 -480 {}
-T {s16_an_0_vcm} 5 -480.0 0 0 0.25 0.25 {vcenter=true}
-B 5 -22.5 -482.5 -17.5 -477.5 {name=s16_an_0_vcm dir=inout}
-L 4 -20 -500 0 -500 {}
-T {s16_an_0_vref} 5 -500.0 0 0 0.25 0.25 {vcenter=true}
-B 5 -22.5 -502.5 -17.5 -497.5 {name=s16_an_0_vref dir=inout}
-L 4 -20 -420 0 -420 {}
-T {s16_an_0_iref} 5 -420.0 0 0 0.25 0.25 {vcenter=true}
-B 5 -22.5 -422.5 -17.5 -417.5 {name=s16_an_0_iref dir=inout}
+P 4 5 0 0 0 -700 200 -700 200 0 0 0 {}
+T {slot16_wrapper} 100.0 -718.0 0 0 0.3 0.3 {hcenter=true}
 L 4 -20 -380 0 -380 {}
-T {s16_an_0_en_3v3} 5 -380.0 0 0 0.25 0.25 {vcenter=true}
-B 5 -22.5 -382.5 -17.5 -377.5 {name=s16_an_0_en_3v3 dir=inout}
+T {s16_an_0_outn} 5 -380.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -382.5 -17.5 -377.5 {name=s16_an_0_outn dir=inout}
 L 4 -20 -400 0 -400 {}
-T {s16_an_0_en_3v3_b} 5 -400.0 0 0 0.25 0.25 {vcenter=true}
-B 5 -22.5 -402.5 -17.5 -397.5 {name=s16_an_0_en_3v3_b dir=inout}
-L 4 -20 -600 0 -600 {}
-T {s16_an_1_vinp} 5 -600.0 0 0 0.25 0.25 {vcenter=true}
-B 5 -22.5 -602.5 -17.5 -597.5 {name=s16_an_1_vinp dir=inout}
-L 4 -20 -580 0 -580 {}
-T {s16_an_1_vinn} 5 -580.0 0 0 0.25 0.25 {vcenter=true}
-B 5 -22.5 -582.5 -17.5 -577.5 {name=s16_an_1_vinn dir=inout}
-L 4 -20 -620 0 -620 {}
-T {s16_an_1_vref} 5 -620.0 0 0 0.25 0.25 {vcenter=true}
-B 5 -22.5 -622.5 -17.5 -617.5 {name=s16_an_1_vref dir=inout}
-L 4 -20 -560 0 -560 {}
-T {s16_an_1_iref} 5 -560.0 0 0 0.25 0.25 {vcenter=true}
-B 5 -22.5 -562.5 -17.5 -557.5 {name=s16_an_1_iref dir=inout}
+T {s16_an_0_outp} 5 -400.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -402.5 -17.5 -397.5 {name=s16_an_0_outp dir=inout}
+L 4 -20 -460 0 -460 {}
+T {s16_an_0_vref} 5 -460.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -462.5 -17.5 -457.5 {name=s16_an_0_vref dir=inout}
+L 4 -20 -420 0 -420 {}
+T {s16_an_0_vbp} 5 -420.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -422.5 -17.5 -417.5 {name=s16_an_0_vbp dir=inout}
+L 4 -20 -440 0 -440 {}
+T {s16_an_0_vcm} 5 -440.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -442.5 -17.5 -437.5 {name=s16_an_0_vcm dir=inout}
+L 4 -20 -480 0 -480 {}
+T {s16_an_0_x} 5 -480.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -482.5 -17.5 -477.5 {name=s16_an_0_x dir=inout}
 L 4 -20 -520 0 -520 {}
-T {s16_an_1_en_3v3} 5 -520.0 0 0 0.25 0.25 {vcenter=true}
-B 5 -22.5 -522.5 -17.5 -517.5 {name=s16_an_1_en_3v3 dir=inout}
+T {s16_an_0_y} 5 -520.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -522.5 -17.5 -517.5 {name=s16_an_0_y dir=inout}
+L 4 -20 -500 0 -500 {}
+T {s16_an_0_xc} 5 -500.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -502.5 -17.5 -497.5 {name=s16_an_0_xc dir=inout}
 L 4 -20 -540 0 -540 {}
-T {s16_an_1_en_3v3_b} 5 -540.0 0 0 0.25 0.25 {vcenter=true}
-B 5 -22.5 -542.5 -17.5 -537.5 {name=s16_an_1_en_3v3_b dir=inout}
+T {s16_an_0_yc} 5 -540.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -542.5 -17.5 -537.5 {name=s16_an_0_yc dir=inout}
+L 4 -20 -600 0 -600 {}
+T {s16_an_1_en_hvd} 5 -600.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -602.5 -17.5 -597.5 {name=s16_an_1_en_hvd dir=inout}
+L 4 -20 -680 0 -680 {}
+T {s16_an_1_vfb} 5 -680.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -682.5 -17.5 -677.5 {name=s16_an_1_vfb dir=inout}
+L 4 -20 -640 0 -640 {}
+T {s16_an_1_vabp} 5 -640.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -642.5 -17.5 -637.5 {name=s16_an_1_vabp dir=inout}
+L 4 -20 -560 0 -560 {}
+T {s16_an_1_a} 5 -560.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -562.5 -17.5 -557.5 {name=s16_an_1_a dir=inout}
+L 4 -20 -660 0 -660 {}
+T {s16_an_1_vcn2} 5 -660.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -662.5 -17.5 -657.5 {name=s16_an_1_vcn2 dir=inout}
+L 4 -20 -580 0 -580 {}
+T {s16_an_1_b} 5 -580.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -582.5 -17.5 -577.5 {name=s16_an_1_b dir=inout}
+L 4 -20 -620 0 -620 {}
+T {s16_an_1_vabn} 5 -620.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -622.5 -17.5 -617.5 {name=s16_an_1_vabn dir=inout}
 L 4 -20 -240 0 -240 {}
 T {vdd_3v3} 5 -240.0 0 0 0.25 0.25 {vcenter=true}
 B 5 -22.5 -242.5 -17.5 -237.5 {name=vdd_3v3 dir=inout}

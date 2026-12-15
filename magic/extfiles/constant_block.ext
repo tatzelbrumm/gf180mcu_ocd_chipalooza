@@ -1,0 +1,68 @@
+timestamp 1764982451
+version 8.3
+tech gf180mcuD
+style ngspice()
+scale 1000 1 0.5
+resistclasses 1000000 3250000 6300 7000 6300 7000 7300 1000000 60000 185000 60000 185000 6300 7000 6300 7000 6800 7300 350000 310000 1000000 90 90 90 90 40
+use gf180mcu_as_sc_mcu7t3v3__tap_2 gf180mcu_as_sc_mcu7t3v3__tap_2_2 1 0 -234 0 -1 1568
+use gf180mcu_as_sc_mcu7t3v3__tap_2 gf180mcu_as_sc_mcu7t3v3__tap_2_3 1 0 -234 0 1 0
+use gf180mcu_as_sc_mcu7t3v3__fillcap_4 gf180mcu_as_sc_mcu7t3v3__fillcap_4_0 1 0 3238 0 -1 1568
+use gf180mcu_as_sc_mcu7t3v3__fillcap_4 gf180mcu_as_sc_mcu7t3v3__fillcap_4_1 1 0 3238 0 1 0
+use gf180mcu_as_sc_mcu7t3v3__tap_2 gf180mcu_as_sc_mcu7t3v3__tap_2_0 1 0 3686 0 -1 1568
+use gf180mcu_as_sc_mcu7t3v3__tap_2 gf180mcu_as_sc_mcu7t3v3__tap_2_1 1 0 3686 0 1 0
+use gf180mcu_as_sc_mcu7t3v3__tieh_4 gf180mcu_as_sc_mcu7t3v3__tieh_4_0 -1 0 3238 0 -1 1568
+use gf180mcu_as_sc_mcu7t3v3__tiel_4 gf180mcu_as_sc_mcu7t3v3__tiel_4_0 -1 0 3238 0 1 0
+use gf180mcu_as_sc_mcu7t3v3__buff_12 gf180mcu_as_sc_mcu7t3v3__buff_12_0 -1 0 2790 0 1 0
+use gf180mcu_as_sc_mcu7t3v3__buff_12 gf180mcu_as_sc_mcu7t3v3__buff_12_1 -1 0 2790 0 -1 1568
+port "zero" 0 -362 924 -306 1057 m2
+port "vdd" 2 874 709 1474 857 m2
+port "one" 1 -74 1528 -18 1661 m2
+port "vss" 3 2654 1508 3254 1656 m2
+node "m1_2656_n60#" 0 0 2656 -60 v 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_2678_330#" 0 0 2678 330 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "zero" 0 0 -362 924 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "vdd" 0 0 874 709 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_2679_1173#" 0 0 2679 1173 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "one" 0 0 -74 1528 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "vss" 0 0 2654 1508 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "gf180mcu_as_sc_mcu7t3v3__tieh_4_0/VSS" "gf180mcu_as_sc_mcu7t3v3__buff_12_1/VSS" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "gf180mcu_as_sc_mcu7t3v3__buff_12_1/VSS" "gf180mcu_as_sc_mcu7t3v3__fillcap_4_0/VSS"
+merge "gf180mcu_as_sc_mcu7t3v3__fillcap_4_0/VSS" "vss"
+merge "vss" "gf180mcu_as_sc_mcu7t3v3__tiel_4_0/VPW"
+merge "gf180mcu_as_sc_mcu7t3v3__tiel_4_0/VPW" "gf180mcu_as_sc_mcu7t3v3__tiel_4_0/VSS"
+merge "gf180mcu_as_sc_mcu7t3v3__tiel_4_0/VSS" "gf180mcu_as_sc_mcu7t3v3__tieh_4_0/VPW"
+merge "gf180mcu_as_sc_mcu7t3v3__tieh_4_0/VPW" "gf180mcu_as_sc_mcu7t3v3__tap_2_1/VSS"
+merge "gf180mcu_as_sc_mcu7t3v3__tap_2_1/VSS" "gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VSS"
+merge "gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VSS" "m1_2656_n60#"
+merge "m1_2656_n60#" "gf180mcu_as_sc_mcu7t3v3__tap_2_0/VSS"
+merge "gf180mcu_as_sc_mcu7t3v3__tap_2_0/VSS" "gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VPW"
+merge "gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VPW" "gf180mcu_as_sc_mcu7t3v3__fillcap_4_0/VPW"
+merge "gf180mcu_as_sc_mcu7t3v3__fillcap_4_0/VPW" "gf180mcu_as_sc_mcu7t3v3__buff_12_1/VPW"
+merge "gf180mcu_as_sc_mcu7t3v3__buff_12_1/VPW" "gf180mcu_as_sc_mcu7t3v3__buff_12_0/VPW"
+merge "gf180mcu_as_sc_mcu7t3v3__buff_12_0/VPW" "gf180mcu_as_sc_mcu7t3v3__buff_12_0/VSS"
+merge "gf180mcu_as_sc_mcu7t3v3__buff_12_0/VSS" "gf180mcu_as_sc_mcu7t3v3__tap_2_3/VSS"
+merge "gf180mcu_as_sc_mcu7t3v3__tap_2_3/VSS" "gf180mcu_as_sc_mcu7t3v3__tap_2_2/VSS"
+merge "gf180mcu_as_sc_mcu7t3v3__tap_2_2/VSS" "VSUBS"
+merge "gf180mcu_as_sc_mcu7t3v3__buff_12_1/VDD" "gf180mcu_as_sc_mcu7t3v3__buff_12_1/VNW" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "gf180mcu_as_sc_mcu7t3v3__buff_12_1/VNW" "gf180mcu_as_sc_mcu7t3v3__buff_12_0/VDD"
+merge "gf180mcu_as_sc_mcu7t3v3__buff_12_0/VDD" "vdd"
+merge "vdd" "gf180mcu_as_sc_mcu7t3v3__buff_12_0/VNW"
+merge "gf180mcu_as_sc_mcu7t3v3__buff_12_0/VNW" "gf180mcu_as_sc_mcu7t3v3__tap_2_3/VDD"
+merge "gf180mcu_as_sc_mcu7t3v3__tap_2_3/VDD" "gf180mcu_as_sc_mcu7t3v3__tap_2_2/VDD"
+merge "gf180mcu_as_sc_mcu7t3v3__tap_2_2/VDD" "gf180mcu_as_sc_mcu7t3v3__tiel_4_0/VDD"
+merge "gf180mcu_as_sc_mcu7t3v3__tiel_4_0/VDD" "gf180mcu_as_sc_mcu7t3v3__tiel_4_0/VNW"
+merge "gf180mcu_as_sc_mcu7t3v3__tiel_4_0/VNW" "gf180mcu_as_sc_mcu7t3v3__tieh_4_0/VDD"
+merge "gf180mcu_as_sc_mcu7t3v3__tieh_4_0/VDD" "gf180mcu_as_sc_mcu7t3v3__tieh_4_0/VNW"
+merge "gf180mcu_as_sc_mcu7t3v3__tieh_4_0/VNW" "gf180mcu_as_sc_mcu7t3v3__tap_2_1/VDD"
+merge "gf180mcu_as_sc_mcu7t3v3__tap_2_1/VDD" "gf180mcu_as_sc_mcu7t3v3__tap_2_0/VDD"
+merge "gf180mcu_as_sc_mcu7t3v3__tap_2_0/VDD" "gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VDD"
+merge "gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VDD" "gf180mcu_as_sc_mcu7t3v3__fillcap_4_0/VDD"
+merge "gf180mcu_as_sc_mcu7t3v3__fillcap_4_0/VDD" "gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VNW"
+merge "gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VNW" "gf180mcu_as_sc_mcu7t3v3__fillcap_4_0/VNW"
+merge "gf180mcu_as_sc_mcu7t3v3__buff_12_1/Y" "one" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "gf180mcu_as_sc_mcu7t3v3__buff_12_0/Y" "zero" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "gf180mcu_as_sc_mcu7t3v3__buff_12_0/A" "gf180mcu_as_sc_mcu7t3v3__tiel_4_0/ZERO" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "gf180mcu_as_sc_mcu7t3v3__tiel_4_0/ZERO" "m1_2678_330#"
+merge "gf180mcu_as_sc_mcu7t3v3__buff_12_1/A" "gf180mcu_as_sc_mcu7t3v3__tieh_4_0/ONE" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "gf180mcu_as_sc_mcu7t3v3__tieh_4_0/ONE" "m1_2679_1173#"

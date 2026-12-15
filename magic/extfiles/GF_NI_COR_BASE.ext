@@ -1,0 +1,208 @@
+timestamp 397606337
+version 8.3
+tech gf180mcuD
+style ngspice()
+scale 1000 1 0.5
+resistclasses 1000000 3250000 6300 7000 6300 7000 7300 1000000 60000 185000 60000 185000 6300 7000 6300 7000 6800 7300 350000 310000 1000000 90 90 90 90 40
+use moscap_corner moscap_corner_1 1 0 45978 0 1 16351
+use moscap_corner_2 moscap_corner_2_0 1 0 25298 0 1 28703
+use moscap_corner moscap_corner_2 1 0 45978 0 1 28703
+use moscap_corner_3 moscap_corner_3_0 1 0 35370 0 1 16351
+use moscap_corner moscap_corner_4 1 0 35638 0 1 28703
+use comp018green_esd_clamp_v5p0_2 comp018green_esd_clamp_v5p0_2_0 0 1 13551 1 0 57065
+use moscap_corner moscap_corner_0 1 0 59877 0 1 56727
+use moscap_corner_1 moscap_corner_1_0 1 0 10870 0 1 43133
+use moscap_corner moscap_corner_3 1 0 41890 0 1 43133
+use moscap_corner moscap_corner_5 1 0 31550 0 1 43133
+use moscap_corner moscap_corner_6 1 0 21210 0 1 43133
+use power_via_cor_3 power_via_cor_3_0 1 0 56056 0 1 14008
+use power_via_cor_5 power_via_cor_5_0 0 1 14008 1 0 56057
+use comp018green_esd_clamp_v5p0_1 comp018green_esd_clamp_v5p0_1_0 1 0 57064 0 1 13551
+use moscap_routing moscap_routing_0 1 0 60556 0 1 68904
+port "VSS" 1 69420 40560 69420 40560 m2
+port "VDD" 2 67990 40330 68400 40820 m2
+port "DVDD" 4 39940 67850 40460 68400 m2
+port "DVSS" 3 41230 69040 41920 69720 m2
+node "VSS" 0 0 69420 40560 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "VDD" 0 0 67990 40330 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVDD" 0 0 39940 67850 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "DVSS" 0 0 41230 69040 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dw_13436_13361r#" 0 0 13436 13361 isosub 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "power_via_cor_5_0/m2_10669_41638#" "power_via_cor_5_0/m2_10669_40038#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "power_via_cor_5_0/m2_10669_40038#" "power_via_cor_5_0/m2_10669_38438#"
+merge "power_via_cor_5_0/m2_10669_38438#" "power_via_cor_5_0/m2_10669_28832#"
+merge "power_via_cor_5_0/m2_10669_28832#" "power_via_cor_5_0/m2_10669_27238#"
+merge "power_via_cor_5_0/m2_10669_27238#" "power_via_cor_5_0/m2_10669_22432#"
+merge "power_via_cor_5_0/m2_10669_22432#" "DVDD"
+merge "DVDD" "power_via_cor_5_0/m2_10669_19232#"
+merge "power_via_cor_5_0/m2_10669_19232#" "power_via_cor_5_0/m2_10669_16032#"
+merge "power_via_cor_5_0/m2_10669_16032#" "power_via_cor_5_0/m2_10669_12832#"
+merge "power_via_cor_5_0/m2_10669_12832#" "power_via_cor_5_0/m2_10669_9638#"
+merge "power_via_cor_5_0/m2_10669_9638#" "power_via_cor_5_0/m2_7552_41638#"
+merge "power_via_cor_5_0/m2_7552_41638#" "power_via_cor_5_0/m2_7552_40038#"
+merge "power_via_cor_5_0/m2_7552_40038#" "power_via_cor_5_0/m2_7552_38438#"
+merge "power_via_cor_5_0/m2_7552_38438#" "power_via_cor_5_0/m2_7552_28832#"
+merge "power_via_cor_5_0/m2_7552_28832#" "power_via_cor_5_0/m2_7552_27238#"
+merge "power_via_cor_5_0/m2_7552_27238#" "power_via_cor_5_0/m2_7552_22432#"
+merge "power_via_cor_5_0/m2_7552_22432#" "power_via_cor_5_0/m2_7552_19232#"
+merge "power_via_cor_5_0/m2_7552_19232#" "power_via_cor_5_0/m2_7552_16032#"
+merge "power_via_cor_5_0/m2_7552_16032#" "power_via_cor_5_0/m2_7552_12832#"
+merge "power_via_cor_5_0/m2_7552_12832#" "power_via_cor_5_0/m2_7552_9638#"
+merge "power_via_cor_5_0/m2_7552_9638#" "power_via_cor_5_0/m2_4460_44645#"
+merge "power_via_cor_5_0/m2_4460_44645#" "power_via_cor_5_0/m2_4460_42346#"
+merge "power_via_cor_5_0/m2_4460_42346#" "power_via_cor_5_0/m2_4460_40111#"
+merge "power_via_cor_5_0/m2_4460_40111#" "power_via_cor_5_0/m2_4425_28832#"
+merge "power_via_cor_5_0/m2_4425_28832#" "power_via_cor_5_0/m2_4425_27238#"
+merge "power_via_cor_5_0/m2_4425_27238#" "power_via_cor_5_0/m2_4425_22432#"
+merge "power_via_cor_5_0/m2_4425_22432#" "power_via_cor_5_0/m2_4425_19232#"
+merge "power_via_cor_5_0/m2_4425_19232#" "power_via_cor_5_0/m2_4425_16032#"
+merge "power_via_cor_5_0/m2_4425_16032#" "power_via_cor_5_0/m2_4425_12832#"
+merge "power_via_cor_5_0/m2_4425_12832#" "power_via_cor_5_0/m2_4425_9638#"
+merge "power_via_cor_5_0/m2_4425_9638#" "power_via_cor_5_0/m2_1068_22432#"
+merge "power_via_cor_5_0/m2_1068_22432#" "power_via_cor_5_0/m2_1094_43453#"
+merge "power_via_cor_5_0/m2_1094_43453#" "power_via_cor_5_0/m2_1145_29732#"
+merge "power_via_cor_5_0/m2_1145_29732#" "power_via_cor_5_0/m2_1117_27505#"
+merge "power_via_cor_5_0/m2_1117_27505#" "comp018green_esd_clamp_v5p0_2_0/top_route_1_0/m1_124_3386#"
+merge "comp018green_esd_clamp_v5p0_2_0/top_route_1_0/m1_124_3386#" "power_via_cor_5_0/m2_1068_19232#"
+merge "power_via_cor_5_0/m2_1068_19232#" "power_via_cor_5_0/m2_1068_16032#"
+merge "power_via_cor_5_0/m2_1068_16032#" "power_via_cor_5_0/m2_1068_12832#"
+merge "power_via_cor_5_0/m2_1068_12832#" "power_via_cor_5_0/m2_1068_9638#"
+merge "power_via_cor_5_0/m2_1068_9638#" "comp018green_esd_clamp_v5p0_2_0/nmos_clamp_20_50_4_0/w_n51_n51#"
+merge "moscap_routing_0/m1_7901_0#" "moscap_routing_0/m1_4721_0#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "moscap_routing_0/m1_4721_0#" "moscap_routing_0/m1_n54_0#"
+merge "moscap_routing_0/m1_n54_0#" "power_via_cor_5_0/m2_12842_43238#"
+merge "power_via_cor_5_0/m2_12842_43238#" "power_via_cor_5_0/m2_12842_32032#"
+merge "power_via_cor_5_0/m2_12842_32032#" "power_via_cor_5_0/m2_12842_25638#"
+merge "power_via_cor_5_0/m2_12842_25638#" "DVSS"
+merge "DVSS" "power_via_cor_5_0/m2_12842_11238#"
+merge "power_via_cor_5_0/m2_12842_11238#" "power_via_cor_5_0/m2_12842_6432#"
+merge "power_via_cor_5_0/m2_12842_6432#" "power_via_cor_5_0/m2_12842_3232#"
+merge "power_via_cor_5_0/m2_12842_3232#" "power_via_cor_5_0/m2_12842_32#"
+merge "power_via_cor_5_0/m2_12842_32#" "moscap_routing_0/m1_9493_n3588#"
+merge "moscap_routing_0/m1_9493_n3588#" "power_via_cor_5_0/m2_8741_43238#"
+merge "power_via_cor_5_0/m2_8741_43238#" "power_via_cor_5_0/m2_8741_32032#"
+merge "power_via_cor_5_0/m2_8741_32032#" "power_via_cor_5_0/m2_8741_25638#"
+merge "power_via_cor_5_0/m2_8741_25638#" "comp018green_esd_clamp_v5p0_2_0/top_route_1_0/m1_6892_106#"
+merge "comp018green_esd_clamp_v5p0_2_0/top_route_1_0/m1_6892_106#" "power_via_cor_5_0/m2_8741_11238#"
+merge "power_via_cor_5_0/m2_8741_11238#" "power_via_cor_5_0/m2_8741_6432#"
+merge "power_via_cor_5_0/m2_8741_6432#" "power_via_cor_5_0/m2_8741_3232#"
+merge "power_via_cor_5_0/m2_8741_3232#" "power_via_cor_5_0/m2_8741_32#"
+merge "power_via_cor_5_0/m2_8741_32#" "power_via_cor_5_0/m2_6384_44992#"
+merge "power_via_cor_5_0/m2_6384_44992#" "power_via_cor_5_0/m2_6358_32032#"
+merge "power_via_cor_5_0/m2_6358_32032#" "power_via_cor_5_0/m2_6358_25638#"
+merge "power_via_cor_5_0/m2_6358_25638#" "power_via_cor_5_0/m2_6358_11238#"
+merge "power_via_cor_5_0/m2_6358_11238#" "power_via_cor_5_0/m2_6358_6432#"
+merge "power_via_cor_5_0/m2_6358_6432#" "power_via_cor_5_0/m2_6358_3232#"
+merge "power_via_cor_5_0/m2_6358_3232#" "power_via_cor_5_0/m2_6358_32#"
+merge "power_via_cor_5_0/m2_6358_32#" "moscap_routing_0/m1_9473_n8392#"
+merge "moscap_routing_0/m1_9473_n8392#" "power_via_cor_5_0/m2_2517_32966#"
+merge "power_via_cor_5_0/m2_2517_32966#" "comp018green_esd_clamp_v5p0_2_0/comp018green_esd_rc_v5p0_0/VMINUS"
+merge "comp018green_esd_clamp_v5p0_2_0/comp018green_esd_rc_v5p0_0/VMINUS" "power_via_cor_5_0/m2_2497_25638#"
+merge "power_via_cor_5_0/m2_2497_25638#" "comp018green_esd_clamp_v5p0_2_0/top_route_1_0/m1_0_106#"
+merge "comp018green_esd_clamp_v5p0_2_0/top_route_1_0/m1_0_106#" "comp018green_esd_clamp_v5p0_2_0/a_2253_25712#"
+merge "comp018green_esd_clamp_v5p0_2_0/a_2253_25712#" "power_via_cor_5_0/m2_2497_11238#"
+merge "power_via_cor_5_0/m2_2497_11238#" "power_via_cor_5_0/m2_2497_6432#"
+merge "power_via_cor_5_0/m2_2497_6432#" "power_via_cor_5_0/m2_2497_3232#"
+merge "power_via_cor_5_0/m2_2497_3232#" "power_via_cor_5_0/m2_2497_32#"
+merge "power_via_cor_5_0/m2_2497_32#" "moscap_routing_0/m1_9481_n11541#"
+merge "moscap_routing_0/m1_9481_n11541#" "comp018green_esd_clamp_v5p0_2_0/nmos_clamp_20_50_4_0/a_582_632#"
+merge "comp018green_esd_clamp_v5p0_2_0/nmos_clamp_20_50_4_0/a_582_632#" "moscap_corner_0/VMINUS"
+merge "moscap_corner_0/VMINUS" "moscap_routing_0/m1_n33412_n19921#"
+merge "moscap_routing_0/m1_n33412_n19921#" "moscap_routing_0/m1_n39839_n19921#"
+merge "moscap_routing_0/m1_n39839_n19921#" "moscap_routing_0/m1_n43259_n19921#"
+merge "moscap_routing_0/m1_n43259_n19921#" "moscap_corner_3/VMINUS"
+merge "moscap_corner_3/VMINUS" "moscap_corner_5/VMINUS"
+merge "moscap_corner_5/VMINUS" "moscap_corner_6/VMINUS"
+merge "moscap_corner_6/VMINUS" "moscap_corner_1_0/a_4904_32#"
+merge "moscap_corner_1_0/a_4904_32#" "moscap_routing_0/a_n47022_n23957#"
+merge "moscap_routing_0/a_n47022_n23957#" "moscap_routing_0/m1_n27687_n31792#"
+merge "moscap_routing_0/m1_n27687_n31792#" "moscap_routing_0/m1_n32571_n31792#"
+merge "moscap_routing_0/m1_n32571_n31792#" "moscap_routing_0/m1_n30132_n33522#"
+merge "moscap_routing_0/m1_n30132_n33522#" "moscap_routing_0/m1_n35009_n34189#"
+merge "moscap_routing_0/m1_n35009_n34189#" "moscap_routing_0/a_n40901_n30121#"
+merge "moscap_routing_0/a_n40901_n30121#" "moscap_routing_0/m1_n22219_n36968#"
+merge "moscap_routing_0/m1_n22219_n36968#" "moscap_routing_0/m1_n27687_n36968#"
+merge "moscap_routing_0/m1_n27687_n36968#" "moscap_routing_0/a_n36513_n34394#"
+merge "moscap_routing_0/a_n36513_n34394#" "moscap_routing_0/m1_n24920_n39073#"
+merge "moscap_routing_0/m1_n24920_n39073#" "moscap_corner_2/VMINUS"
+merge "moscap_corner_2/VMINUS" "moscap_corner_4/VMINUS"
+merge "moscap_corner_4/VMINUS" "moscap_corner_2_0/VMINUS"
+merge "moscap_corner_2_0/VMINUS" "moscap_routing_0/a_n34409_n36435#"
+merge "moscap_routing_0/a_n34409_n36435#" "moscap_routing_0/a_n30340_n40567#"
+merge "moscap_routing_0/a_n30340_n40567#" "moscap_routing_0/m1_n14699_n44488#"
+merge "moscap_routing_0/m1_n14699_n44488#" "moscap_routing_0/m1_n20058_n44488#"
+merge "moscap_routing_0/m1_n20058_n44488#" "moscap_routing_0/a_n28236_n42608#"
+merge "moscap_routing_0/a_n28236_n42608#" "moscap_routing_0/m1_n11382_n46725#"
+merge "moscap_routing_0/m1_n11382_n46725#" "moscap_routing_0/m1_n17715_n46725#"
+merge "moscap_routing_0/m1_n17715_n46725#" "moscap_routing_0/m1_n17620_n45972#"
+merge "moscap_routing_0/m1_n17620_n45972#" "moscap_routing_0/a_n26393_n44622#"
+merge "moscap_routing_0/a_n26393_n44622#" "moscap_routing_0/m1_n11878_n47667#"
+merge "moscap_routing_0/m1_n11878_n47667#" "moscap_routing_0/m1_n14844_n49493#"
+merge "moscap_routing_0/m1_n14844_n49493#" "moscap_routing_0/a_n24191_n46716#"
+merge "moscap_routing_0/a_n24191_n46716#" "moscap_routing_0/m1_n7016_n51467#"
+merge "moscap_routing_0/m1_n7016_n51467#" "moscap_routing_0/m1_n9452_n51467#"
+merge "moscap_routing_0/m1_n9452_n51467#" "moscap_routing_0/m1_n11878_n51467#"
+merge "moscap_routing_0/m1_n11878_n51467#" "moscap_corner_1/VMINUS"
+merge "moscap_corner_1/VMINUS" "moscap_corner_3_0/VMINUS"
+merge "moscap_corner_3_0/VMINUS" "moscap_routing_0/a_n20244_n50771#"
+merge "moscap_routing_0/a_n20244_n50771#" "dw_13436_13361r#"
+merge "power_via_cor_5_0/VSUBS" "power_via_cor_3_0/VSUBS" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "power_via_cor_3_0/VSUBS" "comp018green_esd_clamp_v5p0_1_0/a_2253_25712#"
+merge "comp018green_esd_clamp_v5p0_1_0/a_2253_25712#" "VSUBS"
+merge "moscap_routing_0/m1_n21492_n40803#" "moscap_corner_1/a_647_6541#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "moscap_corner_1/a_647_6541#" "moscap_corner_3_0/a_3083_6541#"
+merge "moscap_corner_3_0/a_3083_6541#" "moscap_corner_1/a_647_529#"
+merge "moscap_corner_1/a_647_529#" "moscap_corner_3_0/a_7955_529#"
+merge "moscap_routing_0/m1_n34518_n28463#" "moscap_corner_2_0/a_647_6541#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "moscap_corner_2_0/a_647_6541#" "moscap_routing_0/m1_n18853_n32300#"
+merge "moscap_routing_0/m1_n18853_n32300#" "moscap_corner_4/a_647_6541#"
+merge "moscap_corner_4/a_647_6541#" "moscap_routing_0/m1_n5958_n31009#"
+merge "moscap_routing_0/m1_n5958_n31009#" "moscap_routing_0/m1_n10866_n31009#"
+merge "moscap_routing_0/m1_n10866_n31009#" "moscap_routing_0/m1_n8475_n33619#"
+merge "moscap_routing_0/m1_n8475_n33619#" "moscap_routing_0/m1_n10866_n33584#"
+merge "moscap_routing_0/m1_n10866_n33584#" "moscap_routing_0/m1_n13355_n33287#"
+merge "moscap_routing_0/m1_n13355_n33287#" "moscap_corner_2/a_647_6541#"
+merge "comp018green_esd_clamp_v5p0_1_0/top_route_0/m1_n384_16623#" "power_via_cor_3_0/m2_6182_53256#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "power_via_cor_3_0/m2_6182_53256#" "power_via_cor_3_0/m2_7640_50518#"
+merge "power_via_cor_3_0/m2_7640_50518#" "power_via_cor_3_0/m2_10638_47992#"
+merge "power_via_cor_3_0/m2_10638_47992#" "power_via_cor_3_0/m2_1094_41212#"
+merge "power_via_cor_3_0/m2_1094_41212#" "power_via_cor_3_0/m2_10669_36838#"
+merge "power_via_cor_3_0/m2_10669_36838#" "power_via_cor_3_0/m2_7552_36838#"
+merge "power_via_cor_3_0/m2_7552_36838#" "power_via_cor_3_0/m2_4460_37846#"
+merge "power_via_cor_3_0/m2_4460_37846#" "VDD"
+merge "moscap_routing_0/m1_5414_n10067#" "moscap_corner_0/a_647_529#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "moscap_routing_0/m1_n5958_n38612#" "moscap_routing_0/m1_n8512_n38125#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "moscap_routing_0/m1_n8512_n38125#" "moscap_routing_0/m1_n13355_n37761#"
+merge "moscap_routing_0/m1_n13355_n37761#" "moscap_routing_0/m1_n29459_n39756#"
+merge "moscap_routing_0/m1_n29459_n39756#" "moscap_corner_2/a_647_529#"
+merge "moscap_corner_2/a_647_529#" "moscap_corner_4/a_647_529#"
+merge "moscap_corner_4/a_647_529#" "moscap_corner_2_0/a_5519_529#"
+merge "comp018green_esd_clamp_v5p0_1_0/top_route_0/m1_6892_106#" "power_via_cor_3_0/m2_7640_52771#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "power_via_cor_3_0/m2_7640_52771#" "power_via_cor_3_0/m2_12842_49632#"
+merge "power_via_cor_3_0/m2_12842_49632#" "power_via_cor_3_0/m2_8733_41714#"
+merge "power_via_cor_3_0/m2_8733_41714#" "power_via_cor_3_0/m2_12842_35238#"
+merge "power_via_cor_3_0/m2_12842_35238#" "VSS"
+merge "VSS" "comp018green_esd_clamp_v5p0_1_0/top_route_0/m1_0_106#"
+merge "comp018green_esd_clamp_v5p0_1_0/top_route_0/m1_0_106#" "power_via_cor_3_0/m2_2517_37527#"
+merge "power_via_cor_3_0/m2_2517_37527#" "comp018green_esd_clamp_v5p0_1_0/comp018green_esd_rc_v5p0_1_0/VMINUS"
+merge "comp018green_esd_clamp_v5p0_1_0/comp018green_esd_rc_v5p0_1_0/VMINUS" "power_via_cor_3_0/m2_8741_35238#"
+merge "power_via_cor_3_0/m2_8741_35238#" "power_via_cor_3_0/m2_6358_35238#"
+merge "moscap_routing_0/m1_n44059_n14023#" "moscap_routing_0/m1_n17509_n19180#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "moscap_routing_0/m1_n17509_n19180#" "moscap_corner_3/a_647_6541#"
+merge "moscap_corner_3/a_647_6541#" "moscap_corner_1_0/a_5519_6541#"
+merge "moscap_corner_1_0/a_5519_6541#" "moscap_corner_6/a_647_6541#"
+merge "moscap_corner_6/a_647_6541#" "moscap_routing_0/m1_n20540_n16998#"
+merge "moscap_routing_0/m1_n20540_n16998#" "moscap_routing_0/m1_n25421_n16653#"
+merge "moscap_routing_0/m1_n25421_n16653#" "moscap_routing_0/m1_n22977_n19047#"
+merge "moscap_routing_0/m1_n22977_n19047#" "moscap_routing_0/m1_n27848_n18817#"
+merge "moscap_routing_0/m1_n27848_n18817#" "moscap_corner_5/a_647_6541#"
+merge "moscap_routing_0/m1_n27860_n23300#" "moscap_routing_0/m1_n33321_n22202#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "moscap_routing_0/m1_n33321_n22202#" "moscap_routing_0/m1_n22977_n23593#"
+merge "moscap_routing_0/m1_n22977_n23593#" "moscap_routing_0/m1_n44059_n25319#"
+merge "moscap_routing_0/m1_n44059_n25319#" "moscap_corner_3/a_647_529#"
+merge "moscap_corner_3/a_647_529#" "moscap_corner_5/a_647_529#"
+merge "moscap_corner_5/a_647_529#" "moscap_corner_6/a_647_529#"
+merge "moscap_corner_6/a_647_529#" "moscap_corner_1_0/a_5519_529#"
+merge "moscap_routing_0/m1_6292_n415#" "moscap_routing_0/m1_7909_n2036#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "moscap_routing_0/m1_7909_n2036#" "moscap_corner_0/a_647_6541#"

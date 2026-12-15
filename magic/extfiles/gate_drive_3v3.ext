@@ -1,0 +1,133 @@
+timestamp 1793541270
+version 8.3
+tech gf180mcuD
+style ngspice()
+scale 1000 1 0.5
+resistclasses 1000000 3250000 6300 7000 6300 7000 7300 1000000 60000 185000 60000 185000 6300 7000 6300 7000 6800 7300 350000 310000 1000000 90 90 90 90 40
+use gf180mcu_as_sc_mcu7t3v3__tap_2 gf180mcu_as_sc_mcu7t3v3__tap_2_1 1 0 7180 0 1 4578
+use gf180mcu_as_sc_mcu7t3v3__tap_2 gf180mcu_as_sc_mcu7t3v3__tap_2_0 1 0 -1364 0 1 4578
+use gf180mcu_as_sc_mcu7t3v3__inv_2 gf180mcu_as_sc_mcu7t3v3__inv_2_1 1 0 -468 0 1 4578
+use gf180mcu_as_sc_mcu7t3v3__fillcap_4 gf180mcu_as_sc_mcu7t3v3__fillcap_4_1 1 0 6732 0 1 4578
+use gf180mcu_as_sc_mcu7t3v3__fillcap_4 gf180mcu_as_sc_mcu7t3v3__fillcap_4_0 1 0 -1140 0 1 4578
+use gf180mcu_as_sc_mcu7t3v3__diode_2 gf180mcu_as_sc_mcu7t3v3__diode_2_0 1 0 -692 0 1 4578
+parameters nfet_03v3_dss l=l w=w a1=as p1=ps a2=ad p2=pd l1=s_sab l2=d_sab
+parameters nfet_03v3 l=l w=w a1=as p1=ps a2=ad p2=pd
+parameters pfet_03v3_dss l=l w=w a1=as p1=ps a2=ad p2=pd l1=s_sab l2=d_sab
+parameters pfet_03v3 l=l w=w a1=as p1=ps a2=ad p2=pd
+port "in" 0 -1337 4909 -1206 4964 m2
+port "dvss" 2 -1142 4447 2892 4557 m2
+port "out" 4 6198 5084 6409 5182 m2
+port "dvdd" 3 -796 5360 -710 5468 m2
+node "in" 0 0 -1337 4909 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dvss" 0 0 -1142 4447 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "out" 0 0 6198 5084 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dvdd" 0 0 -796 5360 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_152_4646#" 0 0 152 4646 ndif 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_76_4903#" 0 0 76 4903 p 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_n106_4932#" 0 0 -106 4932 nw 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+device msubckt nfet_03v3 6512 4646 6513 4647 l=56 w=200 "VSUBS" "a_152_4646#" 112 0 "out" 200 10400,304 "dvss" 200 27200,672
+device msubckt nfet_03v3 6352 4646 6353 4647 l=56 w=200 "VSUBS" "a_152_4646#" 112 0 "dvss" 200 10400,304 "out" 200 10400,304
+device msubckt nfet_03v3 6192 4646 6193 4647 l=56 w=200 "VSUBS" "a_152_4646#" 112 0 "out" 200 10400,304 "dvss" 200 10400,304
+device msubckt nfet_03v3 6032 4646 6033 4647 l=56 w=200 "VSUBS" "a_152_4646#" 112 0 "dvss" 200 10400,304 "out" 200 10400,304
+device msubckt nfet_03v3 5872 4646 5873 4647 l=56 w=200 "VSUBS" "a_152_4646#" 112 0 "out" 200 10400,304 "dvss" 200 10400,304
+device msubckt nfet_03v3 5712 4646 5713 4647 l=56 w=200 "VSUBS" "a_152_4646#" 112 0 "dvss" 200 10400,304 "out" 200 10400,304
+device msubckt nfet_03v3 5552 4646 5553 4647 l=56 w=200 "VSUBS" "a_152_4646#" 112 0 "out" 200 10400,304 "dvss" 200 10400,304
+device msubckt nfet_03v3 5392 4646 5393 4647 l=56 w=200 "VSUBS" "a_152_4646#" 112 0 "dvss" 200 10400,304 "out" 200 10400,304
+device msubckt nfet_03v3 5232 4646 5233 4647 l=56 w=200 "VSUBS" "a_152_4646#" 112 0 "out" 200 10400,304 "dvss" 200 10400,304
+device msubckt nfet_03v3 5072 4646 5073 4647 l=56 w=200 "VSUBS" "a_152_4646#" 112 0 "dvss" 200 10400,304 "out" 200 10400,304
+device msubckt nfet_03v3 4912 4646 4913 4647 l=56 w=200 "VSUBS" "a_152_4646#" 112 0 "out" 200 10400,304 "dvss" 200 10400,304
+device msubckt nfet_03v3 4752 4646 4753 4647 l=56 w=200 "VSUBS" "a_152_4646#" 112 0 "dvss" 200 10400,304 "out" 200 10400,304
+device msubckt nfet_03v3 4592 4646 4593 4647 l=56 w=200 "VSUBS" "a_152_4646#" 112 0 "out" 200 10400,304 "dvss" 200 10400,304
+device msubckt nfet_03v3 4432 4646 4433 4647 l=56 w=200 "VSUBS" "a_152_4646#" 112 0 "dvss" 200 10400,304 "out" 200 10400,304
+device msubckt nfet_03v3 4272 4646 4273 4647 l=56 w=200 "VSUBS" "a_152_4646#" 112 0 "out" 200 10400,304 "dvss" 200 10400,304
+device msubckt nfet_03v3 4112 4646 4113 4647 l=56 w=200 "VSUBS" "a_152_4646#" 112 0 "dvss" 200 10400,304 "out" 200 10400,304
+device msubckt nfet_03v3 3952 4646 3953 4647 l=56 w=200 "VSUBS" "a_152_4646#" 112 0 "out" 200 10400,304 "dvss" 200 10400,304
+device msubckt nfet_03v3 3792 4646 3793 4647 l=56 w=200 "VSUBS" "a_152_4646#" 112 0 "dvss" 200 10400,304 "out" 200 10400,304
+device msubckt nfet_03v3 3632 4646 3633 4647 l=56 w=200 "VSUBS" "a_152_4646#" 112 0 "out" 200 10400,304 "dvss" 200 10400,304
+device msubckt nfet_03v3 3472 4646 3473 4647 l=56 w=200 "VSUBS" "a_152_4646#" 112 0 "dvss" 200 10400,304 "out" 200 10400,304
+device msubckt nfet_03v3 3312 4646 3313 4647 l=56 w=200 "VSUBS" "a_152_4646#" 112 0 "out" 200 10400,304 "dvss" 200 10400,304
+device msubckt nfet_03v3 3152 4646 3153 4647 l=56 w=200 "VSUBS" "a_152_4646#" 112 0 "dvss" 200 10400,304 "out" 200 10400,304
+device msubckt nfet_03v3 2992 4646 2993 4647 l=56 w=200 "VSUBS" "a_152_4646#" 112 0 "out" 200 10400,304 "dvss" 200 10400,304
+device msubckt nfet_03v3 2832 4646 2833 4647 l=56 w=200 "VSUBS" "a_152_4646#" 112 0 "dvss" 200 10400,304 "out" 200 10400,304
+device msubckt nfet_03v3 2672 4646 2673 4647 l=56 w=200 "VSUBS" "a_152_4646#" 112 0 "out" 200 10400,304 "dvss" 200 10400,304
+device msubckt nfet_03v3 2512 4646 2513 4647 l=56 w=200 "VSUBS" "a_152_4646#" 112 0 "dvss" 200 10400,304 "out" 200 10400,304
+device msubckt nfet_03v3 2352 4646 2353 4647 l=56 w=200 "VSUBS" "a_152_4646#" 112 0 "out" 200 10400,304 "dvss" 200 10400,304
+device msubckt nfet_03v3 2192 4646 2193 4647 l=56 w=200 "VSUBS" "a_152_4646#" 112 0 "dvss" 200 10400,304 "out" 200 10400,304
+device msubckt nfet_03v3 2032 4646 2033 4647 l=56 w=200 "VSUBS" "a_152_4646#" 112 0 "out" 200 10400,304 "dvss" 200 10400,304
+device msubckt nfet_03v3 1872 4646 1873 4647 l=56 w=200 "VSUBS" "a_152_4646#" 112 0 "dvss" 200 10400,304 "out" 200 10400,304
+device msubckt nfet_03v3 1712 4646 1713 4647 l=56 w=200 "VSUBS" "a_152_4646#" 112 0 "out" 200 10400,304 "dvss" 200 10400,304
+device msubckt nfet_03v3 1552 4646 1553 4647 l=56 w=200 "VSUBS" "a_152_4646#" 112 0 "dvss" 200 17600,576 "out" 200 10400,304
+device msubckt nfet_03v3 1216 4646 1217 4647 l=56 w=200 "VSUBS" "a_76_4903#" 112 0 "a_152_4646#" 200 10400,304 "dvss" 200 27200,672
+device msubckt nfet_03v3 1056 4646 1057 4647 l=56 w=200 "VSUBS" "a_76_4903#" 112 0 "dvss" 200 10400,304 "a_152_4646#" 200 10400,304
+device msubckt nfet_03v3 896 4646 897 4647 l=56 w=200 "VSUBS" "a_76_4903#" 112 0 "a_152_4646#" 200 10400,304 "dvss" 200 10400,304
+device msubckt nfet_03v3 736 4646 737 4647 l=56 w=200 "VSUBS" "a_76_4903#" 112 0 "dvss" 200 10400,304 "a_152_4646#" 200 10400,304
+device msubckt nfet_03v3 576 4646 577 4647 l=56 w=200 "VSUBS" "a_76_4903#" 112 0 "a_152_4646#" 200 10400,304 "dvss" 200 10400,304
+device msubckt nfet_03v3 416 4646 417 4647 l=56 w=200 "VSUBS" "a_76_4903#" 112 0 "dvss" 200 10400,304 "a_152_4646#" 200 10400,304
+device msubckt nfet_03v3 256 4646 257 4647 l=56 w=200 "VSUBS" "a_76_4903#" 112 0 "a_152_4646#" 200 10400,304 "dvss" 200 10400,304
+device msubckt nfet_03v3 96 4646 97 4647 l=56 w=200 "VSUBS" "a_76_4903#" 112 0 "dvss" 200 17600,576 "a_152_4646#" 200 10400,304
+device msubckt pfet_03v3 6512 5018 6513 5019 l=56 w=276 "w_n106_4932#" "a_152_4646#" 112 0 "out" 276 14352,380 "dvdd" 276 37536,824
+device msubckt pfet_03v3 6352 5018 6353 5019 l=56 w=276 "w_n106_4932#" "a_152_4646#" 112 0 "dvdd" 276 14352,380 "out" 276 14352,380
+device msubckt pfet_03v3 6192 5018 6193 5019 l=56 w=276 "w_n106_4932#" "a_152_4646#" 112 0 "out" 276 14352,380 "dvdd" 276 14352,380
+device msubckt pfet_03v3 6032 5018 6033 5019 l=56 w=276 "w_n106_4932#" "a_152_4646#" 112 0 "dvdd" 276 14352,380 "out" 276 14352,380
+device msubckt pfet_03v3 5872 5018 5873 5019 l=56 w=276 "w_n106_4932#" "a_152_4646#" 112 0 "out" 276 14352,380 "dvdd" 276 14352,380
+device msubckt pfet_03v3 5712 5018 5713 5019 l=56 w=276 "w_n106_4932#" "a_152_4646#" 112 0 "dvdd" 276 14352,380 "out" 276 14352,380
+device msubckt pfet_03v3 5552 5018 5553 5019 l=56 w=276 "w_n106_4932#" "a_152_4646#" 112 0 "out" 276 14352,380 "dvdd" 276 14352,380
+device msubckt pfet_03v3 5392 5018 5393 5019 l=56 w=276 "w_n106_4932#" "a_152_4646#" 112 0 "dvdd" 276 14352,380 "out" 276 14352,380
+device msubckt pfet_03v3 5232 5018 5233 5019 l=56 w=276 "w_n106_4932#" "a_152_4646#" 112 0 "out" 276 14352,380 "dvdd" 276 14352,380
+device msubckt pfet_03v3 5072 5018 5073 5019 l=56 w=276 "w_n106_4932#" "a_152_4646#" 112 0 "dvdd" 276 14352,380 "out" 276 14352,380
+device msubckt pfet_03v3 4912 5018 4913 5019 l=56 w=276 "w_n106_4932#" "a_152_4646#" 112 0 "out" 276 14352,380 "dvdd" 276 14352,380
+device msubckt pfet_03v3 4752 5018 4753 5019 l=56 w=276 "w_n106_4932#" "a_152_4646#" 112 0 "dvdd" 276 14352,380 "out" 276 14352,380
+device msubckt pfet_03v3 4592 5018 4593 5019 l=56 w=276 "w_n106_4932#" "a_152_4646#" 112 0 "out" 276 14352,380 "dvdd" 276 14352,380
+device msubckt pfet_03v3 4432 5018 4433 5019 l=56 w=276 "w_n106_4932#" "a_152_4646#" 112 0 "dvdd" 276 14352,380 "out" 276 14352,380
+device msubckt pfet_03v3 4272 5018 4273 5019 l=56 w=276 "w_n106_4932#" "a_152_4646#" 112 0 "out" 276 14352,380 "dvdd" 276 14352,380
+device msubckt pfet_03v3 4112 5018 4113 5019 l=56 w=276 "w_n106_4932#" "a_152_4646#" 112 0 "dvdd" 276 14352,380 "out" 276 14352,380
+device msubckt pfet_03v3 3952 5018 3953 5019 l=56 w=276 "w_n106_4932#" "a_152_4646#" 112 0 "out" 276 14352,380 "dvdd" 276 14352,380
+device msubckt pfet_03v3 3792 5018 3793 5019 l=56 w=276 "w_n106_4932#" "a_152_4646#" 112 0 "dvdd" 276 14352,380 "out" 276 14352,380
+device msubckt pfet_03v3 3632 5018 3633 5019 l=56 w=276 "w_n106_4932#" "a_152_4646#" 112 0 "out" 276 14352,380 "dvdd" 276 14352,380
+device msubckt pfet_03v3 3472 5018 3473 5019 l=56 w=276 "w_n106_4932#" "a_152_4646#" 112 0 "dvdd" 276 14352,380 "out" 276 14352,380
+device msubckt pfet_03v3 3312 5018 3313 5019 l=56 w=276 "w_n106_4932#" "a_152_4646#" 112 0 "out" 276 14352,380 "dvdd" 276 14352,380
+device msubckt pfet_03v3 3152 5018 3153 5019 l=56 w=276 "w_n106_4932#" "a_152_4646#" 112 0 "dvdd" 276 14352,380 "out" 276 14352,380
+device msubckt pfet_03v3 2992 5018 2993 5019 l=56 w=276 "w_n106_4932#" "a_152_4646#" 112 0 "out" 276 14352,380 "dvdd" 276 14352,380
+device msubckt pfet_03v3 2832 5018 2833 5019 l=56 w=276 "w_n106_4932#" "a_152_4646#" 112 0 "dvdd" 276 14352,380 "out" 276 14352,380
+device msubckt pfet_03v3 2672 5018 2673 5019 l=56 w=276 "w_n106_4932#" "a_152_4646#" 112 0 "out" 276 14352,380 "dvdd" 276 14352,380
+device msubckt pfet_03v3 2512 5018 2513 5019 l=56 w=276 "w_n106_4932#" "a_152_4646#" 112 0 "dvdd" 276 14352,380 "out" 276 14352,380
+device msubckt pfet_03v3 2352 5018 2353 5019 l=56 w=276 "w_n106_4932#" "a_152_4646#" 112 0 "out" 276 14352,380 "dvdd" 276 14352,380
+device msubckt pfet_03v3 2192 5018 2193 5019 l=56 w=276 "w_n106_4932#" "a_152_4646#" 112 0 "dvdd" 276 14352,380 "out" 276 14352,380
+device msubckt pfet_03v3 2032 5018 2033 5019 l=56 w=276 "w_n106_4932#" "a_152_4646#" 112 0 "out" 276 14352,380 "dvdd" 276 14352,380
+device msubckt pfet_03v3 1872 5018 1873 5019 l=56 w=276 "w_n106_4932#" "a_152_4646#" 112 0 "dvdd" 276 14352,380 "out" 276 14352,380
+device msubckt pfet_03v3 1712 5018 1713 5019 l=56 w=276 "w_n106_4932#" "a_152_4646#" 112 0 "out" 276 14352,380 "dvdd" 276 14352,380
+device msubckt pfet_03v3 1552 5018 1553 5019 l=56 w=276 "w_n106_4932#" "a_152_4646#" 112 0 "dvdd" 276 24288,728 "out" 276 14352,380
+device msubckt pfet_03v3 1216 5018 1217 5019 l=56 w=276 "w_n106_4932#" "a_76_4903#" 112 0 "a_152_4646#" 276 14352,380 "dvdd" 276 37536,824
+device msubckt pfet_03v3 1056 5018 1057 5019 l=56 w=276 "w_n106_4932#" "a_76_4903#" 112 0 "dvdd" 276 14352,380 "a_152_4646#" 276 14352,380
+device msubckt pfet_03v3 896 5018 897 5019 l=56 w=276 "w_n106_4932#" "a_76_4903#" 112 0 "a_152_4646#" 276 14352,380 "dvdd" 276 14352,380
+device msubckt pfet_03v3 736 5018 737 5019 l=56 w=276 "w_n106_4932#" "a_76_4903#" 112 0 "dvdd" 276 14352,380 "a_152_4646#" 276 14352,380
+device msubckt pfet_03v3 576 5018 577 5019 l=56 w=276 "w_n106_4932#" "a_76_4903#" 112 0 "a_152_4646#" 276 14352,380 "dvdd" 276 14352,380
+device msubckt pfet_03v3 416 5018 417 5019 l=56 w=276 "w_n106_4932#" "a_76_4903#" 112 0 "dvdd" 276 14352,380 "a_152_4646#" 276 14352,380
+device msubckt pfet_03v3 256 5018 257 5019 l=56 w=276 "w_n106_4932#" "a_76_4903#" 112 0 "a_152_4646#" 276 14352,380 "dvdd" 276 14352,380
+device msubckt pfet_03v3 96 5018 97 5019 l=56 w=276 "w_n106_4932#" "a_76_4903#" 112 0 "dvdd" 276 24288,728 "a_152_4646#" 276 14352,380
+merge "gf180mcu_as_sc_mcu7t3v3__tap_2_1/VSS" "gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VPW" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VPW" "gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VSS"
+merge "gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VSS" "gf180mcu_as_sc_mcu7t3v3__diode_2_0/VPW"
+merge "gf180mcu_as_sc_mcu7t3v3__diode_2_0/VPW" "gf180mcu_as_sc_mcu7t3v3__diode_2_0/VSS"
+merge "gf180mcu_as_sc_mcu7t3v3__diode_2_0/VSS" "gf180mcu_as_sc_mcu7t3v3__fillcap_4_0/VPW"
+merge "gf180mcu_as_sc_mcu7t3v3__fillcap_4_0/VPW" "gf180mcu_as_sc_mcu7t3v3__fillcap_4_0/VSS"
+merge "gf180mcu_as_sc_mcu7t3v3__fillcap_4_0/VSS" "gf180mcu_as_sc_mcu7t3v3__inv_2_1/VSS"
+merge "gf180mcu_as_sc_mcu7t3v3__inv_2_1/VSS" "dvss"
+merge "dvss" "gf180mcu_as_sc_mcu7t3v3__inv_2_1/VPW"
+merge "gf180mcu_as_sc_mcu7t3v3__inv_2_1/VPW" "gf180mcu_as_sc_mcu7t3v3__tap_2_0/VSS"
+merge "gf180mcu_as_sc_mcu7t3v3__tap_2_0/VSS" "VSUBS"
+merge "gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VDD" "gf180mcu_as_sc_mcu7t3v3__tap_2_1/VDD" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "gf180mcu_as_sc_mcu7t3v3__tap_2_1/VDD" "gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VNW"
+merge "gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VNW" "gf180mcu_as_sc_mcu7t3v3__diode_2_0/VDD"
+merge "gf180mcu_as_sc_mcu7t3v3__diode_2_0/VDD" "gf180mcu_as_sc_mcu7t3v3__diode_2_0/VNW"
+merge "gf180mcu_as_sc_mcu7t3v3__diode_2_0/VNW" "gf180mcu_as_sc_mcu7t3v3__inv_2_1/VNW"
+merge "gf180mcu_as_sc_mcu7t3v3__inv_2_1/VNW" "w_n106_4932#"
+merge "w_n106_4932#" "gf180mcu_as_sc_mcu7t3v3__fillcap_4_0/VDD"
+merge "gf180mcu_as_sc_mcu7t3v3__fillcap_4_0/VDD" "gf180mcu_as_sc_mcu7t3v3__inv_2_1/VDD"
+merge "gf180mcu_as_sc_mcu7t3v3__inv_2_1/VDD" "dvdd"
+merge "dvdd" "gf180mcu_as_sc_mcu7t3v3__fillcap_4_0/VNW"
+merge "gf180mcu_as_sc_mcu7t3v3__fillcap_4_0/VNW" "gf180mcu_as_sc_mcu7t3v3__tap_2_0/VDD"
+merge "gf180mcu_as_sc_mcu7t3v3__inv_2_1/Y" "a_76_4903#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "gf180mcu_as_sc_mcu7t3v3__diode_2_0/DIODE" "gf180mcu_as_sc_mcu7t3v3__inv_2_1/A" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "gf180mcu_as_sc_mcu7t3v3__inv_2_1/A" "in"

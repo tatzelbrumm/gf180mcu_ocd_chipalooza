@@ -1,0 +1,58 @@
+timestamp 566818240
+version 8.3
+tech gf180mcuD
+style ngspice()
+scale 1000 1 0.5
+resistclasses 1000000 3250000 6300 7000 6300 7000 7300 1000000 60000 185000 60000 185000 6300 7000 6300 7000 6800 7300 350000 310000 1000000 90 90 90 90 40
+use comp018green_out_paddrv_6T_PMOS_GROUP comp018green_out_paddrv_6T_PMOS_GROUP_0 1 0 548 0 1 12347
+use comp018green_out_paddrv_6T_NMOS_GROUP comp018green_out_paddrv_6T_NMOS_GROUP_0 1 0 1609 0 1 31
+node "m2_1697_8943#" 0 0 1697 8943 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_1697_24843#" 0 0 1697 24843 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_11339_507#" 0 0 11339 507 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_2014_507#" 0 0 2014 507 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_11881_8952#" 0 0 11881 8952 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_1417_8952#" 0 0 1417 8952 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_11881_9118#" 0 0 11881 9118 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_1417_9118#" 0 0 1417 9118 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_11881_9278#" 0 0 11881 9278 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_1417_9278#" 0 0 1417 9278 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_11881_9446#" 0 0 11881 9446 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_1417_9446#" 0 0 1417 9446 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_12360_8482#" 0 0 12360 8482 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_11505_10058#" 0 0 11505 10058 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_1003_10058#" 0 0 1003 10058 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_n360_8482#" 0 0 -360 8482 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_13388_11429#" 0 0 13388 11429 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_n208_11429#" 0 0 -208 11429 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dw_150_n393#" 0 0 150 -393 isosub 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dw_n462_11000#" 0 0 -462 11000 isosub 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "comp018green_out_paddrv_6T_PMOS_GROUP_0/PMOS_metal_stack_0/m1_340_0#" "m2_1697_24843#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "m2_1697_24843#" "comp018green_out_paddrv_6T_PMOS_GROUP_0/PMOS_metal_stack_3/m1_340_0#"
+merge "comp018green_out_paddrv_6T_PMOS_GROUP_0/PMOS_metal_stack_3/m1_340_0#" "comp018green_out_paddrv_6T_PMOS_GROUP_0/PMOS_metal_stack_2/m1_340_0#"
+merge "comp018green_out_paddrv_6T_PMOS_GROUP_0/PMOS_metal_stack_2/m1_340_0#" "comp018green_out_paddrv_6T_PMOS_GROUP_0/PMOS_metal_stack_4/m1_340_0#"
+merge "comp018green_out_paddrv_6T_PMOS_GROUP_0/PMOS_metal_stack_4/m1_340_0#" "comp018green_out_paddrv_6T_PMOS_GROUP_0/PMOS_metal_stack_5/m1_340_0#"
+merge "comp018green_out_paddrv_6T_PMOS_GROUP_0/PMOS_metal_stack_5/m1_340_0#" "comp018green_out_paddrv_6T_PMOS_GROUP_0/PMOS_metal_stack_6/m1_340_0#"
+merge "comp018green_out_paddrv_6T_PMOS_GROUP_0/PMOS_metal_stack_6/m1_340_0#" "comp018green_out_paddrv_6T_NMOS_GROUP_0/nmos_metal_stack_0/m1_360_0#"
+merge "comp018green_out_paddrv_6T_NMOS_GROUP_0/nmos_metal_stack_0/m1_360_0#" "comp018green_out_paddrv_6T_NMOS_GROUP_0/nmos_metal_stack_2/m1_360_0#"
+merge "comp018green_out_paddrv_6T_NMOS_GROUP_0/nmos_metal_stack_2/m1_360_0#" "comp018green_out_paddrv_6T_NMOS_GROUP_0/nmos_metal_stack_3/m1_360_0#"
+merge "comp018green_out_paddrv_6T_NMOS_GROUP_0/nmos_metal_stack_3/m1_360_0#" "comp018green_out_paddrv_6T_NMOS_GROUP_0/nmos_metal_stack_4/m1_360_0#"
+merge "comp018green_out_paddrv_6T_NMOS_GROUP_0/nmos_metal_stack_4/m1_360_0#" "m2_1697_8943#"
+merge "comp018green_out_paddrv_6T_NMOS_GROUP_0/a_794_638#" "m1_1417_8952#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "comp018green_out_paddrv_6T_NMOS_GROUP_0/a_4806_638#" "m1_1417_9446#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "comp018green_out_paddrv_6T_NMOS_GROUP_0/a_2598_638#" "m1_1417_9118#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "comp018green_out_paddrv_6T_PMOS_GROUP_0/a_n975_n1312#" "m1_13388_11429#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "m1_13388_11429#" "m1_n208_11429#"
+merge "m1_n208_11429#" "dw_n462_11000#"
+merge "comp018green_out_paddrv_6T_NMOS_GROUP_0/a_3002_638#" "m1_1417_9278#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "comp018green_out_paddrv_6T_NMOS_GROUP_0/GR_NMOS_0/w_n1789_n834#" "m1_11505_10058#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "m1_11505_10058#" "m1_1003_10058#"
+merge "m1_1003_10058#" "m1_12360_8482#"
+merge "m1_12360_8482#" "m1_n360_8482#"
+merge "comp018green_out_paddrv_6T_NMOS_GROUP_0/GR_NMOS_0/a_n528_n219#" "m1_11339_507#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "m1_11339_507#" "m1_2014_507#"
+merge "m1_2014_507#" "dw_150_n393#"
+merge "comp018green_out_paddrv_6T_NMOS_GROUP_0/a_7417_638#" "m1_11881_9118#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "comp018green_out_paddrv_6T_NMOS_GROUP_0/a_9222_638#" "m1_11881_8952#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "comp018green_out_paddrv_6T_NMOS_GROUP_0/a_7014_638#" "m1_11881_9278#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "comp018green_out_paddrv_6T_NMOS_GROUP_0/a_5210_8312#" "m1_11881_9446#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0

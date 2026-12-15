@@ -1,0 +1,52 @@
+timestamp 1823588546
+version 8.3
+tech gf180mcuD
+style ngspice()
+scale 1000 1 0.5
+resistclasses 1000000 3250000 6300 7000 6300 7000 7300 1000000 60000 185000 60000 185000 6300 7000 6300 7000 6800 7300 350000 310000 1000000 90 90 90 90 40
+use gf180_cm_io__asig_in_cdmr gf180_cm_io__asig_in_cdmr_0 1 0 0 0 1 0
+port "ana" 3 11415 61921 11415 61921 m2
+port "pg" 2 7200 41980 7200 41980 m1
+port "ng" 1 7200 42440 7200 42440 m1
+node "ana" 0 0 11415 61921 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "pg" 0 0 7200 41980 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "ng" 0 0 7200 42440 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_1964_14317#" 0 0 1964 14317 pw 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_505_24839#" 0 0 505 24839 pw 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_8388_55446#" 0 0 8388 55446 pw 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_8922_59245#" 0 0 8922 59245 pw 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "gf180_cm_io__asig_in_cdmr_0/ng7" "gf180_cm_io__asig_in_cdmr_0/GF_NI_IN_C_BASE_0/m2_13959_28401#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "gf180_cm_io__asig_in_cdmr_0/GF_NI_IN_C_BASE_0/m2_13959_28401#" "gf180_cm_io__asig_in_cdmr_0/ng6"
+merge "gf180_cm_io__asig_in_cdmr_0/ng6" "gf180_cm_io__asig_in_cdmr_0/ng5"
+merge "gf180_cm_io__asig_in_cdmr_0/ng5" "gf180_cm_io__asig_in_cdmr_0/ng4"
+merge "gf180_cm_io__asig_in_cdmr_0/ng4" "gf180_cm_io__asig_in_cdmr_0/ng3"
+merge "gf180_cm_io__asig_in_cdmr_0/ng3" "gf180_cm_io__asig_in_cdmr_0/ng2"
+merge "gf180_cm_io__asig_in_cdmr_0/ng2" "gf180_cm_io__asig_in_cdmr_0/GF_NI_IN_C_BASE_0/m2_1367_28401#"
+merge "gf180_cm_io__asig_in_cdmr_0/GF_NI_IN_C_BASE_0/m2_1367_28401#" "gf180_cm_io__asig_in_cdmr_0/ng1"
+merge "gf180_cm_io__asig_in_cdmr_0/ng1" "gf180_cm_io__asig_in_cdmr_0/ng0"
+merge "gf180_cm_io__asig_in_cdmr_0/ng0" "ng"
+merge "gf180_cm_io__asig_in_cdmr_0/5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/DVSS" "gf180_cm_io__asig_in_cdmr_0/DVSS_uq5" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "gf180_cm_io__asig_in_cdmr_0/DVSS_uq5" "gf180_cm_io__asig_in_cdmr_0/5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/DVSS_uq0"
+merge "gf180_cm_io__asig_in_cdmr_0/5LM_METAL_RAIL_PAD_60_0/5LM_METAL_RAIL_0/DVSS_uq0" "gf180_cm_io__asig_in_cdmr_0/GF_NI_IN_C_BASE_0/comp018green_out_paddrv_16T_0/dw_n257_10974#"
+merge "gf180_cm_io__asig_in_cdmr_0/GF_NI_IN_C_BASE_0/comp018green_out_paddrv_16T_0/dw_n257_10974#" "w_1964_14317#"
+merge "w_1964_14317#" "w_505_24839#"
+merge "gf180_cm_io__asig_in_cdmr_0/VSUBS" "VSUBS" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "gf180_cm_io__asig_in_cdmr_0/ana" "ana" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "gf180_cm_io__asig_in_cdmr_0/GF_NI_IN_C_BASE_0/comp018green_esd_cdm_0/DVSS" "w_8922_59245#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "w_8922_59245#" "w_8388_55446#"
+merge "gf180_cm_io__asig_in_cdmr_0/pg7" "gf180_cm_io__asig_in_cdmr_0/GF_NI_IN_C_BASE_0/m1_11181_24880#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "gf180_cm_io__asig_in_cdmr_0/GF_NI_IN_C_BASE_0/m1_11181_24880#" "gf180_cm_io__asig_in_cdmr_0/pg6"
+merge "gf180_cm_io__asig_in_cdmr_0/pg6" "gf180_cm_io__asig_in_cdmr_0/pg5"
+merge "gf180_cm_io__asig_in_cdmr_0/pg5" "gf180_cm_io__asig_in_cdmr_0/GF_NI_IN_C_BASE_0/m1_9415_24880#"
+merge "gf180_cm_io__asig_in_cdmr_0/GF_NI_IN_C_BASE_0/m1_9415_24880#" "gf180_cm_io__asig_in_cdmr_0/pg4"
+merge "gf180_cm_io__asig_in_cdmr_0/pg4" "gf180_cm_io__asig_in_cdmr_0/GF_NI_IN_C_BASE_0/m1_7646_24880#"
+merge "gf180_cm_io__asig_in_cdmr_0/GF_NI_IN_C_BASE_0/m1_7646_24880#" "gf180_cm_io__asig_in_cdmr_0/GF_NI_IN_C_BASE_0/m1_5877_24880#"
+merge "gf180_cm_io__asig_in_cdmr_0/GF_NI_IN_C_BASE_0/m1_5877_24880#" "gf180_cm_io__asig_in_cdmr_0/pg3"
+merge "gf180_cm_io__asig_in_cdmr_0/pg3" "gf180_cm_io__asig_in_cdmr_0/GF_NI_IN_C_BASE_0/m1_4960_29301#"
+merge "gf180_cm_io__asig_in_cdmr_0/GF_NI_IN_C_BASE_0/m1_4960_29301#" "gf180_cm_io__asig_in_cdmr_0/pg2"
+merge "gf180_cm_io__asig_in_cdmr_0/pg2" "gf180_cm_io__asig_in_cdmr_0/GF_NI_IN_C_BASE_0/m1_4112_24880#"
+merge "gf180_cm_io__asig_in_cdmr_0/GF_NI_IN_C_BASE_0/m1_4112_24880#" "gf180_cm_io__asig_in_cdmr_0/pg1"
+merge "gf180_cm_io__asig_in_cdmr_0/pg1" "gf180_cm_io__asig_in_cdmr_0/pg0"
+merge "gf180_cm_io__asig_in_cdmr_0/pg0" "gf180_cm_io__asig_in_cdmr_0/GF_NI_IN_C_BASE_0/m1_2340_24880#"
+merge "gf180_cm_io__asig_in_cdmr_0/GF_NI_IN_C_BASE_0/m1_2340_24880#" "pg"
