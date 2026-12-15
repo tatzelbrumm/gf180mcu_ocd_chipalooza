@@ -1,2 +1,3 @@
 == check: END 03:20:10 rc=0 seconds=1
 == clean-config: END 03:20:13 rc=0 seconds=0
+== config: END 03:20:16 rc=0 seconds=0
