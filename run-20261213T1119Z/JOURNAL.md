@@ -15,3 +15,9 @@ projects-gds rc 2 (slots 1, 5, 11 empty), gds-prefill rc 0 (248 s), gds-final rc
 
 ## 01:09:41  container restart; chain 2 resumed
 The machine restarted at 01:04:46 UTC (uptime); chain 2 had been killed inside extract-padframe (started 23:35:44, log last written 23:37:37). Earlier steps of chain 2: extract-sch-top, extract-top, extract-sch rc 0; lvs-verilog rc 2 (as Makefile target fails on mismatch); extract-frame, lvs-frame rc 0. Resumed with chain2b.sh from extract-padframe (log pusher restarted). User: do not start the next run yet.
+
+## 01:45:36  snapshot branch pushed
+custom_padframe_run13_tree = f8080a9 (part 1 slots 15 and 16 with nested .git archives 7b8d5ac, part 2 the rest f8080a9), taken while extract-padframe was running; a third commit with the later validate/ files follows when chain 2 ends. (First attempt failed: rsync not installed; second stopped after the commits because of pipefail with git log|head; pushed by hand.)
+
+## 01:45:46  second container restart
+The machine restarted again at 01:29:41 UTC (uptime -s); chain 2b had been killed inside extract-padframe (started 01:09:41, log last written 01:11:42). Chain 2b started again from extract-padframe; pusher restarted. Cause of the restarts unknown.

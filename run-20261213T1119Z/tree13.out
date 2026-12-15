@@ -1,0 +1,3 @@
+f8080a9 Run 13 scratch clone, part 2: the rest of the changed and generated files
+7b8d5ac Run 13 scratch clone, part 1: slots 15 and 16
+c66d733 dummies/slot_16/gds/slot_16.gds: NDMY over the two channels of the art boxes, so the fill puts no COMP dummy there
