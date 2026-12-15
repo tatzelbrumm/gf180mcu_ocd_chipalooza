@@ -1,0 +1,2 @@
+START 03:34:45 git submodule update --init
+END 03:34:48 rc=0 seconds=3
