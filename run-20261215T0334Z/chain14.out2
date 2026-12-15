@@ -19,3 +19,7 @@ dependencies/slot_14 HEAD: 9f1934d592369f5bdeb7f54de8ca40ab95b4dcb0
 == gds-prefill: already done, skipped
 == gds-final: already done, skipped
 CHAIN14_GDS_DONE 04:11:47
+== extract-sch-top: END 04:11:47 rc=0 seconds=0
+15:Error: undriven node: #net10
+19:Error: undriven node: #net9
+21:Error: undriven node: #net63
