@@ -12,3 +12,6 @@ projects-gds rc 2: no slot_N.gds in the newest commits of slots 1, 5, 11 (left e
 
 ## 23:33:47  chain 1b done, export pushed, chain 2 started
 projects-gds rc 2 (slots 1, 5, 11 empty), gds-prefill rc 0 (248 s), gds-final rc 0 (112 s), final GDS gf180mcu_ocd_chipalooza_final.gds.gz 68020212 bytes, sha256 of unpacked a32edcdb…. Pushed chipalooza_artifacts_run13 8dd6cd7 (first version). Chain 2 (extractions, LVS, lvs-top, drc-final) running.
+
+## 01:09:41  container restart; chain 2 resumed
+The machine restarted at 01:04:46 UTC (uptime); chain 2 had been killed inside extract-padframe (started 23:35:44, log last written 23:37:37). Earlier steps of chain 2: extract-sch-top, extract-top, extract-sch rc 0; lvs-verilog rc 2 (as Makefile target fails on mismatch); extract-frame, lvs-frame rc 0. Resumed with chain2b.sh from extract-padframe (log pusher restarted). User: do not start the next run yet.
