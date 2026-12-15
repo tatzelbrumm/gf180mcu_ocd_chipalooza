@@ -602,3 +602,23 @@ cd validate && ./run_klayout_drc_final.sh
 2026-12-15 23:08:20 +0000: Memory Usage (7455448K) : Executing rule DV.3
 2026-12-15 23:08:28 +0000: Memory Usage (7455420K) : Executing rule DV.5
 2026-12-15 23:08:35 +0000: Memory Usage (7455420K) : Executing rule DV.6
+2026-12-15 23:08:43 +0000: Memory Usage (7455420K) : Executing rule DV.7
+2026-12-15 23:08:48 +0000: Memory Usage (7455420K) : Executing rule DV.8
+2026-12-15 23:09:00 +0000: Memory Usage (7455420K) : Executing rule DV.9
+2026-12-15 23:09:08 +0000: Memory Usage (7455420K) : Executing deck dummy_comp from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/dummy_comp.rb
+2026-12-15 23:09:08 +0000: Memory Usage (7455420K) : Executing rule DCF.2b
+2026-12-15 23:09:10 +0000: Memory Usage (7460924K) : Executing rule DCF.4
+2026-12-15 23:09:11 +0000: Memory Usage (7460924K) : Executing rule DCF.5
+2026-12-15 23:09:13 +0000: Memory Usage (7467708K) : Executing rule DCF.6a
+2026-12-15 23:09:14 +0000: Memory Usage (7467708K) : Executing rule DCF.6b
+2026-12-15 23:09:15 +0000: Memory Usage (7467708K) : Executing rule DCF.6c
+2026-12-15 23:09:16 +0000: Memory Usage (7467708K) : Executing rule DCF.6d
+2026-12-15 23:09:17 +0000: Memory Usage (7467708K) : Executing rule DCF.8a
+2026-12-15 23:09:18 +0000: Memory Usage (7467708K) : Executing rule DCF.11a
+2026-12-15 23:09:19 +0000: Memory Usage (7467708K) : Executing rule DCF.12
+2026-12-15 23:09:20 +0000: Memory Usage (7467836K) : Executing deck dummy_exclude from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/dummy_exclude.rb
+2026-12-15 23:09:20 +0000: Memory Usage (7467836K) : Executing rule DE.2
+2026-12-15 23:09:23 +0000: Memory Usage (7467836K) : Executing rule DE.3
+2026-12-15 23:09:24 +0000: Memory Usage (7467836K) : Executing rule DE.4
+2026-12-15 23:09:24 +0000: Memory Usage (7467836K) : Executing deck dummy_metal1 from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/dummy_metal.rb
+2026-12-15 23:09:24 +0000: Memory Usage (7467836K) : Executing rule DM1.2b
