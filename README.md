@@ -6,7 +6,7 @@ Scripts used in the cloud container for Chipalooza #3 run 13 and for testing the
 Times in all logs are UTC.
 
 ## tests/ (new, 15 Dec 2026)
-- `build_overlay_ocd_io_mag.sh <base PDK_ROOT> <upstream checkout> <new PDK_ROOT>` builds a PDK overlay whose
+- `build_overlay_ocd_io_mag.sh <base PDK_ROOT> <gf180mcu_ocd_io checkout> <new PDK_ROOT>` builds a PDK overlay whose
   `gf180mcu_ocd_io/mag` is the top-level `magic/*.mag` of the repository `RTimothyEdwards/gf180mcu_ocd_io`
   (checkout used: commit `fead0c4`, main branch, 7 Dec 2026). lib, verilog and xschem stay as installed (open_pdks `e7a6777`, files dated 23 Nov).
 - `add_pad_views.py <overlay PDK_ROOT> <gf180mcu_ocd_io checkout>` (run after the builder) makes GDS, LEF and SPICE of the four pads
