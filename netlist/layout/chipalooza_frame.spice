@@ -1,13 +1,15 @@
 * NGSPICE file created from chipalooza_frame.ext - technology: gf180mcuD
 
 * Black-box entry subcircuit for slot16_wrapper abstract view
-.subckt slot16_wrapper s16_an[0] s16_an[1] vdd_3v3 vss_5v0 vdd_5v0 vss_3v3 analog_bus3
-+ analog_bus2 analog_bus1 analog_bus0 vbias ibias0 ibias1 dig_out[0] dig_out[1] dig_out[2]
-+ dig_out[3] dig_out[4] dig_out[5] dig_out[6] dig_out[7] dig_out[8] dig_out[9] dig_out[10]
-+ dig_out[11] dig_in[0] dig_in[1] dig_in[2] dig_in[3] dig_in[4] dig_in[5] dig_in[6]
-+ dig_in[7] dig_in[8] dig_in[9] dig_in[10] dig_in[11] dig_in[12] dig_in[13] dig_in[14]
-+ dig_in[15] dig_in[16] dig_in[17] dig_in[18] dig_in[19] dig_in[20] dig_in[21] dig_in[22]
-+ dig_in[23] reset enable clk
+.subckt slot16_wrapper s16_an_0_outn s16_an_0_outp s16_an_0_vref s16_an_0_vbp s16_an_0_vcm
++ s16_an_0_x s16_an_0_y s16_an_0_xc s16_an_0_yc s16_an_1_en_hvd s16_an_1_vfb s16_an_1_vabp
++ s16_an_1_a s16_an_1_vcn2 s16_an_1_b s16_an_1_vabn vdd_3v3 vss_5v0 vdd_5v0 vss_3v3
++ analog_bus3 analog_bus2 analog_bus1 analog_bus0 vbias ibias0 ibias1 dig_out[0] dig_out[1]
++ dig_out[2] dig_out[3] dig_out[4] dig_out[5] dig_out[6] dig_out[7] dig_out[8] dig_out[9]
++ dig_out[10] dig_out[11] dig_in[0] dig_in[1] dig_in[2] dig_in[3] dig_in[4] dig_in[5]
++ dig_in[6] dig_in[7] dig_in[8] dig_in[9] dig_in[10] dig_in[11] dig_in[12] dig_in[13]
++ dig_in[14] dig_in[15] dig_in[16] dig_in[17] dig_in[18] dig_in[19] dig_in[20] dig_in[21]
++ dig_in[22] dig_in[23] reset enable clk
 .ends
 
 .subckt pfet_05v0_MGHZK5 D S G w_n224_n354#
@@ -4712,13 +4714,14 @@ Xmask_rev_value_zero[20] VDD VDD VSS VSS mask_rev[20] gf180mcu_as_sc_mcu7t3v3__t
 .ends
 
 * Black-box entry subcircuit for slot14_wrapper abstract view
-.subckt slot14_wrapper s14_an[0] s14_an[1] vdd_3v3 vss_5v0 vdd_5v0 vss_3v3 analog_bus3
-+ analog_bus2 analog_bus1 analog_bus0 vbias ibias0 ibias1 dig_out[0] dig_out[1] dig_out[2]
-+ dig_out[3] dig_out[4] dig_out[5] dig_out[6] dig_out[7] dig_out[8] dig_out[9] dig_out[10]
-+ dig_out[11] dig_in[0] dig_in[1] dig_in[2] dig_in[3] dig_in[4] dig_in[5] dig_in[6]
-+ dig_in[7] dig_in[8] dig_in[9] dig_in[10] dig_in[11] dig_in[12] dig_in[13] dig_in[14]
-+ dig_in[15] dig_in[16] dig_in[17] dig_in[18] dig_in[19] dig_in[20] dig_in[21] dig_in[22]
-+ dig_in[23] reset enable clk
+.subckt slot14_wrapper s14_an[0] s14_an[1] s14_an_1_in s14_an_1_pullup s14_an_1_pulldown
++ s14_an_1_zero s14_an_1_one vdd_3v3 vss_5v0 vdd_5v0 vss_3v3 analog_bus3 analog_bus2
++ analog_bus1 analog_bus0 vbias ibias0 ibias1 dig_out[0] dig_out[1] dig_out[2] dig_out[3]
++ dig_out[4] dig_out[5] dig_out[6] dig_out[7] dig_out[8] dig_out[9] dig_out[10] dig_out[11]
++ dig_in[0] dig_in[1] dig_in[2] dig_in[3] dig_in[4] dig_in[5] dig_in[6] dig_in[7]
++ dig_in[8] dig_in[9] dig_in[10] dig_in[11] dig_in[12] dig_in[13] dig_in[14] dig_in[15]
++ dig_in[16] dig_in[17] dig_in[18] dig_in[19] dig_in[20] dig_in[21] dig_in[22] dig_in[23]
++ reset enable clk
 .ends
 
 * Black-box entry subcircuit for slot18_wrapper abstract view
@@ -30785,7 +30788,7 @@ X018SRAM_cell1_3v1024x8m81_0 VSUBS VSUBS array16_1024_dummy_01_3v1024x8m81_0/VDD
 + WL[1] col_1024a_3v1024x8m81_0/Cell_array8x8_3v1024x8m81_0/wl[101] col_1024a_3v1024x8m81_0/Cell_array8x8_3v1024x8m81_0/wl[74]
 + WL[2] col_1024a_3v1024x8m81_0/Cell_array8x8_3v1024x8m81_0/wl[111] col_1024a_3v1024x8m81_0/VDD_uq2
 + col_1024a_3v1024x8m81_0/Cell_array8x8_3v1024x8m81_0/wl[84] WL[3] col_1024a_3v1024x8m81_0/Cell_array8x8_3v1024x8m81_0/wl[121]
-+ col_1024a_3v1024x8m81_0/VDD_uq1 col_1024a_3v1024x8m81_0/Cell_array8x8_3v1024x8m81_0/wl[94]
++ col_1024a_3v1024x8m81_0/Cell_array8x8_3v1024x8m81_0/wl[94] col_1024a_3v1024x8m81_0/VDD_uq1
 + WL[4] col_1024a_3v1024x8m81_0/Cell_array8x8_3v1024x8m81_0/wl[67] WL[61] col_1024a_3v1024x8m81_0/Cell_array8x8_3v1024x8m81_0/wl[100]
 + col_1024a_3v1024x8m81_0/WL[10] col_1024a_3v1024x8m81_0/Cell_array8x8_3v1024x8m81_0/wl[77]
 + WL[5] col_1024a_3v1024x8m81_0/Cell_array8x8_3v1024x8m81_0/wl[110] WL[11] col_1024a_3v1024x8m81_0/Cell_array8x8_3v1024x8m81_0/wl[87]
@@ -30793,7 +30796,7 @@ X018SRAM_cell1_3v1024x8m81_0 VSUBS VSUBS array16_1024_dummy_01_3v1024x8m81_0/VDD
 + WEN[0] col_1024a_3v1024x8m81_0/Cell_array8x8_3v1024x8m81_0/wl[97] col_1024a_3v1024x8m81_0/WL[12]
 + WL[7] col_1024a_3v1024x8m81_0/VDD_uq0 col_1024a_3v1024x8m81_0/VDD_uq5 col_1024a_3v1024x8m81_0/GWE
 + col_1024a_3v1024x8m81_0/Cell_array8x8_3v1024x8m81_0/wl[66] col_1024a_3v1024x8m81_0/men
-+ VDD col_1024a_3v1024x8m81_0/WL[13] col_1024a_3v1024x8m81_0/VDD col_1024a_3v1024x8m81_0/Cell_array8x8_3v1024x8m81_0/wl[103]
++ col_1024a_3v1024x8m81_0/WL[13] VDD col_1024a_3v1024x8m81_0/VDD col_1024a_3v1024x8m81_0/Cell_array8x8_3v1024x8m81_0/wl[103]
 + col_1024a_3v1024x8m81_0/WL[8] VSUBS
 Xcol_1024a_3v1024x8m81_0 col_1024a_3v1024x8m81_0/VDD col_1024a_3v1024x8m81_0/WL[127]
 + WL[59] WL[55] WL[53] WL[52] WL[51] WL[50] WL[49] WL[48] WL[46] col_1024a_3v1024x8m81_0/WL[43]
@@ -31505,7 +31508,7 @@ X3 a_3416_6773# clk nmos_5p04310591302040_3v1024x8m81_1/S vdd_uq2 pfet_03v3 ad=0
 + xpredec1_3v1024x8m81_0/pmos_1p2$$47109164_3v1024x8m81_0/pmos_5p04310591302062_3v1024x8m81_0/w_n202_n86#
 + xpredec1_3v1024x8m81_0/w_5024_6624# xa[0] xa[1] xa[2] A[2] xa[3] xa[4] xa[5] xa[6]
 + xc[0] xa[7] xc[1] xc[2] xpredec0_3v1024x8m81_0/vdd_uq0 men xc[3] A[3] xpredec0_3v1024x8m81_1/clk
-+ xpredec0_3v1024x8m81_1/vdd xpredec1_3v1024x8m81_0/vdd VSUBS
++ xpredec0_3v1024x8m81_1/vdd VSUBS xpredec1_3v1024x8m81_0/vdd
 Xxpredec1_3v1024x8m81_0 xpredec1_3v1024x8m81_0/clk men xa[7] xa[6] xa[5] xa[4] xa[3]
 + xa[2] xa[1] xa[0] xpredec1_3v1024x8m81_0/vdd xpredec1_3v1024x8m81_0/w_5024_6624#
 + A[0] A[1] xpredec1_3v1024x8m81_0/vdd xpredec0_3v1024x8m81_1/vdd A[2] xpredec0_3v1024x8m81_0/vdd_uq0
@@ -32333,10 +32336,10 @@ X3 pmos_1p2$$47109164_3v1024x8m81_0/pmos_5p04310591302062_3v1024x8m81_0/S men a_
 + A[0] xc[3] xc[2] xb[3] xb[2] xb[1] xb[0] CLK IGWEN GWEN RYS[7] RYS[6] RYS[5] RYS[4]
 + RYS[3] RYS[2] RYS[1] RYS[0] LYS[7] LYS[6] LYS[5] LYS[4] LYS[3] LYS[2] LYS[1] LYS[0]
 + tblhl VDD_uq2 VDD_uq6 men CEN gen_3v1024x8_3v1024x8m81_0/VDD_uq2 xa[0] xa[1] xa[2]
-+ VDD xa[3] xc[1] xa[4] xc[0] xa[5] VDD_uq0 xa[6] GWE xa[7] VDD_uq4 VDD_uq3 VSS
++ VDD xa[3] xc[1] xa[4] xc[0] xa[5] VDD_uq0 xa[6] GWE xa[7] VDD_uq4 VSS VDD_uq3
 Xprexdec_top_3v1024x8m81_0 A[9] A[8] A[7] A[4] A[3] xb[3] xb[2] xb[1] xb[0] CLK VDD_uq6
 + VDD_uq6 xa[0] xa[1] xa[2] A[5] xa[3] xa[4] xa[5] xa[6] xc[0] xa[7] xc[1] xc[2] VDD_uq4
-+ men xc[3] A[6] CLK VDD_uq4 VDD_uq6 VSS prexdec_top_3v1024x8m81
++ men xc[3] A[6] CLK VDD_uq4 VSS VDD_uq6 prexdec_top_3v1024x8m81
 Xgen_3v1024x8_3v1024x8m81_0 tblhl CEN CLK VSS gen_3v1024x8_3v1024x8m81_0/WEN GWE GWEN
 + VDD_uq3 VDD_uq2 men gen_3v1024x8_3v1024x8m81_0/pmos_5p04310591302088_3v1024x8m81_0/D
 + IGWEN gen_3v1024x8_3v1024x8m81_0/VDD_uq2 gen_3v1024x8_3v1024x8m81
@@ -32963,223 +32966,11 @@ Xxdec64_3v1024x8m81_0 LWL[70] LWL[71] RWL[82] RWL[81] RWL[79] RWL[78] RWL[77] LW
 + RWL[80] xa[2] RWL[70] RWL[93] vdd vss xdec64_3v1024x8m81
 .ends
 
-.subckt gf180mcu_ocd_ip_sram__sram1024x8m8wm1 A[7] A[6] A[4] A[3] A[2] A[1] A[0] CLK
-+ GWEN Q[7] Q[6] Q[5] Q[2] Q[1] WEN[7] WEN[6] WEN[5] WEN[4] WEN[3] WEN[2] WEN[1] WEN[0]
-+ D[6] D[3] D[2] D[1] D[0] CEN VSS D[4] D[5] A[5] D[7] A[8] A[9] Q[0] Q[3] Q[4] VDD
-Xrcol4_1024_3v1024x8m81_0 rcol4_1024_3v1024x8m81_0/tblhl xdec128_3v1024x8m81_0/RWL[33]
-+ rcol4_1024_3v1024x8m81_0/WL[33] xdec128_3v1024x8m81_0/RWL[35] rcol4_1024_3v1024x8m81_0/WL[35]
-+ xdec128_3v1024x8m81_0/RWL[37] VSS xdec128_3v1024x8m81_0/RWL[50] xdec128_3v1024x8m81_0/RWL[52]
-+ xdec128_3v1024x8m81_0/RWL[54] xdec128_3v1024x8m81_0/RWL[56] rcol4_1024_3v1024x8m81_0/WL[56]
-+ xdec128_3v1024x8m81_0/RWL[63] xdec128_3v1024x8m81_0/RWL[53] xdec128_3v1024x8m81_0/RWL[30]
-+ xdec128_3v1024x8m81_0/RWL[26] xdec128_3v1024x8m81_0/RWL[25] rcol4_1024_3v1024x8m81_0/WL[20]
-+ xdec128_3v1024x8m81_0/RWL[28] xdec128_3v1024x8m81_0/RWL[31] VSS VSS xdec128_3v1024x8m81_0/RWL[16]
-+ rcol4_1024_3v1024x8m81_0/WL[38] rcol4_1024_3v1024x8m81_0/WL[45] VSS xdec128_3v1024x8m81_0/RWL[42]
-+ VSS rcol4_1024_3v1024x8m81_0/WL[31] VSS VSS xdec128_3v1024x8m81_0/RWL[18] xdec128_3v1024x8m81_0/RWL[27]
-+ xdec128_3v1024x8m81_0/RWL[20] rcol4_1024_3v1024x8m81_0/WL[58] rcol4_1024_3v1024x8m81_0/WL[60]
-+ rcol4_1024_3v1024x8m81_0/WL[62] xdec128_3v1024x8m81_0/RWL[55] xdec128_3v1024x8m81_0/RWL[49]
-+ xdec128_3v1024x8m81_0/RWL[57] VSS rcol4_1024_3v1024x8m81_0/WL[8] xdec128_3v1024x8m81_0/RWL[5]
-+ VSS rcol4_1024_3v1024x8m81_0/WL[13] rcol4_1024_3v1024x8m81_0/WL[6] xdec128_3v1024x8m81_0/RWL[11]
-+ D[7] Q[5] Q[6] Q[7] D[5] D[6] Q[4] rcol4_1024_3v1024x8m81_0/pcb[6] rcol4_1024_3v1024x8m81_0/pcb[7]
-+ WEN[7] WEN[4] rcol4_1024_3v1024x8m81_0/pcb[5] WEN[6] WEN[5] D[4] xdec128_3v1024x8m81_0/RWL[41]
-+ xdec128_3v1024x8m81_0/RWL[69] xdec128_3v1024x8m81_0/RWL[40] xdec128_3v1024x8m81_0/RWL[99]
-+ xdec128_3v1024x8m81_0/RWL[68] xdec128_3v1024x8m81_0/RWL[14] xdec128_3v1024x8m81_0/RWL[113]
-+ rcol4_1024_3v1024x8m81_0/pcb[4] xdec128_3v1024x8m81_0/RWL[94] xdec128_3v1024x8m81_0/RWL[13]
-+ xdec128_3v1024x8m81_0/RWL[122] xdec128_3v1024x8m81_0/RWL[79] xdec128_3v1024x8m81_0/RWL[107]
-+ xdec128_3v1024x8m81_0/RWL[78] xdec128_3v1024x8m81_0/RWL[106] xdec128_3v1024x8m81_0/RWL[121]
-+ xdec128_3v1024x8m81_0/RWL[34] xdec128_3v1024x8m81_0/RWL[17] xdec128_3v1024x8m81_0/RWL[0]
-+ xdec128_3v1024x8m81_0/RWL[71] xdec128_3v1024x8m81_0/RWL[115] xdec128_3v1024x8m81_0/RWL[70]
-+ xdec128_3v1024x8m81_0/RWL[100] xdec128_3v1024x8m81_0/RWL[83] xdec128_3v1024x8m81_0/RWL[15]
-+ xdec128_3v1024x8m81_0/RWL[124] xdec128_3v1024x8m81_0/RWL[21] xdec128_3v1024x8m81_0/RWL[81]
-+ xdec128_3v1024x8m81_0/RWL[109] xdec128_3v1024x8m81_0/RWL[80] xdec128_3v1024x8m81_0/RWL[108]
-+ xdec128_3v1024x8m81_0/RWL[8] xdec128_3v1024x8m81_0/RWL[65] xdec128_3v1024x8m81_0/RWL[19]
-+ xdec128_3v1024x8m81_0/RWL[93] xdec128_3v1024x8m81_0/RWL[74] xdec128_3v1024x8m81_0/RWL[102]
-+ xdec128_3v1024x8m81_0/RWL[7] xdec128_3v1024x8m81_0/RWL[59] xdec128_3v1024x8m81_0/RWL[87]
-+ xdec128_3v1024x8m81_0/RWL[6] xdec128_3v1024x8m81_0/RWL[58] xdec128_3v1024x8m81_0/RWL[101]
-+ xdec128_3v1024x8m81_0/RWL[86] xdec128_3v1024x8m81_0/RWL[44] VSS xdec128_3v1024x8m81_0/RWL[72]
-+ xdec128_3v1024x8m81_0/RWL[1] xdec128_3v1024x8m81_0/RWL[116] xdec128_3v1024x8m81_0/RWL[43]
-+ xdec128_3v1024x8m81_0/RWL[29] xdec128_3v1024x8m81_0/RWL[85] xdec128_3v1024x8m81_0/RWL[112]
-+ xdec128_3v1024x8m81_0/RWL[97] rcol4_1024_3v1024x8m81_0/pcb[4] xdec128_3v1024x8m81_0/RWL[51]
-+ xdec128_3v1024x8m81_0/RWL[36] xdec128_3v1024x8m81_0/RWL[125] xdec128_3v1024x8m81_0/RWL[22]
-+ xdec128_3v1024x8m81_0/RWL[96] xdec128_3v1024x8m81_0/RWL[111] rcol4_1024_3v1024x8m81_0/GWE
-+ xdec128_3v1024x8m81_0/RWL[66] xdec128_3v1024x8m81_0/RWL[82] xdec128_3v1024x8m81_0/RWL[110]
-+ xdec128_3v1024x8m81_0/RWL[10] VDD xdec128_3v1024x8m81_0/DRWL xdec128_3v1024x8m81_0/RWL[95]
-+ xdec128_3v1024x8m81_0/RWL[123] xdec128_3v1024x8m81_0/RWL[104] xdec128_3v1024x8m81_0/RWL[9]
-+ xdec128_3v1024x8m81_0/RWL[61] xdec128_3v1024x8m81_0/RWL[46] xdec128_3v1024x8m81_0/RWL[89]
-+ xdec128_3v1024x8m81_0/RWL[32] xdec128_3v1024x8m81_0/RWL[117] xdec128_3v1024x8m81_0/RWL[60]
-+ xdec128_3v1024x8m81_0/RWL[88] control_3v1024x8_3v1024x8m81_0/RYS[0] xdec128_3v1024x8m81_0/RWL[45]
-+ VDD xdec128_3v1024x8m81_0/RWL[73] xdec128_3v1024x8m81_0/RWL[2] control_3v1024x8_3v1024x8m81_0/RYS[1]
-+ xdec128_3v1024x8m81_0/RWL[114] xdec128_3v1024x8m81_0/RWL[84] control_3v1024x8_3v1024x8m81_0/RYS[2]
-+ xdec128_3v1024x8m81_0/RWL[39] VDD xdec128_3v1024x8m81_0/RWL[67] xdec128_3v1024x8m81_0/RWL[38]
-+ xdec128_3v1024x8m81_0/RWL[127] control_3v1024x8_3v1024x8m81_0/RYS[3] xdec128_3v1024x8m81_0/RWL[24]
-+ xdec128_3v1024x8m81_0/RWL[98] xdec128_3v1024x8m81_0/RWL[126] xdec128_3v1024x8m81_0/RWL[23]
-+ control_3v1024x8_3v1024x8m81_0/RYS[4] xdec128_3v1024x8m81_0/men xdec128_3v1024x8m81_0/RWL[12]
-+ xdec128_3v1024x8m81_0/RWL[64] control_3v1024x8_3v1024x8m81_0/RYS[5] xdec128_3v1024x8m81_0/RWL[92]
-+ xdec128_3v1024x8m81_0/RWL[120] VDD VDD control_3v1024x8_3v1024x8m81_0/RYS[6] xdec128_3v1024x8m81_0/RWL[77]
-+ xdec128_3v1024x8m81_0/RWL[105] xdec128_3v1024x8m81_0/RWL[48] xdec128_3v1024x8m81_0/RWL[91]
-+ xdec128_3v1024x8m81_0/RWL[76] control_3v1024x8_3v1024x8m81_0/RYS[7] xdec128_3v1024x8m81_0/RWL[119]
-+ xdec128_3v1024x8m81_0/RWL[62] xdec128_3v1024x8m81_0/RWL[90] VDD control_3v1024x8_3v1024x8m81_0/IGWEN
-+ xdec128_3v1024x8m81_0/RWL[118] xdec128_3v1024x8m81_0/RWL[47] xdec128_3v1024x8m81_0/RWL[75]
-+ xdec128_3v1024x8m81_0/RWL[4] VDD xdec128_3v1024x8m81_0/RWL[103] VDD xdec128_3v1024x8m81_0/RWL[3]
-+ VSS rcol4_1024_3v1024x8m81
-Xlcol4_1024_3v1024x8m81_0 Q[3] Q[2] Q[1] Q[0] WEN[0] WEN[1] WEN[2] xdec128_3v1024x8m81_0/LWL[33]
-+ lcol4_1024_3v1024x8m81_0/WL[33] xdec128_3v1024x8m81_0/LWL[35] lcol4_1024_3v1024x8m81_0/WL[38]
-+ VSS VSS xdec128_3v1024x8m81_0/LWL[37] VSS VSS lcol4_1024_3v1024x8m81_0/WL[43] lcol4_1024_3v1024x8m81_0/WL[45]
-+ xdec128_3v1024x8m81_0/LWL[50] xdec128_3v1024x8m81_0/LWL[51] xdec128_3v1024x8m81_0/LWL[52]
-+ xdec128_3v1024x8m81_0/LWL[53] xdec128_3v1024x8m81_0/LWL[54] xdec128_3v1024x8m81_0/LWL[55]
-+ xdec128_3v1024x8m81_0/LWL[56] xdec128_3v1024x8m81_0/LWL[57] lcol4_1024_3v1024x8m81_0/WL[56]
-+ lcol4_1024_3v1024x8m81_0/WL[58] VSS lcol4_1024_3v1024x8m81_0/WL[63] lcol4_1024_3v1024x8m81_0/WL[20]
-+ xdec128_3v1024x8m81_0/LWL[20] lcol4_1024_3v1024x8m81_0/WL[18] xdec128_3v1024x8m81_0/LWL[18]
-+ VSS xdec128_3v1024x8m81_0/LWL[16] VSS lcol4_1024_3v1024x8m81_0/WL[13] VSS VSS xdec128_3v1024x8m81_0/LWL[9]
-+ lcol4_1024_3v1024x8m81_0/WL[8] lcol4_1024_3v1024x8m81_0/WL[6] lcol4_1024_3v1024x8m81_0/WL[31]
-+ xdec128_3v1024x8m81_0/LWL[31] xdec128_3v1024x8m81_0/LWL[30] D[1] D[3] lcol4_1024_3v1024x8m81_0/pcb[2]
-+ lcol4_1024_3v1024x8m81_0/pcb[3] lcol4_1024_3v1024x8m81_0/pcb[0] lcol4_1024_3v1024x8m81_0/pcb[1]
-+ D[0] xdec128_3v1024x8m81_0/LWL[76] xdec128_3v1024x8m81_0/LWL[14] xdec128_3v1024x8m81_0/LWL[113]
-+ xdec128_3v1024x8m81_0/LWL[86] xdec128_3v1024x8m81_0/LWL[123] xdec128_3v1024x8m81_0/LWL[15]
-+ xdec128_3v1024x8m81_0/LWL[96] xdec128_3v1024x8m81_0/LWL[32] xdec128_3v1024x8m81_0/LWL[69]
-+ xdec128_3v1024x8m81_0/LWL[102] xdec128_3v1024x8m81_0/LWL[79] xdec128_3v1024x8m81_0/LWL[17]
-+ xdec128_3v1024x8m81_0/LWL[34] xdec128_3v1024x8m81_0/LWL[112] xdec128_3v1024x8m81_0/LWL[89]
-+ xdec128_3v1024x8m81_0/LWL[122] xdec128_3v1024x8m81_0/LWL[99] xdec128_3v1024x8m81_0/LWL[19]
-+ xdec128_3v1024x8m81_0/LWL[68] xdec128_3v1024x8m81_0/LWL[36] xdec128_3v1024x8m81_0/LWL[105]
-+ xdec128_3v1024x8m81_0/LWL[78] xdec128_3v1024x8m81_0/LWL[115] xdec128_3v1024x8m81_0/LWL[88]
-+ xdec128_3v1024x8m81_0/LWL[38] xdec128_3v1024x8m81_0/LWL[125] VDD xdec128_3v1024x8m81_0/LWL[98]
-+ xdec128_3v1024x8m81_0/LWL[39] xdec128_3v1024x8m81_0/LWL[104] D[2] xdec128_3v1024x8m81_0/LWL[114]
-+ xdec128_3v1024x8m81_0/LWL[58] xdec128_3v1024x8m81_0/LWL[124] xdec128_3v1024x8m81_0/LWL[59]
-+ xdec128_3v1024x8m81_0/LWL[107] xdec128_3v1024x8m81_0/LWL[71] xdec128_3v1024x8m81_0/LWL[117]
-+ xdec128_3v1024x8m81_0/LWL[81] xdec128_3v1024x8m81_0/LWL[91] control_3v1024x8_3v1024x8m81_0/IGWEN
-+ xdec128_3v1024x8m81_0/LWL[106] xdec128_3v1024x8m81_0/LWL[70] xdec128_3v1024x8m81_0/LWL[116]
-+ xdec128_3v1024x8m81_0/LWL[21] xdec128_3v1024x8m81_0/LWL[80] xdec128_3v1024x8m81_0/LWL[126]
-+ xdec128_3v1024x8m81_0/LWL[90] xdec128_3v1024x8m81_0/LWL[22] control_3v1024x8_3v1024x8m81_0/LYS[0]
-+ xdec128_3v1024x8m81_0/LWL[23] xdec128_3v1024x8m81_0/LWL[40] xdec128_3v1024x8m81_0/LWL[109]
-+ xdec128_3v1024x8m81_0/LWL[73] control_3v1024x8_3v1024x8m81_0/LYS[1] xdec128_3v1024x8m81_0/LWL[24]
-+ xdec128_3v1024x8m81_0/LWL[119] xdec128_3v1024x8m81_0/LWL[41] xdec128_3v1024x8m81_0/LWL[83]
-+ control_3v1024x8_3v1024x8m81_0/LYS[2] xdec128_3v1024x8m81_0/LWL[25] xdec128_3v1024x8m81_0/LWL[93]
-+ xdec128_3v1024x8m81_0/LWL[42] control_3v1024x8_3v1024x8m81_0/LYS[3] xdec128_3v1024x8m81_0/LWL[26]
-+ xdec128_3v1024x8m81_0/LWL[43] xdec128_3v1024x8m81_0/LWL[60] xdec128_3v1024x8m81_0/LWL[108]
-+ xdec128_3v1024x8m81_0/LWL[72] control_3v1024x8_3v1024x8m81_0/LYS[4] xdec128_3v1024x8m81_0/LWL[27]
-+ xdec128_3v1024x8m81_0/LWL[44] xdec128_3v1024x8m81_0/LWL[118] xdec128_3v1024x8m81_0/LWL[61]
-+ xdec128_3v1024x8m81_0/LWL[82] control_3v1024x8_3v1024x8m81_0/LYS[5] xdec128_3v1024x8m81_0/LWL[28]
-+ xdec128_3v1024x8m81_0/LWL[45] xdec128_3v1024x8m81_0/LWL[62] xdec128_3v1024x8m81_0/LWL[92]
-+ control_3v1024x8_3v1024x8m81_0/LYS[6] xdec128_3v1024x8m81_0/LWL[29] xdec128_3v1024x8m81_0/LWL[46]
-+ xdec128_3v1024x8m81_0/LWL[65] control_3v1024x8_3v1024x8m81_0/LYS[7] xdec128_3v1024x8m81_0/LWL[75]
-+ xdec128_3v1024x8m81_0/LWL[47] xdec128_3v1024x8m81_0/LWL[85] xdec128_3v1024x8m81_0/LWL[127]
-+ xdec128_3v1024x8m81_0/LWL[48] xdec128_3v1024x8m81_0/LWL[0] xdec128_3v1024x8m81_0/LWL[95]
-+ VDD xdec128_3v1024x8m81_0/LWL[49] xdec128_3v1024x8m81_0/LWL[64] xdec128_3v1024x8m81_0/LWL[1]
-+ xdec128_3v1024x8m81_0/LWL[101] xdec128_3v1024x8m81_0/LWL[74] xdec128_3v1024x8m81_0/LWL[2]
-+ xdec128_3v1024x8m81_0/LWL[111] VDD xdec128_3v1024x8m81_0/LWL[84] xdec128_3v1024x8m81_0/LWL[3]
-+ xdec128_3v1024x8m81_0/LWL[121] VDD xdec128_3v1024x8m81_0/LWL[94] xdec128_3v1024x8m81_0/LWL[4]
-+ xdec128_3v1024x8m81_0/LWL[67] xdec128_3v1024x8m81_0/LWL[63] xdec128_3v1024x8m81_0/LWL[100]
-+ xdec128_3v1024x8m81_0/LWL[10] xdec128_3v1024x8m81_0/LWL[77] xdec128_3v1024x8m81_0/LWL[5]
-+ xdec128_3v1024x8m81_0/LWL[110] xdec128_3v1024x8m81_0/LWL[11] xdec128_3v1024x8m81_0/LWL[87]
-+ VDD xdec128_3v1024x8m81_0/LWL[6] xdec128_3v1024x8m81_0/LWL[120] WEN[3] xdec128_3v1024x8m81_0/LWL[97]
-+ xdec128_3v1024x8m81_0/LWL[12] xdec128_3v1024x8m81_0/LWL[7] VDD VDD rcol4_1024_3v1024x8m81_0/GWE
-+ xdec128_3v1024x8m81_0/LWL[66] xdec128_3v1024x8m81_0/men VDD xdec128_3v1024x8m81_0/LWL[13]
-+ VDD xdec128_3v1024x8m81_0/LWL[103] xdec128_3v1024x8m81_0/LWL[8] VSS lcol4_1024_3v1024x8m81
-Xcontrol_3v1024x8_3v1024x8m81_0 A[9] A[8] A[7] A[6] A[5] A[4] A[3] A[2] A[1] A[0]
-+ control_3v1024x8_3v1024x8m81_0/xc[3] control_3v1024x8_3v1024x8m81_0/xc[2] xdec128_3v1024x8m81_0/xb[3]
-+ xdec128_3v1024x8m81_0/xb[2] xdec128_3v1024x8m81_0/xb[1] xdec128_3v1024x8m81_0/xb[0]
-+ CLK control_3v1024x8_3v1024x8m81_0/IGWEN GWEN control_3v1024x8_3v1024x8m81_0/RYS[7]
-+ control_3v1024x8_3v1024x8m81_0/RYS[6] control_3v1024x8_3v1024x8m81_0/RYS[5] control_3v1024x8_3v1024x8m81_0/RYS[4]
-+ control_3v1024x8_3v1024x8m81_0/RYS[3] control_3v1024x8_3v1024x8m81_0/RYS[2] control_3v1024x8_3v1024x8m81_0/RYS[1]
-+ control_3v1024x8_3v1024x8m81_0/RYS[0] control_3v1024x8_3v1024x8m81_0/LYS[7] control_3v1024x8_3v1024x8m81_0/LYS[6]
-+ control_3v1024x8_3v1024x8m81_0/LYS[5] control_3v1024x8_3v1024x8m81_0/LYS[4] control_3v1024x8_3v1024x8m81_0/LYS[3]
-+ control_3v1024x8_3v1024x8m81_0/LYS[2] control_3v1024x8_3v1024x8m81_0/LYS[1] control_3v1024x8_3v1024x8m81_0/LYS[0]
-+ rcol4_1024_3v1024x8m81_0/tblhl VDD VDD xdec128_3v1024x8m81_0/men CEN VDD xdec128_3v1024x8m81_0/xa[0]
-+ xdec128_3v1024x8m81_0/xa[1] xdec128_3v1024x8m81_0/xa[2] VDD xdec128_3v1024x8m81_0/xa[3]
-+ xdec128_3v1024x8m81_0/xc[1] xdec128_3v1024x8m81_0/xa[4] xdec128_3v1024x8m81_0/xc[0]
-+ xdec128_3v1024x8m81_0/xa[5] VDD xdec128_3v1024x8m81_0/xa[6] rcol4_1024_3v1024x8m81_0/GWE
-+ xdec128_3v1024x8m81_0/xa[7] VDD VDD VSS control_3v1024x8_3v1024x8m81
-Xxdec128_3v1024x8m81_0 xdec128_3v1024x8m81_0/DLWL xdec128_3v1024x8m81_0/DRWL xdec128_3v1024x8m81_0/xa[7]
-+ xdec128_3v1024x8m81_0/xa[6] xdec128_3v1024x8m81_0/xa[5] xdec128_3v1024x8m81_0/xa[4]
-+ xdec128_3v1024x8m81_0/xa[3] xdec128_3v1024x8m81_0/xa[2] xdec128_3v1024x8m81_0/xa[1]
-+ xdec128_3v1024x8m81_0/xa[0] xdec128_3v1024x8m81_0/LWL[119] xdec128_3v1024x8m81_0/LWL[118]
-+ xdec128_3v1024x8m81_0/LWL[117] xdec128_3v1024x8m81_0/LWL[115] xdec128_3v1024x8m81_0/LWL[114]
-+ xdec128_3v1024x8m81_0/LWL[112] xdec128_3v1024x8m81_0/LWL[111] xdec128_3v1024x8m81_0/LWL[110]
-+ xdec128_3v1024x8m81_0/LWL[109] xdec128_3v1024x8m81_0/LWL[108] xdec128_3v1024x8m81_0/LWL[105]
-+ xdec128_3v1024x8m81_0/LWL[99] xdec128_3v1024x8m81_0/LWL[98] xdec128_3v1024x8m81_0/LWL[97]
-+ xdec128_3v1024x8m81_0/LWL[96] xdec128_3v1024x8m81_0/LWL[95] xdec128_3v1024x8m81_0/LWL[94]
-+ xdec128_3v1024x8m81_0/LWL[93] xdec128_3v1024x8m81_0/LWL[92] xdec128_3v1024x8m81_0/LWL[91]
-+ xdec128_3v1024x8m81_0/LWL[89] xdec128_3v1024x8m81_0/LWL[85] xdec128_3v1024x8m81_0/LWL[84]
-+ xdec128_3v1024x8m81_0/LWL[82] xdec128_3v1024x8m81_0/LWL[79] xdec128_3v1024x8m81_0/LWL[78]
-+ xdec128_3v1024x8m81_0/LWL[77] xdec128_3v1024x8m81_0/LWL[76] xdec128_3v1024x8m81_0/LWL[75]
-+ xdec128_3v1024x8m81_0/LWL[74] xdec128_3v1024x8m81_0/LWL[73] xdec128_3v1024x8m81_0/LWL[71]
-+ xdec128_3v1024x8m81_0/LWL[69] xdec128_3v1024x8m81_0/LWL[65] xdec128_3v1024x8m81_0/LWL[64]
-+ xdec128_3v1024x8m81_0/LWL[59] xdec128_3v1024x8m81_0/LWL[58] xdec128_3v1024x8m81_0/LWL[57]
-+ xdec128_3v1024x8m81_0/LWL[56] xdec128_3v1024x8m81_0/LWL[55] xdec128_3v1024x8m81_0/LWL[54]
-+ xdec128_3v1024x8m81_0/LWL[53] xdec128_3v1024x8m81_0/LWL[52] xdec128_3v1024x8m81_0/LWL[50]
-+ xdec128_3v1024x8m81_0/LWL[45] xdec128_3v1024x8m81_0/LWL[40] xdec128_3v1024x8m81_0/LWL[38]
-+ xdec128_3v1024x8m81_0/LWL[37] xdec128_3v1024x8m81_0/LWL[36] xdec128_3v1024x8m81_0/LWL[35]
-+ xdec128_3v1024x8m81_0/LWL[34] xdec128_3v1024x8m81_0/LWL[33] xdec128_3v1024x8m81_0/LWL[30]
-+ xdec128_3v1024x8m81_0/LWL[29] xdec128_3v1024x8m81_0/LWL[22] xdec128_3v1024x8m81_0/LWL[21]
-+ xdec128_3v1024x8m81_0/LWL[20] xdec128_3v1024x8m81_0/LWL[19] xdec128_3v1024x8m81_0/LWL[17]
-+ xdec128_3v1024x8m81_0/LWL[16] xdec128_3v1024x8m81_0/LWL[15] xdec128_3v1024x8m81_0/LWL[14]
-+ xdec128_3v1024x8m81_0/LWL[12] xdec128_3v1024x8m81_0/LWL[9] xdec128_3v1024x8m81_0/LWL[8]
-+ xdec128_3v1024x8m81_0/LWL[6] xdec128_3v1024x8m81_0/LWL[5] xdec128_3v1024x8m81_0/LWL[3]
-+ xdec128_3v1024x8m81_0/LWL[0] xdec128_3v1024x8m81_0/xb[3] xdec128_3v1024x8m81_0/xb[2]
-+ xdec128_3v1024x8m81_0/xb[1] xdec128_3v1024x8m81_0/xb[0] xdec128_3v1024x8m81_0/RWL[127]
-+ xdec128_3v1024x8m81_0/RWL[126] xdec128_3v1024x8m81_0/RWL[123] xdec128_3v1024x8m81_0/RWL[119]
-+ xdec128_3v1024x8m81_0/RWL[118] xdec128_3v1024x8m81_0/RWL[117] xdec128_3v1024x8m81_0/RWL[116]
-+ xdec128_3v1024x8m81_0/RWL[115] xdec128_3v1024x8m81_0/RWL[113] xdec128_3v1024x8m81_0/RWL[112]
-+ xdec128_3v1024x8m81_0/RWL[111] xdec128_3v1024x8m81_0/RWL[110] xdec128_3v1024x8m81_0/RWL[108]
-+ xdec128_3v1024x8m81_0/RWL[106] xdec128_3v1024x8m81_0/RWL[103] xdec128_3v1024x8m81_0/RWL[97]
-+ xdec128_3v1024x8m81_0/RWL[91] xdec128_3v1024x8m81_0/RWL[90] xdec128_3v1024x8m81_0/RWL[89]
-+ xdec128_3v1024x8m81_0/RWL[86] xdec128_3v1024x8m81_0/RWL[85] xdec128_3v1024x8m81_0/RWL[84]
-+ xdec128_3v1024x8m81_0/RWL[82] xdec128_3v1024x8m81_0/RWL[74] xdec128_3v1024x8m81_0/RWL[73]
-+ xdec128_3v1024x8m81_0/RWL[72] xdec128_3v1024x8m81_0/RWL[71] xdec128_3v1024x8m81_0/RWL[69]
-+ xdec128_3v1024x8m81_0/RWL[66] xdec128_3v1024x8m81_0/RWL[65] xdec128_3v1024x8m81_0/RWL[64]
-+ xdec128_3v1024x8m81_0/RWL[62] xdec128_3v1024x8m81_0/RWL[58] xdec128_3v1024x8m81_0/RWL[57]
-+ xdec128_3v1024x8m81_0/RWL[56] xdec128_3v1024x8m81_0/RWL[55] xdec128_3v1024x8m81_0/RWL[54]
-+ xdec128_3v1024x8m81_0/RWL[53] xdec128_3v1024x8m81_0/RWL[51] xdec128_3v1024x8m81_0/RWL[50]
-+ xdec128_3v1024x8m81_0/RWL[48] xdec128_3v1024x8m81_0/RWL[47] xdec128_3v1024x8m81_0/RWL[46]
-+ xdec128_3v1024x8m81_0/RWL[44] xdec128_3v1024x8m81_0/RWL[39] xdec128_3v1024x8m81_0/RWL[38]
-+ xdec128_3v1024x8m81_0/RWL[37] xdec128_3v1024x8m81_0/RWL[36] xdec128_3v1024x8m81_0/RWL[35]
-+ xdec128_3v1024x8m81_0/RWL[32] xdec128_3v1024x8m81_0/RWL[25] xdec128_3v1024x8m81_0/RWL[20]
-+ xdec128_3v1024x8m81_0/RWL[19] xdec128_3v1024x8m81_0/RWL[18] xdec128_3v1024x8m81_0/RWL[17]
-+ xdec128_3v1024x8m81_0/RWL[13] xdec128_3v1024x8m81_0/RWL[12] xdec128_3v1024x8m81_0/RWL[11]
-+ xdec128_3v1024x8m81_0/RWL[10] xdec128_3v1024x8m81_0/RWL[9] xdec128_3v1024x8m81_0/RWL[8]
-+ xdec128_3v1024x8m81_0/RWL[6] xdec128_3v1024x8m81_0/RWL[5] xdec128_3v1024x8m81_0/RWL[4]
-+ xdec128_3v1024x8m81_0/RWL[3] xdec128_3v1024x8m81_0/RWL[2] xdec128_3v1024x8m81_0/xc[1]
-+ xdec128_3v1024x8m81_0/xc[0] xdec128_3v1024x8m81_0/RWL[93] xdec128_3v1024x8m81_0/RWL[59]
-+ xdec128_3v1024x8m81_0/RWL[92] xdec128_3v1024x8m81_0/LWL[28] xdec128_3v1024x8m81_0/LWL[81]
-+ xdec128_3v1024x8m81_0/LWL[63] xdec128_3v1024x8m81_0/LWL[101] xdec128_3v1024x8m81_0/RWL[94]
-+ xdec128_3v1024x8m81_0/LWL[66] xdec128_3v1024x8m81_0/LWL[26] xdec128_3v1024x8m81_0/RWL[23]
-+ xdec128_3v1024x8m81_0/RWL[79] xdec128_3v1024x8m81_0/LWL[43] xdec128_3v1024x8m81_0/RWL[75]
-+ xdec128_3v1024x8m81_0/LWL[86] xdec128_3v1024x8m81_0/LWL[100] xdec128_3v1024x8m81_0/RWL[42]
-+ xdec128_3v1024x8m81_0/LWL[27] xdec128_3v1024x8m81_0/LWL[24] xdec128_3v1024x8m81_0/LWL[120]
-+ xdec128_3v1024x8m81_0/RWL[45] xdec128_3v1024x8m81_0/RWL[76] xdec128_3v1024x8m81_0/LWL[125]
-+ xdec128_3v1024x8m81_0/RWL[60] xdec128_3v1024x8m81_0/RWL[100] xdec128_3v1024x8m81_0/RWL[96]
-+ xdec128_3v1024x8m81_0/LWL[121] xdec128_3v1024x8m81_0/RWL[40] xdec128_3v1024x8m81_0/RWL[81]
-+ xdec128_3v1024x8m81_0/LWL[10] xdec128_3v1024x8m81_0/RWL[109] xdec128_3v1024x8m81_0/LWL[68]
-+ xdec128_3v1024x8m81_0/RWL[120] xdec128_3v1024x8m81_0/RWL[105] xdec128_3v1024x8m81_0/LWL[61]
-+ xdec128_3v1024x8m81_0/LWL[67] xdec128_3v1024x8m81_0/RWL[99] xdec128_3v1024x8m81_0/LWL[48]
-+ xdec128_3v1024x8m81_0/RWL[101] xdec128_3v1024x8m81_0/RWL[95] xdec128_3v1024x8m81_0/LWL[88]
-+ xdec128_3v1024x8m81_0/LWL[13] xdec128_3v1024x8m81_0/LWL[102] xdec128_3v1024x8m81_0/RWL[21]
-+ xdec128_3v1024x8m81_0/RWL[63] xdec128_3v1024x8m81_0/RWL[68] xdec128_3v1024x8m81_0/LWL[122]
-+ xdec128_3v1024x8m81_0/RWL[29] xdec128_3v1024x8m81_0/LWL[41] xdec128_3v1024x8m81_0/RWL[0]
-+ xdec128_3v1024x8m81_0/RWL[78] xdec128_3v1024x8m81_0/RWL[88] xdec128_3v1024x8m81_0/LWL[25]
-+ xdec128_3v1024x8m81_0/RWL[102] xdec128_3v1024x8m81_0/RWL[1] xdec128_3v1024x8m81_0/RWL[98]
-+ xdec128_3v1024x8m81_0/RWL[28] xdec128_3v1024x8m81_0/LWL[1] xdec128_3v1024x8m81_0/RWL[43]
-+ xdec128_3v1024x8m81_0/RWL[122] xdec128_3v1024x8m81_0/RWL[125] xdec128_3v1024x8m81_0/LWL[87]
-+ xdec128_3v1024x8m81_0/RWL[30] xdec128_3v1024x8m81_0/RWL[121] xdec128_3v1024x8m81_0/LWL[83]
-+ xdec128_3v1024x8m81_0/LWL[51] xdec128_3v1024x8m81_0/LWL[46] control_3v1024x8_3v1024x8m81_0/xc[3]
-+ xdec128_3v1024x8m81_0/LWL[104] xdec128_3v1024x8m81_0/RWL[26] xdec128_3v1024x8m81_0/LWL[107]
-+ xdec128_3v1024x8m81_0/RWL[67] control_3v1024x8_3v1024x8m81_0/xc[2] xdec128_3v1024x8m81_0/LWL[124]
-+ xdec128_3v1024x8m81_0/LWL[103] xdec128_3v1024x8m81_0/RWL[33] xdec128_3v1024x8m81_0/LWL[11]
-+ xdec128_3v1024x8m81_0/LWL[70] xdec128_3v1024x8m81_0/LWL[18] xdec128_3v1024x8m81_0/LWL[80]
-+ xdec128_3v1024x8m81_0/LWL[44] xdec128_3v1024x8m81_0/RWL[61] xdec128_3v1024x8m81_0/RWL[104]
-+ xdec128_3v1024x8m81_0/LWL[90] xdec128_3v1024x8m81_0/RWL[24] xdec128_3v1024x8m81_0/RWL[27]
-+ xdec128_3v1024x8m81_0/LWL[39] xdec128_3v1024x8m81_0/RWL[77] xdec128_3v1024x8m81_0/RWL[114]
-+ xdec128_3v1024x8m81_0/RWL[34] xdec128_3v1024x8m81_0/LWL[4] xdec128_3v1024x8m81_0/men
-+ xdec128_3v1024x8m81_0/LWL[113] xdec128_3v1024x8m81_0/RWL[124] xdec128_3v1024x8m81_0/LWL[47]
-+ xdec128_3v1024x8m81_0/RWL[16] xdec128_3v1024x8m81_0/LWL[23] xdec128_3v1024x8m81_0/RWL[70]
-+ xdec128_3v1024x8m81_0/LWL[62] xdec128_3v1024x8m81_0/RWL[31] xdec128_3v1024x8m81_0/LWL[31]
-+ xdec128_3v1024x8m81_0/RWL[41] xdec128_3v1024x8m81_0/RWL[80] xdec128_3v1024x8m81_0/LWL[42]
-+ xdec128_3v1024x8m81_0/LWL[106] xdec128_3v1024x8m81_0/RWL[7] xdec128_3v1024x8m81_0/RWL[52]
-+ xdec128_3v1024x8m81_0/RWL[22] xdec128_3v1024x8m81_0/LWL[7] xdec128_3v1024x8m81_0/LWL[127]
-+ xdec128_3v1024x8m81_0/RWL[49] xdec128_3v1024x8m81_0/RWL[87] xdec128_3v1024x8m81_0/LWL[116]
-+ VDD xdec128_3v1024x8m81_0/RWL[15] xdec128_3v1024x8m81_0/LWL[32] xdec128_3v1024x8m81_0/LWL[2]
-+ xdec128_3v1024x8m81_0/LWL[126] xdec128_3v1024x8m81_0/LWL[123] xdec128_3v1024x8m81_0/RWL[14]
-+ xdec128_3v1024x8m81_0/RWL[83] xdec128_3v1024x8m81_0/LWL[49] xdec128_3v1024x8m81_0/LWL[72]
-+ xdec128_3v1024x8m81_0/LWL[60] xdec128_3v1024x8m81_0/RWL[107] VSS xdec128_3v1024x8m81
+* Black-box entry subcircuit for gf180mcu_ocd_ip_sram__sram1024x8m8wm1 abstract view
+.subckt gf180mcu_ocd_ip_sram__sram1024x8m8wm1 VSS VDD A[9] A[8] A[7] A[6] A[5] A[4]
++ A[3] A[2] A[1] A[0] CLK GWEN Q[7] Q[6] Q[5] Q[4] Q[3] Q[2] Q[1] Q[0] WEN[7] WEN[6]
++ WEN[5] WEN[4] WEN[3] WEN[2] WEN[1] WEN[0] D[7] D[6] D[5] D[4] D[3] D[2] D[1] D[0]
++ CEN
 .ends
 
 * Black-box entry subcircuit for slot9_wrapper abstract view
@@ -56220,26 +56011,31 @@ X_6012_ vddd vddd vssd vssd _6013_/S _6196_/A _6680_/Q _6680_/D gf180mcu_as_sc_m
 + s3_an[0] s3_an[1] s4_an[0] vss3v3 s5_an[0] s5_an[1] s6_an[0] s6_an[1] s7_an[0] s7_an[1]
 + s8_an[0] s9_an[0] s9_an[1] s9_an[2] analog[0] analog[1] analog[2] analog[3] s10_an[1]
 + s10_an[2] s11_an[0] s12_an[0] s12_an[1] s13_an[0] s13_an[1] s14_an[0] s14_an[1]
-+ s15_an[0] s16_an[0] s16_an[1] s17_an[0] s17_an[1] s18_an[0] s18_an[1] SDO_out SDO_oe
-+ SDO_ie SDO_pullup SDO_pulldown SDO_schmitt SDO_slew SDI_in SDI_pullup SDI_pulldown
-+ CSB_in CSB_pullup CSB_pulldown SCK_in SCK_pullup SCK_pulldown clk_in clk_pullup
-+ clk_pulldown gpio_0_in gpio_0_out gpio_0_oe gpio_0_ie gpio_0_pullup gpio_0_pulldown
-+ gpio_0_schmitt gpio_0_slew gpio_1_in gpio_1_out gpio_1_oe gpio_1_ie gpio_1_pullup
-+ gpio_1_pulldown gpio_1_schmitt gpio_1_slew gpio_2_in gpio_2_out gpio_2_oe gpio_2_ie
-+ gpio_2_pullup gpio_2_pulldown gpio_2_schmitt gpio_2_slew gpio_3_in gpio_3_out gpio_3_oe
-+ gpio_3_ie gpio_3_pullup gpio_3_pulldown gpio_3_schmitt gpio_3_slew gpio_4_in gpio_4_out
-+ gpio_4_oe gpio_4_ie gpio_4_pullup gpio_4_pulldown gpio_4_schmitt gpio_4_slew gpio_5_in
-+ gpio_5_out gpio_5_oe gpio_5_ie gpio_5_pullup gpio_5_pulldown gpio_5_schmitt gpio_5_slew
-+ gpio_6_in gpio_6_out gpio_6_oe gpio_6_ie gpio_6_pullup gpio_6_pulldown gpio_6_schmitt
-+ gpio_6_slew gpio_7_in gpio_7_out gpio_7_oe gpio_7_ie gpio_7_pullup gpio_7_pulldown
-+ gpio_7_schmitt gpio_7_slew gpio_8_in gpio_8_out gpio_8_oe gpio_8_ie gpio_8_pullup
-+ gpio_8_pulldown gpio_8_schmitt gpio_8_slew gpio_9_in gpio_9_out gpio_9_oe gpio_9_ie
-+ gpio_9_pullup gpio_9_pulldown gpio_9_schmitt gpio_9_slew gpio_10_in gpio_10_out
-+ gpio_10_oe gpio_10_ie gpio_10_pullup gpio_10_pulldown gpio_10_schmitt gpio_10_slew
-+ gpio_11_in gpio_11_out gpio_11_oe gpio_11_ie gpio_11_pullup gpio_11_pulldown gpio_11_schmitt
-+ gpio_11_slew s4_an[1] s15_an[1] SDO_zero SDI_zero CSB_zero CSB_one SCK_zero clk_zero
-+ vss3v3_uq0 vss3v3_uq1 vss3v3_uq2 vss3v3_uq3 vss5v0_uq0 vss5v0_uq1 vss5v0_uq2 vss5v0_uq4
-Xslot16_wrapper_0 s16_an[0] s16_an[1] slot16_wrapper_0/vdd_3v3 vss5v0_uq4 slot16_wrapper_0/vdd_5v0
++ s15_an[0] s17_an[0] s17_an[1] s18_an[0] s18_an[1] SDO_out SDO_oe SDO_ie SDO_pullup
++ SDO_pulldown SDO_schmitt SDO_slew SDI_in SDI_pullup SDI_pulldown CSB_in CSB_pullup
++ CSB_pulldown SCK_in SCK_pullup SCK_pulldown clk_in clk_pullup clk_pulldown gpio_0_in
++ gpio_0_out gpio_0_oe gpio_0_ie gpio_0_pullup gpio_0_pulldown gpio_0_schmitt gpio_0_slew
++ gpio_1_in gpio_1_out gpio_1_oe gpio_1_ie gpio_1_pullup gpio_1_pulldown gpio_1_schmitt
++ gpio_1_slew gpio_2_in gpio_2_out gpio_2_oe gpio_2_ie gpio_2_pullup gpio_2_pulldown
++ gpio_2_schmitt gpio_2_slew gpio_3_in gpio_3_out gpio_3_oe gpio_3_ie gpio_3_pullup
++ gpio_3_pulldown gpio_3_schmitt gpio_3_slew gpio_4_in gpio_4_out gpio_4_oe gpio_4_ie
++ gpio_4_pullup gpio_4_pulldown gpio_4_schmitt gpio_4_slew gpio_5_in gpio_5_out gpio_5_oe
++ gpio_5_ie gpio_5_pullup gpio_5_pulldown gpio_5_schmitt gpio_5_slew gpio_6_in gpio_6_out
++ gpio_6_oe gpio_6_ie gpio_6_pullup gpio_6_pulldown gpio_6_schmitt gpio_6_slew gpio_7_in
++ gpio_7_out gpio_7_oe gpio_7_ie gpio_7_pullup gpio_7_pulldown gpio_7_schmitt gpio_7_slew
++ gpio_8_in gpio_8_out gpio_8_oe gpio_8_ie gpio_8_pullup gpio_8_pulldown gpio_8_schmitt
++ gpio_8_slew gpio_9_in gpio_9_out gpio_9_oe gpio_9_ie gpio_9_pullup gpio_9_pulldown
++ gpio_9_schmitt gpio_9_slew gpio_10_in gpio_10_out gpio_10_oe gpio_10_ie gpio_10_pullup
++ gpio_10_pulldown gpio_10_schmitt gpio_10_slew gpio_11_in gpio_11_out gpio_11_oe
++ gpio_11_ie gpio_11_pullup gpio_11_pulldown gpio_11_schmitt gpio_11_slew s4_an[1]
++ s15_an[1] SDO_zero SDI_zero CSB_zero CSB_one SCK_zero clk_zero vss3v3_uq0 vss3v3_uq1
++ vss3v3_uq2 vss3v3_uq3 vss5v0_uq0 vss5v0_uq1 vss5v0_uq2 vss5v0_uq4
+Xslot16_wrapper_0 slot16_wrapper_0/s16_an_0_outn slot16_wrapper_0/s16_an_0_outp slot16_wrapper_0/s16_an_0_vref
++ slot16_wrapper_0/s16_an_0_vbp slot16_wrapper_0/s16_an_0_vcm slot16_wrapper_0/s16_an_0_x
++ slot16_wrapper_0/s16_an_0_y slot16_wrapper_0/s16_an_0_xc slot16_wrapper_0/s16_an_0_yc
++ slot16_wrapper_0/s16_an_1_en_hvd slot16_wrapper_0/s16_an_1_vfb slot16_wrapper_0/s16_an_1_vabp
++ slot16_wrapper_0/s16_an_1_a slot16_wrapper_0/s16_an_1_vcn2 slot16_wrapper_0/s16_an_1_b
++ slot16_wrapper_0/s16_an_1_vabn slot16_wrapper_0/vdd_3v3 vss5v0_uq4 slot16_wrapper_0/vdd_5v0
 + vss5v0_uq4 slot16_wrapper_0/analog_bus3 slot16_wrapper_0/analog_bus2 slot16_wrapper_0/analog_bus1
 + slot16_wrapper_0/analog_bus0 slot16_wrapper_0/vbias slot16_wrapper_0/ibias0 slot16_wrapper_0/ibias1
 + slot16_wrapper_0/dig_out[0] slot16_wrapper_0/dig_out[1] slot16_wrapper_0/dig_out[2]
@@ -57516,22 +57312,24 @@ Xslot10_wrapper_0 slot10_wrapper_0/vss3v3 s10_an[1] s10_an[2] slot10_wrapper_0/v
 + slot10_wrapper_0/dig_in[20] slot10_wrapper_0/dig_in[21] slot10_wrapper_0/dig_in[22]
 + slot10_wrapper_0/dig_in[23] slot10_wrapper_0/reset slot10_wrapper_0/enable slot10_wrapper_0/clk
 + slot10_wrapper
-Xslot14_wrapper_0 s14_an[0] s14_an[1] slot14_wrapper_0/vdd_3v3 vss5v0_uq4 slot14_wrapper_0/vdd_5v0
-+ vss5v0_uq4 slot14_wrapper_0/analog_bus3 slot14_wrapper_0/analog_bus2 slot14_wrapper_0/analog_bus1
-+ slot14_wrapper_0/analog_bus0 slot14_wrapper_0/vbias slot14_wrapper_0/ibias0 slot14_wrapper_0/ibias1
-+ slot14_wrapper_0/dig_out[0] slot14_wrapper_0/dig_out[1] slot14_wrapper_0/dig_out[2]
-+ slot14_wrapper_0/dig_out[3] slot14_wrapper_0/dig_out[4] slot14_wrapper_0/dig_out[5]
-+ slot14_wrapper_0/dig_out[6] slot14_wrapper_0/dig_out[7] slot14_wrapper_0/dig_out[8]
-+ slot14_wrapper_0/dig_out[9] slot14_wrapper_0/dig_out[10] slot14_wrapper_0/dig_out[11]
-+ slot14_wrapper_0/dig_in[0] slot14_wrapper_0/dig_in[1] slot14_wrapper_0/dig_in[2]
-+ slot14_wrapper_0/dig_in[3] slot14_wrapper_0/dig_in[4] slot14_wrapper_0/dig_in[5]
-+ slot14_wrapper_0/dig_in[6] slot14_wrapper_0/dig_in[7] slot14_wrapper_0/dig_in[8]
-+ slot14_wrapper_0/dig_in[9] slot14_wrapper_0/dig_in[10] slot14_wrapper_0/dig_in[11]
-+ slot14_wrapper_0/dig_in[12] slot14_wrapper_0/dig_in[13] slot14_wrapper_0/dig_in[14]
-+ slot14_wrapper_0/dig_in[15] slot14_wrapper_0/dig_in[16] slot14_wrapper_0/dig_in[17]
-+ slot14_wrapper_0/dig_in[18] slot14_wrapper_0/dig_in[19] slot14_wrapper_0/dig_in[20]
-+ slot14_wrapper_0/dig_in[21] slot14_wrapper_0/dig_in[22] slot14_wrapper_0/dig_in[23]
-+ slot14_wrapper_0/reset slot14_wrapper_0/enable slot14_wrapper_0/clk slot14_wrapper
+Xslot14_wrapper_0 s14_an[0] s14_an[1] slot14_wrapper_0/s14_an_1_in slot14_wrapper_0/s14_an_1_pullup
++ slot14_wrapper_0/s14_an_1_pulldown slot14_wrapper_0/s14_an_1_zero slot14_wrapper_0/s14_an_1_one
++ slot14_wrapper_0/vdd_3v3 vss5v0_uq4 slot14_wrapper_0/vdd_5v0 vss5v0_uq4 slot14_wrapper_0/analog_bus3
++ slot14_wrapper_0/analog_bus2 slot14_wrapper_0/analog_bus1 slot14_wrapper_0/analog_bus0
++ slot14_wrapper_0/vbias slot14_wrapper_0/ibias0 slot14_wrapper_0/ibias1 slot14_wrapper_0/dig_out[0]
++ slot14_wrapper_0/dig_out[1] slot14_wrapper_0/dig_out[2] slot14_wrapper_0/dig_out[3]
++ slot14_wrapper_0/dig_out[4] slot14_wrapper_0/dig_out[5] slot14_wrapper_0/dig_out[6]
++ slot14_wrapper_0/dig_out[7] slot14_wrapper_0/dig_out[8] slot14_wrapper_0/dig_out[9]
++ slot14_wrapper_0/dig_out[10] slot14_wrapper_0/dig_out[11] slot14_wrapper_0/dig_in[0]
++ slot14_wrapper_0/dig_in[1] slot14_wrapper_0/dig_in[2] slot14_wrapper_0/dig_in[3]
++ slot14_wrapper_0/dig_in[4] slot14_wrapper_0/dig_in[5] slot14_wrapper_0/dig_in[6]
++ slot14_wrapper_0/dig_in[7] slot14_wrapper_0/dig_in[8] slot14_wrapper_0/dig_in[9]
++ slot14_wrapper_0/dig_in[10] slot14_wrapper_0/dig_in[11] slot14_wrapper_0/dig_in[12]
++ slot14_wrapper_0/dig_in[13] slot14_wrapper_0/dig_in[14] slot14_wrapper_0/dig_in[15]
++ slot14_wrapper_0/dig_in[16] slot14_wrapper_0/dig_in[17] slot14_wrapper_0/dig_in[18]
++ slot14_wrapper_0/dig_in[19] slot14_wrapper_0/dig_in[20] slot14_wrapper_0/dig_in[21]
++ slot14_wrapper_0/dig_in[22] slot14_wrapper_0/dig_in[23] slot14_wrapper_0/reset slot14_wrapper_0/enable
++ slot14_wrapper_0/clk slot14_wrapper
 Xslot18_wrapper_0 s18_an[0] s18_an[1] slot18_wrapper_0/vdd_3v3 vss5v0_uq4 slot18_wrapper_0/vdd_5v0
 + vss5v0_uq4 slot18_wrapper_0/analog_bus3 slot18_wrapper_0/analog_bus2 slot18_wrapper_0/analog_bus1
 + slot18_wrapper_0/analog_bus0 slot18_wrapper_0/vbias slot18_wrapper_0/ibias0 slot18_wrapper_0/ibias1
@@ -57578,18 +57376,18 @@ Xslot5_wrapper_0 s5_an[0] s5_an[1] slot5_wrapper_0/vdd_3v3 vss5v0_uq4 slot5_wrap
 + slot5_wrapper_0/dig_in[18] slot5_wrapper_0/dig_in[19] slot5_wrapper_0/dig_in[20]
 + slot5_wrapper_0/dig_in[21] slot5_wrapper_0/dig_in[22] slot5_wrapper_0/dig_in[23]
 + slot5_wrapper_0/reset slot5_wrapper_0/enable slot5_wrapper_0/clk slot5_wrapper
-Xgf180mcu_ocd_ip_sram__sram1024x8m8wm1_0 housekeeping_top_0/sram_addr[7] housekeeping_top_0/sram_addr[6]
-+ housekeeping_top_0/sram_addr[4] housekeeping_top_0/sram_addr[3] housekeeping_top_0/sram_addr[2]
-+ housekeeping_top_0/sram_addr[1] housekeeping_top_0/sram_addr[0] housekeeping_top_0/sram_clk
-+ housekeeping_top_0/sram_writeb housekeeping_top_0/sram_odata[7] housekeeping_top_0/sram_odata[6]
-+ housekeeping_top_0/sram_odata[5] housekeeping_top_0/sram_odata[2] housekeeping_top_0/sram_odata[1]
-+ vss5v0_uq4 vss5v0_uq4 vss5v0_uq4 vss5v0_uq4 vss5v0_uq4 vss5v0_uq4 vss5v0_uq4 vss5v0_uq4
-+ housekeeping_top_0/sram_idata[6] housekeeping_top_0/sram_idata[3] housekeeping_top_0/sram_idata[2]
-+ housekeeping_top_0/sram_idata[1] housekeeping_top_0/sram_idata[0] gf180mcu_ocd_ip__por_0/por
-+ vss5v0_uq4 housekeeping_top_0/sram_idata[4] housekeeping_top_0/sram_idata[5] housekeeping_top_0/sram_addr[5]
-+ housekeeping_top_0/sram_idata[7] housekeeping_top_0/sram_addr[8] housekeeping_top_0/sram_addr[9]
-+ housekeeping_top_0/sram_odata[0] housekeeping_top_0/sram_odata[3] housekeeping_top_0/sram_odata[4]
-+ vddd gf180mcu_ocd_ip_sram__sram1024x8m8wm1
+Xgf180mcu_ocd_ip_sram__sram1024x8m8wm1_0 vss5v0_uq4 vddd housekeeping_top_0/sram_addr[9]
++ housekeeping_top_0/sram_addr[8] housekeeping_top_0/sram_addr[7] housekeeping_top_0/sram_addr[6]
++ housekeeping_top_0/sram_addr[5] housekeeping_top_0/sram_addr[4] housekeeping_top_0/sram_addr[3]
++ housekeeping_top_0/sram_addr[2] housekeeping_top_0/sram_addr[1] housekeeping_top_0/sram_addr[0]
++ housekeeping_top_0/sram_clk housekeeping_top_0/sram_writeb housekeeping_top_0/sram_odata[7]
++ housekeeping_top_0/sram_odata[6] housekeeping_top_0/sram_odata[5] housekeeping_top_0/sram_odata[4]
++ housekeeping_top_0/sram_odata[3] housekeeping_top_0/sram_odata[2] housekeeping_top_0/sram_odata[1]
++ housekeeping_top_0/sram_odata[0] vss5v0_uq4 vss5v0_uq4 vss5v0_uq4 vss5v0_uq4 vss5v0_uq4
++ vss5v0_uq4 vss5v0_uq4 vss5v0_uq4 housekeeping_top_0/sram_idata[7] housekeeping_top_0/sram_idata[6]
++ housekeeping_top_0/sram_idata[5] housekeeping_top_0/sram_idata[4] housekeeping_top_0/sram_idata[3]
++ housekeeping_top_0/sram_idata[2] housekeeping_top_0/sram_idata[1] housekeeping_top_0/sram_idata[0]
++ gf180mcu_ocd_ip__por_0/por gf180mcu_ocd_ip_sram__sram1024x8m8wm1
 Xslot9_wrapper_0 s9_an[0] s9_an[1] s9_an[2] slot9_wrapper_0/vdd_3v3 vss5v0_uq4 slot9_wrapper_0/vdd_5v0
 + vss5v0_uq4 slot9_wrapper_0/analog_bus3 slot9_wrapper_0/analog_bus2 slot9_wrapper_0/analog_bus1
 + slot9_wrapper_0/analog_bus0 slot9_wrapper_0/vbias slot9_wrapper_0/ibias0 slot9_wrapper_0/ibias1

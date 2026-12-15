@@ -9,7 +9,22 @@
  */
 
 module slot16_wrapper (
-    inout [0:1] s16_an,
+    inout s16_an_0_outn,
+    inout s16_an_0_outp,
+    inout s16_an_0_vref,
+    inout s16_an_0_vbp,
+    inout s16_an_0_vcm,
+    inout s16_an_0_x,
+    inout s16_an_0_y,
+    inout s16_an_0_xc,
+    inout s16_an_0_yc,
+    inout s16_an_1_en_hvd,
+    inout s16_an_1_vfb,
+    inout s16_an_1_vabp,
+    inout s16_an_1_a,
+    inout s16_an_1_vcn2,
+    inout s16_an_1_b,
+    inout s16_an_1_vabn,
     inout vdd_3v3,
     inout vss_5v0,
     inout vdd_5v0,

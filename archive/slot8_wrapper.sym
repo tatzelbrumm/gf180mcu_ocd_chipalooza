@@ -7,8 +7,8 @@ template="name=x1"
 V {}
 S {}
 E {}
-P 4 5 0 0 0 -380 200 -380 200 0 0 0 {}
-T {slot8_wrapper} 100.0 -398.0 0 0 0.3 0.3 {hcenter=true}
+P 4 5 0 0 0 -800 200 -800 200 0 0 0 {}
+T {slot8_wrapper} 100.0 -818.0 0 0 0.3 0.3 {hcenter=true}
 L 4 -20 -340 0 -340 {}
 T {vss5v0} 5 -340.0 0 0 0.25 0.25 {vcenter=true}
 B 5 -22.5 -342.5 -17.5 -337.5 {name=vss5v0 dir=inout}

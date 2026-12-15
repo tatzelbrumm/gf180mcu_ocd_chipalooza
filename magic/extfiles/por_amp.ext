@@ -1,0 +1,177 @@
+timestamp 1783037369
+version 8.3
+tech gf180mcuD
+style ngspice()
+scale 1000 1 0.5
+resistclasses 1000000 3250000 6300 7000 6300 7000 7300 1000000 60000 185000 60000 185000 6300 7000 6300 7000 6800 7300 350000 310000 1000000 90 90 90 90 40
+use nfet_03v3_J6SUXM XM4 -1 0 5648 0 1 -779
+use pfet_03v3_C7VN8M XM2 -1 0 2378 0 1 -780
+use pfet_03v3_C7VN8M pfet_03v3_C7VN8M_0 -1 0 2378 0 1 -1420
+use nfet_03v3_J6SUXX nfet_03v3_J6SUXX_0 1 0 5648 0 1 -1419
+port "nbias" 4 8101 -1676 8301 -1476 m1
+port "inp" 3 8105 -894 8305 -694 m1
+port "vss" 5 1190 -1993 1390 -1793 m1
+port "out" 1 8106 -1340 8306 -1140 m1
+port "ena" 6 1180 -1142 1380 -942 m1
+port "inn" 2 1190 -810 1390 -610 m1
+port "vdd3v3" 0 1200 -402 1400 -202 m1
+node "nbias" 0 0 8101 -1676 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_3862_n1508#" 0 0 3862 -1508 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_3702_n862#" 0 0 3702 -862 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "inp" 0 0 8105 -894 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "vss" 0 0 1190 -1993 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "out" 0 0 8106 -1340 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_1933_n1601#" 0 0 1933 -1601 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "ena" 0 0 1180 -1142 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "inn" 0 0 1190 -810 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "vdd3v3" 0 0 1200 -402 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_1540_n1110#" 0 0 1540 -1110 nw 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "XM4/a_n1812_n100#" "XM4/a_n1172_n100#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "XM4/a_n1172_n100#" "XM4/a_n532_n100#"
+merge "XM4/a_n532_n100#" "XM4/a_108_n100#"
+merge "XM4/a_108_n100#" "XM4/a_748_n100#"
+merge "XM4/a_748_n100#" "XM4/a_1388_n100#"
+merge "XM4/a_1388_n100#" "pfet_03v3_C7VN8M_0/a_n372_n100#"
+merge "pfet_03v3_C7VN8M_0/a_n372_n100#" "pfet_03v3_C7VN8M_0/a_n436_n192#"
+merge "pfet_03v3_C7VN8M_0/a_n436_n192#" "pfet_03v3_C7VN8M_0/a_n276_n192#"
+merge "pfet_03v3_C7VN8M_0/a_n276_n192#" "XM2/a_n436_n192#"
+merge "XM2/a_n436_n192#" "XM2/a_n276_n192#"
+merge "XM2/a_n276_n192#" "pfet_03v3_C7VN8M_0/a_268_n100#"
+merge "pfet_03v3_C7VN8M_0/a_268_n100#" "pfet_03v3_C7VN8M_0/a_n116_n192#"
+merge "pfet_03v3_C7VN8M_0/a_n116_n192#" "pfet_03v3_C7VN8M_0/a_44_n192#"
+merge "pfet_03v3_C7VN8M_0/a_44_n192#" "pfet_03v3_C7VN8M_0/a_204_n192#"
+merge "pfet_03v3_C7VN8M_0/a_204_n192#" "pfet_03v3_C7VN8M_0/a_364_n192#"
+merge "pfet_03v3_C7VN8M_0/a_364_n192#" "XM2/a_n52_n100#"
+merge "XM2/a_n52_n100#" "XM2/a_n116_n192#"
+merge "XM2/a_n116_n192#" "XM2/a_44_n192#"
+merge "XM2/a_44_n192#" "XM2/a_204_n192#"
+merge "XM2/a_204_n192#" "XM2/a_364_n192#"
+merge "XM2/a_364_n192#" "m1_1933_n1601#"
+merge "nfet_03v3_J6SUXX_0/a_1644_n192#" "nfet_03v3_J6SUXX_0/a_1484_n192#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "nfet_03v3_J6SUXX_0/a_1484_n192#" "nfet_03v3_J6SUXX_0/a_1004_n192#"
+merge "nfet_03v3_J6SUXX_0/a_1004_n192#" "nfet_03v3_J6SUXX_0/a_844_n192#"
+merge "nfet_03v3_J6SUXX_0/a_844_n192#" "nfet_03v3_J6SUXX_0/a_364_n192#"
+merge "nfet_03v3_J6SUXX_0/a_364_n192#" "nfet_03v3_J6SUXX_0/a_204_n192#"
+merge "nfet_03v3_J6SUXX_0/a_204_n192#" "nfet_03v3_J6SUXX_0/a_n276_n192#"
+merge "nfet_03v3_J6SUXX_0/a_n276_n192#" "nfet_03v3_J6SUXX_0/a_n436_n192#"
+merge "nfet_03v3_J6SUXX_0/a_n436_n192#" "nfet_03v3_J6SUXX_0/a_n916_n192#"
+merge "nfet_03v3_J6SUXX_0/a_n916_n192#" "nfet_03v3_J6SUXX_0/a_n1076_n192#"
+merge "nfet_03v3_J6SUXX_0/a_n1076_n192#" "nfet_03v3_J6SUXX_0/a_n1556_n192#"
+merge "nfet_03v3_J6SUXX_0/a_n1556_n192#" "nfet_03v3_J6SUXX_0/a_n1716_n192#"
+merge "nfet_03v3_J6SUXX_0/a_n1716_n192#" "ena"
+merge "nfet_03v3_J6SUXX_0/a_1964_n192#" "nfet_03v3_J6SUXX_0/a_2028_n100#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "nfet_03v3_J6SUXX_0/a_2028_n100#" "nfet_03v3_J6SUXX_0/a_1868_n100#"
+merge "nfet_03v3_J6SUXX_0/a_1868_n100#" "nfet_03v3_J6SUXX_0/a_1228_n100#"
+merge "nfet_03v3_J6SUXX_0/a_1228_n100#" "XM4/a_n2036_n192#"
+merge "XM4/a_n2036_n192#" "XM4/a_n2116_n91#"
+merge "XM4/a_n2116_n91#" "nfet_03v3_J6SUXX_0/a_588_n100#"
+merge "nfet_03v3_J6SUXX_0/a_588_n100#" "nfet_03v3_J6SUXX_0/a_n52_n100#"
+merge "nfet_03v3_J6SUXX_0/a_n52_n100#" "nfet_03v3_J6SUXX_0/a_n692_n100#"
+merge "nfet_03v3_J6SUXX_0/a_n692_n100#" "nfet_03v3_J6SUXX_0/a_n1332_n100#"
+merge "nfet_03v3_J6SUXX_0/a_n1332_n100#" "nfet_03v3_J6SUXX_0/a_n2036_n192#"
+merge "nfet_03v3_J6SUXX_0/a_n2036_n192#" "nfet_03v3_J6SUXX_0/a_n1972_n100#"
+merge "nfet_03v3_J6SUXX_0/a_n1972_n100#" "nfet_03v3_J6SUXX_0/a_n2116_n91#"
+merge "nfet_03v3_J6SUXX_0/a_n2116_n91#" "nfet_03v3_J6SUXX_0/a_n2254_n286#"
+merge "nfet_03v3_J6SUXX_0/a_n2254_n286#" "XM4/a_1964_n192#"
+merge "XM4/a_1964_n192#" "pfet_03v3_C7VN8M_0/VSUBS"
+merge "pfet_03v3_C7VN8M_0/VSUBS" "XM2/VSUBS"
+merge "XM2/VSUBS" "VSUBS"
+merge "VSUBS" "XM4/a_n2254_n286#"
+merge "XM4/a_n2254_n286#" "XM4/a_2028_n100#"
+merge "XM4/a_2028_n100#" "vss"
+merge "nfet_03v3_J6SUXX_0/a_1804_n192#" "nfet_03v3_J6SUXX_0/a_1324_n192#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "nfet_03v3_J6SUXX_0/a_1324_n192#" "nfet_03v3_J6SUXX_0/a_1164_n192#"
+merge "nfet_03v3_J6SUXX_0/a_1164_n192#" "nfet_03v3_J6SUXX_0/a_684_n192#"
+merge "nfet_03v3_J6SUXX_0/a_684_n192#" "nfet_03v3_J6SUXX_0/a_524_n192#"
+merge "nfet_03v3_J6SUXX_0/a_524_n192#" "nfet_03v3_J6SUXX_0/a_44_n192#"
+merge "nfet_03v3_J6SUXX_0/a_44_n192#" "nfet_03v3_J6SUXX_0/a_n116_n192#"
+merge "nfet_03v3_J6SUXX_0/a_n116_n192#" "nfet_03v3_J6SUXX_0/a_n596_n192#"
+merge "nfet_03v3_J6SUXX_0/a_n596_n192#" "nfet_03v3_J6SUXX_0/a_n756_n192#"
+merge "nfet_03v3_J6SUXX_0/a_n756_n192#" "nfet_03v3_J6SUXX_0/a_n1236_n192#"
+merge "nfet_03v3_J6SUXX_0/a_n1236_n192#" "nfet_03v3_J6SUXX_0/a_n1396_n192#"
+merge "nfet_03v3_J6SUXX_0/a_n1396_n192#" "nfet_03v3_J6SUXX_0/a_n1876_n192#"
+merge "nfet_03v3_J6SUXX_0/a_n1876_n192#" "nbias"
+merge "pfet_03v3_C7VN8M_0/a_n676_n91#" "pfet_03v3_C7VN8M_0/a_n532_n100#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "pfet_03v3_C7VN8M_0/a_n532_n100#" "pfet_03v3_C7VN8M_0/a_n596_n192#"
+merge "pfet_03v3_C7VN8M_0/a_n596_n192#" "XM2/a_n676_n91#"
+merge "XM2/a_n676_n91#" "XM2/a_n532_n100#"
+merge "XM2/a_n532_n100#" "XM2/a_n596_n192#"
+merge "XM2/a_n596_n192#" "pfet_03v3_C7VN8M_0/a_n212_n100#"
+merge "pfet_03v3_C7VN8M_0/a_n212_n100#" "pfet_03v3_C7VN8M_0/a_108_n100#"
+merge "pfet_03v3_C7VN8M_0/a_108_n100#" "pfet_03v3_C7VN8M_0/a_428_n100#"
+merge "pfet_03v3_C7VN8M_0/a_428_n100#" "pfet_03v3_C7VN8M_0/a_588_n100#"
+merge "pfet_03v3_C7VN8M_0/a_588_n100#" "pfet_03v3_C7VN8M_0/a_524_n192#"
+merge "pfet_03v3_C7VN8M_0/a_524_n192#" "pfet_03v3_C7VN8M_0/w_n838_n310#"
+merge "pfet_03v3_C7VN8M_0/w_n838_n310#" "XM2/a_n212_n100#"
+merge "XM2/a_n212_n100#" "XM2/a_108_n100#"
+merge "XM2/a_108_n100#" "XM2/a_428_n100#"
+merge "XM2/a_428_n100#" "XM2/a_588_n100#"
+merge "XM2/a_588_n100#" "XM2/a_524_n192#"
+merge "XM2/a_524_n192#" "XM2/w_n838_n310#"
+merge "XM2/w_n838_n310#" "vdd3v3"
+merge "vdd3v3" "w_1540_n1110#"
+merge "nfet_03v3_J6SUXX_0/a_1548_n100#" "XM4/a_n1972_n100#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "XM4/a_n1972_n100#" "XM4/a_n1652_n100#"
+merge "XM4/a_n1652_n100#" "XM4/a_n1332_n100#"
+merge "XM4/a_n1332_n100#" "nfet_03v3_J6SUXX_0/a_908_n100#"
+merge "nfet_03v3_J6SUXX_0/a_908_n100#" "nfet_03v3_J6SUXX_0/a_268_n100#"
+merge "nfet_03v3_J6SUXX_0/a_268_n100#" "XM4/a_n1012_n100#"
+merge "XM4/a_n1012_n100#" "XM4/a_n692_n100#"
+merge "XM4/a_n692_n100#" "XM4/a_n372_n100#"
+merge "XM4/a_n372_n100#" "XM4/a_n52_n100#"
+merge "XM4/a_n52_n100#" "nfet_03v3_J6SUXX_0/a_n372_n100#"
+merge "nfet_03v3_J6SUXX_0/a_n372_n100#" "nfet_03v3_J6SUXX_0/a_n1012_n100#"
+merge "nfet_03v3_J6SUXX_0/a_n1012_n100#" "nfet_03v3_J6SUXX_0/a_n1652_n100#"
+merge "nfet_03v3_J6SUXX_0/a_n1652_n100#" "XM4/a_268_n100#"
+merge "XM4/a_268_n100#" "XM4/a_588_n100#"
+merge "XM4/a_588_n100#" "XM4/a_908_n100#"
+merge "XM4/a_908_n100#" "XM4/a_1228_n100#"
+merge "XM4/a_1228_n100#" "XM4/a_1548_n100#"
+merge "XM4/a_1548_n100#" "XM4/a_1868_n100#"
+merge "XM4/a_1868_n100#" "m1_3702_n862#"
+merge "nfet_03v3_J6SUXX_0/a_1708_n100#" "nfet_03v3_J6SUXX_0/a_1388_n100#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "nfet_03v3_J6SUXX_0/a_1388_n100#" "nfet_03v3_J6SUXX_0/a_1068_n100#"
+merge "nfet_03v3_J6SUXX_0/a_1068_n100#" "nfet_03v3_J6SUXX_0/a_748_n100#"
+merge "nfet_03v3_J6SUXX_0/a_748_n100#" "nfet_03v3_J6SUXX_0/a_428_n100#"
+merge "nfet_03v3_J6SUXX_0/a_428_n100#" "nfet_03v3_J6SUXX_0/a_108_n100#"
+merge "nfet_03v3_J6SUXX_0/a_108_n100#" "nfet_03v3_J6SUXX_0/a_n212_n100#"
+merge "nfet_03v3_J6SUXX_0/a_n212_n100#" "nfet_03v3_J6SUXX_0/a_n532_n100#"
+merge "nfet_03v3_J6SUXX_0/a_n532_n100#" "nfet_03v3_J6SUXX_0/a_n852_n100#"
+merge "nfet_03v3_J6SUXX_0/a_n852_n100#" "nfet_03v3_J6SUXX_0/a_n1172_n100#"
+merge "nfet_03v3_J6SUXX_0/a_n1172_n100#" "nfet_03v3_J6SUXX_0/a_n1492_n100#"
+merge "nfet_03v3_J6SUXX_0/a_n1492_n100#" "nfet_03v3_J6SUXX_0/a_n1812_n100#"
+merge "nfet_03v3_J6SUXX_0/a_n1812_n100#" "m1_3862_n1508#"
+merge "XM4/a_n1492_n100#" "XM4/a_n852_n100#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "XM4/a_n852_n100#" "XM4/a_n212_n100#"
+merge "XM4/a_n212_n100#" "XM4/a_428_n100#"
+merge "XM4/a_428_n100#" "XM4/a_1068_n100#"
+merge "XM4/a_1068_n100#" "XM2/a_n372_n100#"
+merge "XM2/a_n372_n100#" "XM4/a_1708_n100#"
+merge "XM4/a_1708_n100#" "pfet_03v3_C7VN8M_0/a_n52_n100#"
+merge "pfet_03v3_C7VN8M_0/a_n52_n100#" "XM2/a_268_n100#"
+merge "XM2/a_268_n100#" "out"
+merge "XM4/a_n1876_n192#" "XM4/a_n1716_n192#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "XM4/a_n1716_n192#" "XM4/a_n1236_n192#"
+merge "XM4/a_n1236_n192#" "XM4/a_n1076_n192#"
+merge "XM4/a_n1076_n192#" "XM4/a_n596_n192#"
+merge "XM4/a_n596_n192#" "XM4/a_n436_n192#"
+merge "XM4/a_n436_n192#" "XM4/a_44_n192#"
+merge "XM4/a_44_n192#" "XM4/a_204_n192#"
+merge "XM4/a_204_n192#" "XM4/a_684_n192#"
+merge "XM4/a_684_n192#" "XM4/a_844_n192#"
+merge "XM4/a_844_n192#" "XM4/a_1324_n192#"
+merge "XM4/a_1324_n192#" "XM4/a_1484_n192#"
+merge "XM4/a_1484_n192#" "inp"
+merge "XM4/a_n1556_n192#" "XM4/a_n1396_n192#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "XM4/a_n1396_n192#" "XM4/a_n916_n192#"
+merge "XM4/a_n916_n192#" "XM4/a_n756_n192#"
+merge "XM4/a_n756_n192#" "XM4/a_n276_n192#"
+merge "XM4/a_n276_n192#" "XM4/a_n116_n192#"
+merge "XM4/a_n116_n192#" "XM4/a_364_n192#"
+merge "XM4/a_364_n192#" "XM4/a_524_n192#"
+merge "XM4/a_524_n192#" "XM4/a_1004_n192#"
+merge "XM4/a_1004_n192#" "XM4/a_1164_n192#"
+merge "XM4/a_1164_n192#" "XM4/a_1644_n192#"
+merge "XM4/a_1644_n192#" "XM4/a_1804_n192#"
+merge "XM4/a_1804_n192#" "inn"

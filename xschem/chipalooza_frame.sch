@@ -602,8 +602,8 @@ N 1370 4910 1420 4910 {lab=#net61}
 N 880 4710 1380 4710 {lab=#net62}
 N 1380 4710 1380 4720 {lab=#net62}
 N 1380 4720 1420 4720 {lab=#net62}
-N 880 4690 1360 4690 {lab=#net63}
-N 1360 4540 1360 4690 {lab=#net63}
+N 880 4700 1360 4700 {lab=#net63}
+N 1360 4540 1360 4700 {lab=#net63}
 N 1360 4540 1420 4540 {lab=#net63}
 N 1720 4540 1760 4540 {lab=vdd3v3}
 N 1720 4720 1760 4720 {lab=vdd3v3}
@@ -635,9 +635,9 @@ N 550 4850 580 4850 {lab=vdd3v3,vss3v3,vss3v3,vss3v3,vdd3v3}
 N 1720 4650 1760 4650 {lab=voltgen_vout}
 N 1720 4830 1760 4830 {lab=idac2_source,idac1_source}
 N 1720 5020 1750 5020 {lab=analog[3:0]}
-N 480 4510 480 4590 {lab=#net64}
-N 480 4510 1300 4510 {lab=#net64}
-N 1300 4510 1300 4850 {lab=#net64}
+N 480 4500 480 4590 {lab=#net64}
+N 480 4500 1300 4500 {lab=#net64}
+N 1300 4500 1300 4850 {lab=#net64}
 N 880 4850 900 4850 {lab=#net65}
 N 900 4850 900 4880 {lab=#net65}
 N 560 4880 900 4880 {lab=#net65}
@@ -1617,7 +1617,6 @@ N 1040 500 1110 500 {lab=s11_an[0]}
 N 1030 2070 1110 2070 {lab=s13_an[0:1]}
 N 990 2860 1110 2860 {lab=s14_an[0:1]}
 N 1040 3660 1110 3660 {lab=s15_an[0:1]}
-N 1030 4450 1110 4450 {lab=s16_an[0:1]}
 N 1010 5240 1110 5240 {lab=s17_an[0:1]}
 N 1000 6010 1110 6010 {lab=s18_an[0:1]}
 N 2840 6000 2940 6000 {lab=s1_an[0:1]}
@@ -2808,7 +2807,38 @@ C {iopin.sym} 1040 1290 0 1 {name=p813 lab=s12_an[0:1]}
 C {iopin.sym} 1030 2070 0 1 {name=p818 lab=s13_an[0:1]}
 C {iopin.sym} 990 2860 0 1 {name=p821 lab=s14_an[0:1]}
 C {iopin.sym} 1040 3660 0 1 {name=p825 lab=s15_an[0:1]}
-C {iopin.sym} 1030 4450 0 1 {name=p827 lab=s16_an[0:1]}
+C {lab_pin.sym} 1110 4470 0 1 {name=p9000 sig_type=std_logic lab=s16_an_0_outn}
+C {lab_pin.sym} 1110 4490 0 1 {name=p9001 sig_type=std_logic lab=s16_an_0_outp}
+C {lab_pin.sym} 1110 4550 0 1 {name=p9002 sig_type=std_logic lab=s16_an_0_vref}
+C {lab_pin.sym} 1110 4510 0 1 {name=p9003 sig_type=std_logic lab=s16_an_0_vbp}
+C {lab_pin.sym} 1110 4530 0 1 {name=p9004 sig_type=std_logic lab=s16_an_0_vcm}
+C {lab_pin.sym} 1110 4570 0 1 {name=p9005 sig_type=std_logic lab=s16_an_0_x}
+C {lab_pin.sym} 1110 4610 0 1 {name=p9006 sig_type=std_logic lab=s16_an_0_y}
+C {lab_pin.sym} 1110 4590 0 1 {name=p9007 sig_type=std_logic lab=s16_an_0_xc}
+C {lab_pin.sym} 1110 4630 0 1 {name=p9008 sig_type=std_logic lab=s16_an_0_yc}
+C {lab_pin.sym} 1110 4690 0 1 {name=p9009 sig_type=std_logic lab=s16_an_1_en_hvd}
+C {lab_pin.sym} 1110 4850 0 1 {name=p9010 sig_type=std_logic lab=s16_an_1_vfb}
+C {lab_pin.sym} 1110 4810 0 1 {name=p9011 sig_type=std_logic lab=s16_an_1_vabp}
+C {lab_pin.sym} 1110 4650 0 1 {name=p9012 sig_type=std_logic lab=s16_an_1_a}
+C {lab_pin.sym} 1110 4830 0 1 {name=p9013 sig_type=std_logic lab=s16_an_1_vcn2}
+C {lab_pin.sym} 1110 4670 0 1 {name=p9014 sig_type=std_logic lab=s16_an_1_b}
+C {lab_pin.sym} 1110 4790 0 1 {name=p9015 sig_type=std_logic lab=s16_an_1_vabn}
+C {iopin.sym} 250 4470 0 1 {name=p9300 lab=s16_an_0_outn}
+C {iopin.sym} 250 4490 0 1 {name=p9301 lab=s16_an_0_outp}
+C {iopin.sym} 250 4550 0 1 {name=p9302 lab=s16_an_0_vref}
+C {iopin.sym} 250 4510 0 1 {name=p9303 lab=s16_an_0_vbp}
+C {iopin.sym} 250 4530 0 1 {name=p9304 lab=s16_an_0_vcm}
+C {iopin.sym} 250 4570 0 1 {name=p9305 lab=s16_an_0_x}
+C {iopin.sym} 250 4610 0 1 {name=p9306 lab=s16_an_0_y}
+C {iopin.sym} 250 4590 0 1 {name=p9307 lab=s16_an_0_xc}
+C {iopin.sym} 250 4630 0 1 {name=p9308 lab=s16_an_0_yc}
+C {iopin.sym} 250 4690 0 1 {name=p9309 lab=s16_an_1_en_hvd}
+C {iopin.sym} 250 4850 0 1 {name=p9310 lab=s16_an_1_vfb}
+C {iopin.sym} 250 4810 0 1 {name=p9311 lab=s16_an_1_vabp}
+C {iopin.sym} 250 4650 0 1 {name=p9312 lab=s16_an_1_a}
+C {iopin.sym} 250 4830 0 1 {name=p9313 lab=s16_an_1_vcn2}
+C {iopin.sym} 250 4670 0 1 {name=p9314 lab=s16_an_1_b}
+C {iopin.sym} 250 4790 0 1 {name=p9315 lab=s16_an_1_vabn}
 C {iopin.sym} 1010 5240 0 1 {name=p830 lab=s17_an[0:1]}
 C {iopin.sym} 1000 6010 0 1 {name=p833 lab=s18_an[0:1]}
 C {iopin.sym} 2840 6000 0 1 {name=p836 lab=s1_an[0:1]}

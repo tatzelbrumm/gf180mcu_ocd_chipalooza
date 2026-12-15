@@ -1,0 +1,466 @@
+timestamp 1793544738
+version 8.3
+tech gf180mcuD
+style ngspice()
+scale 1000 1 0.5
+resistclasses 1000000 3250000 6300 7000 6300 7000 7300 1000000 60000 185000 60000 185000 6300 7000 6300 7000 6800 7300 350000 310000 1000000 90 90 90 90 40
+use analog_switch_med analog_switch_med_1 -1 0 246042 0 1 585346
+use analog_switch_med analog_switch_med_18 -1 0 246042 0 -1 608420
+use analog_pswitch_small analog_pswitch_small_2 0 -1 247607 1 0 557291
+use analog_pswitch_small analog_pswitch_small_3 0 -1 244554 1 0 557291
+use analog_switch_med analog_switch_med_0 -1 0 259073 0 1 585346
+use analog_switch_med analog_switch_med_17 -1 0 259073 0 -1 608420
+use analog_switch_small analog_switch_small_1 0 -1 241439 1 0 555559
+use analog_pswitch_small analog_pswitch_small_0 0 1 258153 1 0 557289
+use analog_pswitch_small analog_pswitch_small_1 0 1 255100 1 0 557289
+use analog_switch_med analog_switch_med_2 1 0 243511 0 1 585346
+use analog_switch_med analog_switch_med_20 1 0 243511 0 -1 608420
+use central_column central_column_0 1 0 616 0 1 -80554
+use analog_switch_med analog_switch_med_3 1 0 256541 0 1 585346
+use analog_switch_med analog_switch_med_22 1 0 256541 0 -1 608420
+use analog_switch_small analog_switch_small_0 0 1 261268 1 0 555557
+node "m4_210543_578882#" 0 0 210543 578882 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_276148_580787#" 0 0 276148 580787 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_264219_580787#" 0 0 264219 580787 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_247663_580787#" 0 0 247663 580787 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_235516_580787#" 0 0 235516 580787 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_219558_580787#" 0 0 219558 580787 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_257801_582280#" 0 0 257801 582280 v4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_239785_582290#" 0 0 239785 582290 v4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_277530_583849#" 0 0 277530 583849 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_265164_583849#" 0 0 265164 583849 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_247601_583863#" 0 0 247601 583863 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_233710_583863#" 0 0 233710 583863 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_219942_583849#" 0 0 219942 583849 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_276100_585263#" 0 0 276100 585263 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_264234_585263#" 0 0 264234 585263 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_234238_585263#" 0 0 234238 585263 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_215796_585263#" 0 0 215796 585263 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_276257_607516#" 0 0 276257 607516 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_264234_607516#" 0 0 264234 607516 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_247626_607516#" 0 0 247626 607516 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_235440_607516#" 0 0 235440 607516 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_210736_607516#" 0 0 210736 607516 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_277642_609141#" 0 0 277642 609141 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_247620_609137#" 0 0 247620 609137 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_264394_609141#" 0 0 264394 609141 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_235474_609141#" 0 0 235474 609141 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_217398_609141#" 0 0 217398 609141 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_257775_610866#" 0 0 257775 610866 v4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_239739_610876#" 0 0 239739 610876 v4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_276251_611981#" 0 0 276251 611981 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_264219_611981#" 0 0 264219 611981 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_247527_611981#" 0 0 247527 611981 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_235483_611981#" 0 0 235483 611981 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_218034_611981#" 0 0 218034 611981 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_276048_613451#" 0 0 276048 613451 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_268990_613524#" 0 0 268990 613524 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_264319_613451#" 0 0 264319 613451 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_247790_613451#" 0 0 247790 613451 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_235474_613451#" 0 0 235474 613451 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_227923_613531#" 0 0 227923 613531 v4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m4_218149_613451#" 0 0 218149 613451 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_264440_577384#" 0 0 264440 577384 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_262992_576716#" 0 0 262992 576716 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_264440_578063#" 0 0 264440 578063 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_259876_573597#" 0 0 259876 573597 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_264440_578741#" 0 0 264440 578741 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_256823_573600#" 0 0 256823 573600 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_218291_577384#" 0 0 218291 577384 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_218291_577523#" 0 0 218291 577523 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_218291_578063#" 0 0 218291 578063 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_218291_578201#" 0 0 218291 578201 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_218291_578741#" 0 0 218291 578741 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_218291_578880#" 0 0 218291 578880 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_255374_579433#" 0 0 255374 579433 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_218291_579433#" 0 0 218291 579433 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_289793_595545#" 0 0 289793 595545 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_289114_595545#" 0 0 289114 595545 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_288436_593245#" 0 0 288436 593245 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_287757_590753#" 0 0 287757 590753 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_287079_588355#" 0 0 287079 588355 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_215017_586894#" 0 0 215017 586894 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_214335_589295#" 0 0 214335 589295 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_213659_591709#" 0 0 213659 591709 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_212981_594064#" 0 0 212981 594064 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_223165_598149#" 0 0 223165 598149 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_236220_600543#" 0 0 236220 600543 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_265531_602944#" 0 0 265531 602944 v3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_278559_605351#" 0 0 278559 605351 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_254994_602554#" 0 0 254994 602554 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_246383_602554#" 0 0 246383 602554 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_233379_602783#" 0 0 233379 602783 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_267986_605015#" 0 0 267986 605015 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_218725_577190#" 0 0 218725 577190 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_218603_577190#" 0 0 218603 577190 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_218478_577190#" 0 0 218478 577190 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_218340_577190#" 0 0 218340 577190 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_279671_610464#" 0 0 279671 610464 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_266698_613968#" 0 0 266698 613968 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_235981_613913#" 0 0 235981 613913 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_222940_614046#" 0 0 222940 614046 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_255364_567474#" 0 0 255364 567474 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_238409_567478#" 0 0 238409 567478 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_255355_568503#" 0 0 255355 568503 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_238408_568553#" 0 0 238408 568553 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_252852_577142#" 0 0 252852 577142 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_251006_577142#" 0 0 251006 577142 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_249160_577142#" 0 0 249160 577142 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_261512_568209#" 0 0 261512 568209 pw 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_258353_568209#" 0 0 258353 568209 pw 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_255300_568209#" 0 0 255300 568209 pw 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_244547_568211#" 0 0 244547 568211 pw 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_241494_568211#" 0 0 241494 568211 pw 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_238335_568211#" 0 0 238335 568211 pw 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_277876_580762#" 0 0 277876 580762 pw 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_264846_580762#" 0 0 264846 580762 pw 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_237005_580379#" 0 0 237005 580379 pw 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_223974_580379#" 0 0 223974 580379 pw 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_277876_610343#" 0 0 277876 610343 pw 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_264846_610343#" 0 0 264846 610343 pw 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_237005_610079#" 0 0 237005 610079 pw 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_223974_610079#" 0 0 223974 610079 pw 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_switch_med_22/via_QZBZRE_1/m1_n4133_n118#" "analog_switch_med_18/m3_10706_n5358#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_switch_med_18/m3_10706_n5358#" "m4_227923_613531#"
+merge "m4_227923_613531#" "analog_switch_med_22/avss"
+merge "analog_switch_med_22/avss" "analog_switch_med_22/gate_drive_med_0/vss"
+merge "analog_switch_med_22/gate_drive_med_0/vss" "analog_switch_med_22/m3_10706_n5358#"
+merge "analog_switch_med_22/m3_10706_n5358#" "m4_276048_613451#"
+merge "m4_276048_613451#" "m4_268990_613524#"
+merge "m4_268990_613524#" "analog_switch_med_20/avss"
+merge "analog_switch_med_20/avss" "m4_264319_613451#"
+merge "m4_264319_613451#" "analog_switch_med_17/avss"
+merge "analog_switch_med_17/avss" "m4_247790_613451#"
+merge "m4_247790_613451#" "analog_switch_med_18/gate_drive_med_0/vss"
+merge "analog_switch_med_18/gate_drive_med_0/vss" "m4_235474_613451#"
+merge "m4_235474_613451#" "analog_switch_med_18/avss"
+merge "analog_switch_med_18/avss" "m4_218149_613451#"
+merge "analog_pswitch_small_2/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VPW" "analog_pswitch_small_2/gf180mcu_as_sc_mcu7t3v3__tap_2_1/VSS" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_pswitch_small_2/gf180mcu_as_sc_mcu7t3v3__tap_2_1/VSS" "analog_pswitch_small_2/dvss"
+merge "analog_pswitch_small_2/dvss" "analog_pswitch_small_2/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VSS"
+merge "analog_pswitch_small_2/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VSS" "analog_pswitch_small_2/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VPW"
+merge "analog_pswitch_small_2/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VPW" "analog_pswitch_small_2/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VSS"
+merge "analog_pswitch_small_2/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VSS" "analog_pswitch_small_2/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VPW"
+merge "analog_pswitch_small_2/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VPW" "analog_pswitch_small_3/dvss"
+merge "analog_pswitch_small_3/dvss" "analog_pswitch_small_2/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VPW"
+merge "analog_pswitch_small_2/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VPW" "analog_pswitch_small_2/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VSS"
+merge "analog_pswitch_small_2/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VSS" "analog_pswitch_small_2/gf180mcu_as_sc_mcu7t3v3__tap_2_0/VSS"
+merge "analog_pswitch_small_2/gf180mcu_as_sc_mcu7t3v3__tap_2_0/VSS" "analog_pswitch_small_2/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VSS"
+merge "analog_pswitch_small_2/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VSS" "w_244547_568211#"
+merge "w_244547_568211#" "analog_pswitch_small_3/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VPW"
+merge "analog_pswitch_small_3/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VPW" "analog_pswitch_small_3/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VSS"
+merge "analog_pswitch_small_3/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VSS" "analog_pswitch_small_3/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VPW"
+merge "analog_pswitch_small_3/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VPW" "analog_pswitch_small_3/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VPW"
+merge "analog_pswitch_small_3/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VPW" "analog_pswitch_small_3/gf180mcu_as_sc_mcu7t3v3__tap_2_1/VSS"
+merge "analog_pswitch_small_3/gf180mcu_as_sc_mcu7t3v3__tap_2_1/VSS" "analog_pswitch_small_3/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VSS"
+merge "analog_pswitch_small_3/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VSS" "analog_pswitch_small_3/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VPW"
+merge "analog_pswitch_small_3/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VPW" "analog_pswitch_small_3/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VSS"
+merge "analog_pswitch_small_3/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VSS" "analog_pswitch_small_3/gf180mcu_as_sc_mcu7t3v3__tap_2_0/VSS"
+merge "analog_pswitch_small_3/gf180mcu_as_sc_mcu7t3v3__tap_2_0/VSS" "analog_pswitch_small_3/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VSS"
+merge "analog_pswitch_small_3/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VSS" "w_241494_568211#"
+merge "w_241494_568211#" "analog_switch_small_1/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VSS"
+merge "analog_switch_small_1/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VSS" "analog_switch_small_1/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VPW"
+merge "analog_switch_small_1/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VPW" "analog_switch_small_1/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VPW"
+merge "analog_switch_small_1/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VPW" "analog_switch_small_1/gf180mcu_as_sc_mcu7t3v3__tap_2_1/VSS"
+merge "analog_switch_small_1/gf180mcu_as_sc_mcu7t3v3__tap_2_1/VSS" "analog_switch_small_1/dvss"
+merge "analog_switch_small_1/dvss" "analog_switch_small_1/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VPW"
+merge "analog_switch_small_1/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VPW" "analog_switch_small_1/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VSS"
+merge "analog_switch_small_1/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VSS" "analog_switch_small_1/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VSS"
+merge "analog_switch_small_1/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VSS" "analog_switch_small_1/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VPW"
+merge "analog_switch_small_1/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VPW" "analog_switch_small_1/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VSS"
+merge "analog_switch_small_1/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VSS" "analog_switch_small_1/gf180mcu_as_sc_mcu7t3v3__tap_2_0/VSS"
+merge "analog_switch_small_1/gf180mcu_as_sc_mcu7t3v3__tap_2_0/VSS" "m1_238408_568553#"
+merge "m1_238408_568553#" "w_238335_568211#"
+merge "analog_switch_med_22/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VPW" "analog_switch_med_22/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VSS" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_switch_med_22/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VSS" "analog_switch_med_20/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VPW"
+merge "analog_switch_med_20/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VPW" "analog_switch_med_20/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VSS"
+merge "analog_switch_med_20/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VSS" "analog_switch_med_17/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VPW"
+merge "analog_switch_med_17/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VPW" "analog_switch_med_17/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VSS"
+merge "analog_switch_med_17/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VSS" "analog_switch_med_18/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VPW"
+merge "analog_switch_med_18/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VPW" "analog_switch_med_18/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VSS"
+merge "analog_switch_med_18/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VSS" "analog_switch_med_22/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VPW"
+merge "analog_switch_med_22/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VPW" "analog_switch_med_22/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VPW"
+merge "analog_switch_med_22/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VPW" "analog_switch_med_22/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VPW"
+merge "analog_switch_med_22/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VPW" "analog_switch_med_20/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VPW"
+merge "analog_switch_med_20/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VPW" "analog_switch_med_20/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VPW"
+merge "analog_switch_med_20/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VPW" "analog_switch_med_20/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VPW"
+merge "analog_switch_med_20/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VPW" "analog_switch_med_17/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VPW"
+merge "analog_switch_med_17/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VPW" "m4_257775_610866#"
+merge "m4_257775_610866#" "m4_239739_610876#"
+merge "m4_239739_610876#" "analog_switch_med_17/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VPW"
+merge "analog_switch_med_17/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VPW" "analog_switch_med_17/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VPW"
+merge "analog_switch_med_17/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VPW" "analog_switch_med_18/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VPW"
+merge "analog_switch_med_18/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VPW" "analog_switch_med_18/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VPW"
+merge "analog_switch_med_18/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VPW" "analog_switch_med_18/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VPW"
+merge "analog_switch_med_18/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VPW" "analog_switch_med_22/gf180mcu_as_sc_mcu7t3v3__fillcap_4_0/VPW"
+merge "analog_switch_med_22/gf180mcu_as_sc_mcu7t3v3__fillcap_4_0/VPW" "analog_switch_med_22/gf180mcu_as_sc_mcu7t3v3__fillcap_4_0/VSS"
+merge "analog_switch_med_22/gf180mcu_as_sc_mcu7t3v3__fillcap_4_0/VSS" "w_277876_610343#"
+merge "w_277876_610343#" "analog_switch_med_20/gf180mcu_as_sc_mcu7t3v3__fillcap_4_0/VPW"
+merge "analog_switch_med_20/gf180mcu_as_sc_mcu7t3v3__fillcap_4_0/VPW" "analog_switch_med_20/via_Z29SAL_1/m1_n1087_n118#"
+merge "analog_switch_med_20/via_Z29SAL_1/m1_n1087_n118#" "analog_switch_med_20/dw_21335_n4584#"
+merge "analog_switch_med_20/dw_21335_n4584#" "w_264846_610343#"
+merge "w_264846_610343#" "analog_switch_med_17/gf180mcu_as_sc_mcu7t3v3__fillcap_4_0/VPW"
+merge "analog_switch_med_17/gf180mcu_as_sc_mcu7t3v3__fillcap_4_0/VPW" "analog_switch_med_17/gf180mcu_as_sc_mcu7t3v3__fillcap_4_0/VSS"
+merge "analog_switch_med_17/gf180mcu_as_sc_mcu7t3v3__fillcap_4_0/VSS" "analog_switch_med_17/dw_21335_n4584#"
+merge "analog_switch_med_17/dw_21335_n4584#" "w_237005_610079#"
+merge "w_237005_610079#" "analog_switch_med_18/via_Z29SAL_1/m1_n1087_n118#"
+merge "analog_switch_med_18/via_Z29SAL_1/m1_n1087_n118#" "analog_switch_med_18/dw_21335_n4584#"
+merge "analog_switch_med_18/dw_21335_n4584#" "analog_switch_med_18/gf180mcu_as_sc_mcu7t3v3__fillcap_4_0/VPW"
+merge "analog_switch_med_18/gf180mcu_as_sc_mcu7t3v3__fillcap_4_0/VPW" "analog_switch_med_22/dvss"
+merge "analog_switch_med_22/dvss" "w_223974_610079#"
+merge "w_223974_610079#" "m4_277642_609141#"
+merge "m4_277642_609141#" "analog_switch_med_20/dvss"
+merge "analog_switch_med_20/dvss" "m4_264394_609141#"
+merge "m4_264394_609141#" "analog_switch_med_17/dvss"
+merge "analog_switch_med_17/dvss" "m4_247620_609137#"
+merge "m4_247620_609137#" "analog_switch_med_18/dvss"
+merge "analog_switch_med_18/dvss" "m4_235474_609141#"
+merge "m4_235474_609141#" "m4_217398_609141#"
+merge "analog_switch_med_22/a_17672_560#" "analog_switch_med_20/a_17672_560#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_switch_med_20/a_17672_560#" "analog_switch_med_17/a_17672_560#"
+merge "analog_switch_med_17/a_17672_560#" "analog_switch_med_18/a_17672_560#"
+merge "analog_switch_med_18/a_17672_560#" "analog_switch_med_3/a_17672_560#"
+merge "analog_switch_med_3/a_17672_560#" "analog_switch_med_2/a_17672_560#"
+merge "analog_switch_med_2/a_17672_560#" "analog_switch_med_0/a_17672_560#"
+merge "analog_switch_med_0/a_17672_560#" "analog_switch_med_1/a_17672_560#"
+merge "analog_switch_med_1/a_17672_560#" "analog_switch_small_0/avss"
+merge "analog_switch_small_0/avss" "analog_pswitch_small_0/avss"
+merge "analog_pswitch_small_0/avss" "analog_pswitch_small_1/avss"
+merge "analog_pswitch_small_1/avss" "analog_pswitch_small_2/avss"
+merge "analog_pswitch_small_2/avss" "analog_pswitch_small_3/avss"
+merge "analog_pswitch_small_3/avss" "analog_switch_small_1/avss"
+merge "analog_switch_small_1/avss" "central_column_0/VSUBS"
+merge "central_column_0/VSUBS" "VSUBS"
+merge "analog_switch_med_22/gate_drive_med_0/vdd" "analog_switch_med_22/m3_10740_n320#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_switch_med_22/m3_10740_n320#" "analog_switch_med_18/m3_10740_n320#"
+merge "analog_switch_med_18/m3_10740_n320#" "analog_switch_med_22/avdd"
+merge "analog_switch_med_22/avdd" "analog_switch_med_22/via_Z9R6XL_0/m1_n1643_n71#"
+merge "analog_switch_med_22/via_Z9R6XL_0/m1_n1643_n71#" "m4_276257_607516#"
+merge "m4_276257_607516#" "analog_switch_med_20/avdd"
+merge "analog_switch_med_20/avdd" "analog_switch_med_20/via_Z9R6XL_0/m1_n1643_n71#"
+merge "analog_switch_med_20/via_Z9R6XL_0/m1_n1643_n71#" "m4_264234_607516#"
+merge "m4_264234_607516#" "analog_switch_med_17/via_Z9R6XL_0/m1_n1643_n71#"
+merge "analog_switch_med_17/via_Z9R6XL_0/m1_n1643_n71#" "analog_switch_med_17/avdd"
+merge "analog_switch_med_17/avdd" "analog_switch_med_18/via_Z9R6XL_0/m1_n1643_n71#"
+merge "analog_switch_med_18/via_Z9R6XL_0/m1_n1643_n71#" "m4_235440_607516#"
+merge "m4_235440_607516#" "analog_switch_med_18/avdd"
+merge "analog_switch_med_18/avdd" "m4_210736_607516#"
+merge "m4_210736_607516#" "analog_switch_med_3/via_Z9R6XL_0/m1_n1643_n71#"
+merge "analog_switch_med_3/via_Z9R6XL_0/m1_n1643_n71#" "analog_switch_med_2/via_Z9R6XL_0/m1_n1643_n71#"
+merge "analog_switch_med_2/via_Z9R6XL_0/m1_n1643_n71#" "analog_switch_med_1/via_Z9R6XL_0/m1_n1643_n71#"
+merge "analog_switch_med_1/via_Z9R6XL_0/m1_n1643_n71#" "analog_switch_med_3/avdd"
+merge "analog_switch_med_3/avdd" "analog_switch_med_3/gate_drive_med_0/vdd"
+merge "analog_switch_med_3/gate_drive_med_0/vdd" "analog_switch_med_3/m3_10740_n320#"
+merge "analog_switch_med_3/m3_10740_n320#" "m4_276100_585263#"
+merge "m4_276100_585263#" "analog_switch_med_2/avdd"
+merge "analog_switch_med_2/avdd" "m4_264234_585263#"
+merge "m4_264234_585263#" "analog_switch_med_0/avdd"
+merge "analog_switch_med_0/avdd" "m4_247626_607516#"
+merge "m4_247626_607516#" "analog_switch_med_1/m3_10740_n320#"
+merge "analog_switch_med_1/m3_10740_n320#" "m4_234238_585263#"
+merge "m4_234238_585263#" "analog_switch_med_1/avdd"
+merge "analog_switch_med_1/avdd" "m4_215796_585263#"
+merge "analog_switch_med_3/via_Z29SAL_1/m1_n1087_n118#" "analog_switch_med_2/dvss" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_switch_med_2/dvss" "analog_switch_med_3/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VPW"
+merge "analog_switch_med_3/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VPW" "analog_switch_med_3/gf180mcu_as_sc_mcu7t3v3__fillcap_4_0/VPW"
+merge "analog_switch_med_3/gf180mcu_as_sc_mcu7t3v3__fillcap_4_0/VPW" "analog_switch_med_3/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VSS"
+merge "analog_switch_med_3/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VSS" "analog_switch_med_3/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VPW"
+merge "analog_switch_med_3/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VPW" "analog_switch_med_3/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VPW"
+merge "analog_switch_med_3/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VPW" "analog_switch_med_3/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VPW"
+merge "analog_switch_med_3/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VPW" "analog_switch_med_3/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VSS"
+merge "analog_switch_med_3/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VSS" "w_277876_580762#"
+merge "w_277876_580762#" "analog_switch_med_3/dvss"
+merge "analog_switch_med_3/dvss" "m4_277530_583849#"
+merge "m4_277530_583849#" "analog_switch_med_2/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VPW"
+merge "analog_switch_med_2/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VPW" "analog_switch_med_2/gf180mcu_as_sc_mcu7t3v3__fillcap_4_0/VPW"
+merge "analog_switch_med_2/gf180mcu_as_sc_mcu7t3v3__fillcap_4_0/VPW" "analog_switch_med_2/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VSS"
+merge "analog_switch_med_2/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VSS" "m4_265164_583849#"
+merge "m4_265164_583849#" "analog_switch_med_2/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VPW"
+merge "analog_switch_med_2/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VPW" "analog_switch_med_2/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VPW"
+merge "analog_switch_med_2/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VPW" "analog_switch_med_2/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VPW"
+merge "analog_switch_med_2/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VPW" "analog_switch_med_2/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VSS"
+merge "analog_switch_med_2/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VSS" "analog_switch_med_2/dw_21335_n4584#"
+merge "analog_switch_med_2/dw_21335_n4584#" "w_264846_580762#"
+merge "w_264846_580762#" "analog_switch_med_1/via_Z29SAL_1/m1_n1087_n118#"
+merge "analog_switch_med_1/via_Z29SAL_1/m1_n1087_n118#" "analog_switch_med_1/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VPW"
+merge "analog_switch_med_1/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VPW" "analog_switch_med_1/gf180mcu_as_sc_mcu7t3v3__fillcap_4_0/VPW"
+merge "analog_switch_med_1/gf180mcu_as_sc_mcu7t3v3__fillcap_4_0/VPW" "analog_switch_med_1/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VSS"
+merge "analog_switch_med_1/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VSS" "m4_219942_583849#"
+merge "m4_219942_583849#" "analog_switch_med_1/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VPW"
+merge "analog_switch_med_1/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VPW" "analog_switch_med_1/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VPW"
+merge "analog_switch_med_1/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VPW" "analog_switch_med_1/dw_21335_n4584#"
+merge "analog_switch_med_1/dw_21335_n4584#" "analog_switch_med_1/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VPW"
+merge "analog_switch_med_1/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VPW" "analog_switch_med_1/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VSS"
+merge "analog_switch_med_1/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VSS" "w_223974_580379#"
+merge "w_223974_580379#" "m4_257801_582280#"
+merge "m4_257801_582280#" "analog_switch_med_0/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VPW"
+merge "analog_switch_med_0/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VPW" "m4_247601_583863#"
+merge "m4_247601_583863#" "analog_switch_med_0/gf180mcu_as_sc_mcu7t3v3__fillcap_4_0/VPW"
+merge "analog_switch_med_0/gf180mcu_as_sc_mcu7t3v3__fillcap_4_0/VPW" "analog_switch_med_0/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VSS"
+merge "analog_switch_med_0/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VSS" "analog_switch_med_0/dvss"
+merge "analog_switch_med_0/dvss" "m4_239785_582290#"
+merge "m4_239785_582290#" "analog_switch_med_1/dvss"
+merge "analog_switch_med_1/dvss" "m4_233710_583863#"
+merge "m4_233710_583863#" "analog_switch_med_0/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VPW"
+merge "analog_switch_med_0/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VPW" "analog_switch_med_0/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VPW"
+merge "analog_switch_med_0/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VPW" "analog_switch_med_0/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VPW"
+merge "analog_switch_med_0/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VPW" "analog_switch_med_0/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VSS"
+merge "analog_switch_med_0/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VSS" "analog_switch_med_0/dw_21335_n4584#"
+merge "analog_switch_med_0/dw_21335_n4584#" "w_237005_580379#"
+merge "analog_switch_med_3/gate_drive_med_0/vss" "analog_switch_med_3/m3_10706_n5358#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_switch_med_3/m3_10706_n5358#" "analog_switch_med_2/m3_10706_n5358#"
+merge "analog_switch_med_2/m3_10706_n5358#" "analog_switch_med_0/m3_10706_n5358#"
+merge "analog_switch_med_0/m3_10706_n5358#" "analog_switch_med_1/m3_10706_n5358#"
+merge "analog_switch_med_1/m3_10706_n5358#" "analog_switch_med_1/gate_drive_med_0/vss"
+merge "analog_switch_med_1/gate_drive_med_0/vss" "analog_switch_med_3/avss"
+merge "analog_switch_med_3/avss" "analog_switch_med_2/avss"
+merge "analog_switch_med_2/avss" "analog_switch_med_0/avss"
+merge "analog_switch_med_0/avss" "analog_switch_med_1/avss"
+merge "analog_switch_med_1/avss" "m4_210543_578882#"
+merge "analog_switch_med_20/in" "m3_265531_602944#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_switch_med_3/via_Z29SAL_0/m1_n1087_n118#" "analog_switch_med_3/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VDD" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_switch_med_3/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VDD" "analog_switch_med_2/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VDD"
+merge "analog_switch_med_2/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VDD" "analog_switch_med_0/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VDD"
+merge "analog_switch_med_0/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VDD" "analog_switch_med_1/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VDD"
+merge "analog_switch_med_1/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VDD" "analog_switch_med_3/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VDD"
+merge "analog_switch_med_3/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VDD" "analog_switch_med_3/dvdd"
+merge "analog_switch_med_3/dvdd" "m4_276148_580787#"
+merge "m4_276148_580787#" "analog_switch_med_2/dvdd"
+merge "analog_switch_med_2/dvdd" "m4_264219_580787#"
+merge "m4_264219_580787#" "analog_switch_med_0/dvdd"
+merge "analog_switch_med_0/dvdd" "m4_247663_580787#"
+merge "m4_247663_580787#" "analog_switch_med_1/dvdd"
+merge "analog_switch_med_1/dvdd" "m4_235516_580787#"
+merge "m4_235516_580787#" "m4_219558_580787#"
+merge "analog_switch_small_0/gf180mcu_as_sc_mcu7t3v3__tap_2_0/VSS" "analog_switch_small_0/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VSS" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_switch_small_0/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VSS" "analog_switch_small_0/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VSS"
+merge "analog_switch_small_0/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VSS" "analog_switch_small_0/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VPW"
+merge "analog_switch_small_0/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VPW" "analog_switch_small_0/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VPW"
+merge "analog_switch_small_0/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VPW" "analog_switch_small_0/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VSS"
+merge "analog_switch_small_0/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VSS" "analog_switch_small_0/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VPW"
+merge "analog_switch_small_0/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VPW" "analog_switch_small_0/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VSS"
+merge "analog_switch_small_0/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VSS" "analog_switch_small_0/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VPW"
+merge "analog_switch_small_0/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VPW" "analog_switch_small_0/gf180mcu_as_sc_mcu7t3v3__tap_2_1/VSS"
+merge "analog_switch_small_0/gf180mcu_as_sc_mcu7t3v3__tap_2_1/VSS" "analog_switch_small_0/dvss"
+merge "analog_switch_small_0/dvss" "w_261512_568209#"
+merge "w_261512_568209#" "analog_pswitch_small_0/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VSS"
+merge "analog_pswitch_small_0/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VSS" "analog_pswitch_small_0/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VPW"
+merge "analog_pswitch_small_0/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VPW" "analog_pswitch_small_0/gf180mcu_as_sc_mcu7t3v3__tap_2_0/VSS"
+merge "analog_pswitch_small_0/gf180mcu_as_sc_mcu7t3v3__tap_2_0/VSS" "analog_pswitch_small_0/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VSS"
+merge "analog_pswitch_small_0/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VSS" "analog_pswitch_small_0/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VPW"
+merge "analog_pswitch_small_0/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VPW" "analog_pswitch_small_0/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VSS"
+merge "analog_pswitch_small_0/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VSS" "analog_pswitch_small_0/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VPW"
+merge "analog_pswitch_small_0/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VPW" "analog_pswitch_small_0/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VSS"
+merge "analog_pswitch_small_0/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VSS" "analog_pswitch_small_0/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VPW"
+merge "analog_pswitch_small_0/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VPW" "analog_pswitch_small_0/gf180mcu_as_sc_mcu7t3v3__tap_2_1/VSS"
+merge "analog_pswitch_small_0/gf180mcu_as_sc_mcu7t3v3__tap_2_1/VSS" "analog_pswitch_small_0/dvss"
+merge "analog_pswitch_small_0/dvss" "w_258353_568209#"
+merge "w_258353_568209#" "analog_pswitch_small_1/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VPW"
+merge "analog_pswitch_small_1/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VPW" "analog_pswitch_small_1/gf180mcu_as_sc_mcu7t3v3__tap_2_0/VSS"
+merge "analog_pswitch_small_1/gf180mcu_as_sc_mcu7t3v3__tap_2_0/VSS" "analog_pswitch_small_1/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VSS"
+merge "analog_pswitch_small_1/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VSS" "analog_pswitch_small_1/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VSS"
+merge "analog_pswitch_small_1/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VSS" "analog_pswitch_small_1/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VPW"
+merge "analog_pswitch_small_1/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VPW" "analog_pswitch_small_1/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VSS"
+merge "analog_pswitch_small_1/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VSS" "analog_pswitch_small_1/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VPW"
+merge "analog_pswitch_small_1/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VPW" "analog_pswitch_small_1/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VSS"
+merge "analog_pswitch_small_1/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VSS" "analog_pswitch_small_1/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VPW"
+merge "analog_pswitch_small_1/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VPW" "analog_pswitch_small_1/gf180mcu_as_sc_mcu7t3v3__tap_2_1/VSS"
+merge "analog_pswitch_small_1/gf180mcu_as_sc_mcu7t3v3__tap_2_1/VSS" "analog_pswitch_small_1/dvss"
+merge "analog_pswitch_small_1/dvss" "m1_255355_568503#"
+merge "m1_255355_568503#" "analog_pswitch_small_1/dw_10920_200#"
+merge "analog_pswitch_small_1/dw_10920_200#" "w_255300_568209#"
+merge "analog_switch_med_22/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VDD" "analog_switch_med_22/via_Z29SAL_0/m1_n1087_n118#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_switch_med_22/via_Z29SAL_0/m1_n1087_n118#" "analog_switch_med_22/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VDD"
+merge "analog_switch_med_22/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VDD" "analog_switch_med_22/dvdd"
+merge "analog_switch_med_22/dvdd" "m4_276251_611981#"
+merge "m4_276251_611981#" "analog_switch_med_20/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VDD"
+merge "analog_switch_med_20/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VDD" "analog_switch_med_20/dvdd"
+merge "analog_switch_med_20/dvdd" "m4_264219_611981#"
+merge "m4_264219_611981#" "analog_switch_med_17/dvdd"
+merge "analog_switch_med_17/dvdd" "m4_247527_611981#"
+merge "m4_247527_611981#" "analog_switch_med_17/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VDD"
+merge "analog_switch_med_17/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VDD" "analog_switch_med_18/dvdd"
+merge "analog_switch_med_18/dvdd" "m4_235483_611981#"
+merge "m4_235483_611981#" "analog_switch_med_18/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VDD"
+merge "analog_switch_med_18/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VDD" "m4_218034_611981#"
+merge "central_column_0/m1_250391_622679#" "analog_pswitch_small_0/in" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_pswitch_small_0/in" "analog_pswitch_small_3/in"
+merge "analog_pswitch_small_3/in" "m1_251006_577142#"
+merge "analog_switch_small_0/gf180mcu_as_sc_mcu7t3v3__tap_2_0/VDD" "analog_switch_small_0/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VDD" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_switch_small_0/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VDD" "analog_switch_small_0/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VDD"
+merge "analog_switch_small_0/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VDD" "analog_switch_small_0/dvdd"
+merge "analog_switch_small_0/dvdd" "analog_switch_small_0/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VDD"
+merge "analog_switch_small_0/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VDD" "analog_switch_small_0/gf180mcu_as_sc_mcu7t3v3__tap_2_1/VDD"
+merge "analog_switch_small_0/gf180mcu_as_sc_mcu7t3v3__tap_2_1/VDD" "analog_switch_small_0/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VDD"
+merge "analog_switch_small_0/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VDD" "analog_pswitch_small_0/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VDD"
+merge "analog_pswitch_small_0/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VDD" "analog_pswitch_small_0/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VDD"
+merge "analog_pswitch_small_0/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VDD" "analog_pswitch_small_0/gf180mcu_as_sc_mcu7t3v3__tap_2_0/VDD"
+merge "analog_pswitch_small_0/gf180mcu_as_sc_mcu7t3v3__tap_2_0/VDD" "analog_pswitch_small_0/dvdd"
+merge "analog_pswitch_small_0/dvdd" "analog_pswitch_small_0/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VDD"
+merge "analog_pswitch_small_0/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VDD" "analog_pswitch_small_0/gf180mcu_as_sc_mcu7t3v3__tap_2_1/VDD"
+merge "analog_pswitch_small_0/gf180mcu_as_sc_mcu7t3v3__tap_2_1/VDD" "analog_pswitch_small_0/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VDD"
+merge "analog_pswitch_small_0/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VDD" "analog_pswitch_small_1/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VDD"
+merge "analog_pswitch_small_1/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VDD" "analog_pswitch_small_1/gf180mcu_as_sc_mcu7t3v3__tap_2_0/VDD"
+merge "analog_pswitch_small_1/gf180mcu_as_sc_mcu7t3v3__tap_2_0/VDD" "analog_pswitch_small_1/dvdd"
+merge "analog_pswitch_small_1/dvdd" "analog_pswitch_small_1/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VDD"
+merge "analog_pswitch_small_1/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VDD" "analog_pswitch_small_1/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VDD"
+merge "analog_pswitch_small_1/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VDD" "analog_pswitch_small_1/gf180mcu_as_sc_mcu7t3v3__tap_2_1/VDD"
+merge "analog_pswitch_small_1/gf180mcu_as_sc_mcu7t3v3__tap_2_1/VDD" "analog_pswitch_small_1/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VDD"
+merge "analog_pswitch_small_1/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VDD" "m1_255364_567474#"
+merge "analog_switch_med_18/out" "analog_switch_med_1/out" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_switch_med_1/out" "m3_233379_602783#"
+merge "analog_switch_med_18/enable" "m2_222940_614046#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_pswitch_small_0/out" "m3_259876_573597#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_switch_med_17/out" "analog_switch_med_0/out" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_switch_med_0/out" "m3_246383_602554#"
+merge "analog_switch_med_3/enable" "m2_218725_577190#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_pswitch_small_3/out" "m3_218291_578201#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_pswitch_small_2/gf180mcu_as_sc_mcu7t3v3__tap_2_1/VDD" "analog_pswitch_small_2/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VDD" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_pswitch_small_2/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VDD" "analog_pswitch_small_2/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VDD"
+merge "analog_pswitch_small_2/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VDD" "analog_pswitch_small_2/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VDD"
+merge "analog_pswitch_small_2/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VDD" "analog_pswitch_small_2/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VDD"
+merge "analog_pswitch_small_2/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VDD" "analog_pswitch_small_2/gf180mcu_as_sc_mcu7t3v3__tap_2_0/VDD"
+merge "analog_pswitch_small_2/gf180mcu_as_sc_mcu7t3v3__tap_2_0/VDD" "analog_pswitch_small_2/dvdd"
+merge "analog_pswitch_small_2/dvdd" "analog_pswitch_small_3/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VDD"
+merge "analog_pswitch_small_3/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VDD" "analog_pswitch_small_3/gf180mcu_as_sc_mcu7t3v3__tap_2_1/VDD"
+merge "analog_pswitch_small_3/gf180mcu_as_sc_mcu7t3v3__tap_2_1/VDD" "analog_pswitch_small_3/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VDD"
+merge "analog_pswitch_small_3/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VDD" "analog_pswitch_small_3/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VDD"
+merge "analog_pswitch_small_3/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VDD" "analog_pswitch_small_3/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VDD"
+merge "analog_pswitch_small_3/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VDD" "analog_pswitch_small_3/gf180mcu_as_sc_mcu7t3v3__tap_2_0/VDD"
+merge "analog_pswitch_small_3/gf180mcu_as_sc_mcu7t3v3__tap_2_0/VDD" "analog_pswitch_small_3/dvdd"
+merge "analog_pswitch_small_3/dvdd" "analog_switch_small_1/gf180mcu_as_sc_mcu7t3v3__tap_2_1/VDD"
+merge "analog_switch_small_1/gf180mcu_as_sc_mcu7t3v3__tap_2_1/VDD" "analog_switch_small_1/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VDD"
+merge "analog_switch_small_1/gf180mcu_as_sc_mcu7t3v3__diode_2_0/VDD" "analog_switch_small_1/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VDD"
+merge "analog_switch_small_1/gf180mcu_as_sc_mcu7t3v3__fillcap_4_1/VDD" "analog_switch_small_1/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VDD"
+merge "analog_switch_small_1/gf180mcu_as_sc_mcu7t3v3__inv_4_0/VDD" "analog_switch_small_1/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VDD"
+merge "analog_switch_small_1/gf180mcu_as_sc_mcu7t3v3__inv_4_1/VDD" "analog_switch_small_1/dvdd"
+merge "analog_switch_small_1/dvdd" "analog_switch_small_1/gf180mcu_as_sc_mcu7t3v3__tap_2_0/VDD"
+merge "analog_switch_small_1/gf180mcu_as_sc_mcu7t3v3__tap_2_0/VDD" "m1_238409_567478#"
+merge "analog_switch_med_22/out" "analog_switch_med_3/out" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_switch_med_3/out" "m3_267986_605015#"
+merge "analog_switch_med_20/out" "analog_switch_med_2/out" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_switch_med_2/out" "m3_254994_602554#"
+merge "central_column_0/m1_248545_622679#" "analog_switch_small_0/in" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_switch_small_0/in" "analog_switch_small_1/in"
+merge "analog_switch_small_1/in" "m1_249160_577142#"
+merge "analog_switch_med_1/in" "m3_215017_586894#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_switch_med_2/enable" "m2_218603_577190#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_switch_med_2/in" "m3_213659_591709#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "central_column_0/m1_252237_622679#" "analog_pswitch_small_1/in" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_pswitch_small_1/in" "analog_pswitch_small_2/in"
+merge "analog_pswitch_small_2/in" "m1_252852_577142#"
+merge "analog_switch_med_20/enable" "m2_266698_613968#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_switch_med_0/enable" "m2_218478_577190#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_pswitch_small_2/out" "m3_218291_578880#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_switch_med_3/in" "m3_212981_594064#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_switch_med_22/in" "m3_278559_605351#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_switch_med_17/in" "m3_236220_600543#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_switch_med_1/enable" "m2_218340_577190#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_switch_small_1/out" "m3_218291_577523#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_switch_med_22/enable" "m2_279671_610464#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_pswitch_small_1/out" "m3_256823_573600#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_switch_small_0/out" "m3_262992_576716#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_switch_med_18/in" "m3_223165_598149#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_switch_med_17/enable" "m2_235981_613913#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "analog_switch_med_0/in" "m3_214335_589295#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0

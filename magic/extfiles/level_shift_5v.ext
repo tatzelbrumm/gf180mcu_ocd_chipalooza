@@ -1,0 +1,149 @@
+timestamp 1792626678
+version 8.3
+tech gf180mcuD
+style ngspice()
+scale 1000 1 0.5
+resistclasses 1000000 3250000 6300 7000 6300 7000 7300 1000000 60000 185000 60000 185000 6300 7000 6300 7000 6800 7300 350000 310000 1000000 90 90 90 90 40
+use via_Y6Z2DQ via_Y6Z2DQ_8 0 1 812 -1 0 -1787
+use via_Y6Z2DQ via_Y6Z2DQ_4 1 0 1406 0 1 -441
+use via_Y6Z2DQ via_Y6Z2DQ_3 0 1 485 -1 0 -944
+use via_Y6Z2DQ via_Y6Z2DQ_2 0 1 1097 -1 0 -652
+use via_Y6Z2DQ via_Y6Z2DQ_0 0 1 625 -1 0 -944
+use via_Y6HW5N via_Y6HW5N_0 1 0 1353 0 1 -630
+use via_Y6HE6N via_Y6HE6N_1 -1 0 1399 0 -1 -1817
+use via_Y6HE6N via_Y6HE6N_0 0 1 1398 -1 0 -2029
+use via_Y6HC2N via_Y6HC2N_12 0 -1 1114 1 0 -902
+use via_Y6HC2N via_Y6HC2N_10 -1 0 1631 0 -1 -1071
+use via_Y6HC2N via_Y6HC2N_9 -1 0 1632 0 -1 -1384
+use via_Y6HC2N via_Y6HC2N_8 -1 0 1639 0 -1 -1814
+use via_Y6HC2N via_Y6HC2N_7 -1 0 1405 0 -1 -1818
+use via_Y6HC2N via_Y6HC2N_6 -1 0 1399 0 -1 -1382
+use via_Y6HC2N via_Y6HC2N_5 -1 0 1400 0 -1 -1068
+use via_Y6HC2N via_Y6HC2N_4 -1 0 1183 0 -1 -1810
+use via_Y6HC2N via_Y6HC2N_3 0 1 1418 -1 0 -433
+use via_Y6HC2N via_Y6HC2N_2 -1 0 1181 0 -1 -1068
+use via_Y6HC2N via_Y6HC2N_1 -1 0 1182 0 -1 -1381
+use pfet_05v0_NN58UV pfet_05v0_NN58UV_0 1 0 496 0 1 14
+use pfet_05v0_CKH6W8 pfet_05v0_CKH6W8_0 1 0 1150 0 1 154
+use nfet_05v0_QZU775 nfet_05v0_QZU775_0 1 0 586 0 1 -1506
+use nfet_05v0_PM8J2B nfet_05v0_PM8J2B_0 1 0 1402 0 1 -1826
+use nfet_05v0_KAV8ES nfet_05v0_KAV8ES_0 1 0 1402 0 1 -1238
+port "out" 2 1495 -713 1632 -540 m3
+port "in_p" 1 129 -1044 360 -954 m3
+port "in_n" 0 129 -804 360 -716 m3
+port "vdd" 3 -21 803 154 972 m2
+port "vss" 4 19 -2282 183 -2104 m2
+node "m3_784_n2051#" 0 0 784 -2051 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "out" 0 0 1495 -713 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "in_p" 0 0 129 -1044 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "in_n" 0 0 129 -804 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_1070_n832#" 0 0 1070 -832 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m2_1283_n656#" 0 0 1283 -656 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_1269_n2051#" 0 0 1269 -2051 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_1185_n937#" 0 0 1185 -937 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_597_n1049#" 0 0 597 -1049 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_188_n2005#" 0 0 188 -2005 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_1226_n292#" 0 0 1226 -292 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_361_n474#" 0 0 361 -474 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_238_n301#" 0 0 238 -301 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_815_n293#" 0 0 815 -293 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m1_1123_n474#" 0 0 1123 -474 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "vdd" 0 0 -21 803 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+substrate "vss" 0 0 19 -2282 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "nfet_05v0_QZU775_0/a_n172_n492#" "nfet_05v0_QZU775_0/a_n396_n492#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "nfet_05v0_QZU775_0/a_n396_n492#" "via_Y6Z2DQ_3/m2_n70_n38#"
+merge "via_Y6Z2DQ_3/m2_n70_n38#" "in_p"
+merge "in_p" "m1_188_n2005#"
+merge "via_Y6HW5N_0/m2_n117_n80#" "out" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "out" "pfet_05v0_CKH6W8_0/a_50_n456#"
+merge "pfet_05v0_CKH6W8_0/a_50_n456#" "pfet_05v0_CKH6W8_0/a_50_56#"
+merge "pfet_05v0_CKH6W8_0/a_50_56#" "m1_1226_n292#"
+merge "m1_1226_n292#" "nfet_05v0_KAV8ES_0/a_n52_n256#"
+merge "nfet_05v0_KAV8ES_0/a_n52_n256#" "nfet_05v0_KAV8ES_0/a_n52_56#"
+merge "nfet_05v0_KAV8ES_0/a_n52_56#" "via_Y6HC2N_5/m1_n35_n71#"
+merge "via_Y6HC2N_5/m1_n35_n71#" "via_Y6HC2N_6/m1_n35_n71#"
+merge "via_Y6HC2N_6/m1_n35_n71#" "m2_1283_n656#"
+merge "via_Y6Z2DQ_4/m2_n70_n38#" "via_Y6HC2N_3/m1_n35_n71#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "via_Y6HC2N_3/m1_n35_n71#" "pfet_05v0_CKH6W8_0/a_154_n548#"
+merge "pfet_05v0_CKH6W8_0/a_154_n548#" "pfet_05v0_CKH6W8_0/a_n50_n548#"
+merge "pfet_05v0_CKH6W8_0/a_n50_n548#" "m1_1123_n474#"
+merge "m1_1123_n474#" "via_Y6Z2DQ_2/m2_n70_n38#"
+merge "via_Y6Z2DQ_2/m2_n70_n38#" "via_Y6HE6N_1/m2_n28_n80#"
+merge "via_Y6HE6N_1/m2_n28_n80#" "m3_1070_n832#"
+merge "m3_1070_n832#" "via_Y6HC2N_7/m1_n35_n71#"
+merge "via_Y6HC2N_7/m1_n35_n71#" "nfet_05v0_PM8J2B_0/a_n52_n100#"
+merge "nfet_05v0_PM8J2B_0/a_n52_n100#" "pfet_05v0_CKH6W8_0/a_n342_n456#"
+merge "pfet_05v0_CKH6W8_0/a_n342_n456#" "pfet_05v0_CKH6W8_0/a_n342_56#"
+merge "pfet_05v0_CKH6W8_0/a_n342_56#" "nfet_05v0_KAV8ES_0/a_52_n348#"
+merge "nfet_05v0_KAV8ES_0/a_52_n348#" "nfet_05v0_KAV8ES_0/a_n172_n348#"
+merge "nfet_05v0_KAV8ES_0/a_n172_n348#" "via_Y6HC2N_12/m1_n35_n71#"
+merge "via_Y6HC2N_12/m1_n35_n71#" "m1_1185_n937#"
+merge "m1_1185_n937#" "m1_815_n293#"
+merge "nfet_05v0_QZU775_0/a_276_n492#" "nfet_05v0_QZU775_0/a_52_n492#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "nfet_05v0_QZU775_0/a_52_n492#" "via_Y6Z2DQ_0/m2_n70_n38#"
+merge "via_Y6Z2DQ_0/m2_n70_n38#" "in_n"
+merge "in_n" "m1_597_n1049#"
+merge "via_Y6Z2DQ_4/VSUBS" "via_Y6Z2DQ_2/VSUBS" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "via_Y6Z2DQ_2/VSUBS" "via_Y6HW5N_0/VSUBS"
+merge "via_Y6HW5N_0/VSUBS" "via_Y6HC2N_3/VSUBS"
+merge "via_Y6HC2N_3/VSUBS" "pfet_05v0_NN58UV_0/VSUBS"
+merge "pfet_05v0_NN58UV_0/VSUBS" "pfet_05v0_CKH6W8_0/VSUBS"
+merge "pfet_05v0_CKH6W8_0/VSUBS" "nfet_05v0_KAV8ES_0/a_172_n256#"
+merge "nfet_05v0_KAV8ES_0/a_172_n256#" "nfet_05v0_KAV8ES_0/a_172_56#"
+merge "nfet_05v0_KAV8ES_0/a_172_56#" "via_Y6HC2N_10/VSUBS"
+merge "via_Y6HC2N_10/VSUBS" "via_Y6HC2N_10/m1_n35_n71#"
+merge "via_Y6HC2N_10/m1_n35_n71#" "via_Y6HC2N_5/VSUBS"
+merge "via_Y6HC2N_5/VSUBS" "via_Y6HE6N_1/VSUBS"
+merge "via_Y6HE6N_1/VSUBS" "via_Y6HC2N_9/VSUBS"
+merge "via_Y6HC2N_9/VSUBS" "via_Y6HC2N_9/m1_n35_n71#"
+merge "via_Y6HC2N_9/m1_n35_n71#" "via_Y6HC2N_8/VSUBS"
+merge "via_Y6HC2N_8/VSUBS" "via_Y6HC2N_8/m1_n35_n71#"
+merge "via_Y6HC2N_8/m1_n35_n71#" "nfet_05v0_PM8J2B_0/a_172_n100#"
+merge "nfet_05v0_PM8J2B_0/a_172_n100#" "via_Y6HC2N_7/VSUBS"
+merge "via_Y6HC2N_7/VSUBS" "via_Y6HC2N_6/VSUBS"
+merge "via_Y6HC2N_6/VSUBS" "nfet_05v0_QZU775_0/VSUBS"
+merge "nfet_05v0_QZU775_0/VSUBS" "nfet_05v0_QZU775_0/a_396_n400#"
+merge "nfet_05v0_QZU775_0/a_396_n400#" "nfet_05v0_QZU775_0/a_n52_n400#"
+merge "nfet_05v0_QZU775_0/a_n52_n400#" "nfet_05v0_QZU775_0/a_n484_n400#"
+merge "nfet_05v0_QZU775_0/a_n484_n400#" "nfet_05v0_KAV8ES_0/VSUBS"
+merge "nfet_05v0_KAV8ES_0/VSUBS" "nfet_05v0_KAV8ES_0/a_n260_n256#"
+merge "nfet_05v0_KAV8ES_0/a_n260_n256#" "nfet_05v0_KAV8ES_0/a_n260_56#"
+merge "nfet_05v0_KAV8ES_0/a_n260_56#" "via_Y6HC2N_12/VSUBS"
+merge "via_Y6HC2N_12/VSUBS" "via_Y6HC2N_2/VSUBS"
+merge "via_Y6HC2N_2/VSUBS" "via_Y6HC2N_2/m1_n35_n71#"
+merge "via_Y6HC2N_2/m1_n35_n71#" "via_Y6HE6N_0/VSUBS"
+merge "via_Y6HE6N_0/VSUBS" "via_Y6HC2N_4/VSUBS"
+merge "via_Y6HC2N_4/VSUBS" "via_Y6HC2N_4/m1_n35_n71#"
+merge "via_Y6HC2N_4/m1_n35_n71#" "nfet_05v0_PM8J2B_0/a_n260_n100#"
+merge "nfet_05v0_PM8J2B_0/a_n260_n100#" "via_Y6HC2N_1/VSUBS"
+merge "via_Y6HC2N_1/VSUBS" "via_Y6HC2N_1/m1_n35_n71#"
+merge "via_Y6HC2N_1/m1_n35_n71#" "nfet_05v0_PM8J2B_0/VSUBS"
+merge "nfet_05v0_PM8J2B_0/VSUBS" "via_Y6Z2DQ_0/VSUBS"
+merge "via_Y6Z2DQ_0/VSUBS" "via_Y6Z2DQ_3/VSUBS"
+merge "via_Y6Z2DQ_3/VSUBS" "via_Y6Z2DQ_8/VSUBS"
+merge "via_Y6Z2DQ_8/VSUBS" "vss"
+merge "pfet_05v0_NN58UV_0/a_n240_n316#" "pfet_05v0_NN58UV_0/a_52_n408#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "pfet_05v0_NN58UV_0/a_52_n408#" "pfet_05v0_NN58UV_0/a_n240_116#"
+merge "pfet_05v0_NN58UV_0/a_n240_116#" "pfet_05v0_NN58UV_0/a_52_24#"
+merge "pfet_05v0_NN58UV_0/a_52_24#" "nfet_05v0_QZU775_0/a_n276_n400#"
+merge "nfet_05v0_QZU775_0/a_n276_n400#" "m1_238_n301#"
+merge "pfet_05v0_CKH6W8_0/a_254_n456#" "pfet_05v0_CKH6W8_0/a_254_56#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "pfet_05v0_CKH6W8_0/a_254_56#" "pfet_05v0_NN58UV_0/a_n52_n316#"
+merge "pfet_05v0_NN58UV_0/a_n52_n316#" "pfet_05v0_NN58UV_0/a_n52_116#"
+merge "pfet_05v0_NN58UV_0/a_n52_116#" "pfet_05v0_NN58UV_0/w_n326_n494#"
+merge "pfet_05v0_NN58UV_0/w_n326_n494#" "pfet_05v0_CKH6W8_0/a_n154_n456#"
+merge "pfet_05v0_CKH6W8_0/a_n154_n456#" "pfet_05v0_CKH6W8_0/a_n154_56#"
+merge "pfet_05v0_CKH6W8_0/a_n154_56#" "pfet_05v0_CKH6W8_0/w_n428_n634#"
+merge "pfet_05v0_CKH6W8_0/w_n428_n634#" "vdd"
+merge "pfet_05v0_NN58UV_0/a_152_n316#" "pfet_05v0_NN58UV_0/a_n152_n408#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "pfet_05v0_NN58UV_0/a_n152_n408#" "pfet_05v0_NN58UV_0/a_152_116#"
+merge "pfet_05v0_NN58UV_0/a_152_116#" "pfet_05v0_NN58UV_0/a_n152_24#"
+merge "pfet_05v0_NN58UV_0/a_n152_24#" "pfet_05v0_CKH6W8_0/a_n254_n548#"
+merge "pfet_05v0_CKH6W8_0/a_n254_n548#" "nfet_05v0_PM8J2B_0/a_52_n192#"
+merge "nfet_05v0_PM8J2B_0/a_52_n192#" "nfet_05v0_QZU775_0/a_172_n400#"
+merge "nfet_05v0_QZU775_0/a_172_n400#" "via_Y6HE6N_0/m2_n28_n80#"
+merge "via_Y6HE6N_0/m2_n28_n80#" "nfet_05v0_PM8J2B_0/a_n172_n192#"
+merge "nfet_05v0_PM8J2B_0/a_n172_n192#" "m1_1269_n2051#"
+merge "m1_1269_n2051#" "via_Y6Z2DQ_8/m2_n70_n38#"
+merge "via_Y6Z2DQ_8/m2_n70_n38#" "m3_784_n2051#"
+merge "m3_784_n2051#" "m1_361_n474#"

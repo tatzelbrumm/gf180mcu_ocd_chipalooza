@@ -65,7 +65,38 @@ N -490 -420 -450 -420 {lab=s5_an[0:1]}
 N -490 -400 -450 -400 {lab=s14_an[0:1]}
 N -490 -380 -450 -380 {lab=s4_an[0:1]}
 N -490 -340 -450 -340 {lab=s3_an[0:1]}
-N -490 -320 -450 -320 {lab=s16_an[0:1]}
+N -490 -100 -450 -100 {lab=s16_an_0_outn}
+N -60 -1100 -20 -1100 {lab=s16_an_0_outn}
+N -490 -80 -450 -80 {lab=s16_an_0_outp}
+N -60 -1120 -20 -1120 {lab=s16_an_0_outp}
+N -490 -60 -450 -60 {lab=s16_an_0_vref}
+N -60 -1140 -20 -1140 {lab=s16_an_0_vref}
+N -490 -40 -450 -40 {lab=s16_an_0_vbp}
+N -60 -1160 -20 -1160 {lab=s16_an_0_vbp}
+N -490 -20 -450 -20 {lab=s16_an_0_vcm}
+N -60 -1180 -20 -1180 {lab=s16_an_0_vcm}
+N -490 0 -450 0 {lab=s16_an_0_x}
+N 250 -440 290 -440 {lab=s16_an_0_x}
+N -490 20 -450 20 {lab=s16_an_0_y}
+N 250 -460 290 -460 {lab=s16_an_0_y}
+N -490 40 -450 40 {lab=s16_an_0_xc}
+N 250 -480 290 -480 {lab=s16_an_0_xc}
+N -490 60 -450 60 {lab=s16_an_0_yc}
+N 250 -500 290 -500 {lab=s16_an_0_yc}
+N -490 80 -450 80 {lab=s16_an_1_en_hvd}
+N -60 -1200 -20 -1200 {lab=s16_an_1_en_hvd}
+N -490 100 -450 100 {lab=s16_an_1_vfb}
+N 250 -520 290 -520 {lab=s16_an_1_vfb}
+N -490 120 -450 120 {lab=s16_an_1_vabp}
+N -60 -1220 -20 -1220 {lab=s16_an_1_vabp}
+N -490 140 -450 140 {lab=s16_an_1_a}
+N -60 -1240 -20 -1240 {lab=s16_an_1_a}
+N -490 160 -450 160 {lab=s16_an_1_vcn2}
+N -60 -1260 -20 -1260 {lab=s16_an_1_vcn2}
+N -490 180 -450 180 {lab=s16_an_1_b}
+N -60 -1280 -20 -1280 {lab=s16_an_1_b}
+N -490 200 -450 200 {lab=s16_an_1_vabn}
+N -60 -1300 -20 -1300 {lab=s16_an_1_vabn}
 N -490 -300 -450 -300 {lab=vss3v3}
 N -490 -280 -450 -280 {lab=vss5v0}
 N -490 -260 -450 -260 {lab=s2_an[0:1]}
@@ -190,7 +221,38 @@ C {lab_pin.sym} -450 -440 0 1 {name=p82 sig_type=std_logic lab=s13_an[0:1]}
 C {lab_pin.sym} -450 -420 0 1 {name=p83 sig_type=std_logic lab=s5_an[0:1]}
 C {lab_pin.sym} -450 -400 0 1 {name=p84 sig_type=std_logic lab=s14_an[0:1]}
 C {lab_pin.sym} -450 -340 0 1 {name=p85 sig_type=std_logic lab=s3_an[0:1]}
-C {lab_pin.sym} -450 -320 0 1 {name=p86 sig_type=std_logic lab=s16_an[0:1]}
+C {lab_pin.sym} -450 -100 0 1 {name=p9100 sig_type=std_logic lab=s16_an_0_outn}
+C {lab_pin.sym} -60 -1100 0 1 {name=p9200 sig_type=std_logic lab=s16_an_0_outn}
+C {lab_pin.sym} -450 -80 0 1 {name=p9101 sig_type=std_logic lab=s16_an_0_outp}
+C {lab_pin.sym} -60 -1120 0 1 {name=p9201 sig_type=std_logic lab=s16_an_0_outp}
+C {lab_pin.sym} -450 -60 0 1 {name=p9102 sig_type=std_logic lab=s16_an_0_vref}
+C {lab_pin.sym} -60 -1140 0 1 {name=p9202 sig_type=std_logic lab=s16_an_0_vref}
+C {lab_pin.sym} -450 -40 0 1 {name=p9103 sig_type=std_logic lab=s16_an_0_vbp}
+C {lab_pin.sym} -60 -1160 0 1 {name=p9203 sig_type=std_logic lab=s16_an_0_vbp}
+C {lab_pin.sym} -450 -20 0 1 {name=p9104 sig_type=std_logic lab=s16_an_0_vcm}
+C {lab_pin.sym} -60 -1180 0 1 {name=p9204 sig_type=std_logic lab=s16_an_0_vcm}
+C {lab_pin.sym} -450 0 0 1 {name=p9105 sig_type=std_logic lab=s16_an_0_x}
+C {lab_pin.sym} 290 -440 0 0 {name=p9205 sig_type=std_logic lab=s16_an_0_x}
+C {lab_pin.sym} -450 20 0 1 {name=p9106 sig_type=std_logic lab=s16_an_0_y}
+C {lab_pin.sym} 290 -460 0 0 {name=p9206 sig_type=std_logic lab=s16_an_0_y}
+C {lab_pin.sym} -450 40 0 1 {name=p9107 sig_type=std_logic lab=s16_an_0_xc}
+C {lab_pin.sym} 290 -480 0 0 {name=p9207 sig_type=std_logic lab=s16_an_0_xc}
+C {lab_pin.sym} -450 60 0 1 {name=p9108 sig_type=std_logic lab=s16_an_0_yc}
+C {lab_pin.sym} 290 -500 0 0 {name=p9208 sig_type=std_logic lab=s16_an_0_yc}
+C {lab_pin.sym} -450 80 0 1 {name=p9109 sig_type=std_logic lab=s16_an_1_en_hvd}
+C {lab_pin.sym} -60 -1200 0 1 {name=p9209 sig_type=std_logic lab=s16_an_1_en_hvd}
+C {lab_pin.sym} -450 100 0 1 {name=p9110 sig_type=std_logic lab=s16_an_1_vfb}
+C {lab_pin.sym} 290 -520 0 0 {name=p9210 sig_type=std_logic lab=s16_an_1_vfb}
+C {lab_pin.sym} -450 120 0 1 {name=p9111 sig_type=std_logic lab=s16_an_1_vabp}
+C {lab_pin.sym} -60 -1220 0 1 {name=p9211 sig_type=std_logic lab=s16_an_1_vabp}
+C {lab_pin.sym} -450 140 0 1 {name=p9112 sig_type=std_logic lab=s16_an_1_a}
+C {lab_pin.sym} -60 -1240 0 1 {name=p9212 sig_type=std_logic lab=s16_an_1_a}
+C {lab_pin.sym} -450 160 0 1 {name=p9113 sig_type=std_logic lab=s16_an_1_vcn2}
+C {lab_pin.sym} -60 -1260 0 1 {name=p9213 sig_type=std_logic lab=s16_an_1_vcn2}
+C {lab_pin.sym} -450 180 0 1 {name=p9114 sig_type=std_logic lab=s16_an_1_b}
+C {lab_pin.sym} -60 -1280 0 1 {name=p9214 sig_type=std_logic lab=s16_an_1_b}
+C {lab_pin.sym} -450 200 0 1 {name=p9115 sig_type=std_logic lab=s16_an_1_vabn}
+C {lab_pin.sym} -60 -1300 0 1 {name=p9215 sig_type=std_logic lab=s16_an_1_vabn}
 C {lab_pin.sym} -450 -260 0 1 {name=p87 sig_type=std_logic lab=s2_an[0:1]}
 C {lab_pin.sym} -450 -240 0 1 {name=p88 sig_type=std_logic lab=s17_an[0:1]}
 C {lab_pin.sym} -450 -220 0 1 {name=p89 sig_type=std_logic lab=s1_an[0:1]}

@@ -7,11 +7,26 @@ template="name=x1"
 V {}
 S {}
 E {}
-P 4 5 0 0 0 -380 200 -380 200 0 0 0 {}
-T {slot14_wrapper} 100.0 -398.0 0 0 0.3 0.3 {hcenter=true}
+P 4 5 0 0 0 -800 200 -800 200 0 0 0 {}
+T {slot14_wrapper} 100.0 -818.0 0 0 0.3 0.3 {hcenter=true}
 L 4 -20 -360 0 -360 {}
 T {s14_an[0:1]} 5 -360.0 0 0 0.25 0.25 {vcenter=true}
 B 5 -22.5 -362.5 -17.5 -357.5 {name=s14_an[0:1] dir=inout}
+L 4 -20 -620 0 -620 {}
+T {s14_an_1_in} 5 -620.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -622.5 -17.5 -617.5 {name=s14_an_1_in dir=inout}
+L 4 -20 -680 0 -680 {}
+T {s14_an_1_pullup} 5 -680.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -682.5 -17.5 -677.5 {name=s14_an_1_pullup dir=inout}
+L 4 -20 -660 0 -660 {}
+T {s14_an_1_pulldown} 5 -660.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -662.5 -17.5 -657.5 {name=s14_an_1_pulldown dir=inout}
+L 4 -20 -780 0 -780 {}
+T {s14_an_1_zero} 5 -780.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -782.5 -17.5 -777.5 {name=s14_an_1_zero dir=inout}
+L 4 -20 -640 0 -640 {}
+T {s14_an_1_one} 5 -640.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -642.5 -17.5 -637.5 {name=s14_an_1_one dir=inout}
 L 4 -20 -240 0 -240 {}
 T {vdd_3v3} 5 -240.0 0 0 0.25 0.25 {vcenter=true}
 B 5 -22.5 -242.5 -17.5 -237.5 {name=vdd_3v3 dir=inout}
