@@ -111,3 +111,5 @@ cd validate && ./run_klayout_drc_final.sh
 2026-12-15 13:33:57 +0000: Memory Usage (976256K) : metal5_blk has 10506 polygons
 2026-12-15 13:33:57 +0000: Memory Usage (976256K) : metal5_label has 33437 polygons
 2026-12-15 13:33:57 +0000: Memory Usage (976256K) : metal5_res has 3 polygons
+2026-12-15 13:34:25 +0000: Memory Usage (1182232K) : Rule requiring connectivity detected, constructing connectivity for the design.
+2026-12-15 13:34:25 +0000: Memory Usage (1182376K) : Connectivity rules enabled, Netlist object will be generated.
