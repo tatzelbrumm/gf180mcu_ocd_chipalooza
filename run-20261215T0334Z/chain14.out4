@@ -20,3 +20,7 @@ CHAIN14_GDS_DONE 13:19:48
 == lvs-verilog: already done, skipped
 == extract-frame: already done, skipped
 == lvs-frame: already done, skipped
+== extract-padframe: END 13:31:07 rc=0 seconds=679
+576:comp018green_inpath_cms_smt: 3 errors
+579:GF_NI_BI_24T_BASE: 7 errors
+634:GF_NI_IN_C_BASE: 6 errors
