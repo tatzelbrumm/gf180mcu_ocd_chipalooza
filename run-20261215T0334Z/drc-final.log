@@ -480,3 +480,28 @@ cd validate && ./run_klayout_drc_final.sh
 2026-12-15 22:53:26 +0000: Memory Usage (7118244K) : Executing rule CUP.3
 2026-12-15 22:53:29 +0000: Memory Usage (7118244K) : Executing deck density from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/density.rb
 2026-12-15 22:53:32 +0000: Memory Usage (7121572K) : Executing rule DCF.1a
+2026-12-15 22:54:38 +0000: Memory Usage (7351284K) : Executing rule DCF.1b
+2026-12-15 22:54:46 +0000: Memory Usage (7351284K) : COMP ratio: 43.93347178861218 %
+2026-12-15 22:54:46 +0000: Memory Usage (7351284K) : Executing rule DCF.1d
+2026-12-15 22:54:46 +0000: Memory Usage (7351284K) : Executing rule PL.8
+2026-12-15 22:54:50 +0000: Memory Usage (7351284K) : Poly2 ratio: 35.49330564031626 %
+2026-12-15 22:54:50 +0000: Memory Usage (7351284K) : Executing rule M1.4
+2026-12-15 22:54:50 +0000: Memory Usage (7351284K) : Metal1 ratio: 44.87309603325351 %
+2026-12-15 22:54:50 +0000: Memory Usage (7351284K) : Executing rule M2.4
+2026-12-15 22:54:50 +0000: Memory Usage (7351284K) : Metal2 ratio: 42.009428701330464 %
+2026-12-15 22:54:50 +0000: Memory Usage (7351284K) : Executing rule M3.4
+2026-12-15 22:54:51 +0000: Memory Usage (7351284K) : Metal3 ratio: 48.999603605157255 %
+2026-12-15 22:54:51 +0000: Memory Usage (7351284K) : Executing rule M4.4
+2026-12-15 22:54:51 +0000: Memory Usage (7351284K) : Metal4 ratio: 50.87913936312569 %
+2026-12-15 22:54:51 +0000: Memory Usage (7351284K) : Executing rule M5.4
+2026-12-15 22:54:51 +0000: Memory Usage (7351284K) : Metal5 ratio: 55.47583795972373 %
+2026-12-15 22:54:51 +0000: Memory Usage (7351284K) : Executing rule MT.3
+2026-12-15 22:54:51 +0000: Memory Usage (7351284K) : MetalTop ratio: 55.47583795972373 %
+2026-12-15 22:54:51 +0000: Memory Usage (7351284K) : Executing deck df_10 from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-12-15 22:54:51 +0000: Memory Usage (7351284K) : Executing rule DF.10
+2026-12-15 22:55:15 +0000: Memory Usage (7389816K) : Executing deck df_11 from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-12-15 22:55:15 +0000: Memory Usage (7389816K) : Executing rule DF.11
+2026-12-15 22:55:20 +0000: Memory Usage (7389816K) : Executing deck df_12 from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-12-15 22:55:20 +0000: Memory Usage (7389816K) : Executing rule DF.12
+2026-12-15 22:55:29 +0000: Memory Usage (7389816K) : Executing deck df_13_lv from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-12-15 22:55:29 +0000: Memory Usage (7389816K) : Preparations for rule DF.13_LV
