@@ -1,3 +1,17 @@
 ./scripts/get_projects.sh 
 slot_15: cloning https://gitea.osmocom.org/no2/gf180mcu_no2_chipalooza_3__usb_tests
 Cloning into '/home/user/run14/gf180mcu_ocd_chipalooza/dependencies/slot_15'...
+    at 467b57207117, recorded in config.txt
+slot_16: cloning https://github.com/tatzelbrumm/gf180_cm_slot16
+Cloning into '/home/user/run14/gf180mcu_ocd_chipalooza/dependencies/slot_16'...
+    at 197fb68cafaa, recorded in config.txt
+slot_17: cloning https://github.com/bhagwat-rahul/gf180mcud_rahulbhagwat_ip_ldo
+Cloning into '/home/user/run14/gf180mcu_ocd_chipalooza/dependencies/slot_17'...
+    at 643894d30226, recorded in config.txt
+slot_18: cloning https://github.com/victovats/chipalooza3-ldo-gf180
+Cloning into '/home/user/run14/gf180mcu_ocd_chipalooza/dependencies/slot_18'...
+    at ace0eacdbc9f, recorded in config.txt
+
+4 slot(s) changed.  Review and commit:
+    git status
+    git commit config.txt .gitmodules dependencies
