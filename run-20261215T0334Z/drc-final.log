@@ -386,3 +386,30 @@ cd validate && ./run_klayout_drc_final.sh
 2026-12-15 22:45:48 +0000: Memory Usage (5799596K) : Executing rule via2_ACUTE
 2026-12-15 22:45:52 +0000: Memory Usage (5799596K) : Executing rule metal3_OFFGRID
 2026-12-15 22:45:56 +0000: Memory Usage (5799596K) : Executing rule metal3_ACUTE
+2026-12-15 22:46:00 +0000: Memory Usage (5799596K) : Executing rule metal3_dummy_OFFGRID
+2026-12-15 22:46:48 +0000: Memory Usage (5799596K) : Executing rule metal3_dummy_ACUTE
+2026-12-15 22:46:50 +0000: Memory Usage (5799596K) : Executing rule metal3_label_OFFGRID
+2026-12-15 22:46:52 +0000: Memory Usage (5799596K) : Executing rule metal3_label_ACUTE
+2026-12-15 22:46:54 +0000: Memory Usage (5799596K) : Executing rule metal3_blk_OFFGRID
+2026-12-15 22:46:55 +0000: Memory Usage (5799596K) : Executing rule metal3_blk_ACUTE
+2026-12-15 22:46:58 +0000: Memory Usage (5799596K) : Executing rule metal3_res_OFFGRID
+2026-12-15 22:46:59 +0000: Memory Usage (5799596K) : Executing rule metal3_res_ACUTE
+2026-12-15 22:47:01 +0000: Memory Usage (5799596K) : Executing deck geom_m4 from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/geom.rb
+2026-12-15 22:47:01 +0000: Memory Usage (5799596K) : OFFGRID-ANGLES section (geom_m4)
+2026-12-15 22:47:01 +0000: Memory Usage (5799596K) : Executing rule via3_OFFGRID
+2026-12-15 22:47:02 +0000: Memory Usage (5799596K) : Executing rule via3_ACUTE
+2026-12-15 22:47:07 +0000: Memory Usage (5799596K) : Executing rule metal4_OFFGRID
+2026-12-15 22:47:11 +0000: Memory Usage (5799596K) : Executing rule metal4_ACUTE
+2026-12-15 22:47:14 +0000: Memory Usage (5799596K) : Executing rule metal4_dummy_OFFGRID
+2026-12-15 22:47:42 +0000: Memory Usage (5799596K) : Executing rule metal4_dummy_ACUTE
+2026-12-15 22:47:45 +0000: Memory Usage (5799596K) : Executing rule metal4_label_OFFGRID
+2026-12-15 22:47:46 +0000: Memory Usage (5799596K) : Executing rule metal4_label_ACUTE
+2026-12-15 22:47:48 +0000: Memory Usage (5799596K) : Executing rule metal4_blk_OFFGRID
+2026-12-15 22:47:49 +0000: Memory Usage (5799596K) : Executing rule metal4_blk_ACUTE
+2026-12-15 22:47:52 +0000: Memory Usage (5799596K) : Executing rule metal4_res_OFFGRID
+2026-12-15 22:47:53 +0000: Memory Usage (5799596K) : Executing rule metal4_res_ACUTE
+2026-12-15 22:47:55 +0000: Memory Usage (5799596K) : Executing deck geom_m5 from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/geom.rb
+2026-12-15 22:47:55 +0000: Memory Usage (5799596K) : OFFGRID-ANGLES section (geom_m5)
+2026-12-15 22:47:55 +0000: Memory Usage (5799596K) : Executing rule via4_OFFGRID
+2026-12-15 22:47:56 +0000: Memory Usage (5799596K) : Executing rule via4_ACUTE
+2026-12-15 22:48:02 +0000: Memory Usage (5799596K) : Executing rule metal5_OFFGRID
