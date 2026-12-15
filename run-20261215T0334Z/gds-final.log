@@ -5,3 +5,10 @@ Starting COMP fill…
 Starting Poly2 fill…
 Starting Metal fill…
 Done!
+md5sum:
+e817d69f2036504acba9781730bbd799  gf180mcu_ocd_chipalooza_final.gds
+sha1sum:
+91e42bb8937f2777cc8fd3f3b688e37520fdeb0d  gf180mcu_ocd_chipalooza_final.gds
+sha256sum:
+9115c098bb96ea01a2ff0368497a97c183bf193d7f9647fed877e846443b7845  gf180mcu_ocd_chipalooza_final.gds
+Done!
