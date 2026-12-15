@@ -478,3 +478,24 @@ cd validate && ./run_klayout_drc_final.sh
 2026-12-15 17:21:07 +0000: Memory Usage (7165144K) : Executing rule CUP.3
 2026-12-15 17:21:11 +0000: Memory Usage (7165144K) : Executing rule CUP.2
 2026-12-15 17:21:14 +0000: Memory Usage (7165144K) : Executing rule CUP.3
+2026-12-15 17:21:18 +0000: Memory Usage (7165144K) : Executing deck density from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/density.rb
+2026-12-15 17:21:22 +0000: Memory Usage (7166040K) : Executing rule DCF.1a
+2026-12-15 17:22:42 +0000: Memory Usage (7344880K) : Executing rule DCF.1b
+2026-12-15 17:22:51 +0000: Memory Usage (7344880K) : COMP ratio: 43.93347178861218 %
+2026-12-15 17:22:51 +0000: Memory Usage (7344880K) : Executing rule DCF.1d
+2026-12-15 17:22:51 +0000: Memory Usage (7344880K) : Executing rule PL.8
+2026-12-15 17:22:55 +0000: Memory Usage (7344880K) : Poly2 ratio: 35.49330564031626 %
+2026-12-15 17:22:55 +0000: Memory Usage (7344880K) : Executing rule M1.4
+2026-12-15 17:22:56 +0000: Memory Usage (7344880K) : Metal1 ratio: 44.87309603325351 %
+2026-12-15 17:22:56 +0000: Memory Usage (7344880K) : Executing rule M2.4
+2026-12-15 17:22:56 +0000: Memory Usage (7344880K) : Metal2 ratio: 42.009428701330464 %
+2026-12-15 17:22:56 +0000: Memory Usage (7344880K) : Executing rule M3.4
+2026-12-15 17:22:56 +0000: Memory Usage (7344880K) : Metal3 ratio: 48.999603605157255 %
+2026-12-15 17:22:56 +0000: Memory Usage (7344880K) : Executing rule M4.4
+2026-12-15 17:22:56 +0000: Memory Usage (7344880K) : Metal4 ratio: 50.87913936312569 %
+2026-12-15 17:22:56 +0000: Memory Usage (7344880K) : Executing rule M5.4
+2026-12-15 17:22:56 +0000: Memory Usage (7344880K) : Metal5 ratio: 55.47583795972373 %
+2026-12-15 17:22:56 +0000: Memory Usage (7344880K) : Executing rule MT.3
+2026-12-15 17:22:56 +0000: Memory Usage (7344880K) : MetalTop ratio: 55.47583795972373 %
+2026-12-15 17:22:56 +0000: Memory Usage (7344880K) : Executing deck df_10 from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-12-15 17:22:56 +0000: Memory Usage (7344880K) : Executing rule DF.10
