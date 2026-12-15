@@ -28,3 +28,7 @@ Custom pad class ported from custom_padframe onto main as sources only (parse_co
 ## 01:58:07 container restarted again at 01:51:41, chain 2b killed in extract-padframe (3rd restart). Started chain2c.sh (same steps) and the log pusher.
 
 ## 02:03:01 compared custom_pads_on_main generated files with run 13 clone (scratch worktree, removed). Result: slot 16 lines identical; other differences come from main's config.txt pad types (3p3/noesd/5p0_minesd/in_c, not in PDK overlay) and newer main scripts; slot16_wrapper.mag differs (width 280460 vs 256860), not explained.
+
+## 02:40:37 upstream pad overlay /home/user/run13/pdk_overlay_upstream_io built (gf180mcu_ocd_io fead0c4, mag only); test on custom_pads_on_main: old overlay FAIL (18 pads missing), new overlay ALL-PASS. Harness pushed to branch chipalooza_test_harness on the fork.
+
+## 02:48:00 run 13 stopped at user's instruction. Pushed: chipalooza_artifacts_run13 (replaced 8dd6cd7), custom_padframe_run13_tree (part 3), logs.
