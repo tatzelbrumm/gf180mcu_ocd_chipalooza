@@ -2,3 +2,20 @@ dccd786e892b5134efdc2f264a95c0bd3aa6ef3699765352268a12b0a8605584  gds/gf180mcu_o
 removed: ['QR_$$$CONTEXT_INFO$$$', 'SO_$$$CONTEXT_INFO$$$', 'BJ_$$$CONTEXT_INFO$$$', 'AB_$$$CONTEXT_INFO$$$']
 top cells now: ['gf180mcu_ocd_chipalooza'] cells 8253 -> 8253 dbu 0.001 0.001
 efee3dd777aa144bd3361596f83bb33f66b98f2dcbab7fcf2c38ad2ec1fd1522  gds/gf180mcu_ocd_chipalooza.gds.gz
+== gds-final: END 04:11:42 rc=0 seconds=121
+== check: already done, skipped
+== clean-config: already done, skipped
+== config: already done, skipped
+== padframe: already done, skipped
+== wrappers: already done, skipped
+== symbols: already done, skipped
+== gds-slots: already done, skipped
+== user-id: already done, skipped
+dependencies/slot_16 HEAD: 197fb68cafaa330288b5f25e36e8500603667af7
+remote main: 197fb68cafaa330288b5f25e36e8500603667af7
+md5 of final/gds/slot_16.gds: b4e548f2bdf1d181e94e782210e0b676  -
+dependencies/slot_14 HEAD: 9f1934d592369f5bdeb7f54de8ca40ab95b4dcb0
+== projects-gds: already done, skipped
+== gds-prefill: already done, skipped
+== gds-final: already done, skipped
+CHAIN14_GDS_DONE 04:11:47
