@@ -29,3 +29,6 @@ CHAIN14_GDS_DONE 04:11:47
 == lvs-verilog: END 04:12:09 rc=2 seconds=3
 678:make[1]: *** [Makefile:93: lvs] Error 1
 679:make: *** [Makefile:230: lvs-verilog] Error 2
+== extract-frame: END 04:13:28 rc=0 seconds=76
+2333:gf180mcu_ocd_ip__biasgen: 16 errors
+2654:Total of 16 errors (check feedback entries).
