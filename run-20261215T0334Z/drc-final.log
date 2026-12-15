@@ -575,3 +575,17 @@ cd validate && ./run_klayout_drc_final.sh
 2026-12-15 23:04:24 +0000: Memory Usage (7442028K) : Executing rule DF.5_MV
 2026-12-15 23:04:26 +0000: Memory Usage (7442028K) : Executing deck df_6_lv from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
 2026-12-15 23:04:31 +0000: Memory Usage (7441980K) : Executing rule DF.6_LV
+2026-12-15 23:04:52 +0000: Memory Usage (7487232K) : Executing deck df_6_mv from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-12-15 23:04:55 +0000: Memory Usage (7446880K) : Executing rule DF.6_MV
+2026-12-15 23:05:11 +0000: Memory Usage (7455052K) : Executing deck df_7_lv from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-12-15 23:05:13 +0000: Memory Usage (7455052K) : Executing rule DF.7_LV
+2026-12-15 23:05:13 +0000: Memory Usage (7455052K) : Executing deck df_7_mv from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-12-15 23:05:15 +0000: Memory Usage (7455052K) : Executing rule DF.7_MV
+2026-12-15 23:05:18 +0000: Memory Usage (7455052K) : Executing deck df_8_lv from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-12-15 23:05:18 +0000: Memory Usage (7455052K) : Executing rule DF.8_LV
+2026-12-15 23:05:22 +0000: Memory Usage (7455180K) : Executing deck df_8_mv from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-12-15 23:05:22 +0000: Memory Usage (7455180K) : Executing rule DF.8_MV
+2026-12-15 23:05:27 +0000: Memory Usage (7455180K) : Executing deck df_9 from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-12-15 23:05:27 +0000: Memory Usage (7455180K) : Executing rule DF.9
+2026-12-15 23:05:34 +0000: Memory Usage (7455180K) : Executing deck dnwell from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/dnwell.rb
+2026-12-15 23:05:34 +0000: Memory Usage (7455180K) : Executing rule DN.1
