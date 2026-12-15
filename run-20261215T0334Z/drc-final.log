@@ -113,3 +113,16 @@ cd validate && ./run_klayout_drc_final.sh
 2026-12-15 13:33:57 +0000: Memory Usage (976256K) : metal5_res has 3 polygons
 2026-12-15 13:34:25 +0000: Memory Usage (1182232K) : Rule requiring connectivity detected, constructing connectivity for the design.
 2026-12-15 13:34:25 +0000: Memory Usage (1182376K) : Connectivity rules enabled, Netlist object will be generated.
+2026-12-15 13:38:43 +0000: Memory Usage (3159392K) : # Setup took 297.930816974 seconds
+2026-12-15 13:38:43 +0000: Memory Usage (3159392K) : Starting GF180MCU DRC rules.
+2026-12-15 13:38:43 +0000: Memory Usage (3159392K) : Starting DRC: executing 177 deck(s).
+2026-12-15 13:38:43 +0000: Memory Usage (3159392K) : Executing deck V1.1 from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-15 13:38:43 +0000: Memory Usage (3159392K) : Executing rule V1.1
+2026-12-15 13:39:23 +0000: Memory Usage (4309868K) : Executing deck V1.2a from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-15 13:39:23 +0000: Memory Usage (4309868K) : Executing rule V1.2a
+2026-12-15 13:39:26 +0000: Memory Usage (4303632K) : Executing deck V1.2b from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-15 13:39:26 +0000: Memory Usage (4303632K) : Executing rule V1.2b
+2026-12-15 13:40:08 +0000: Memory Usage (4387288K) : Executing deck V1.3a from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-15 13:40:08 +0000: Memory Usage (4387288K) : Executing rule V1.3a
+2026-12-15 13:40:16 +0000: Memory Usage (4421172K) : Executing deck V1.3c from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/via.rb
+2026-12-15 13:40:16 +0000: Memory Usage (4421172K) : Executing rule V1.3c
