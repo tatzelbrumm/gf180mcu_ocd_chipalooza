@@ -224,3 +224,7 @@ cd validate && ./run_klayout_drc_final.sh
 2026-12-15 22:37:32 +0000: Memory Usage (5785916K) : Executing rule ANT.16_ii_ANT.9
 2026-12-15 22:37:32 +0000: Memory Usage (5785916K) : Executing deck antenna_via2 from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/antenna.rb
 2026-12-15 22:37:33 +0000: Memory Usage (5785916K) : Executing rule ANT.16_i_ANT.10
+2026-12-15 22:38:18 +0000: Memory Usage (5785916K) : Executing rule ANT.16_ii_ANT.10
+2026-12-15 22:38:19 +0000: Memory Usage (5785916K) : Executing deck antenna_via3 from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/antenna.rb
+2026-12-15 22:38:21 +0000: Memory Usage (5785916K) : Executing rule ANT.16_i_ANT.11
+2026-12-15 22:39:36 +0000: Memory Usage (5785916K) : Executing rule ANT.16_ii_ANT.11
