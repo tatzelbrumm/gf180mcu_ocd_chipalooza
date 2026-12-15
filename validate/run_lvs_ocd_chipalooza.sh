@@ -17,6 +17,9 @@ set circuit2 [readnet spice ${PDK_ROOT}/${PDK}/libs.ref/gf180mcu_as_sc_mcu7t3v3/
 
 readnet spice ${PDK_ROOT}/${PDK}/libs.ref/gf180mcu_ocd_io/spice/gf180mcu_ocd_io.spice \$circuit2
 
+# Custom pads (custom_pads/, pad cells of config.txt that are not in the PDK).
+readnet spice ../custom_pads/gf180_cm_io/spice/gf180_cm_io.spice \$circuit2
+
 # housekeeping_top must be read before the user project since it is a
 # component of the user project.  Source of housekeeping_top is:
 # ../librelane/runs/RUN_{latest}/51-openroad-fillinsertion/

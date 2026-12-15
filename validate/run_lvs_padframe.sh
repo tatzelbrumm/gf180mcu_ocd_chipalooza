@@ -19,6 +19,9 @@ set circuit2 [readnet spice ${PDK_ROOT}/${PDK}/libs.ref/gf180mcu_as_sc_mcu7t3v3/
 
 readnet spice ${PDK_ROOT}/${PDK}/libs.ref/gf180mcu_ocd_io/spice/gf180mcu_ocd_io.spice \$circuit2
 
+# Custom pads (custom_pads/, pad cells of config.txt that are not in the PDK).
+readnet spice ../custom_pads/gf180_cm_io/spice/gf180_cm_io.spice \$circuit2
+
 # Read verilog submodules
 readnet verilog ../verilog/gl/netlists_lvs.v \$circuit2
 

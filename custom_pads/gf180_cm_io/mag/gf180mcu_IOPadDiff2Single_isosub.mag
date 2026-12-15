@@ -1,0 +1,20 @@
+magic
+tech gf180mcuD
+magscale 1 5
+timestamp 587063804
+<< checkpaint >>
+rect -745 20095 8269 31653
+<< isosubstrate >>
+rect 300 27100 1216 30648
+rect 260 23780 2904 26417
+rect 2965 25000 3625 25940
+rect 3900 25000 4560 25940
+rect 260 21100 1852 22966
+rect 3160 22800 3480 24368
+rect 4620 23780 7264 26417
+rect 6000 21100 6944 22041
+<< properties >>
+string GDS_END 9019904
+string GDS_FILE ../gds/gf180mcu_IOPadDiff2Single.gds
+string GDS_START 9019388
+<< end >>
