@@ -499,3 +499,9 @@ cd validate && ./run_klayout_drc_final.sh
 2026-12-15 17:22:56 +0000: Memory Usage (7344880K) : MetalTop ratio: 55.47583795972373 %
 2026-12-15 17:22:56 +0000: Memory Usage (7344880K) : Executing deck df_10 from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
 2026-12-15 17:22:56 +0000: Memory Usage (7344880K) : Executing rule DF.10
+2026-12-15 17:23:23 +0000: Memory Usage (7401588K) : Executing deck df_11 from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-12-15 17:23:23 +0000: Memory Usage (7401588K) : Executing rule DF.11
+2026-12-15 17:23:29 +0000: Memory Usage (7401588K) : Executing deck df_12 from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-12-15 17:23:29 +0000: Memory Usage (7401588K) : Executing rule DF.12
+2026-12-15 17:23:38 +0000: Memory Usage (7401588K) : Executing deck df_13_lv from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/comp.rb
+2026-12-15 17:23:38 +0000: Memory Usage (7401588K) : Preparations for rule DF.13_LV
