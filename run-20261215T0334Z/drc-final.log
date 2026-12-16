@@ -784,3 +784,51 @@ cd validate && ./run_klayout_drc_final.sh
 2026-12-16 00:41:04 +0000: Memory Usage (7647156K) : Executing rule MDP.9b
 2026-12-16 00:41:08 +0000: Memory Usage (7647156K) : Executing rule MDP.9c
 2026-12-16 00:41:10 +0000: Memory Usage (7647156K) : Executing rule MDP.9d
+2026-12-16 00:41:37 +0000: Memory Usage (7647156K) : Executing rule MDP.9ei
+2026-12-16 00:41:37 +0000: Memory Usage (7647156K) : Executing rule MDP.9eii
+2026-12-16 00:41:43 +0000: Memory Usage (7647156K) : Executing rule MDP.9f
+2026-12-16 00:41:47 +0000: Memory Usage (7647156K) : Executing rule MDP.10
+2026-12-16 00:41:48 +0000: Memory Usage (7647156K) : Executing rule MDP.10a
+2026-12-16 00:41:48 +0000: Memory Usage (7647156K) : Executing rule MDP.10b
+2026-12-16 00:41:48 +0000: Memory Usage (7647156K) : Executing rule MDP.11
+2026-12-16 00:41:55 +0000: Memory Usage (7647156K) : Executing rule MDP.12
+2026-12-16 00:42:00 +0000: Memory Usage (7647156K) : Executing rule MDP.13a
+2026-12-16 00:42:07 +0000: Memory Usage (7647156K) : Executing rule MDP.13b
+2026-12-16 00:42:07 +0000: Memory Usage (7647156K) : Executing rule MDP.13c
+2026-12-16 00:42:16 +0000: Memory Usage (7647144K) : Executing rule MDP.15
+2026-12-16 00:42:16 +0000: Memory Usage (7647144K) : Executing rule MDP.16a
+2026-12-16 00:42:16 +0000: Memory Usage (7647144K) : Executing rule MDP.16b
+2026-12-16 00:42:16 +0000: Memory Usage (7647144K) : Executing rule MDP.17a
+2026-12-16 00:42:23 +0000: Memory Usage (7647144K) : Executing rule MDP.17c
+2026-12-16 00:42:25 +0000: Memory Usage (7647144K) : Executing deck lres from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/lres.rb
+2026-12-16 00:42:25 +0000: Memory Usage (7647144K) : Starting LRES derivations
+2026-12-16 00:42:32 +0000: Memory Usage (7647144K) : Executing rule LRES.1
+2026-12-16 00:42:32 +0000: Memory Usage (7647144K) : Executing rule LRES.2
+2026-12-16 00:42:32 +0000: Memory Usage (7647144K) : Executing rule LRES.3
+2026-12-16 00:42:32 +0000: Memory Usage (7647144K) : Executing rule LRES.4
+2026-12-16 00:42:35 +0000: Memory Usage (7647144K) : Executing rule LRES.5
+2026-12-16 00:42:35 +0000: Memory Usage (7647144K) : Executing rule LRES.6
+2026-12-16 00:42:35 +0000: Memory Usage (7647144K) : Executing rule LRES.7
+2026-12-16 00:42:35 +0000: Memory Usage (7647144K) : Executing rule LRES.9a
+2026-12-16 00:42:42 +0000: Memory Usage (7647144K) : Executing rule LRES.9b
+2026-12-16 00:42:45 +0000: Memory Usage (7647144K) : Executing deck lvpwell from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/lvpwell.rb
+2026-12-16 00:42:45 +0000: Memory Usage (7647144K) : Starting LVPWELL derivations
+2026-12-16 00:42:46 +0000: Memory Usage (7647144K) : Executing rule LPW.1_LV
+2026-12-16 00:42:47 +0000: Memory Usage (7647144K) : Executing rule LPW.1_MV
+2026-12-16 00:42:48 +0000: Memory Usage (7647144K) : Executing rule LPW.2a_LV
+2026-12-16 00:42:48 +0000: Memory Usage (7647144K) : Executing rule LPW.2a_MV
+2026-12-16 00:42:48 +0000: Memory Usage (7647144K) : Executing rule LPW.2b_LV
+2026-12-16 00:42:48 +0000: Memory Usage (7647144K) : Executing rule LPW.2b_MV
+2026-12-16 00:42:48 +0000: Memory Usage (7647144K) : Executing rule LPW.3_LV
+2026-12-16 00:42:51 +0000: Memory Usage (7647144K) : Executing rule LPW.5
+2026-12-16 00:43:01 +0000: Memory Usage (7647144K) : Executing rule LPW.11
+2026-12-16 00:43:05 +0000: Memory Usage (7647144K) : Executing rule LPW.12
+2026-12-16 00:43:08 +0000: Memory Usage (7647144K) : Executing deck lvs_bjt from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/lvs_bjt.rb
+2026-12-16 00:43:08 +0000: Memory Usage (7647144K) : Executing rule LVS_BJT.1
+2026-12-16 00:43:17 +0000: Memory Usage (7647144K) : Executing deck mcell from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/mcell.rb
+2026-12-16 00:43:17 +0000: Memory Usage (7647144K) : Executing rule MC.1
+2026-12-16 00:43:18 +0000: Memory Usage (7647144K) : Executing rule MC.2
+2026-12-16 00:43:18 +0000: Memory Usage (7647144K) : Executing rule MC.3
+2026-12-16 00:43:18 +0000: Memory Usage (7647144K) : Executing rule MC.4
+2026-12-16 00:43:18 +0000: Memory Usage (7647144K) : Executing deck metal1 from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/metal.rb
+2026-12-16 00:43:18 +0000: Memory Usage (7647144K) : Executing rule M1.1
