@@ -862,3 +862,14 @@ cd validate && ./run_klayout_drc_final.sh
 2026-12-16 00:46:49 +0000: Memory Usage (8193616K) : Executing deck mim_b from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/mim_b.rb
 2026-12-16 00:46:49 +0000: Memory Usage (8193616K) : MIM Capacitor Option B section
 2026-12-16 00:46:54 +0000: Memory Usage (8193552K) : Executing rule MIMTM.1
+2026-12-16 00:48:29 +0000: Memory Usage (7651940K) : Executing rule MIMTM.2
+2026-12-16 00:48:42 +0000: Memory Usage (7652756K) : Executing rule MIMTM.3
+2026-12-16 00:48:43 +0000: Memory Usage (7652756K) : Executing rule MIMTM.4
+2026-12-16 00:48:53 +0000: Memory Usage (7652832K) : Executing rule MIMTM.5
+2026-12-16 00:49:15 +0000: Memory Usage (7653092K) : Executing rule MIMTM.6
+2026-12-16 00:49:15 +0000: Memory Usage (7653092K) : Executing rule MIMTM.7
+2026-12-16 00:49:17 +0000: Memory Usage (7653092K) : Executing rule MIMTM.8a
+2026-12-16 00:49:17 +0000: Memory Usage (7653092K) : Executing rule MIMTM.8b
+2026-12-16 00:49:19 +0000: Memory Usage (7653092K) : Executing rule MIMTM.9
+2026-12-16 00:49:25 +0000: Memory Usage (7653064K) : Executing rule MIMTM.10
+2026-12-16 00:49:28 +0000: Memory Usage (7611956K) : Executing rule MIMTM.11
