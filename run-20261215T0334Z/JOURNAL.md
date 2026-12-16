@@ -10,3 +10,5 @@
 ## 13:19:48 container restarted again at 13:19:23 (extract-padframe killed after ~27 min); user standing order: just continue. Resumed.
 
 ## 19:30:00 container restarted at 19:29:50 (drc-final killed at ~19:29:46 in Metal Slotting after 5h56; standing order: just continue). drc-final rerun from scratch.
+
+## 00:50:03 container restarted at 00:49:51 (2026-12-16). drc-final killed at the SAME point as at 19:29: 'Checking slots for Metal1' (Metal Slotting rules derivations), memory 7.6 GB just before. Not resuming blindly; analysing.

@@ -873,3 +873,6 @@ cd validate && ./run_klayout_drc_final.sh
 2026-12-16 00:49:19 +0000: Memory Usage (7653092K) : Executing rule MIMTM.9
 2026-12-16 00:49:25 +0000: Memory Usage (7653064K) : Executing rule MIMTM.10
 2026-12-16 00:49:28 +0000: Memory Usage (7611956K) : Executing rule MIMTM.11
+2026-12-16 00:49:35 +0000: Memory Usage (7612400K) : Executing deck mslot1 from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/mslot.rb
+2026-12-16 00:49:35 +0000: Memory Usage (7612400K) : Starting Metal Slotting rules derivations
+2026-12-16 00:49:47 +0000: Memory Usage (7612528K) : Checking slots for Metal1
