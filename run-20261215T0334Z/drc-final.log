@@ -707,3 +707,45 @@ cd validate && ./run_klayout_drc_final.sh
 2026-12-16 00:20:07 +0000: Memory Usage (7488640K) : Executing rule GR.2
 2026-12-16 00:36:59 +0000: Memory Usage (7469080K) : Executing rule GR.3
 2026-12-16 00:36:59 +0000: Memory Usage (7469080K) : Executing rule GR.4
+2026-12-16 00:37:15 +0000: Memory Usage (7524488K) : Executing rule GR.6
+2026-12-16 00:37:17 +0000: Memory Usage (7524488K) : Executing deck guard_ring_wedge from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/guard_ring.rb
+2026-12-16 00:37:17 +0000: Memory Usage (7524488K) : Executing rule GR.11
+2026-12-16 00:37:18 +0000: Memory Usage (7524488K) : Executing deck hres from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/hres.rb
+2026-12-16 00:37:18 +0000: Memory Usage (7524488K) : Starting HRES derivations
+2026-12-16 00:37:28 +0000: Memory Usage (7524488K) : Executing rule HRES.1
+2026-12-16 00:37:31 +0000: Memory Usage (7524488K) : Executing rule HRES.2
+2026-12-16 00:37:32 +0000: Memory Usage (7524488K) : Executing rule HRES.3
+2026-12-16 00:37:32 +0000: Memory Usage (7524488K) : Executing rule HRES.4
+2026-12-16 00:37:35 +0000: Memory Usage (7524488K) : Executing rule HRES.5
+2026-12-16 00:37:38 +0000: Memory Usage (7524616K) : Executing rule HRES.6
+2026-12-16 00:37:38 +0000: Memory Usage (7524616K) : Executing rule HRES.7
+2026-12-16 00:37:44 +0000: Memory Usage (7524616K) : Executing rule HRES.8
+2026-12-16 00:37:44 +0000: Memory Usage (7524616K) : Executing rule HRES.9
+2026-12-16 00:37:58 +0000: Memory Usage (7524608K) : Executing rule HRES.10
+2026-12-16 00:38:12 +0000: Memory Usage (7524608K) : Executing rule HRES.12a
+2026-12-16 00:38:25 +0000: Memory Usage (7524608K) : Executing rule HRES.12b
+2026-12-16 00:38:28 +0000: Memory Usage (7524608K) : Executing deck ldnmos from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/ldnmos.rb
+2026-12-16 00:38:28 +0000: Memory Usage (7524608K) : Starting 10V LDNMOS derivations
+2026-12-16 00:38:32 +0000: Memory Usage (7524608K) : Executing rule MDN.1
+2026-12-16 00:38:33 +0000: Memory Usage (7524608K) : Executing rule MDN.2a
+2026-12-16 00:38:33 +0000: Memory Usage (7524608K) : Executing rule MDN.2b
+2026-12-16 00:38:33 +0000: Memory Usage (7524608K) : Executing rule MDN.3a
+2026-12-16 00:38:33 +0000: Memory Usage (7524608K) : Executing rule MDN.3b
+2026-12-16 00:38:33 +0000: Memory Usage (7524608K) : Executing rule MDN.4a
+2026-12-16 00:38:33 +0000: Memory Usage (7524608K) : Executing rule MDN.4b
+2026-12-16 00:38:33 +0000: Memory Usage (7524608K) : Executing rule MDN.5ai
+2026-12-16 00:38:33 +0000: Memory Usage (7524608K) : Executing rule MDN.5aii
+2026-12-16 00:38:34 +0000: Memory Usage (7524608K) : Executing rule MDN.5b
+2026-12-16 00:38:34 +0000: Memory Usage (7524608K) : Executing rule MDN.5c
+2026-12-16 00:38:35 +0000: Memory Usage (7524736K) : Executing rule MDN.6
+2026-12-16 00:38:38 +0000: Memory Usage (7524736K) : Executing rule MDN.6a
+2026-12-16 00:38:38 +0000: Memory Usage (7524736K) : Executing rule MDN.7
+2026-12-16 00:38:39 +0000: Memory Usage (7524736K) : Executing rule MDN.7a
+2026-12-16 00:38:44 +0000: Memory Usage (7524736K) : Executing rule MDN.8a
+2026-12-16 00:38:44 +0000: Memory Usage (7524736K) : Executing rule MDN.8b
+2026-12-16 00:38:44 +0000: Memory Usage (7524736K) : Executing rule MDN.9
+2026-12-16 00:38:46 +0000: Memory Usage (7524736K) : Executing rule MDN.10a
+2026-12-16 00:38:48 +0000: Memory Usage (7524736K) : Executing rule MDN.10b
+2026-12-16 00:38:53 +0000: Memory Usage (7524736K) : Executing rule MDN.10c
+2026-12-16 00:38:53 +0000: Memory Usage (7524736K) : Executing rule MDN.10d
+2026-12-16 00:39:13 +0000: Memory Usage (7524736K) : Executing rule MDN.10ei
