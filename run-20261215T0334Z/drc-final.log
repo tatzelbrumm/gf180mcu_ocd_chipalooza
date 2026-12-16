@@ -856,3 +856,9 @@ cd validate && ./run_klayout_drc_final.sh
 2026-12-16 00:44:54 +0000: Memory Usage (7649076K) : Executing rule MT.1
 2026-12-16 00:44:54 +0000: Memory Usage (7649076K) : Executing rule MT.2a
 2026-12-16 00:45:05 +0000: Memory Usage (7649076K) : Executing rule MT.2b
+2026-12-16 00:46:49 +0000: Memory Usage (8193616K) : Executing rule MT.4
+2026-12-16 00:46:49 +0000: Memory Usage (8193616K) : Executing deck metaltop_30k from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/metaltop_30k.rb
+2026-12-16 00:46:49 +0000: Memory Usage (8193616K) : Executing deck mim_a from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/mim_a.rb
+2026-12-16 00:46:49 +0000: Memory Usage (8193616K) : Executing deck mim_b from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/mim_b.rb
+2026-12-16 00:46:49 +0000: Memory Usage (8193616K) : MIM Capacitor Option B section
+2026-12-16 00:46:54 +0000: Memory Usage (8193552K) : Executing rule MIMTM.1
