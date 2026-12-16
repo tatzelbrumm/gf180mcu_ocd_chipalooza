@@ -832,3 +832,27 @@ cd validate && ./run_klayout_drc_final.sh
 2026-12-16 00:43:18 +0000: Memory Usage (7647144K) : Executing rule MC.4
 2026-12-16 00:43:18 +0000: Memory Usage (7647144K) : Executing deck metal1 from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/metal.rb
 2026-12-16 00:43:18 +0000: Memory Usage (7647144K) : Executing rule M1.1
+2026-12-16 00:43:33 +0000: Memory Usage (7649064K) : Executing rule M1.2a
+2026-12-16 00:43:44 +0000: Memory Usage (7649064K) : Executing rule M1.2b
+2026-12-16 00:43:58 +0000: Memory Usage (7649064K) : Executing rule M1.3
+2026-12-16 00:43:59 +0000: Memory Usage (7649064K) : Executing deck metal2 from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/metal.rb
+2026-12-16 00:43:59 +0000: Memory Usage (7649064K) : Executing rule M2.1
+2026-12-16 00:43:59 +0000: Memory Usage (7649064K) : Executing rule M2.2a
+2026-12-16 00:44:01 +0000: Memory Usage (7649064K) : Executing rule M2.2b
+2026-12-16 00:44:11 +0000: Memory Usage (7649064K) : Executing rule M2.3
+2026-12-16 00:44:12 +0000: Memory Usage (7649064K) : Executing deck metal3 from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/metal.rb
+2026-12-16 00:44:12 +0000: Memory Usage (7649064K) : Executing rule M3.1
+2026-12-16 00:44:12 +0000: Memory Usage (7649064K) : Executing rule M3.2a
+2026-12-16 00:44:16 +0000: Memory Usage (7649064K) : Executing rule M3.2b
+2026-12-16 00:44:29 +0000: Memory Usage (7649064K) : Executing rule M3.3
+2026-12-16 00:44:30 +0000: Memory Usage (7649064K) : Executing deck metal4 from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/metal.rb
+2026-12-16 00:44:30 +0000: Memory Usage (7649064K) : Executing rule M4.1
+2026-12-16 00:44:30 +0000: Memory Usage (7649064K) : Executing rule M4.2a
+2026-12-16 00:44:35 +0000: Memory Usage (7649064K) : Executing rule M4.2b
+2026-12-16 00:44:53 +0000: Memory Usage (7649076K) : Executing rule M4.3
+2026-12-16 00:44:54 +0000: Memory Usage (7649076K) : Executing deck metal5 from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/metal.rb
+2026-12-16 00:44:54 +0000: Memory Usage (7649076K) : Executing deck metaltop from /home/user/run14/pdk_overlay/gf180mcuD/libs.tech/klayout/tech/drc/rule_decks/metaltop.rb
+2026-12-16 00:44:54 +0000: Memory Usage (7649076K) : MetalTop thickness 9k/11k section
+2026-12-16 00:44:54 +0000: Memory Usage (7649076K) : Executing rule MT.1
+2026-12-16 00:44:54 +0000: Memory Usage (7649076K) : Executing rule MT.2a
+2026-12-16 00:45:05 +0000: Memory Usage (7649076K) : Executing rule MT.2b
